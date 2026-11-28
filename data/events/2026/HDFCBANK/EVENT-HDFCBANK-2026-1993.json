@@ -4,7 +4,8 @@
   "summary": "From 1 January 2027, HDFC Bank will stop sending SMS alerts for UPI transactions of ₹500 or less. Email alerts will continue for all UPI payments, provided customers have a valid registered email address. SMS alerts will remain for transactions above ₹500.",
   "event_date": "2026-11-27",
   "event_types": [
-    "OTHER"
+    "OTHER",
+    "REGULATORY"
   ],
   "stocks": {
     "TMB": {
@@ -12,12 +13,13 @@
       "relationship": "INDIRECT",
       "impact_score": 2,
       "impact_band": "NOISE",
-      "direction": "UNCERTAIN",
-      "confidence": 0.5,
+      "direction": "NEGATIVE",
+      "confidence": 0.3,
       "business_impacts": [
+        "REGULATION",
         "COMPETITION"
       ],
-      "time_horizon": "UNKNOWN",
+      "time_horizon": "MEDIUM_TERM",
       "exposures": [
         {
           "exposure_type": "COMPETITOR",
@@ -28,65 +30,68 @@
         }
       ],
       "score_reasons": [
-        "+2 Indirect but real exposure"
+        "+2 Indirect but real exposure",
+        "+2 Regulatory or legal action",
+        "-2 Single unverified source"
       ],
       "direction_reasons": [
-        "No clear directional signal in the available text"
+        "a competitor (HDFC Bank) is doing well"
       ],
       "confidence_reasons": [
-        "best source quality 7/10",
-        "two independent sources",
+        "best source quality 3/10",
         "indirect relationship",
         "no quantified financial implication"
       ],
       "watch_next": [
-        "HDFC Bank's follow-up announcements"
+        "formal order or circular text",
+        "compliance deadline",
+        "company response or clarification",
+        "precedent for peers"
       ],
-      "why_it_matters": "This reaches the company indirectly via its competitor exposure to HDFC Bank. The parts of the business most likely touched are competition. Classified as other.",
+      "why_it_matters": "This reaches the company indirectly via its competitor exposure to HDFC Bank. The parts of the business most likely touched are regulation, competition. Classified as regulatory.",
       "ai_analysis": null
     },
     "HDFCBANK": {
       "ticker": "HDFCBANK",
       "relationship": "DIRECT",
-      "impact_score": 7,
-      "impact_band": "RELEVANT",
+      "impact_score": 9,
+      "impact_band": "HIGH",
       "direction": "UNCERTAIN",
-      "confidence": 0.6,
-      "business_impacts": [],
-      "time_horizon": "UNKNOWN",
+      "confidence": 0.4,
+      "business_impacts": [
+        "REGULATION"
+      ],
+      "time_horizon": "MEDIUM_TERM",
       "exposures": [
-        {
-          "exposure_type": "PRODUCT",
-          "term": "UPI payments",
-          "relationship": "SECTOR",
-          "weight": 1.7,
-          "detail": "in headline"
-        },
         {
           "exposure_type": "INDUSTRY",
           "term": "UPI transactions",
           "relationship": "SECTOR",
-          "weight": 1.5,
-          "detail": ""
+          "weight": 2.0,
+          "detail": "in headline"
         }
       ],
       "score_reasons": [
         "+5 Direct company event",
-        "+2 Company appears in the headline"
+        "+4 Regulatory or legal action",
+        "+2 Company appears in the headline",
+        "-2 Single unverified source"
       ],
       "direction_reasons": [
         "No clear directional signal in the available text"
       ],
       "confidence_reasons": [
-        "best source quality 7/10",
-        "two independent sources",
+        "best source quality 3/10",
         "direct relationship",
         "no quantified financial implication"
       ],
       "watch_next": [
-        "confirmation from an official or company source"
+        "formal order or circular text",
+        "compliance deadline",
+        "company response or clarification",
+        "precedent for peers"
       ],
-      "why_it_matters": "This is news about the company itself. Classified as other.",
+      "why_it_matters": "This is news about the company itself. The parts of the business most likely touched are regulation. Classified as regulatory.",
       "ai_analysis": null
     }
   },
@@ -120,21 +125,111 @@
       "published": "2026-11-27T14:46:20+00:00",
       "is_official": false,
       "quality": 3
+    },
+    {
+      "title": "HDFC Bank ALERT! 1 जनवरी से ₹500 तक UPI पर नहीं आएगा SMS! तुरंत कर लें ये छोटा-सा काम",
+      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQWWthaVhGS2xCRHcyOGx6cWVCZmQ3MnhYZ0FWRjFWRmlNOWVVQTlsX1c2Sm9RY0tUNzdxX1p6Z0JENHhMY2czRG9leGpicVVheHNJREU3NU5fNmpPM2k1djk5RGpUaUMxZUNuVXd3WDhNVk9Sb2xTdGMtTk5ZYTlNc1pGdkFTR01BWjloWWJZQXpVa0pjSUpWc0RZOWg5QW9lRnNyV3Foa0hKeXhndFdkdUVrRVYwaFB6dzBlYS10d0NhQnVqZUFSZHVqaWE0RGp2aDhCMlkwQ3RZYXdTLVdiOTVXcm9KRUlCZVZxb25ULUtOX2J4OGZHVUF3X3QxV09r0gGGAkFVX3lxTE51RGQyZ3NsbE1PM2M5LWdta01RZnlNaVNsOWtXVmpFalhPVlI5dDZ5RGVzbW1zaExvTzR2UVF6UHp3MVhGMlBKbFNqSGt1N3c2azF6V0Fsb0xUbW5MYjdxNUV6aTZPOGhqX3VWN3Q2TUhNNW8tU3k1c3JPNmowdG9IblQybm55QUxDTmZDSkNVQVo3ZEtlUTlnWEJBYmFJa3VXeGFQS3BHb2JsS21ZWEJFaHJqblN0cnNreWpTbjBrOG5UTUJzWEdROFBGanlpZ0o0VExBb1BFeFF5aERXM3k0QTN3SDhEaGFWN1J4YWc2S182WWp6Y2ZaVm1VT1JaVVBBbEJWUnc",
+      "source_name": "Asianet News Hindi",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-11-28T08:39:59+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "HDFC Bank Customers Alert: No SMS Alerts For UPI Payments Up To ₹500 From January 1, 2027; Check New Rules",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQanNfZlRvTUd2VzZSVjVmc2hnSHozY3NmNmFzTGJjdzJyMkVzUkVqaDZoWVZ1TzFpekZvNWQ4bGp3TDRtUFo5V3lGNW9SUngzRlFjWGotelZaM3h6cGdyWTZ1UXA1MWhxcmhDOGJrUTkzN3c1ZHhrRnduUUJaLXBPUXdlQ3JWMUd3Rl8wS0VGdVBpd05adWxXdTE3czJaTHBsNndPNF9SUDhiX2kzbHpOS1hCRFRzcE1LeFNoU0VsSUlRWUl0UUgzYllHMDVKVjByNVE",
+      "source_name": "PUNE PULSE",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-11-28T07:20:23+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "HDFC Bank UPI Alert Rules Change From January 1, 2027: No SMS for Transactions Below ₹500",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOVkNjMFRrWFZLT0ZYMlBFY3R2RWhEbGZ5RnFmZUIzN3pPOWFfeXprNXp2QmhIbDJYdXNqa21yclpfMGh0VnlrQkNZX1NFaWN2UXBZODBZZWY3ZmZPZFJ5N2gzSzJId0hrb1ItcEFhVWEwTnRkV1dFdk53YVZYTF8zUVZR",
+      "source_name": "theopenpress.in",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-11-28T15:03:50+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "HDFC Bank UPI SMS alert changes from January 1, 2027: Bank won’t send alerts for these UPI transactions",
+      "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPSTBYcFNwV3ViNWNaMEJLMkM1M2UtVHVnUmtiT0l3SFNlanVWUXVxdzg5UjRUeGl3RUZSczl0TGEzODZDMDZHNmlSa24zLVFlQ0hBS1hjczNPLVlGbEVjdGVqOUFmY09aS0Z5cmQ5TFlwaFJFYzROaUN6UUtWa0wwMmg1X3V1c05QS3BBbDQ0UnJKWE1nY1VwSWlua2RnZVpCM0pZQnlyZ3BoT0pnMzU3VENfcG5MdDA2UlIxMy1JZEJ2dV9CeWdueUpKMXRaeUJ2SlYtT1pUWDhHaDRvc0dUdm1neVJmU01MaVRsd1FCWXNpQ0hyRHJadVMzN0ljX3pUZDFxandR0gH_AUFVX3lxTE8zanI3MTg0WU1qXzZINlFiQ25ERGhSc25UUlBIVUotcEtfRGhvU2dpTl9oMFB6eV9pTHNNXzdrd3Y4Qk41a2dYYWFIUzdpODVRMjRxc29sSEhwUFpEVEVTdmZrVkxXcGhPSzNjbnROa3BmWTJOZlVCLWhiWnRQLUxzeEpoTzI1TXgzbXJIVmtuMUVKTDQzc3dDbnRfaXBOTHhKODAyTUpfT09Gbkprdi1xdzNoMzdPaEJVbjNjRmN1ZVBVMmlzU1d6OS01TFVZWVFnLV9ZMDZOZERqV0dJUm9DbmtaMVlUbE12SUxDaVpUSTNRUkRhUVREaXNSaVZLYw",
+      "source_name": "The Economic Times",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-11-28T05:47:28+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "HDFC Bank to Stop SMS Alerts for UPI Payments of ₹500 or Less from January 1, 2027 - Connect Gujarat -",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOS0NFODF2aDNVZXgzQWJmY3R1VXFLblFCbXFOOG9uVHFjSzUxWWNnektmUEJTQTBRbkZVczdMd3RnTXhjSzBkbHJ3M3BTLWw5ZnhXSmtCYXJ4UWt2Mk95WEFzcHNvLUJiZTdrT1hGWHktWnRYM29fWkJVREt0NUVHa21kSWZ6Y1B4VS1DZUxvaS1ZZENIVy1LTklFY00tTFhqUURkM2w1QkZQdzRzc0RlYWR0SVBTeFBh",
+      "source_name": "Connect Gujarat -",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-11-28T10:58:13+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "HDFC Bank to stop SMS alerts for UPI transactions up to Rs 500 from Jan 2027",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPYVJ6YW9YREtYLVNmY1BITGZ5alRIMm1rRk9YTGhfOHhQbUVTRFhGbkxwMUFBWldHOFF2V1gwbXFLSTdzeHpzVkdaNVU5TjNJUV9VWmhkbC1WSmhzSG03RzY3bGtMRkJ3N0JPbXZMUWFmZm9BRE9TSDJzVGVFRmQ0T1NJUl92NFZiYkxMaEstVDU4ZGZEZFI4bUhEWXhHVFlRNlNSRjRRcjB3WklnbHYwYVZPdzNkd9IBtgFBVV95cUxPYVJ6YW9YREtYLVNmY1BITGZ5alRIMm1rRk9YTGhfOHhQbUVTRFhGbkxwMUFBWldHOFF2V1gwbXFLSTdzeHpzVkdaNVU5TjNJUV9VWmhkbC1WSmhzSG03RzY3bGtMRkJ3N0JPbXZMUWFmZm9BRE9TSDJzVGVFRmQ0T1NJUl92NFZiYkxMaEstVDU4ZGZEZFI4bUhEWXhHVFlRNlNSRjRRcjB3WklnbHYwYVZPdzNkdw",
+      "source_name": "Social News XYZ",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-11-28T13:38:09+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "HDFC to stop SMS alerts for UPI transactions below ₹500",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPT3FOS0N6eFRqbUJCRHJaeHhwLTFwVDdFbXFtQy1FNDBqYkhYdVJES1Nud2JPOGJ1WWFQdG10N0VQOEFHVXBudXNyeks4V0JacXkxU0J6d2FnSE0wbVdYVHFQME1NUWdmbmlIREhPZDRfTEdYbW1GTWZ2OFFJTWRWMVAwQ3RpQVVwRDdvdmRRZUsyN0FKejUzN181OWNuR2pMVzYtZEdncw",
+      "source_name": "NewsBytes",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-11-28T11:46:20+00:00",
+      "is_official": false,
+      "quality": 3
     }
   ],
-  "article_count": 3,
+  "article_count": 10,
   "source_count": 2,
   "primary_source": "Livemint Companies",
   "cluster_key": "HDFCBANK+TMB|OTHER|alerts-bank-hdfc-payments-sms-upi",
   "is_international": false,
   "tags": [],
   "first_seen": "2026-11-27T16:56:30.637320+00:00",
-  "last_updated": "2026-11-27T16:56:30.637408+00:00",
+  "last_updated": "2026-11-28T15:57:04.510542+00:00",
   "event_history": [
     {
       "timestamp": "2026-11-27T16:56:30.637398+00:00",
       "change": "created",
       "detail": "3 source(s) from 2 domain(s)"
+    },
+    {
+      "timestamp": "2026-11-28T15:57:04.510503+00:00",
+      "change": "sources added",
+      "detail": "Asianet News Hindi, Connect Gujarat -, NewsBytes, PUNE PULSE"
+    },
+    {
+      "timestamp": "2026-11-28T15:57:04.510522+00:00",
+      "change": "categories added",
+      "detail": "REGULATORY"
+    },
+    {
+      "timestamp": "2026-11-28T15:57:04.510531+00:00",
+      "change": "direction changed",
+      "detail": "TMB UNCERTAIN -> NEGATIVE"
+    },
+    {
+      "timestamp": "2026-11-28T15:57:04.510537+00:00",
+      "change": "impact raised",
+      "detail": "HDFCBANK 7 -> 9"
     }
   ],
   "price_reaction": {}

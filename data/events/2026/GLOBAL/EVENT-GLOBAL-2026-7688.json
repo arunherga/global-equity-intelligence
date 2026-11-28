@@ -54,23 +54,14 @@
     },
     "HDFCBANK": {
       "ticker": "HDFCBANK",
-      "relationship": "INDIRECT",
+      "relationship": "SECTOR",
       "impact_score": 0,
       "impact_band": "NOISE",
-      "direction": "UNCERTAIN",
-      "confidence": 0.3,
-      "business_impacts": [
-        "COMPETITION"
-      ],
+      "direction": "NEUTRAL",
+      "confidence": 0.28,
+      "business_impacts": [],
       "time_horizon": "UNKNOWN",
       "exposures": [
-        {
-          "exposure_type": "COMPETITOR",
-          "term": "Axis Bank",
-          "relationship": "INDIRECT",
-          "weight": 2.5,
-          "detail": "in headline"
-        },
         {
           "exposure_type": "PRODUCT",
           "term": "credit cards",
@@ -87,21 +78,22 @@
         }
       ],
       "score_reasons": [
-        "+2 Indirect but real exposure",
+        "+1 Industry-level relevance",
+        "-3 Passing mention without a quantified development",
         "-2 Single unverified source"
       ],
       "direction_reasons": [
-        "No clear directional signal in the available text"
+        "No company-specific directional signal"
       ],
       "confidence_reasons": [
         "best source quality 3/10",
-        "indirect relationship",
+        "sector relationship",
         "no quantified financial implication"
       ],
       "watch_next": [
-        "Axis Bank's follow-up announcements"
+        "confirmation from an official or company source"
       ],
-      "why_it_matters": "This reaches the company indirectly via its competitor, product exposure to Axis Bank, and credit cards. The parts of the business most likely touched are competition. Classified as other.",
+      "why_it_matters": "This is industry-level news rather than company news via its geography, product exposure to credit cards, and India. Classified as other.",
       "ai_analysis": null
     }
   },
@@ -115,21 +107,41 @@
       "published": "2026-11-23T12:45:00+00:00",
       "is_official": false,
       "quality": 3
+    },
+    {
+      "title": "Bank told to pay Ghaziabad man Rs 15,000 for freezing account over credit card he never held",
+      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNdkhWcjVRc1ZULWVwX2VxQ2pKUkM0OTNjX3c1Ym1QbHZLdDZ2dDZ2RC1ubXlBUUgwWTdNaDhPUXhmXy00M3dxeXJQNkZwQjFOZ1d2cm5saXdiUFRMcVpJWnRERWU4amRfM1FKa05CVG9uV2FWeFc2Z0Fpd2RsMVlRSWd3VG0wdnZHS19oTklST3ZUUUY0UmNqWFpxek5ZZWtBMUhKaUV4ZEtkOTlOczVXb1AzSWMwU1AxQi12U3NhYnJQcWhYMFpQWnBMZS05SlFGeG0wbWhNNF9xMmMwdkJzWDlPTlMxYU5pUHNhMVVUVTRTLXF5SHNTYXNMYzHSAfwBQVVfeXFMTXZIVnI1UXNWVC1lcF9lcUNqSlJDNDkzY193NWJtUGx2S3Q2dnQ2dkQtbm15QVFIMFk3TWg4T1F4Zl8tNDN3cXlyUDZGcEIxTmdXdnJubGl3YlBUTHFaSVp0REVlOGpkXzNRSmtOQlRvbldhVnhXNmdBaXdkbDFZUUlnd1RtMHZ2R0tfaE5JUk92VFFGNFJjalhacXpOWWVrQTFISmlFeGRLZDk5TnM1V29QM0ljMFNQMUItdlNzYWJyUHFoWDBaUFpwTGUtOUpRRnhtMG1oTTRfcTJjMHZCc1g5T05TMWFOaVBzYTFVVFU0Uy1xeUhzU2FzTGMx",
+      "source_name": "The Times of India",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-11-28T04:18:00+00:00",
+      "is_official": false,
+      "quality": 3
     }
   ],
-  "article_count": 1,
+  "article_count": 2,
   "source_count": 1,
   "primary_source": "The Times of India",
   "cluster_key": "HDFCBANK+TMB|OTHER|bill-card-credit-got-never-took",
   "is_international": false,
   "tags": [],
   "first_seen": "2026-11-24T01:55:46.968369+00:00",
-  "last_updated": "2026-11-24T01:55:46.968447+00:00",
+  "last_updated": "2026-11-28T15:56:54.741675+00:00",
   "event_history": [
     {
       "timestamp": "2026-11-24T01:55:46.968440+00:00",
       "change": "created",
       "detail": "1 source(s) from 1 domain(s)"
+    },
+    {
+      "timestamp": "2026-11-28T15:56:54.741648+00:00",
+      "change": "sources added",
+      "detail": "The Times of India"
+    },
+    {
+      "timestamp": "2026-11-28T15:56:54.741668+00:00",
+      "change": "direction changed",
+      "detail": "HDFCBANK UNCERTAIN -> NEUTRAL"
     }
   ],
   "price_reaction": {}

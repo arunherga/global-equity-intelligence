@@ -10,7 +10,7 @@
     "SUPRIYA": {
       "ticker": "SUPRIYA",
       "relationship": "INDIRECT",
-      "impact_score": 0,
+      "impact_score": 2,
       "impact_band": "NOISE",
       "direction": "UNCERTAIN",
       "confidence": 0.3,
@@ -25,12 +25,18 @@
           "relationship": "INDIRECT",
           "weight": 2.3,
           "detail": "in headline"
+        },
+        {
+          "exposure_type": "INDUSTRY",
+          "term": "USFDA inspection",
+          "relationship": "SECTOR",
+          "weight": 2.0,
+          "detail": "in headline"
         }
       ],
       "score_reasons": [
         "+2 Indirect but real exposure",
         "+2 Regulatory or legal action",
-        "-2 Weak indirect connection",
         "-2 Single unverified source"
       ],
       "direction_reasons": [
@@ -47,7 +53,7 @@
         "company response or clarification",
         "precedent for peers"
       ],
-      "why_it_matters": "This reaches the company indirectly via its regulation exposure to USFDA. The parts of the business most likely touched are regulation. Classified as regulatory.",
+      "why_it_matters": "This reaches the company indirectly via its industry, regulation exposure to USFDA, and USFDA inspection. The parts of the business most likely touched are regulation. Classified as regulatory.",
       "ai_analysis": null
     }
   },
@@ -61,21 +67,41 @@
       "published": "2026-11-22T02:06:48+00:00",
       "is_official": false,
       "quality": 3
+    },
+    {
+      "title": "NATCO Pharma Receives Seven Observations Following USFDA Inspection at Hyderabad Facility",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPTXBUOGlNUGlGX1RhdDlQUUxzQmtlM1BwWnVmUlJWMWZlRWhXb3ozUkplVWRic3RYNGVSMkVOdzVEeHJSNTRjVlRrcXRfTnZVUmE4UkhZWkg4WnBXNWlaTzhXb3UwOGt2WG5TUjdFcUNJS2pWbEx0ZVJkTW1TTUNVTTVGNEFnODN0a1ZsVkdvNnJIcTQ2TmpCcFpZeGVmVk9ZckdUUzRwMlVaNTltbjlIQThzbWVCaFd2YnkwekxfNXo",
+      "source_name": "Machine Maker",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-11-28T11:56:23+00:00",
+      "is_official": false,
+      "quality": 3
     }
   ],
-  "article_count": 1,
+  "article_count": 2,
   "source_count": 1,
   "primary_source": "The 420.in",
   "cluster_key": "SUPRIYA|REGULATORY|483-form-natco-pharma-seven-win",
   "is_international": false,
   "tags": [],
   "first_seen": "2026-11-22T14:50:42.051535+00:00",
-  "last_updated": "2026-11-22T14:50:42.051637+00:00",
+  "last_updated": "2026-11-28T15:57:46.116482+00:00",
   "event_history": [
     {
       "timestamp": "2026-11-22T14:50:42.051627+00:00",
       "change": "created",
       "detail": "1 source(s) from 1 domain(s)"
+    },
+    {
+      "timestamp": "2026-11-28T15:57:46.116459+00:00",
+      "change": "sources added",
+      "detail": "Machine Maker"
+    },
+    {
+      "timestamp": "2026-11-28T15:57:46.116476+00:00",
+      "change": "impact raised",
+      "detail": "SUPRIYA 0 -> 2"
     }
   ],
   "price_reaction": {}

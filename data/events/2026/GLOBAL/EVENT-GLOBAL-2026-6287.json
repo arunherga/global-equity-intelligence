@@ -11,24 +11,21 @@
   "stocks": {
     "TMB": {
       "ticker": "TMB",
-      "relationship": "INDIRECT",
-      "impact_score": 2,
+      "relationship": "MACRO",
+      "impact_score": 1,
       "impact_band": "NOISE",
-      "direction": "UNCERTAIN",
-      "confidence": 0.41,
+      "direction": "NEUTRAL",
+      "confidence": 0.36,
       "business_impacts": [
-        "REVENUE",
-        "DEMAND",
-        "DEBT",
-        "BALANCE_SHEET"
+        "DEMAND"
       ],
-      "time_horizon": "MEDIUM_TERM",
+      "time_horizon": "UNKNOWN",
       "exposures": [
         {
-          "exposure_type": "REGULATION",
-          "term": "RBI",
-          "relationship": "INDIRECT",
-          "weight": 2.3,
+          "exposure_type": "MACRO",
+          "term": "India GDP growth",
+          "relationship": "MACRO",
+          "weight": 1.5,
           "detail": "in headline"
         },
         {
@@ -40,25 +37,22 @@
         }
       ],
       "score_reasons": [
-        "+2 Indirect but real exposure",
-        "+2 Earnings or guidance at a related company",
+        "+1 Economy-wide relevance",
+        "+2 International market development",
         "-2 Single unverified source"
       ],
       "direction_reasons": [
-        "No clear directional signal in the available text"
+        "No company-specific directional signal"
       ],
       "confidence_reasons": [
         "best source quality 3/10",
-        "indirect relationship",
+        "macro relationship",
         "financial implication is quantified"
       ],
       "watch_next": [
-        "assumptions behind the guidance",
-        "execution track record",
-        "rationale in the rating note",
-        "covenant implications"
+        "confirmation from an official or company source"
       ],
-      "why_it_matters": "This reaches the company indirectly via its geography, regulation exposure to RBI, and India. The parts of the business most likely touched are revenue, demand, debt. Classified as guidance.",
+      "why_it_matters": "This is an economy-wide development the company shares with others via its geography, macro exposure to India GDP growth, and India. The parts of the business most likely touched are demand. Classified as macro.",
       "ai_analysis": null
     },
     "HDFCBANK": {
@@ -112,6 +106,52 @@
       ],
       "why_it_matters": "This reaches the company indirectly via its geography, regulation exposure to RBI, and India. The parts of the business most likely touched are revenue, demand, debt. Classified as guidance.",
       "ai_analysis": null
+    },
+    "COALINDIA": {
+      "ticker": "COALINDIA",
+      "relationship": "MACRO",
+      "impact_score": 1,
+      "impact_band": "NOISE",
+      "direction": "NEUTRAL",
+      "confidence": 0.36,
+      "business_impacts": [
+        "DEMAND"
+      ],
+      "time_horizon": "UNKNOWN",
+      "exposures": [
+        {
+          "exposure_type": "MACRO",
+          "term": "India GDP",
+          "relationship": "MACRO",
+          "weight": 1.5,
+          "detail": "in headline"
+        },
+        {
+          "exposure_type": "GEOGRAPHY",
+          "term": "India",
+          "relationship": "WEAK",
+          "weight": 0.7,
+          "detail": "in headline"
+        }
+      ],
+      "score_reasons": [
+        "+1 Economy-wide relevance",
+        "+2 International market development",
+        "-2 Single unverified source"
+      ],
+      "direction_reasons": [
+        "No company-specific directional signal"
+      ],
+      "confidence_reasons": [
+        "best source quality 3/10",
+        "macro relationship",
+        "financial implication is quantified"
+      ],
+      "watch_next": [
+        "confirmation from an official or company source"
+      ],
+      "why_it_matters": "This is an economy-wide development the company shares with others via its geography, macro exposure to India GDP, and India. The parts of the business most likely touched are demand. Classified as macro.",
+      "ai_analysis": null
     }
   },
   "sources": [
@@ -134,16 +174,26 @@
       "published": "2026-11-20T10:05:41+00:00",
       "is_official": false,
       "quality": 3
+    },
+    {
+      "title": "India GDP Growth at 7.8% Does Not Guarantee Stock Gains",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOZnZXRXZUeVpLTm4zLUotR2Z2SWZ5QmdKa2Y5WGg0T2Q3WkhyVTE2al9HNGNWME1DbWNaU0lQUzJabTVtWF9BRDRQYjZnYjUydFV1azdodWpZdUZrOFotdFRGVTRuUFhHc09hTFZhc29NQncwYVA0alF1Slp3eW9kcFp5S0lxc2lzQ25tWGgwYUprNlEwRVZUMWVQYjBJYkNET0Y0cg",
+      "source_name": "Multibagg AI",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-11-28T11:00:36+00:00",
+      "is_official": false,
+      "quality": 3
     }
   ],
-  "article_count": 2,
+  "article_count": 3,
   "source_count": 1,
   "primary_source": "Business Today",
   "cluster_key": "HDFCBANK+TMB|CREDIT_RATING+GUIDANCE|beat-forecast-gdp-india-rbi-rise",
-  "is_international": false,
+  "is_international": true,
   "tags": [],
   "first_seen": "2026-11-11T14:43:21.031366+00:00",
-  "last_updated": "2026-11-20T15:57:36.639859+00:00",
+  "last_updated": "2026-11-28T15:57:40.760984+00:00",
   "event_history": [
     {
       "timestamp": "2026-11-11T14:43:21.031438+00:00",
@@ -154,6 +204,21 @@
       "timestamp": "2026-11-20T15:57:36.639846+00:00",
       "change": "sources added",
       "detail": "DD News"
+    },
+    {
+      "timestamp": "2026-11-28T15:57:40.760954+00:00",
+      "change": "sources added",
+      "detail": "Multibagg AI"
+    },
+    {
+      "timestamp": "2026-11-28T15:57:40.760973+00:00",
+      "change": "stock added",
+      "detail": "COALINDIA (MACRO)"
+    },
+    {
+      "timestamp": "2026-11-28T15:57:40.760979+00:00",
+      "change": "direction changed",
+      "detail": "TMB UNCERTAIN -> NEUTRAL"
     }
   ],
   "price_reaction": {}

@@ -6,7 +6,8 @@
   "event_types": [
     "MACRO",
     "INTEREST_RATE",
-    "COMMODITY"
+    "COMMODITY",
+    "DEBT"
   ],
   "stocks": {
     "FRESHARA": {
@@ -74,9 +75,11 @@
       "relationship": "INDIRECT",
       "impact_score": 0,
       "impact_band": "NOISE",
-      "direction": "MIXED",
-      "confidence": 0.3,
+      "direction": "UNCERTAIN",
+      "confidence": 0.58,
       "business_impacts": [
+        "DEBT",
+        "BALANCE_SHEET",
         "MARGIN",
         "DEMAND"
       ],
@@ -92,16 +95,16 @@
       ],
       "score_reasons": [
         "+2 Indirect but real exposure",
-        "-2 Weak indirect connection",
-        "-2 Single unverified source"
+        "-2 Weak indirect connection"
       ],
       "direction_reasons": [
-        "rate moves hit margins and credit demand in opposite directions"
+        "No clear directional signal in the available text"
       ],
       "confidence_reasons": [
-        "best source quality 3/10",
+        "best source quality 6/10",
+        "two independent sources",
         "indirect relationship",
-        "no quantified financial implication"
+        "financial implication is quantified"
       ],
       "watch_next": [
         "deposit repricing lag",
@@ -109,7 +112,7 @@
         "credit demand response",
         "margin guidance"
       ],
-      "why_it_matters": "This reaches the company indirectly via its regulation exposure to RBI. The parts of the business most likely touched are margin, demand. Classified as interest rate.",
+      "why_it_matters": "This reaches the company indirectly via its regulation exposure to RBI. The parts of the business most likely touched are debt, balance sheet, margin. Classified as debt.",
       "ai_analysis": null
     },
     "HDFCBANK": {
@@ -117,9 +120,11 @@
       "relationship": "INDIRECT",
       "impact_score": 0,
       "impact_band": "NOISE",
-      "direction": "MIXED",
-      "confidence": 0.3,
+      "direction": "UNCERTAIN",
+      "confidence": 0.58,
       "business_impacts": [
+        "DEBT",
+        "BALANCE_SHEET",
         "MARGIN",
         "DEMAND"
       ],
@@ -135,16 +140,16 @@
       ],
       "score_reasons": [
         "+2 Indirect but real exposure",
-        "-2 Weak indirect connection",
-        "-2 Single unverified source"
+        "-2 Weak indirect connection"
       ],
       "direction_reasons": [
-        "rate moves hit margins and credit demand in opposite directions"
+        "No clear directional signal in the available text"
       ],
       "confidence_reasons": [
-        "best source quality 3/10",
+        "best source quality 6/10",
+        "two independent sources",
         "indirect relationship",
-        "no quantified financial implication"
+        "financial implication is quantified"
       ],
       "watch_next": [
         "deposit repricing lag",
@@ -152,7 +157,7 @@
         "credit demand response",
         "margin guidance"
       ],
-      "why_it_matters": "This reaches the company indirectly via its regulation exposure to RBI. The parts of the business most likely touched are margin, demand. Classified as interest rate.",
+      "why_it_matters": "This reaches the company indirectly via its regulation exposure to RBI. The parts of the business most likely touched are debt, balance sheet, margin. Classified as debt.",
       "ai_analysis": null
     }
   },
@@ -236,16 +241,46 @@
       "published": "2026-11-16T18:59:37+00:00",
       "is_official": false,
       "quality": 3
+    },
+    {
+      "title": "Will RBI hike rates 50 bps in December policy?",
+      "url": "https://bfsi.economictimes.indiatimes.com/articles/will-rbi-hike-rates-50-bps-in-december-policy/136235968",
+      "source_name": "ETBFSI",
+      "source_domain": "bfsi.economictimes.indiatimes.com",
+      "source_type": "specialized_trade_publication",
+      "published": "2026-11-28T00:33:02+00:00",
+      "is_official": false,
+      "quality": 6
+    },
+    {
+      "title": "Bond Markets On Edge Ahead Of RBI Policy, Equirus Signals 25 Bps Rate Hike As Inflation Bites",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOOFFNV3pLV1lRVFpqTWxkNmRLNEM1Q05YN2VCOGt4VTZHckY1dVY1REZrOEU0ZHdhbkVPMlV1UE4yU182YTlxR0tvakRZS2x2cl85MWNycjRRelppcUNHSFQ4R0lhb2tOVHo0NkVQRFdQUjh6YTZ6dUJkUVQzNnpPQ2NKeThuRFV6YV9uZ2dUYTNyUHZ0d1V0U2Z4WDhfQ2JXbldhR2pfMmFsZ2Nib05pcDFrUlFJeDgyTG9KSXdJeUN0ZnJOdVBkd0lmU1R2d9IB0wFBVV95cUxOaTF1LXNvTTY1Zkt3WTJnZGh0VHQ4SU1SdlY0U3JkaXZpTmxQZG9iREJJOWI4TlI1bHJBaEViR1VlSk1wS0xFdnlvNlZPQTJpb1JwT2hlS2pDbVdmZnZUSU1YSG83b3F5MGRRSlBHR0RtZnJtenJ2bHRlRHFYcGNNZUVHSlc0emNjXzRpbU5aVFFHWnN3M1Q5RW1BVC1KSUNtQ0pKLWxtcmhpa2YzVndRY3NRTFdvdmNoVTg0LXZhaFZPS2ZYS19jWXM3RHN1MHZxWVRj",
+      "source_name": "Free Press Journal",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-11-28T06:15:02+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "Will RBI hike rates 50 bps in December policy?",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNZDc4NjBDd2dndnU4YWctWDZzWVlud1Nfcl9ScGRScXVVeDl1VlZXbDRqZXdjSkNnbUxQRER6aDllQnItT3FQUEJHeGluN1d2TllhV21wTXJBczloWFpMcU5HYldCanFqS1lQdmdIemIzMkFzcmlSS1RLeHBEY0RTMXZ1R1VpUVNwVmJ6VGFoTG53RHQzLVZzVmlNMkp0YTNzWDNiNjBaemt3d9IBrwFBVV95cUxOck1XSVZFMEZybk82dkI2anhzUDVqb24tdk95dHdEUnNwYWVJWkRWZnQtQV96OTZkQ3BuQjdSemEzdkhpOEQtRGJvZnYxN0hQdzJhbFVCWTc0d090WHNnWXdjUVV0VHd6YXFGWGF4NDBVaHVIT01pRDFyajNuOXRqQmQtVDV0QTlWR3MzR1F6VUdza2xuT09sb0pNYVFXNFJNTWs1cGNVV2xWaTBTSkdj",
+      "source_name": "bfsi.economictimes.indiatimes.com",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-11-28T00:33:02+00:00",
+      "is_official": false,
+      "quality": 3
     }
   ],
-  "article_count": 8,
-  "source_count": 2,
+  "article_count": 11,
+  "source_count": 3,
   "primary_source": "ETRetail",
   "cluster_key": "FRESHARA+HDFCBANK+TMB|INTEREST_RATE+MACRO|bank-elevated-food-icici-inflation-stay",
   "is_international": true,
   "tags": [],
   "first_seen": "2026-11-14T13:48:01.107647+00:00",
-  "last_updated": "2026-11-17T16:40:20.803607+00:00",
+  "last_updated": "2026-11-28T15:56:23.316689+00:00",
   "event_history": [
     {
       "timestamp": "2026-11-14T13:48:01.107744+00:00",
@@ -286,6 +321,26 @@
       "timestamp": "2026-11-17T16:40:20.803602+00:00",
       "change": "direction changed",
       "detail": "HDFCBANK UNCERTAIN -> MIXED"
+    },
+    {
+      "timestamp": "2026-11-28T15:56:23.316651+00:00",
+      "change": "sources added",
+      "detail": "ETBFSI, Free Press Journal, bfsi.economictimes.indiatimes.com"
+    },
+    {
+      "timestamp": "2026-11-28T15:56:23.316667+00:00",
+      "change": "categories added",
+      "detail": "DEBT"
+    },
+    {
+      "timestamp": "2026-11-28T15:56:23.316676+00:00",
+      "change": "direction changed",
+      "detail": "TMB MIXED -> UNCERTAIN"
+    },
+    {
+      "timestamp": "2026-11-28T15:56:23.316683+00:00",
+      "change": "direction changed",
+      "detail": "HDFCBANK MIXED -> UNCERTAIN"
     }
   ],
   "price_reaction": {}
