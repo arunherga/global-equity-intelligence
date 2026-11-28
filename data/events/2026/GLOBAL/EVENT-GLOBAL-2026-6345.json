@@ -10,15 +10,23 @@
     "MSTCLTD": {
       "ticker": "MSTCLTD",
       "relationship": "INDIRECT",
-      "impact_score": 2,
-      "impact_band": "NOISE",
-      "direction": "UNCERTAIN",
+      "impact_score": 5,
+      "impact_band": "RELEVANT",
+      "direction": "NEGATIVE",
       "confidence": 0.3,
       "business_impacts": [
-        "REGULATION"
+        "REGULATION",
+        "CUSTOMERS"
       ],
       "time_horizon": "MEDIUM_TERM",
       "exposures": [
+        {
+          "exposure_type": "CUSTOMER",
+          "term": "Coal India",
+          "relationship": "INDIRECT",
+          "weight": 2.5,
+          "detail": "in headline"
+        },
         {
           "exposure_type": "REGULATION",
           "term": "BSE",
@@ -32,15 +40,23 @@
           "relationship": "INDIRECT",
           "weight": 2.3,
           "detail": "in headline"
+        },
+        {
+          "exposure_type": "GEOGRAPHY",
+          "term": "India",
+          "relationship": "WEAK",
+          "weight": 0.7,
+          "detail": "in headline"
         }
       ],
       "score_reasons": [
         "+2 Indirect but real exposure",
         "+2 Regulatory or legal action",
+        "+3 Development at a known counterparty (Coal India)",
         "-2 Single unverified source"
       ],
       "direction_reasons": [
-        "No clear directional signal in the available text"
+        "a customer is under pressure"
       ],
       "confidence_reasons": [
         "best source quality 3/10",
@@ -53,7 +69,7 @@
         "company response or clarification",
         "precedent for peers"
       ],
-      "why_it_matters": "This reaches the company indirectly via its regulation exposure to BSE, and NSE. The parts of the business most likely touched are regulation. Classified as regulatory.",
+      "why_it_matters": "This reaches the company indirectly via its customer, regulation exposure to Coal India, and BSE. The parts of the business most likely touched are regulation, customers. Classified as regulatory.",
       "ai_analysis": null
     },
     "WAAREEENER": {
@@ -116,7 +132,7 @@
     "FRESHARA": {
       "ticker": "FRESHARA",
       "relationship": "INDIRECT",
-      "impact_score": 0,
+      "impact_score": 2,
       "impact_band": "NOISE",
       "direction": "UNCERTAIN",
       "confidence": 0.3,
@@ -131,12 +147,18 @@
           "relationship": "INDIRECT",
           "weight": 2.3,
           "detail": "in headline"
+        },
+        {
+          "exposure_type": "GEOGRAPHY",
+          "term": "India",
+          "relationship": "WEAK",
+          "weight": 0.7,
+          "detail": "in headline"
         }
       ],
       "score_reasons": [
         "+2 Indirect but real exposure",
         "+2 Regulatory or legal action",
-        "-2 Weak indirect connection",
         "-2 Single unverified source"
       ],
       "direction_reasons": [
@@ -153,7 +175,7 @@
         "company response or clarification",
         "precedent for peers"
       ],
-      "why_it_matters": "This reaches the company indirectly via its regulation exposure to NSE. The parts of the business most likely touched are regulation. Classified as regulatory.",
+      "why_it_matters": "This reaches the company indirectly via its geography, regulation exposure to NSE, and India. The parts of the business most likely touched are regulation. Classified as regulatory.",
       "ai_analysis": null
     },
     "JKIPL": {
@@ -208,7 +230,7 @@
     "RAVEL": {
       "ticker": "RAVEL",
       "relationship": "INDIRECT",
-      "impact_score": 0,
+      "impact_score": 2,
       "impact_band": "NOISE",
       "direction": "UNCERTAIN",
       "confidence": 0.3,
@@ -223,12 +245,18 @@
           "relationship": "INDIRECT",
           "weight": 2.3,
           "detail": "in headline"
+        },
+        {
+          "exposure_type": "GEOGRAPHY",
+          "term": "India",
+          "relationship": "WEAK",
+          "weight": 0.7,
+          "detail": "in headline"
         }
       ],
       "score_reasons": [
         "+2 Indirect but real exposure",
         "+2 Regulatory or legal action",
-        "-2 Weak indirect connection",
         "-2 Single unverified source"
       ],
       "direction_reasons": [
@@ -245,16 +273,16 @@
         "company response or clarification",
         "precedent for peers"
       ],
-      "why_it_matters": "This reaches the company indirectly via its regulation exposure to BSE. The parts of the business most likely touched are regulation. Classified as regulatory.",
+      "why_it_matters": "This reaches the company indirectly via its geography, regulation exposure to BSE, and India. The parts of the business most likely touched are regulation. Classified as regulatory.",
       "ai_analysis": null
     },
     "COALINDIA": {
       "ticker": "COALINDIA",
-      "relationship": "INDIRECT",
-      "impact_score": 2,
-      "impact_band": "NOISE",
-      "direction": "UNCERTAIN",
-      "confidence": 0.3,
+      "relationship": "DIRECT",
+      "impact_score": 9,
+      "impact_band": "HIGH",
+      "direction": "NEGATIVE",
+      "confidence": 0.4,
       "business_impacts": [
         "REGULATION"
       ],
@@ -273,19 +301,27 @@
           "relationship": "INDIRECT",
           "weight": 2.3,
           "detail": "in headline"
+        },
+        {
+          "exposure_type": "GEOGRAPHY",
+          "term": "India",
+          "relationship": "WEAK",
+          "weight": 0.7,
+          "detail": "in headline"
         }
       ],
       "score_reasons": [
-        "+2 Indirect but real exposure",
-        "+2 Regulatory or legal action",
+        "+5 Direct company event",
+        "+4 Regulatory or legal action",
+        "+2 Company appears in the headline",
         "-2 Single unverified source"
       ],
       "direction_reasons": [
-        "No clear directional signal in the available text"
+        "adverse regulatory language in the headline"
       ],
       "confidence_reasons": [
         "best source quality 3/10",
-        "indirect relationship",
+        "direct relationship",
         "no quantified financial implication"
       ],
       "watch_next": [
@@ -294,8 +330,26 @@
         "company response or clarification",
         "precedent for peers"
       ],
-      "why_it_matters": "This reaches the company indirectly via its regulation exposure to BSE, and NSE. The parts of the business most likely touched are regulation. Classified as regulatory.",
-      "ai_analysis": null
+      "why_it_matters": "This is news about the company itself. The parts of the business most likely touched are regulation. Classified as regulatory.",
+      "ai_analysis": {
+        "provider": "gemini",
+        "model": "gemini-3.5-flash",
+        "revenue_effect": "Unlikely to have any material effect on revenue, as coal off-take and pricing remain driven by power sector demand rather than stock exchange listing compliance issues.",
+        "margin_effect": "Immaterial impact on operating margins due to the minor financial magnitude of the combined fine (~₹21.14 lakh) relative to the company's total operating profits.",
+        "cost_effect": "Direct minor increase in administrative and legal costs to cover the fine payments (~₹21.14 lakh combined) and associated compliance remediation expenses.",
+        "competitive_effect": "No meaningful impact on competitive positioning; Coal India retains its dominant near-monopoly market position in domestic coal mining.",
+        "regulatory_effect": "Heightened scrutiny from stock exchanges (BSE and NSE) and SEBI under LODR regulations, with potential for escalating financial penalties or structural sanctions if non-compliance persists.",
+        "short_term": "Immediate cash outflow of ~₹21.14 lakh to settle penalties and short-term negative headline exposure regarding corporate governance standards over the next 0-3 months.",
+        "medium_long_term": "Potential negative impacts on ESG ratings and governance scoring by institutional investors if underlying board structure or disclosure deficiencies are not permanently rectified by the governing ministry.",
+        "second_order_effects": "Pressure on the Ministry of Coal to expedite board appointments (such as independent or female directors); potential risk of governance-focused institutional funds reducing weightings.",
+        "key_uncertainty": "The precise nature of the LODR non-compliance (e.g., board composition shortfall) and the government's timeline for addressing it.",
+        "monitor_next": [
+          "Coal India's official clarification filing to stock exchanges detailing the cause of non-compliance",
+          "Government notices regarding the appointment of necessary independent or functional directors",
+          "Subsequent compliance status confirmations or further action notices from BSE and NSE",
+          "Governance rating revisions by major ESG assessment agencies"
+        ]
+      }
     },
     "KSOLVES": {
       "ticker": "KSOLVES",
@@ -553,21 +607,66 @@
       "published": "2026-11-11T16:44:42+00:00",
       "is_official": false,
       "quality": 3
+    },
+    {
+      "title": "Coal India Fined ₹10.57 Lakh Each by BSE and NSE for LODR Non-Compliance",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQdi1QTVZuMDJFV2ZKcXBydWlTUFhORkFGLVNkNkgtSV9oZlZPbC03SVdmQ053MDdHWUFnZGFjUFhiVnRtRGVub3o3b290ZzFmQmwxbmZPeVRlRXZGVXFsMUc2RHFIVWVMcEQ1VlR6SDhWRXZ1dkY2NkF2Z2Q1dzdHMEtJTmNPb2pzUmJMYlJsdVQxd25PMm05TXQzYndWUFFyWWd2czVOTkFBdw",
+      "source_name": "PSU Connect",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-11-28T05:16:00+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "Hindustan Copper fined Rs. 9,69,960 each by BSE and NSE for non-compliance",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQbEVSTkxnbkt2VUVub2VtMVpjcV9wWlc3eThzSFphM1JLelFfemstV01lRm9meW1SVFpTajFJQ3hSRHhtMWhpQTFENm4zdXRYQjc0SnFLckNiRFE4UU1DZHVEWFpzV1Zwc1p2VWVwWk9keXRNQ2s3QWJDZWF4b1ZNelJzbkh0UzU5MVZRNFZjOHl3OHUyTkpwM0FpdjhrdHBkVnpuLVJhZUJHRmhYcy04",
+      "source_name": "Business Upturn",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-11-28T08:15:11+00:00",
+      "is_official": false,
+      "quality": 3
     }
   ],
-  "article_count": 1,
+  "article_count": 3,
   "source_count": 1,
   "primary_source": "Business Upturn",
   "cluster_key": "ASHOKA+COALINDIA+FRESHARA+HDFCBANK+JKIPL+KSOLVES+MSTCLTD+RAVEL+SUPRIYA+TMB+WAAREEENER|REGULATORY|140-copper-faces-fine-hindustan-rs.",
   "is_international": false,
   "tags": [],
   "first_seen": "2026-11-11T21:36:09.032525+00:00",
-  "last_updated": "2026-11-11T21:36:09.032617+00:00",
+  "last_updated": "2026-11-28T21:05:28.406032+00:00",
   "event_history": [
     {
       "timestamp": "2026-11-11T21:36:09.032606+00:00",
       "change": "created",
       "detail": "1 source(s) from 1 domain(s)"
+    },
+    {
+      "timestamp": "2026-11-28T21:05:28.405991+00:00",
+      "change": "sources added",
+      "detail": "Business Upturn, PSU Connect"
+    },
+    {
+      "timestamp": "2026-11-28T21:05:28.406011+00:00",
+      "change": "impact raised",
+      "detail": "MSTCLTD 2 -> 5"
+    },
+    {
+      "timestamp": "2026-11-28T21:05:28.406018+00:00",
+      "change": "impact raised",
+      "detail": "FRESHARA 0 -> 2"
+    },
+    {
+      "timestamp": "2026-11-28T21:05:28.406022+00:00",
+      "change": "impact raised",
+      "detail": "RAVEL 0 -> 2"
+    },
+    {
+      "timestamp": "2026-11-28T21:05:28.406025+00:00",
+      "change": "impact raised",
+      "detail": "COALINDIA 2 -> 9"
     }
   ],
   "price_reaction": {}

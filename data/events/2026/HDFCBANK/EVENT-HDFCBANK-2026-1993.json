@@ -11,15 +11,14 @@
     "TMB": {
       "ticker": "TMB",
       "relationship": "INDIRECT",
-      "impact_score": 2,
+      "impact_score": 0,
       "impact_band": "NOISE",
-      "direction": "NEGATIVE",
+      "direction": "UNCERTAIN",
       "confidence": 0.3,
       "business_impacts": [
-        "REGULATION",
         "COMPETITION"
       ],
-      "time_horizon": "MEDIUM_TERM",
+      "time_horizon": "UNKNOWN",
       "exposures": [
         {
           "exposure_type": "COMPETITOR",
@@ -31,11 +30,10 @@
       ],
       "score_reasons": [
         "+2 Indirect but real exposure",
-        "+2 Regulatory or legal action",
         "-2 Single unverified source"
       ],
       "direction_reasons": [
-        "a competitor (HDFC Bank) is doing well"
+        "No clear directional signal in the available text"
       ],
       "confidence_reasons": [
         "best source quality 3/10",
@@ -43,12 +41,9 @@
         "no quantified financial implication"
       ],
       "watch_next": [
-        "formal order or circular text",
-        "compliance deadline",
-        "company response or clarification",
-        "precedent for peers"
+        "HDFC Bank's follow-up announcements"
       ],
-      "why_it_matters": "This reaches the company indirectly via its competitor exposure to HDFC Bank. The parts of the business most likely touched are regulation, competition. Classified as regulatory.",
+      "why_it_matters": "This reaches the company indirectly via its competitor exposure to HDFC Bank. The parts of the business most likely touched are competition. Classified as other.",
       "ai_analysis": null
     },
     "HDFCBANK": {
@@ -195,16 +190,26 @@
       "published": "2026-11-28T11:46:20+00:00",
       "is_official": false,
       "quality": 3
+    },
+    {
+      "title": "HDFC Bank to stop SMS alerts for UPI transactions up to Rs 500 from January 1",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE51a1UtRzQzN1BzdE4ydWNaTmNISkdvcXpvRGpNaVZLaFBab0c2QkZQWGk2bV8tUWgzVE44NHFGcXJYZXU4Z0NRVTdoZl84YUsyeVNWSlQ4NEd4eVBvMkhrWDRPaVg",
+      "source_name": "Daijiworld",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-11-28T16:20:15+00:00",
+      "is_official": false,
+      "quality": 3
     }
   ],
-  "article_count": 10,
+  "article_count": 11,
   "source_count": 2,
   "primary_source": "Livemint Companies",
   "cluster_key": "HDFCBANK+TMB|OTHER|alerts-bank-hdfc-payments-sms-upi",
   "is_international": false,
   "tags": [],
   "first_seen": "2026-11-27T16:56:30.637320+00:00",
-  "last_updated": "2026-11-28T15:57:04.510542+00:00",
+  "last_updated": "2026-11-28T21:05:37.099670+00:00",
   "event_history": [
     {
       "timestamp": "2026-11-27T16:56:30.637398+00:00",
@@ -230,6 +235,16 @@
       "timestamp": "2026-11-28T15:57:04.510537+00:00",
       "change": "impact raised",
       "detail": "HDFCBANK 7 -> 9"
+    },
+    {
+      "timestamp": "2026-11-28T21:05:37.099647+00:00",
+      "change": "sources added",
+      "detail": "Daijiworld"
+    },
+    {
+      "timestamp": "2026-11-28T21:05:37.099664+00:00",
+      "change": "direction changed",
+      "detail": "TMB NEGATIVE -> UNCERTAIN"
     }
   ],
   "price_reaction": {}

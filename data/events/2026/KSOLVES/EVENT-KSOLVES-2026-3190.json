@@ -11,14 +11,13 @@
     "KSOLVES": {
       "ticker": "KSOLVES",
       "relationship": "INDIRECT_STRONG",
-      "impact_score": 0,
-      "impact_band": "NOISE",
+      "impact_score": 3,
+      "impact_band": "LOW",
       "direction": "UNCERTAIN",
-      "confidence": 0.25,
+      "confidence": 0.46,
       "business_impacts": [
         "REVENUE",
         "MARGIN",
-        "REPUTATION",
         "SUPPLY"
       ],
       "time_horizon": "IMMEDIATE",
@@ -42,7 +41,6 @@
         "+3 Close, specific exposure to this company",
         "+2 Earnings or guidance at a related company",
         "+2 International market development",
-        "-4 Opinion, preview or stock-tip piece",
         "-2 Scheduled disclosure with no surprise",
         "-2 Single unverified source"
       ],
@@ -52,8 +50,7 @@
       "confidence_reasons": [
         "best source quality 3/10",
         "indirect strong relationship",
-        "no quantified financial implication",
-        "opinion piece"
+        "financial implication is quantified"
       ],
       "watch_next": [
         "margin trend versus the previous quarter",
@@ -61,7 +58,7 @@
         "order book or loan book disclosure",
         "any guidance change"
       ],
-      "why_it_matters": "This reaches the company through a close, specific exposure via its supplier, technology exposure to Salesforce, and Salesforce. The parts of the business most likely touched are revenue, margin, reputation. Classified as earnings.",
+      "why_it_matters": "This reaches the company through a close, specific exposure via its supplier, technology exposure to Salesforce, and Salesforce. The parts of the business most likely touched are revenue, margin, supply. Classified as earnings.",
       "ai_analysis": null
     }
   },
@@ -95,21 +92,41 @@
       "published": "2026-11-27T11:31:14+00:00",
       "is_official": false,
       "quality": 3
+    },
+    {
+      "title": "Salesforce earnings: stock jumped 22.6% last time",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOWi1rZ3JXZ2pUYlMzZEg5ZDdNQTVqeWo5aHZrTkdOUS1VMGRzNjN6d0NHUlZyMWltWFoxME9JSkZJeUUwTnZ6MFpLb3pwRkItMThST2c2cXc2a2FIXzl3U21pVURvckFrUzkxSlZjZkhXNzR0TlgxcmFhanFmNjd5YWE0dkx4QlZ0LUw5Tg",
+      "source_name": "Opening Bell Daily",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-11-28T18:18:34+00:00",
+      "is_official": false,
+      "quality": 3
     }
   ],
-  "article_count": 3,
+  "article_count": 4,
   "source_count": 1,
   "primary_source": "Yahoo Finance",
   "cluster_key": "KSOLVES|ANALYST_ACTION+EARNINGS|26%-buy-salesforce-share-time-year",
   "is_international": true,
   "tags": [],
   "first_seen": "2026-11-27T17:00:58.031777+00:00",
-  "last_updated": "2026-11-27T17:00:58.031866+00:00",
+  "last_updated": "2026-11-28T21:05:40.404457+00:00",
   "event_history": [
     {
       "timestamp": "2026-11-27T17:00:58.031856+00:00",
       "change": "created",
       "detail": "3 source(s) from 1 domain(s)"
+    },
+    {
+      "timestamp": "2026-11-28T21:05:40.404437+00:00",
+      "change": "sources added",
+      "detail": "Opening Bell Daily"
+    },
+    {
+      "timestamp": "2026-11-28T21:05:40.404453+00:00",
+      "change": "impact raised",
+      "detail": "KSOLVES 0 -> 3"
     }
   ],
   "price_reaction": {}

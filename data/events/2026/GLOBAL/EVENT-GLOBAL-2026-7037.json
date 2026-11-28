@@ -49,8 +49,8 @@
       "relationship": "INDIRECT",
       "impact_score": 0,
       "impact_band": "NOISE",
-      "direction": "NEGATIVE",
-      "confidence": 0.15,
+      "direction": "UNCERTAIN",
+      "confidence": 0.3,
       "business_impacts": [
         "CUSTOMERS"
       ],
@@ -73,17 +73,15 @@
       ],
       "score_reasons": [
         "+2 Indirect but real exposure",
-        "-3 Speculative or unconfirmed report",
         "-2 Single unverified source"
       ],
       "direction_reasons": [
-        "a customer is under pressure"
+        "No clear directional signal in the available text"
       ],
       "confidence_reasons": [
         "best source quality 3/10",
         "indirect relationship",
-        "no quantified financial implication",
-        "speculative language"
+        "no quantified financial implication"
       ],
       "watch_next": [
         "order flow from NHAI"
@@ -132,16 +130,26 @@
       "published": "2026-11-24T11:54:18+00:00",
       "is_official": false,
       "quality": 3
+    },
+    {
+      "title": "NHAI to Use AI Vehicle Fingerprinting to Catch Toll Evaders",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQZk5HOUp5al9TLVB3YmNVMWNSaWxFd0ZzSVMwVDh3R0V4UlRMQlRqaVNFd0FuSlBhUl9OMWU3T0NYRjQwa0tDVTNlSFYyaERhV01rSE96ZlF5YlByMmt6bUdNcGJfRjNZcFhkUXo4M2szSU5RVGJrSTFKTDZoYWw1SmNRb05tdkJfOE5iakJfTDlxTHVtLVJjNXZEYi1aVXZKQVZPVWplQ1RPeWowMi1pbFMyTjlkREp3ZHZn",
+      "source_name": "Dainik Jagran MP CG",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-11-28T04:41:50+00:00",
+      "is_official": false,
+      "quality": 3
     }
   ],
-  "article_count": 4,
+  "article_count": 5,
   "source_count": 1,
   "primary_source": "Mathrubhumi English",
   "cluster_key": "ASHOKA+JKIPL|OTHER|expired-insurance-nhai-plaza-toll-vehicle",
   "is_international": false,
   "tags": [],
   "first_seen": "2026-11-18T16:01:48.989227+00:00",
-  "last_updated": "2026-11-24T18:07:02.792013+00:00",
+  "last_updated": "2026-11-28T21:05:27.413084+00:00",
   "event_history": [
     {
       "timestamp": "2026-11-18T16:01:48.989307+00:00",
@@ -167,6 +175,16 @@
       "timestamp": "2026-11-24T18:07:02.792010+00:00",
       "change": "direction changed",
       "detail": "ASHOKA UNCERTAIN -> NEGATIVE"
+    },
+    {
+      "timestamp": "2026-11-28T21:05:27.413060+00:00",
+      "change": "sources added",
+      "detail": "Dainik Jagran MP CG"
+    },
+    {
+      "timestamp": "2026-11-28T21:05:27.413079+00:00",
+      "change": "direction changed",
+      "detail": "ASHOKA NEGATIVE -> UNCERTAIN"
     }
   ],
   "price_reaction": {}
