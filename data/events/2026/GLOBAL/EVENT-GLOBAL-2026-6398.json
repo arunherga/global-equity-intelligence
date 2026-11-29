@@ -47,11 +47,11 @@
     },
     "HDFCBANK": {
       "ticker": "HDFCBANK",
-      "relationship": "INDIRECT",
-      "impact_score": 0,
-      "impact_band": "NOISE",
+      "relationship": "DIRECT",
+      "impact_score": 5,
+      "impact_band": "RELEVANT",
       "direction": "UNCERTAIN",
-      "confidence": 0.3,
+      "confidence": 0.4,
       "business_impacts": [
         "COMPETITION"
       ],
@@ -70,10 +70,18 @@
           "relationship": "SECTOR",
           "weight": 1.7,
           "detail": "in headline"
+        },
+        {
+          "exposure_type": "GEOGRAPHY",
+          "term": "India",
+          "relationship": "WEAK",
+          "weight": 0.2,
+          "detail": ""
         }
       ],
       "score_reasons": [
-        "+2 Indirect but real exposure",
+        "+5 Direct company event",
+        "+2 Company appears in the headline",
         "-2 Single unverified source"
       ],
       "direction_reasons": [
@@ -81,13 +89,13 @@
       ],
       "confidence_reasons": [
         "best source quality 3/10",
-        "indirect relationship",
+        "direct relationship",
         "no quantified financial implication"
       ],
       "watch_next": [
         "ICICI Bank's follow-up announcements"
       ],
-      "why_it_matters": "This reaches the company indirectly via its competitor, product exposure to ICICI Bank, and credit cards. The parts of the business most likely touched are competition. Classified as other.",
+      "why_it_matters": "This is news about the company itself. The parts of the business most likely touched are competition. Classified as other.",
       "ai_analysis": null
     }
   },
@@ -111,16 +119,26 @@
       "published": "2026-11-14T03:54:30+00:00",
       "is_official": false,
       "quality": 3
+    },
+    {
+      "title": "December 2026 financial changes: SBI, HDFC Bank, ICICI Bank credit card charges, NPS rules and ITR deadlines; check important dates",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOeUhxeDduRG16blNnZ01mUDdwYWs1OFBEcFNmSkpKbEFPRWwwaW5WZGRiS0FfRHlWbzUwd2swMEM2UlZaamhKSE1JWUJyVVdJZFd2R3Nza1JQR09YT0NXd2EydUd0N3dSN2Y5ZG41cTF2Sm9ZTV9KVXFMWExwV1NlV3M1OF9CUHJBZXRpWk9MTzFVT1RlLW4wRzI3VFRUVzhmclFvZEtGN3MyQ3ZxbjBnVUxCYXlyQ1FpaTdIclpfang",
+      "source_name": "IBTimes India",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-11-29T16:13:49+00:00",
+      "is_official": false,
+      "quality": 3
     }
   ],
-  "article_count": 2,
+  "article_count": 3,
   "source_count": 1,
   "primary_source": "Upstox",
   "cluster_key": "HDFCBANK+TMB|OTHER|bank-card-changes-credit-icici-nov",
   "is_international": false,
   "tags": [],
   "first_seen": "2026-11-12T15:33:19.149204+00:00",
-  "last_updated": "2026-11-14T13:59:45.419904+00:00",
+  "last_updated": "2026-11-29T21:28:36.129418+00:00",
   "event_history": [
     {
       "timestamp": "2026-11-12T15:33:19.149274+00:00",
@@ -131,6 +149,16 @@
       "timestamp": "2026-11-14T13:59:45.419884+00:00",
       "change": "sources added",
       "detail": "Livemint"
+    },
+    {
+      "timestamp": "2026-11-29T21:28:36.129392+00:00",
+      "change": "sources added",
+      "detail": "IBTimes India"
+    },
+    {
+      "timestamp": "2026-11-29T21:28:36.129413+00:00",
+      "change": "impact raised",
+      "detail": "HDFCBANK 0 -> 5"
     }
   ],
   "price_reaction": {}

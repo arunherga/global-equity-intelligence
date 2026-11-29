@@ -11,16 +11,14 @@
     "KSOLVES": {
       "ticker": "KSOLVES",
       "relationship": "INDIRECT",
-      "impact_score": 3,
-      "impact_band": "LOW",
-      "direction": "UNCERTAIN",
+      "impact_score": 0,
+      "impact_band": "NOISE",
+      "direction": "NEGATIVE",
       "confidence": 0.3,
       "business_impacts": [
-        "PRODUCT",
-        "COMPETITION",
         "SUPPLY"
       ],
-      "time_horizon": "LONG_TERM",
+      "time_horizon": "UNKNOWN",
       "exposures": [
         {
           "exposure_type": "SUPPLIER",
@@ -39,11 +37,10 @@
       ],
       "score_reasons": [
         "+2 Indirect but real exposure",
-        "+3 Development at a known counterparty (Salesforce)",
         "-2 Single unverified source"
       ],
       "direction_reasons": [
-        "TECHNOLOGY cuts both ways — growth against capital, cost or execution risk"
+        "supply from a known supplier is disrupted"
       ],
       "confidence_reasons": [
         "best source quality 3/10",
@@ -53,7 +50,7 @@
       "watch_next": [
         "supply terms from Salesforce"
       ],
-      "why_it_matters": "This reaches the company indirectly via its supplier, technology exposure to Salesforce, and Salesforce. The parts of the business most likely touched are product, competition, supply. Classified as technology.",
+      "why_it_matters": "This reaches the company indirectly via its supplier, technology exposure to Salesforce, and Salesforce. The parts of the business most likely touched are supply. Classified as other.",
       "ai_analysis": null
     }
   },
@@ -137,16 +134,26 @@
       "published": "2026-11-28T20:21:51+00:00",
       "is_official": false,
       "quality": 3
+    },
+    {
+      "title": "Salesforce FIDE World Championship Match 2026, Game 5: Sindarov strikes first as Gukesh blunders",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPdU5kcGdMRTNLZ0pkblBnS3p2Zk5sU0lGd3FzS1RidG9ES0dCVjdrRDJHQW9nOHFBaEtHNG9hQkc2U1lJamxkdnNFamxQVXR5SXpJVmRvT2JuYUNENHZxSTZrcElUY01sMFdCMllWUmhvekphV3VBWWdLdzQ2QUlFcTR6eXF2SnhRcG8tN3V0TndmTFQxN2Y0aDgzczBRODctbDdpdUVTclAwQ1hDYzRuMFJCRVJDS00",
+      "source_name": "FIDE",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-11-29T20:57:10+00:00",
+      "is_official": false,
+      "quality": 3
     }
   ],
-  "article_count": 8,
+  "article_count": 9,
   "source_count": 1,
   "primary_source": "US Chess.org",
   "cluster_key": "KSOLVES|OTHER|2026-championship-fide-preview-salesforce-world",
   "is_international": true,
   "tags": [],
   "first_seen": "2026-11-24T18:02:37.971896+00:00",
-  "last_updated": "2026-11-28T21:05:41.537474+00:00",
+  "last_updated": "2026-11-29T21:28:42.901916+00:00",
   "event_history": [
     {
       "timestamp": "2026-11-24T18:02:37.971950+00:00",
@@ -197,6 +204,16 @@
       "timestamp": "2026-11-28T21:05:41.537456+00:00",
       "change": "sources added",
       "detail": "FIDE"
+    },
+    {
+      "timestamp": "2026-11-29T21:28:42.901892+00:00",
+      "change": "sources added",
+      "detail": "FIDE"
+    },
+    {
+      "timestamp": "2026-11-29T21:28:42.901911+00:00",
+      "change": "direction changed",
+      "detail": "KSOLVES UNCERTAIN -> NEGATIVE"
     }
   ],
   "price_reaction": {}

@@ -5,7 +5,8 @@
   "event_date": "2026-11-29",
   "event_types": [
     "INTEREST_RATE",
-    "MACRO"
+    "MACRO",
+    "FUNDRAISING"
   ],
   "stocks": {
     "TMB": {
@@ -13,13 +14,13 @@
       "relationship": "INDIRECT",
       "impact_score": 0,
       "impact_band": "NOISE",
-      "direction": "MIXED",
+      "direction": "UNCERTAIN",
       "confidence": 0.3,
       "business_impacts": [
-        "MARGIN",
+        "BALANCE_SHEET",
         "DEMAND"
       ],
-      "time_horizon": "SHORT_TERM",
+      "time_horizon": "UNKNOWN",
       "exposures": [
         {
           "exposure_type": "REGULATION",
@@ -27,29 +28,16 @@
           "relationship": "INDIRECT",
           "weight": 2.3,
           "detail": "in headline"
-        },
-        {
-          "exposure_type": "INDUSTRY",
-          "term": "RBI monetary policy",
-          "relationship": "SECTOR",
-          "weight": 2.0,
-          "detail": "in headline"
-        },
-        {
-          "exposure_type": "GEOGRAPHY",
-          "term": "India",
-          "relationship": "WEAK",
-          "weight": 0.7,
-          "detail": "in headline"
         }
       ],
       "score_reasons": [
         "+2 Indirect but real exposure",
+        "-2 Weak indirect connection",
         "-5 Market commentary rather than a company development",
         "-2 Single unverified source"
       ],
       "direction_reasons": [
-        "rate moves hit margins and credit demand in opposite directions"
+        "FUNDRAISING cuts both ways — growth against capital, cost or execution risk"
       ],
       "confidence_reasons": [
         "best source quality 3/10",
@@ -57,12 +45,9 @@
         "no quantified financial implication"
       ],
       "watch_next": [
-        "deposit repricing lag",
-        "loan book mix (fixed versus floating)",
-        "credit demand response",
-        "margin guidance"
+        "confirmation from an official or company source"
       ],
-      "why_it_matters": "This reaches the company indirectly via its industry, regulation exposure to RBI, and RBI monetary policy. The parts of the business most likely touched are margin, demand. Classified as interest rate.",
+      "why_it_matters": "This reaches the company indirectly via its regulation exposure to RBI. The parts of the business most likely touched are balance sheet, demand. Classified as fundraising.",
       "ai_analysis": null
     },
     "HDFCBANK": {
@@ -70,13 +55,13 @@
       "relationship": "INDIRECT",
       "impact_score": 0,
       "impact_band": "NOISE",
-      "direction": "MIXED",
+      "direction": "UNCERTAIN",
       "confidence": 0.3,
       "business_impacts": [
-        "MARGIN",
+        "BALANCE_SHEET",
         "DEMAND"
       ],
-      "time_horizon": "SHORT_TERM",
+      "time_horizon": "UNKNOWN",
       "exposures": [
         {
           "exposure_type": "REGULATION",
@@ -84,29 +69,16 @@
           "relationship": "INDIRECT",
           "weight": 2.3,
           "detail": "in headline"
-        },
-        {
-          "exposure_type": "INDUSTRY",
-          "term": "RBI monetary policy",
-          "relationship": "SECTOR",
-          "weight": 2.0,
-          "detail": "in headline"
-        },
-        {
-          "exposure_type": "GEOGRAPHY",
-          "term": "India",
-          "relationship": "WEAK",
-          "weight": 0.7,
-          "detail": "in headline"
         }
       ],
       "score_reasons": [
         "+2 Indirect but real exposure",
+        "-2 Weak indirect connection",
         "-5 Market commentary rather than a company development",
         "-2 Single unverified source"
       ],
       "direction_reasons": [
-        "rate moves hit margins and credit demand in opposite directions"
+        "FUNDRAISING cuts both ways — growth against capital, cost or execution risk"
       ],
       "confidence_reasons": [
         "best source quality 3/10",
@@ -114,12 +86,9 @@
         "no quantified financial implication"
       ],
       "watch_next": [
-        "deposit repricing lag",
-        "loan book mix (fixed versus floating)",
-        "credit demand response",
-        "margin guidance"
+        "confirmation from an official or company source"
       ],
-      "why_it_matters": "This reaches the company indirectly via its industry, regulation exposure to RBI, and RBI monetary policy. The parts of the business most likely touched are margin, demand. Classified as interest rate.",
+      "why_it_matters": "This reaches the company indirectly via its regulation exposure to RBI. The parts of the business most likely touched are balance sheet, demand. Classified as fundraising.",
       "ai_analysis": null
     },
     "COALINDIA": {
@@ -194,21 +163,51 @@
       "published": "2026-11-29T05:25:08+00:00",
       "is_official": false,
       "quality": 3
+    },
+    {
+      "title": "Stock Market 10 big triggers to watch this week: RBI policy, GDP data, IPOs, global events, and others",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOQl94TXZtd1FFZ0d4dXRZSGN5eFJmNV9CV1dpMmtIYXFkNTdEQmhkUk5BRllPNnhVajRkbXJfUERIWVJVUUlQanR2OFFiVnJ6Sy1pNnptaGFyNlR4SzRCUkVIeEJPc0Y4X1lSOXAzeEdBOUJQTjI3V1BFcTliVkhhTkVyUjJTR2VSNFdxb0VTN29PTmRDVXhYd2FFOGxpUUtESlAxOEFFQ0ZTQ3FiUWoyUF9UMHZlN2tkZU9fRzgyWUNTYUkzNlVqNTRzVWthNFk3UWxJaWlrSdIB3AFBVV95cUxPeXdOai1fbVBhdk1PZDZlV19XaXdjekVyVzJyaTd2OXg4elNldXJhZ2tqSjFMalM2SXBLd2g5OHVxRFlKaVExVVl2YkdEclRUMFh5XzdFRmZkWjlzbUFoZl9ZMEpyMnpBelV0VU1TWlEtUjN5XzR2RGJnMmdBZE4yQnI1NzVvckFpVnUzd3VWNEJpZEVvOFhOcEVsbTY2dFp6eWdMRjZtWThlVDVnUWV1SzJsS0ducU4zdmxqdDZvZnBvMmE2VjZad1Ewd2c5MGhsem5zcVB3YXVCZXp5",
+      "source_name": "ET Now",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-11-29T13:45:54+00:00",
+      "is_official": false,
+      "quality": 3
     }
   ],
-  "article_count": 2,
+  "article_count": 3,
   "source_count": 1,
   "primary_source": "Livemint",
   "cluster_key": "COALINDIA+HDFCBANK+TMB|INTEREST_RATE+MACRO|gdp-india-monetary-policy-rbi-week",
   "is_international": false,
   "tags": [],
   "first_seen": "2026-11-29T15:48:34.618079+00:00",
-  "last_updated": "2026-11-29T15:48:34.618146+00:00",
+  "last_updated": "2026-11-29T21:28:31.346406+00:00",
   "event_history": [
     {
       "timestamp": "2026-11-29T15:48:34.618139+00:00",
       "change": "created",
       "detail": "2 source(s) from 1 domain(s)"
+    },
+    {
+      "timestamp": "2026-11-29T21:28:31.346370+00:00",
+      "change": "sources added",
+      "detail": "ET Now"
+    },
+    {
+      "timestamp": "2026-11-29T21:28:31.346387+00:00",
+      "change": "categories added",
+      "detail": "FUNDRAISING"
+    },
+    {
+      "timestamp": "2026-11-29T21:28:31.346396+00:00",
+      "change": "direction changed",
+      "detail": "TMB MIXED -> UNCERTAIN"
+    },
+    {
+      "timestamp": "2026-11-29T21:28:31.346402+00:00",
+      "change": "direction changed",
+      "detail": "HDFCBANK MIXED -> UNCERTAIN"
     }
   ],
   "price_reaction": {}

@@ -10,9 +10,9 @@
     "KSOLVES": {
       "ticker": "KSOLVES",
       "relationship": "INDIRECT_STRONG",
-      "impact_score": 3,
-      "impact_band": "LOW",
-      "direction": "UNCERTAIN",
+      "impact_score": 1,
+      "impact_band": "NOISE",
+      "direction": "NEGATIVE",
       "confidence": 0.35,
       "business_impacts": [
         "REVENUE",
@@ -39,12 +39,11 @@
       "score_reasons": [
         "+3 Close, specific exposure to this company",
         "+2 Earnings or guidance at a related company",
-        "+2 International market development",
         "-2 Scheduled disclosure with no surprise",
         "-2 Single unverified source"
       ],
       "direction_reasons": [
-        "No clear directional signal in the available text"
+        "supply from a known supplier is disrupted"
       ],
       "confidence_reasons": [
         "best source quality 3/10",
@@ -71,21 +70,41 @@
       "published": "2026-11-29T12:26:00+00:00",
       "is_official": false,
       "quality": 3
+    },
+    {
+      "title": "Salesforce Earnings to Test Software Stocks Amid AI Disruption",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNWTYzbkdhM1N1bE1FdU91blFTSWM5aU9pLVlCSGNOdi0zSnl1SlVKMTVpYkRITlBkOUJlQmhiMGtSVFhZS1VxYUt4ZW9QbC1QT2k4eDJPcmFPdndUYi1DdlpLLTJPVTh1eEFPdnhBdDNYVF9mc1BtVGRkeHRRQ0w3U1hRdEljblBQQTVkRXdwQjluXzlSU0hnd01lYWhRQ3JGNXk2Q0s4a1o",
+      "source_name": "Dosya Haber",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-11-29T16:53:25+00:00",
+      "is_official": false,
+      "quality": 3
     }
   ],
-  "article_count": 1,
+  "article_count": 2,
   "source_count": 1,
   "primary_source": "MarketWatch",
   "cluster_key": "KSOLVES|EARNINGS|check-earning-give-salesforce-software-status",
   "is_international": true,
   "tags": [],
   "first_seen": "2026-11-29T15:50:05.093454+00:00",
-  "last_updated": "2026-11-29T15:50:05.093521+00:00",
+  "last_updated": "2026-11-29T21:28:38.342701+00:00",
   "event_history": [
     {
       "timestamp": "2026-11-29T15:50:05.093512+00:00",
       "change": "created",
       "detail": "1 source(s) from 1 domain(s)"
+    },
+    {
+      "timestamp": "2026-11-29T21:28:38.342678+00:00",
+      "change": "sources added",
+      "detail": "Dosya Haber"
+    },
+    {
+      "timestamp": "2026-11-29T21:28:38.342696+00:00",
+      "change": "direction changed",
+      "detail": "KSOLVES UNCERTAIN -> NEGATIVE"
     }
   ],
   "price_reaction": {}

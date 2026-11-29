@@ -14,15 +14,12 @@
       "relationship": "INDIRECT",
       "impact_score": 0,
       "impact_band": "NOISE",
-      "direction": "MIXED",
+      "direction": "UNCERTAIN",
       "confidence": 0.41,
       "business_impacts": [
-        "MARGIN",
-        "DEMAND",
-        "PRICING",
-        "INPUT_COST"
+        "DEMAND"
       ],
-      "time_horizon": "SHORT_TERM",
+      "time_horizon": "UNKNOWN",
       "exposures": [
         {
           "exposure_type": "REGULATION",
@@ -30,21 +27,15 @@
           "relationship": "INDIRECT",
           "weight": 2.3,
           "detail": "in headline"
-        },
-        {
-          "exposure_type": "INDUSTRY",
-          "term": "repo rate",
-          "relationship": "SECTOR",
-          "weight": 2.0,
-          "detail": "in headline"
         }
       ],
       "score_reasons": [
         "+2 Indirect but real exposure",
+        "-2 Weak indirect connection",
         "-2 Single unverified source"
       ],
       "direction_reasons": [
-        "rate moves hit margins and credit demand in opposite directions"
+        "No clear directional signal in the available text"
       ],
       "confidence_reasons": [
         "best source quality 3/10",
@@ -52,12 +43,9 @@
         "financial implication is quantified"
       ],
       "watch_next": [
-        "deposit repricing lag",
-        "loan book mix (fixed versus floating)",
-        "credit demand response",
-        "margin guidance"
+        "confirmation from an official or company source"
       ],
-      "why_it_matters": "This reaches the company indirectly via its industry, regulation exposure to RBI, and repo rate. The parts of the business most likely touched are margin, demand, pricing. Classified as interest rate.",
+      "why_it_matters": "This reaches the company indirectly via its regulation exposure to RBI. The parts of the business most likely touched are demand. Classified as macro.",
       "ai_analysis": null
     },
     "HDFCBANK": {
@@ -65,15 +53,12 @@
       "relationship": "INDIRECT",
       "impact_score": 0,
       "impact_band": "NOISE",
-      "direction": "MIXED",
+      "direction": "UNCERTAIN",
       "confidence": 0.41,
       "business_impacts": [
-        "MARGIN",
-        "DEMAND",
-        "PRICING",
-        "INPUT_COST"
+        "DEMAND"
       ],
-      "time_horizon": "SHORT_TERM",
+      "time_horizon": "UNKNOWN",
       "exposures": [
         {
           "exposure_type": "REGULATION",
@@ -81,21 +66,15 @@
           "relationship": "INDIRECT",
           "weight": 2.3,
           "detail": "in headline"
-        },
-        {
-          "exposure_type": "INDUSTRY",
-          "term": "repo rate",
-          "relationship": "SECTOR",
-          "weight": 2.0,
-          "detail": "in headline"
         }
       ],
       "score_reasons": [
         "+2 Indirect but real exposure",
+        "-2 Weak indirect connection",
         "-2 Single unverified source"
       ],
       "direction_reasons": [
-        "rate moves hit margins and credit demand in opposite directions"
+        "No clear directional signal in the available text"
       ],
       "confidence_reasons": [
         "best source quality 3/10",
@@ -103,12 +82,9 @@
         "financial implication is quantified"
       ],
       "watch_next": [
-        "deposit repricing lag",
-        "loan book mix (fixed versus floating)",
-        "credit demand response",
-        "margin guidance"
+        "confirmation from an official or company source"
       ],
-      "why_it_matters": "This reaches the company indirectly via its industry, regulation exposure to RBI, and repo rate. The parts of the business most likely touched are margin, demand, pricing. Classified as interest rate.",
+      "why_it_matters": "This reaches the company indirectly via its regulation exposure to RBI. The parts of the business most likely touched are demand. Classified as macro.",
       "ai_analysis": null
     }
   },
@@ -122,21 +98,46 @@
       "published": "2026-11-17T05:35:32+00:00",
       "is_official": false,
       "quality": 3
+    },
+    {
+      "title": "RBI expected to raise repo to 5.75% after 6.09% inflation",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQd0RfY25yVWRYZGRWZkI0QUlvSU11aXdTWWVSOUpZR1U2TjhyM2tLUkVlSVhlTGlPNm9lZzlnS0s5T1RVbGVzVUJXQms3SWZ5ZzVSYmczYklPQjN1dkkycFl2T3lWWVZpT0VGcnc4MzNtU01hcndzb3JlOGxZZzdxVGs4LTBmR0l0RVFVVGdJM04wZmszeG0xdUpQWTh3Q3c2dDBJ",
+      "source_name": "NewsBytes",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-11-29T16:14:37+00:00",
+      "is_official": false,
+      "quality": 3
     }
   ],
-  "article_count": 1,
+  "article_count": 2,
   "source_count": 1,
   "primary_source": "News9live",
   "cluster_key": "HDFCBANK+TMB|INTEREST_RATE+MACRO|12.29%-inflation-oct-rate-rise-wpi",
   "is_international": false,
   "tags": [],
   "first_seen": "2026-11-17T16:23:13.234056+00:00",
-  "last_updated": "2026-11-17T16:23:13.234149+00:00",
+  "last_updated": "2026-11-29T21:28:36.478468+00:00",
   "event_history": [
     {
       "timestamp": "2026-11-17T16:23:13.234138+00:00",
       "change": "created",
       "detail": "1 source(s) from 1 domain(s)"
+    },
+    {
+      "timestamp": "2026-11-29T21:28:36.478439+00:00",
+      "change": "sources added",
+      "detail": "NewsBytes"
+    },
+    {
+      "timestamp": "2026-11-29T21:28:36.478458+00:00",
+      "change": "direction changed",
+      "detail": "TMB MIXED -> UNCERTAIN"
+    },
+    {
+      "timestamp": "2026-11-29T21:28:36.478464+00:00",
+      "change": "direction changed",
+      "detail": "HDFCBANK MIXED -> UNCERTAIN"
     }
   ],
   "price_reaction": {}
