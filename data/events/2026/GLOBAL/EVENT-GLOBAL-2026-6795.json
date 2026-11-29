@@ -10,10 +10,10 @@
     "WAAREEENER": {
       "ticker": "WAAREEENER",
       "relationship": "INDIRECT_STRONG",
-      "impact_score": 3,
-      "impact_band": "LOW",
+      "impact_score": 7,
+      "impact_band": "RELEVANT",
       "direction": "NEGATIVE",
-      "confidence": 0.35,
+      "confidence": 0.46,
       "business_impacts": [
         "PRICING",
         "INPUT_COST"
@@ -30,7 +30,9 @@
       ],
       "score_reasons": [
         "+3 Close, specific exposure to this company",
-        "+2 Movement in a relevant commodity",
+        "+3 Price shock in a commodity this company is exposed to",
+        "+1 The commodity (silver) is the subject of the headline",
+        "+2 International market development",
         "-2 Single unverified source"
       ],
       "direction_reasons": [
@@ -39,7 +41,7 @@
       "confidence_reasons": [
         "best source quality 3/10",
         "indirect strong relationship",
-        "no quantified financial implication"
+        "financial implication is quantified"
       ],
       "watch_next": [
         "whether the price move persists",
@@ -104,21 +106,41 @@
       "published": "2026-11-16T15:01:33+00:00",
       "is_official": false,
       "quality": 3
+    },
+    {
+      "title": "Gold and silver prices surge in New York commodity trading",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFAyUTFfaW5YYTc4V1VnYmhzRDgzX3lCR3c0OEdxQXNVTVpldFR0VDAwWXphNG01Q1JKZWl4UzNqcHd6NDZYekY1bWswbVV3OFdCTDZmUEdvWQ",
+      "source_name": "AzerNews",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-11-29T08:58:00+00:00",
+      "is_official": false,
+      "quality": 3
     }
   ],
-  "article_count": 1,
+  "article_count": 2,
   "source_count": 1,
   "primary_source": "Kitco",
   "cluster_key": "TMB+WAAREEENER|COMMODITY|bets-fall-fed-gold-price-raise",
-  "is_international": false,
+  "is_international": true,
   "tags": [],
   "first_seen": "2026-11-16T16:10:36.685197+00:00",
-  "last_updated": "2026-11-16T16:10:36.685288+00:00",
+  "last_updated": "2026-11-29T15:51:22.276487+00:00",
   "event_history": [
     {
       "timestamp": "2026-11-16T16:10:36.685277+00:00",
       "change": "created",
       "detail": "1 source(s) from 1 domain(s)"
+    },
+    {
+      "timestamp": "2026-11-29T15:51:22.276467+00:00",
+      "change": "sources added",
+      "detail": "AzerNews"
+    },
+    {
+      "timestamp": "2026-11-29T15:51:22.276483+00:00",
+      "change": "impact raised",
+      "detail": "WAAREEENER 3 -> 7"
     }
   ],
   "price_reaction": {}

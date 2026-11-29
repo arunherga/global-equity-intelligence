@@ -75,11 +75,9 @@
       "relationship": "INDIRECT",
       "impact_score": 0,
       "impact_band": "NOISE",
-      "direction": "UNCERTAIN",
-      "confidence": 0.58,
+      "direction": "MIXED",
+      "confidence": 0.41,
       "business_impacts": [
-        "DEBT",
-        "BALANCE_SHEET",
         "MARGIN",
         "DEMAND"
       ],
@@ -91,18 +89,24 @@
           "relationship": "INDIRECT",
           "weight": 2.3,
           "detail": "in headline"
+        },
+        {
+          "exposure_type": "INDUSTRY",
+          "term": "repo rate",
+          "relationship": "SECTOR",
+          "weight": 2.0,
+          "detail": "in headline"
         }
       ],
       "score_reasons": [
         "+2 Indirect but real exposure",
-        "-2 Weak indirect connection"
+        "-2 Single unverified source"
       ],
       "direction_reasons": [
-        "No clear directional signal in the available text"
+        "rate moves hit margins and credit demand in opposite directions"
       ],
       "confidence_reasons": [
-        "best source quality 6/10",
-        "two independent sources",
+        "best source quality 3/10",
         "indirect relationship",
         "financial implication is quantified"
       ],
@@ -112,7 +116,7 @@
         "credit demand response",
         "margin guidance"
       ],
-      "why_it_matters": "This reaches the company indirectly via its regulation exposure to RBI. The parts of the business most likely touched are debt, balance sheet, margin. Classified as debt.",
+      "why_it_matters": "This reaches the company indirectly via its industry, regulation exposure to RBI, and repo rate. The parts of the business most likely touched are margin, demand. Classified as interest rate.",
       "ai_analysis": null
     },
     "HDFCBANK": {
@@ -120,11 +124,9 @@
       "relationship": "INDIRECT",
       "impact_score": 0,
       "impact_band": "NOISE",
-      "direction": "UNCERTAIN",
-      "confidence": 0.58,
+      "direction": "MIXED",
+      "confidence": 0.41,
       "business_impacts": [
-        "DEBT",
-        "BALANCE_SHEET",
         "MARGIN",
         "DEMAND"
       ],
@@ -136,18 +138,24 @@
           "relationship": "INDIRECT",
           "weight": 2.3,
           "detail": "in headline"
+        },
+        {
+          "exposure_type": "INDUSTRY",
+          "term": "repo rate",
+          "relationship": "SECTOR",
+          "weight": 2.0,
+          "detail": "in headline"
         }
       ],
       "score_reasons": [
         "+2 Indirect but real exposure",
-        "-2 Weak indirect connection"
+        "-2 Single unverified source"
       ],
       "direction_reasons": [
-        "No clear directional signal in the available text"
+        "rate moves hit margins and credit demand in opposite directions"
       ],
       "confidence_reasons": [
-        "best source quality 6/10",
-        "two independent sources",
+        "best source quality 3/10",
         "indirect relationship",
         "financial implication is quantified"
       ],
@@ -157,7 +165,7 @@
         "credit demand response",
         "margin guidance"
       ],
-      "why_it_matters": "This reaches the company indirectly via its regulation exposure to RBI. The parts of the business most likely touched are debt, balance sheet, margin. Classified as debt.",
+      "why_it_matters": "This reaches the company indirectly via its industry, regulation exposure to RBI, and repo rate. The parts of the business most likely touched are margin, demand. Classified as interest rate.",
       "ai_analysis": null
     }
   },
@@ -271,16 +279,26 @@
       "published": "2026-11-28T00:33:02+00:00",
       "is_official": false,
       "quality": 3
+    },
+    {
+      "title": "RBI Rate Hike: SBI Sees Repo Rate Rising 50 Bps To 6% In December",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPRmJNbVRmR0tzOVFYN2NXZ0s2aTZ0NS1yQ1FxbzVNamU2SFZENkxXWEU1SWlOTDhIN1lHemx6YVRhY28td0FlYi1Rcjh1ZUFIQkpmcUdoMkRieTVPanNVSTR5ZWJicnpTYnh5NkNWRHFwdlc3azQ1a1hKajFoQk9OcDExcGx1ekJ2OGd6VE1IWlFyUnJIYnZDejhhWHFEbTNUQkZrczFVdkg0WE0",
+      "source_name": "BW Businessworld",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-11-28T23:30:05+00:00",
+      "is_official": false,
+      "quality": 3
     }
   ],
-  "article_count": 11,
+  "article_count": 12,
   "source_count": 3,
   "primary_source": "ETRetail",
   "cluster_key": "FRESHARA+HDFCBANK+TMB|INTEREST_RATE+MACRO|bank-elevated-food-icici-inflation-stay",
   "is_international": true,
   "tags": [],
   "first_seen": "2026-11-14T13:48:01.107647+00:00",
-  "last_updated": "2026-11-28T15:56:23.316689+00:00",
+  "last_updated": "2026-11-29T15:51:04.798742+00:00",
   "event_history": [
     {
       "timestamp": "2026-11-14T13:48:01.107744+00:00",
@@ -341,6 +359,21 @@
       "timestamp": "2026-11-28T15:56:23.316683+00:00",
       "change": "direction changed",
       "detail": "HDFCBANK MIXED -> UNCERTAIN"
+    },
+    {
+      "timestamp": "2026-11-29T15:51:04.798715+00:00",
+      "change": "sources added",
+      "detail": "BW Businessworld"
+    },
+    {
+      "timestamp": "2026-11-29T15:51:04.798734+00:00",
+      "change": "direction changed",
+      "detail": "TMB UNCERTAIN -> MIXED"
+    },
+    {
+      "timestamp": "2026-11-29T15:51:04.798739+00:00",
+      "change": "direction changed",
+      "detail": "HDFCBANK UNCERTAIN -> MIXED"
     }
   ],
   "price_reaction": {}
