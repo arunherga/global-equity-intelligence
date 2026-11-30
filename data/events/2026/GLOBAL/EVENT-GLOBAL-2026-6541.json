@@ -59,11 +59,11 @@
     },
     "HDFCBANK": {
       "ticker": "HDFCBANK",
-      "relationship": "INDIRECT",
-      "impact_score": 0,
+      "relationship": "INDIRECT_STRONG",
+      "impact_score": 1,
       "impact_band": "NOISE",
       "direction": "UNCERTAIN",
-      "confidence": 0.41,
+      "confidence": 0.35,
       "business_impacts": [],
       "time_horizon": "UNKNOWN",
       "exposures": [
@@ -75,6 +75,13 @@
           "detail": "in headline"
         },
         {
+          "exposure_type": "INDUSTRY",
+          "term": "deposit growth",
+          "relationship": "SECTOR",
+          "weight": 2.0,
+          "detail": "in headline"
+        },
+        {
           "exposure_type": "PRODUCT",
           "term": "deposits",
           "relationship": "SECTOR",
@@ -83,7 +90,7 @@
         }
       ],
       "score_reasons": [
-        "+2 Indirect but real exposure",
+        "+3 Close, specific exposure to this company",
         "-2 Single unverified source"
       ],
       "direction_reasons": [
@@ -91,13 +98,13 @@
       ],
       "confidence_reasons": [
         "best source quality 3/10",
-        "indirect relationship",
-        "financial implication is quantified"
+        "indirect strong relationship",
+        "no quantified financial implication"
       ],
       "watch_next": [
         "confirmation from an official or company source"
       ],
-      "why_it_matters": "This reaches the company indirectly via its product, regulation exposure to RBI, and deposits. Classified as other.",
+      "why_it_matters": "This reaches the company through a close, specific exposure via its industry, regulation exposure to RBI, and deposit growth. Classified as other.",
       "ai_analysis": null
     }
   },
@@ -151,21 +158,61 @@
       "published": "2026-11-14T10:10:17+00:00",
       "is_official": false,
       "quality": 3
+    },
+    {
+      "title": "Bank credit grows 19 pc year-on-year to Rs 236.33 lakh crore as deposits rise 16.3 pc: RBI",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPeURTWUlHblljWUZSSFYzZ3FPRkp4a01xb1I3b1gyR0NDZXV0eVR3VGFaTTJxdDhvRVVmY01ValkzcE5oNnBudXhrc244VnlRam1FNjhjZHljNGt4NGdqckQ2SDhtRjU1ZnBwSFJ2bTBsdGRadEZWMEQ3QzBwbnJoOXVzcW1rTW16WmJQWENPaUxJdlNUWW9iMzI4RTYxYXhJZkE1WGtiR1gyYkpfTUR5MXBpdkFLRjF1bjdQMXNoVXRDdTlTUmdDNWtlWQ",
+      "source_name": "https://www.indiagazette.com/",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-11-30T13:36:00+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "Banks see credit, deposit growth accelerate in September quarter: RBI data",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNaDZVUmItdWlVVV8zYjZHanRDSm02WVZ6SkEtQThfWHRIRzRsMzBrUmx0Mk1Na2xoUzBEbXFGcnYtWVBGV2pBVXlMeGc2cEVRQ0xIOXJYcTZpNnRodGRpcXZBVWNrc1BnSFdJeEZJS1pFT3dsZ1J2TnhmRVNBZVZCQ21ENzJoNzNjRVo2R2dpWEVodHhib0t5YWNBNVl6cVNLbG1wVkx5cVJlUWdqLWkteU5tMUY5Z044Sk13MC1PZlhyZ2xjTEJXRHIwdmxPVGhvUDR4Q2NfWTNtY2tTSUswOTBHVHRfbkVkeXUtWmlEUHPSAfYBQVVfeXFMTmg0eWlnMW9SSUlIZU5mejVIbzQzZEdvaWZ4WVFqLUFkRXpNME9lcnFlcXZzcGhUTnBENVRiYXpyY2tnblVjaVVwN01EWUUzYXRVUkZoWHFISjBWZTNVMGZrMnlVdExWejhIM3FxM1RJRmdlNERDVGctODFDWF8tV3hraS05elBQRFpWWk13MFloLWRHYy16RDhSMEdFWjQwalpJMEhlV1p5Z0lpMlptT2x3aEtwdW9pQkhVTWRGbWtKRUM5YVpjZXJCamw4REFSbnhzUEprWnJNdllWM1ZPbThOaHFLbk1nX21rM1BYU3ZDWGM1R1BB",
+      "source_name": "The Economic Times",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-11-30T14:41:17+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "RBI: India Bank Deposits, Credit Growth Accelerate in Q3",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOOTJiYkhTVzVnZ1VTTTJYREtPMklyNW9mNVRIOUo3UjdlS2FLbldGVzBRN1dxQTF6MC16Wk1EZG5KdHItYkUxekdUMVpZYURpRmZZSUgyZS1GN3Rnb1lkb1ltYVNBTVR5N1JHaEt4SFNtMkFUenVvb01RVVdlb05fX1BTWHJmeWtST19IOFNvdFlyMlh0OWp2cno1cW9zSWhRUzlKZV85NDF4QdIBrwFBVV95cUxQd2RBdnRTWWt4MUFFa081YXZDYnNzbHE4Nzd1TVA3NnN3ZERXdVBqLUpnRXRLTmh0WjJsNDg3UVVOWHFXSEVReE9QSlRHOExjUmFjX1dpR0dmbHpFLXFBWWZLV1lpYm4tc1p2aURMYlZUSWM0Ty1SMk1faFZFQmRPeG82QzZwVHAzRENsYW9lOVlnS0hWYy1GNjZLYVl6SzFlLW8wX3c0OFRPN0JKNGcw",
+      "source_name": "Rediff Money",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-11-30T14:26:46+00:00",
+      "is_official": false,
+      "quality": 3
     }
   ],
-  "article_count": 5,
+  "article_count": 8,
   "source_count": 1,
   "primary_source": "BW Businessworld",
   "cluster_key": "HDFCBANK+TMB|OTHER|19.26%-bank-credit-fortnight-picks-rise",
   "is_international": false,
   "tags": [],
   "first_seen": "2026-11-14T13:48:38.313860+00:00",
-  "last_updated": "2026-11-14T13:48:38.313963+00:00",
+  "last_updated": "2026-11-30T19:47:03.005768+00:00",
   "event_history": [
     {
       "timestamp": "2026-11-14T13:48:38.313952+00:00",
       "change": "created",
       "detail": "5 source(s) from 1 domain(s)"
+    },
+    {
+      "timestamp": "2026-11-30T19:47:03.005746+00:00",
+      "change": "sources added",
+      "detail": "Rediff Money, The Economic Times, https://www.indiagazette.com/"
+    },
+    {
+      "timestamp": "2026-11-30T19:47:03.005764+00:00",
+      "change": "impact raised",
+      "detail": "HDFCBANK 0 -> 1"
     }
   ],
   "price_reaction": {}

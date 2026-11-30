@@ -54,23 +54,14 @@
     },
     "HDFCBANK": {
       "ticker": "HDFCBANK",
-      "relationship": "INDIRECT",
-      "impact_score": 0,
-      "impact_band": "NOISE",
+      "relationship": "DIRECT",
+      "impact_score": 5,
+      "impact_band": "RELEVANT",
       "direction": "UNCERTAIN",
-      "confidence": 0.3,
-      "business_impacts": [
-        "COMPETITION"
-      ],
+      "confidence": 0.4,
+      "business_impacts": [],
       "time_horizon": "UNKNOWN",
       "exposures": [
-        {
-          "exposure_type": "COMPETITOR",
-          "term": "Axis Bank",
-          "relationship": "INDIRECT",
-          "weight": 2.5,
-          "detail": "in headline"
-        },
         {
           "exposure_type": "GEOGRAPHY",
           "term": "India",
@@ -80,7 +71,8 @@
         }
       ],
       "score_reasons": [
-        "+2 Indirect but real exposure",
+        "+5 Direct company event",
+        "+2 Company appears in the headline",
         "-2 Single unverified source"
       ],
       "direction_reasons": [
@@ -88,13 +80,13 @@
       ],
       "confidence_reasons": [
         "best source quality 3/10",
-        "indirect relationship",
+        "direct relationship",
         "no quantified financial implication"
       ],
       "watch_next": [
-        "Axis Bank's follow-up announcements"
+        "confirmation from an official or company source"
       ],
-      "why_it_matters": "This reaches the company indirectly via its competitor, geography exposure to Axis Bank, and India. The parts of the business most likely touched are competition. Classified as other.",
+      "why_it_matters": "This is news about the company itself. Classified as other.",
       "ai_analysis": null
     }
   },
@@ -108,21 +100,41 @@
       "published": "2026-11-25T12:00:00+00:00",
       "is_official": false,
       "quality": 3
+    },
+    {
+      "title": "HDFC Bank ESOP Allotment: 11.94 Lakh Shares Issued in Nov 2026",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxON1g0bVpsYmdZdVJCYjZLZ1dXUDF3NW94NVVFUTkxNUtYMTVsSUxtYVlZaGg4UnNrRDJ2TFptN1A2emhWRHRSa2c5M3FSQ3FLSEJWWFlMVGFGVDRjeU9wNDU1dnNPbWFVcHFjb2xra3h3NXh4QjJPWnUtTDNZTFNBRXZrR1p5VmVyT1QwUUF2dC16WUM1YXVwU0s1Q1RpWkNOemdfdEV2aTg1a1BreHUxbFBlVG53R3h5LUp4blpOUQ",
+      "source_name": "Kalkine India",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-11-30T06:56:00+00:00",
+      "is_official": false,
+      "quality": 3
     }
   ],
-  "article_count": 1,
+  "article_count": 2,
   "source_count": 1,
   "primary_source": "Kalkine India",
   "cluster_key": "HDFCBANK+TMB|OTHER|061-allotment-axis-bank-esop-share",
   "is_international": false,
   "tags": [],
   "first_seen": "2026-11-25T17:33:33.777464+00:00",
-  "last_updated": "2026-11-25T17:33:33.777535+00:00",
+  "last_updated": "2026-11-30T19:46:04.853274+00:00",
   "event_history": [
     {
       "timestamp": "2026-11-25T17:33:33.777525+00:00",
       "change": "created",
       "detail": "1 source(s) from 1 domain(s)"
+    },
+    {
+      "timestamp": "2026-11-30T19:46:04.853252+00:00",
+      "change": "sources added",
+      "detail": "Kalkine India"
+    },
+    {
+      "timestamp": "2026-11-30T19:46:04.853270+00:00",
+      "change": "impact raised",
+      "detail": "HDFCBANK 0 -> 5"
     }
   ],
   "price_reaction": {}

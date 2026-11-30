@@ -4,28 +4,22 @@
   "summary": "Telangana Renewable Energy Development Corporation (TGREDCO) has invited bids to design, supply, install, and commission grid-connected rooftop solar systems with DCR TOPCon/Mono PERC solar modules under net metering, solar LED streetlights, and solar water heating systems with a five-year comprehensive maintenance contract at various locations across the state.",
   "event_date": "2026-11-10",
   "event_types": [
-    "OTHER"
+    "OTHER",
+    "TENDER"
   ],
   "stocks": {
     "WAAREEENER": {
       "ticker": "WAAREEENER",
-      "relationship": "INDIRECT_STRONG",
-      "impact_score": 2,
+      "relationship": "SECTOR",
+      "impact_score": 0,
       "impact_band": "NOISE",
-      "direction": "UNCERTAIN",
-      "confidence": 0.45,
+      "direction": "NEUTRAL",
+      "confidence": 0.38,
       "business_impacts": [
-        "CUSTOMERS"
+        "REVENUE"
       ],
       "time_horizon": "UNKNOWN",
       "exposures": [
-        {
-          "exposure_type": "CUSTOMER",
-          "term": "EPC contractors",
-          "relationship": "INDIRECT",
-          "weight": 2.0,
-          "detail": ""
-        },
         {
           "exposure_type": "INDUSTRY",
           "term": "rooftop solar",
@@ -34,43 +28,33 @@
           "detail": "in headline"
         },
         {
-          "exposure_type": "INDUSTRY",
-          "term": "PM Surya Ghar",
-          "relationship": "SECTOR",
-          "weight": 1.5,
-          "detail": ""
-        },
-        {
           "exposure_type": "PRODUCT",
           "term": "rooftop solar systems",
           "relationship": "SECTOR",
-          "weight": 1.2,
-          "detail": ""
-        },
-        {
-          "exposure_type": "GEOGRAPHY",
-          "term": "India",
-          "relationship": "WEAK",
-          "weight": 0.2,
-          "detail": ""
+          "weight": 1.7,
+          "detail": "in headline"
         }
       ],
       "score_reasons": [
-        "+3 Close, specific exposure to this company",
+        "+1 Industry-level relevance",
+        "+3 Government policy or tender development",
+        "-3 Passing mention without a quantified development",
         "-1 Single source, unconfirmed"
       ],
       "direction_reasons": [
-        "No clear directional signal in the available text"
+        "No company-specific directional signal"
       ],
       "confidence_reasons": [
         "best source quality 6/10",
-        "indirect strong relationship",
+        "sector relationship",
         "no quantified financial implication"
       ],
       "watch_next": [
-        "order flow from EPC contractors"
+        "bid outcome",
+        "order value",
+        "competing bidders"
       ],
-      "why_it_matters": "This reaches the company through a close, specific exposure via its customer, industry exposure to EPC contractors, and rooftop solar. The parts of the business most likely touched are customers. Classified as other.",
+      "why_it_matters": "This is industry-level news rather than company news via its industry, product exposure to rooftop solar, and rooftop solar systems. The parts of the business most likely touched are revenue. Classified as tender.",
       "ai_analysis": null
     }
   },
@@ -114,16 +98,26 @@
       "published": "2026-11-24T13:54:36+00:00",
       "is_official": false,
       "quality": 6
+    },
+    {
+      "title": "Bihar Invites Bids to Install Rooftop Solar Systems on Government Buildings",
+      "url": "https://www.mercomindia.com/bihar-invites-bids-to-install-rooftop-solar-systems-on-government-buildings",
+      "source_name": "Mercom India",
+      "source_domain": "mercomindia.com",
+      "source_type": "specialized_trade_publication",
+      "published": "2026-11-30T19:09:47+00:00",
+      "is_official": false,
+      "quality": 6
     }
   ],
-  "article_count": 4,
+  "article_count": 5,
   "source_count": 2,
   "primary_source": "Mercom India",
   "cluster_key": "WAAREEENER|OTHER|bids-install-invites-rooftop-solar-telangana",
   "is_international": false,
   "tags": [],
   "first_seen": "2026-11-10T15:09:12.385045+00:00",
-  "last_updated": "2026-11-24T18:06:12.289819+00:00",
+  "last_updated": "2026-11-30T19:45:32.423489+00:00",
   "event_history": [
     {
       "timestamp": "2026-11-10T15:09:12.385113+00:00",
@@ -149,6 +143,21 @@
       "timestamp": "2026-11-24T18:06:12.289815+00:00",
       "change": "impact raised",
       "detail": "WAAREEENER 0 -> 2"
+    },
+    {
+      "timestamp": "2026-11-30T19:45:32.423464+00:00",
+      "change": "sources added",
+      "detail": "Mercom India"
+    },
+    {
+      "timestamp": "2026-11-30T19:45:32.423478+00:00",
+      "change": "categories added",
+      "detail": "TENDER"
+    },
+    {
+      "timestamp": "2026-11-30T19:45:32.423485+00:00",
+      "change": "direction changed",
+      "detail": "WAAREEENER UNCERTAIN -> NEUTRAL"
     }
   ],
   "price_reaction": {}

@@ -5,7 +5,8 @@
   "event_date": "2026-11-26",
   "event_types": [
     "FUNDRAISING",
-    "NEW_PRODUCT"
+    "NEW_PRODUCT",
+    "DIVIDEND"
   ],
   "stocks": {
     "MSTCLTD": {
@@ -13,13 +14,13 @@
       "relationship": "INDIRECT",
       "impact_score": 0,
       "impact_band": "NOISE",
-      "direction": "UNCERTAIN",
+      "direction": "POSITIVE",
       "confidence": 0.3,
       "business_impacts": [
-        "BALANCE_SHEET",
+        "CASH_FLOW",
         "CUSTOMERS"
       ],
-      "time_horizon": "UNKNOWN",
+      "time_horizon": "IMMEDIATE",
       "exposures": [
         {
           "exposure_type": "CUSTOMER",
@@ -38,10 +39,11 @@
       ],
       "score_reasons": [
         "+2 Indirect but real exposure",
+        "-2 Scheduled disclosure with no surprise",
         "-2 Single unverified source"
       ],
       "direction_reasons": [
-        "FUNDRAISING cuts both ways — growth against capital, cost or execution risk"
+        "a customer's business is strengthening"
       ],
       "confidence_reasons": [
         "best source quality 3/10",
@@ -51,28 +53,21 @@
       "watch_next": [
         "order flow from Coal India"
       ],
-      "why_it_matters": "This reaches the company indirectly via its customer, geography exposure to Coal India, and India. The parts of the business most likely touched are balance sheet, customers. Classified as fundraising.",
+      "why_it_matters": "This reaches the company indirectly via its customer, geography exposure to Coal India, and India. The parts of the business most likely touched are cash flow, customers. Classified as dividend.",
       "ai_analysis": null
     },
     "COALINDIA": {
       "ticker": "COALINDIA",
       "relationship": "DIRECT",
-      "impact_score": 5,
-      "impact_band": "RELEVANT",
-      "direction": "UNCERTAIN",
+      "impact_score": 3,
+      "impact_band": "LOW",
+      "direction": "POSITIVE",
       "confidence": 0.4,
       "business_impacts": [
-        "BALANCE_SHEET"
+        "CASH_FLOW"
       ],
-      "time_horizon": "UNKNOWN",
+      "time_horizon": "IMMEDIATE",
       "exposures": [
-        {
-          "exposure_type": "SUBSIDIARY",
-          "term": "Mahanadi Coalfields",
-          "relationship": "DIRECT",
-          "weight": 3.5,
-          "detail": "subsidiary; in headline"
-        },
         {
           "exposure_type": "GEOGRAPHY",
           "term": "India",
@@ -84,10 +79,11 @@
       "score_reasons": [
         "+5 Direct company event",
         "+2 Company appears in the headline",
+        "-2 Scheduled disclosure with no surprise",
         "-2 Single unverified source"
       ],
       "direction_reasons": [
-        "FUNDRAISING cuts both ways — growth against capital, cost or execution risk"
+        "DIVIDEND is favourable for the company"
       ],
       "confidence_reasons": [
         "best source quality 3/10",
@@ -97,7 +93,7 @@
       "watch_next": [
         "confirmation from an official or company source"
       ],
-      "why_it_matters": "This is news about the company itself. The parts of the business most likely touched are balance sheet. Classified as fundraising.",
+      "why_it_matters": "This is news about the company itself. The parts of the business most likely touched are cash flow. Classified as dividend.",
       "ai_analysis": null
     },
     "WAAREEENER": {
@@ -712,16 +708,26 @@
       "published": "2026-11-27T14:41:00+00:00",
       "is_official": false,
       "quality": 3
+    },
+    {
+      "title": "Coal India Subsidiary Listing And Dividends",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNRDQxb2ZiUkk4VWxhbnN1ZTZvZV9vM1hxcVJqR0lGSU43dUpkT0FUbWVDSlN2emIxbnFVWmZRRXpvaWxCSGRjUE56S1VjWUVIa0hKcFR5TFcxVjVCMXV5cEc5SGJ4al83WFcyY1NXbk5VOVhNUVBlWHpLVEVxUVQ0WGc3NUJNZlVhdUE2MlNWcFF1X3ZXTEh5bjR0UEZONnVHQVBnM0F1aHNTTU1yVXFzSjlILXdCUmdHR2c",
+      "source_name": "Kalkine India",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-11-30T07:52:00+00:00",
+      "is_official": false,
+      "quality": 3
     }
   ],
-  "article_count": 20,
+  "article_count": 21,
   "source_count": 1,
   "primary_source": "FlipItMoney",
   "cluster_key": "COALINDIA+MSTCLTD|FUNDRAISING|can-coal-coalfields-ipo-listing-mahanadi",
   "is_international": false,
   "tags": [],
   "first_seen": "2026-11-26T22:32:21.952341+00:00",
-  "last_updated": "2026-11-27T17:13:46.229223+00:00",
+  "last_updated": "2026-11-30T19:46:09.501238+00:00",
   "event_history": [
     {
       "timestamp": "2026-11-26T22:32:21.952412+00:00",
@@ -782,6 +788,26 @@
       "timestamp": "2026-11-27T17:13:46.229219+00:00",
       "change": "stock added",
       "detail": "ASHOKA (INDIRECT)"
+    },
+    {
+      "timestamp": "2026-11-30T19:46:09.501207+00:00",
+      "change": "sources added",
+      "detail": "Kalkine India"
+    },
+    {
+      "timestamp": "2026-11-30T19:46:09.501223+00:00",
+      "change": "categories added",
+      "detail": "DIVIDEND"
+    },
+    {
+      "timestamp": "2026-11-30T19:46:09.501230+00:00",
+      "change": "direction changed",
+      "detail": "MSTCLTD UNCERTAIN -> POSITIVE"
+    },
+    {
+      "timestamp": "2026-11-30T19:46:09.501235+00:00",
+      "change": "direction changed",
+      "detail": "COALINDIA UNCERTAIN -> POSITIVE"
     }
   ],
   "price_reaction": {}

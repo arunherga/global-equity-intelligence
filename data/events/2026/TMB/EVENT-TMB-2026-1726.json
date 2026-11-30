@@ -4,32 +4,42 @@
   "summary": "22, 24 carat Gold prices down across metro cities on November 28",
   "event_date": "2026-11-28",
   "event_types": [
-    "OTHER"
+    "OTHER",
+    "COMMODITY"
   ],
   "stocks": {
     "TMB": {
       "ticker": "TMB",
       "relationship": "INDIRECT",
-      "impact_score": 0,
-      "impact_band": "NOISE",
+      "impact_score": 6,
+      "impact_band": "RELEVANT",
       "direction": "UNCERTAIN",
       "confidence": 0.5,
       "business_impacts": [
-        "PRICING"
+        "PRICING",
+        "INPUT_COST"
       ],
-      "time_horizon": "UNKNOWN",
+      "time_horizon": "SHORT_TERM",
       "exposures": [
         {
           "exposure_type": "COMMODITY",
           "term": "gold prices",
           "relationship": "INDIRECT",
-          "weight": 2.0,
-          "detail": "throughput commodity"
+          "weight": 2.5,
+          "detail": "throughput commodity; in headline"
+        },
+        {
+          "exposure_type": "GEOGRAPHY",
+          "term": "India",
+          "relationship": "WEAK",
+          "weight": 0.7,
+          "detail": "in headline"
         }
       ],
       "score_reasons": [
         "+2 Indirect but real exposure",
-        "-2 Weak indirect connection"
+        "+2 Movement in a relevant commodity",
+        "+2 International market development"
       ],
       "direction_reasons": [
         "gold prices is handled rather than bought or sold; volume matters more than price"
@@ -41,9 +51,12 @@
         "no quantified financial implication"
       ],
       "watch_next": [
-        "gold prices over the next few weeks"
+        "whether the price move persists",
+        "contract repricing lag",
+        "inventory position",
+        "hedging disclosure"
       ],
-      "why_it_matters": "This reaches the company indirectly via its commodity exposure to gold prices. The parts of the business most likely touched are pricing. Classified as other.",
+      "why_it_matters": "This reaches the company indirectly via its commodity, geography exposure to gold prices, and India. The parts of the business most likely touched are pricing, input cost. Classified as commodity.",
       "ai_analysis": null
     }
   },
@@ -137,16 +150,56 @@
       "published": "2026-11-29T08:01:12+00:00",
       "is_official": false,
       "quality": 3
+    },
+    {
+      "title": "Today’s Gold Rate in India November 30: Gold prices up in Delhi, Mumbai, Kolkata, Chennai, Bengaluru",
+      "url": "https://www.thehindubusinessline.com/gold-rate-today/gold-price-today-in-delhi-mumbai-kolkata-chennai-bengaluru-hyderabad-pune-gold-rates-metro-cities-november-30-2026/article71760273.ece",
+      "source_name": "The Hindu BusinessLine Markets",
+      "source_domain": "thehindubusinessline.com",
+      "source_type": "established_newspaper",
+      "published": "2026-11-30T08:31:54+00:00",
+      "is_official": false,
+      "quality": 7
+    },
+    {
+      "title": "Gold Price Today: Gold Falls 1.69% on November 30, 2026",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQOUZYb0syYTJ0SS1Pd2xJeUdqWmlnOVU4SXg2QTVRN0Q4U084Zm0yb0xJOUhnUnhJR0JHZm1VdW1SZlF2UlR4OWVaOV9ocWtNMDFHVVZmZ3hXQ3BielgwLUxKVUhDX3B6T202aVJTVkV2dDhSYXZxWEVQUGx5Z2dsT0wxSEFFbHp4MVR3YUFVQzlRWU93NFRXWW1mdV9yM01XT2dF",
+      "source_name": "USA Today",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-11-30T17:09:00+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "Gold Prices Today, November 30, 2026: 24K Rate Rises ₹1,580 per 10 gm from Friday; PC Jeweller Gains 1.83%",
+      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQamF6RmJkeHBmaktZRFo4ZHBJSXNiTE0xTWliSUt3cWNYaXh1Ti1Jc3hxZ18tQV9IMlRtNWNVaS0xeGhUemF1MU5zNXh6QWNPaHdoTFhCNWpiVnViWjNIU3dqTGZsb09KNlJIRUFxSHJ2b0lNVWhQa0dwcmx1eExzQlpwaWlpQUwzWDdSVFZpMm45NUNidlo0OTg0VU9ielJPUUxzUDZKbzBMbXljWDNWVm13SWJuT2F5eU1IZFVoaFV1Mm5fTXR0eEs1M1lxdmFTN3hZemFTUENjUUE3SWlpTVNYVHRzRElHNUFMQWoyaUk1ejhSWDUwazhWN3I",
+      "source_name": "HDFC Sky",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-11-30T05:22:21+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "Gold price in India: Rates on November 30",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPWmxnYl9mbnVSRkJESVpnX0RFNExwWXZpX3ZacVl3RTgxY2RFeGZhZXVPVWllWWcydjdPNC1oNDJ5Y0tkRXBHUWZCbWVHeEV0TE1vX29yUjA4amdNQTlGR0tSQ1FBM3dzeVFET1hEZXdtNDZTcGtsRy0zREZUeEpYRDNOLTdINjlBc0tBUlhGTEs4eUZydElOczBCWEg3cE5IZG9uQzdR",
+      "source_name": "FXStreet",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-11-30T04:35:03+00:00",
+      "is_official": false,
+      "quality": 3
     }
   ],
-  "article_count": 9,
+  "article_count": 13,
   "source_count": 2,
   "primary_source": "The Hindu BusinessLine Markets",
   "cluster_key": "TMB|OTHER|check-gold-gold-november-rate-today",
-  "is_international": false,
+  "is_international": true,
   "tags": [],
   "first_seen": "2026-11-28T15:47:59.712444+00:00",
-  "last_updated": "2026-11-29T15:50:58.820705+00:00",
+  "last_updated": "2026-11-30T19:45:21.682914+00:00",
   "event_history": [
     {
       "timestamp": "2026-11-28T15:47:59.712553+00:00",
@@ -162,6 +215,21 @@
       "timestamp": "2026-11-29T15:50:58.820684+00:00",
       "change": "sources added",
       "detail": "BusinessLine, The Hindu BusinessLine Markets"
+    },
+    {
+      "timestamp": "2026-11-30T19:45:21.682888+00:00",
+      "change": "sources added",
+      "detail": "FXStreet, HDFC Sky, The Hindu BusinessLine Markets, USA Today"
+    },
+    {
+      "timestamp": "2026-11-30T19:45:21.682904+00:00",
+      "change": "categories added",
+      "detail": "COMMODITY"
+    },
+    {
+      "timestamp": "2026-11-30T19:45:21.682911+00:00",
+      "change": "impact raised",
+      "detail": "TMB 0 -> 6"
     }
   ],
   "price_reaction": {}

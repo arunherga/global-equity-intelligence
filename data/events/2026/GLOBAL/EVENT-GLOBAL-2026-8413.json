@@ -10,10 +10,10 @@
     "TMB": {
       "ticker": "TMB",
       "relationship": "INDIRECT",
-      "impact_score": 0,
+      "impact_score": 2,
       "impact_band": "NOISE",
       "direction": "UNCERTAIN",
-      "confidence": 0.3,
+      "confidence": 0.58,
       "business_impacts": [],
       "time_horizon": "UNKNOWN",
       "exposures": [
@@ -23,34 +23,47 @@
           "relationship": "INDIRECT",
           "weight": 2.3,
           "detail": "in headline"
+        },
+        {
+          "exposure_type": "REGULATION",
+          "term": "Reserve Bank of India",
+          "relationship": "INDIRECT",
+          "weight": 1.8,
+          "detail": ""
+        },
+        {
+          "exposure_type": "GEOGRAPHY",
+          "term": "India",
+          "relationship": "WEAK",
+          "weight": 0.2,
+          "detail": ""
         }
       ],
       "score_reasons": [
-        "+2 Indirect but real exposure",
-        "-2 Weak indirect connection",
-        "-2 Single unverified source"
+        "+2 Indirect but real exposure"
       ],
       "direction_reasons": [
         "No clear directional signal in the available text"
       ],
       "confidence_reasons": [
-        "best source quality 3/10",
+        "best source quality 6/10",
+        "two independent sources",
         "indirect relationship",
-        "no quantified financial implication"
+        "financial implication is quantified"
       ],
       "watch_next": [
         "confirmation from an official or company source"
       ],
-      "why_it_matters": "This reaches the company indirectly via its regulation exposure to RBI. Classified as other.",
+      "why_it_matters": "This reaches the company indirectly via its regulation exposure to RBI, and Reserve Bank of India. Classified as other.",
       "ai_analysis": null
     },
     "HDFCBANK": {
       "ticker": "HDFCBANK",
       "relationship": "INDIRECT",
-      "impact_score": 0,
+      "impact_score": 2,
       "impact_band": "NOISE",
       "direction": "UNCERTAIN",
-      "confidence": 0.3,
+      "confidence": 0.58,
       "business_impacts": [],
       "time_horizon": "UNKNOWN",
       "exposures": [
@@ -60,25 +73,45 @@
           "relationship": "INDIRECT",
           "weight": 2.3,
           "detail": "in headline"
+        },
+        {
+          "exposure_type": "REGULATION",
+          "term": "Reserve Bank of India",
+          "relationship": "INDIRECT",
+          "weight": 1.8,
+          "detail": ""
+        },
+        {
+          "exposure_type": "PRODUCT",
+          "term": "credit cards",
+          "relationship": "SECTOR",
+          "weight": 1.7,
+          "detail": "in headline"
+        },
+        {
+          "exposure_type": "GEOGRAPHY",
+          "term": "India",
+          "relationship": "WEAK",
+          "weight": 0.2,
+          "detail": ""
         }
       ],
       "score_reasons": [
-        "+2 Indirect but real exposure",
-        "-2 Weak indirect connection",
-        "-2 Single unverified source"
+        "+2 Indirect but real exposure"
       ],
       "direction_reasons": [
         "No clear directional signal in the available text"
       ],
       "confidence_reasons": [
-        "best source quality 3/10",
+        "best source quality 6/10",
+        "two independent sources",
         "indirect relationship",
-        "no quantified financial implication"
+        "financial implication is quantified"
       ],
       "watch_next": [
         "confirmation from an official or company source"
       ],
-      "why_it_matters": "This reaches the company indirectly via its regulation exposure to RBI. Classified as other.",
+      "why_it_matters": "This reaches the company indirectly via its regulation exposure to RBI, and Reserve Bank of India. Classified as other.",
       "ai_analysis": null
     }
   },
@@ -92,21 +125,71 @@
       "published": "2026-11-28T08:39:21+00:00",
       "is_official": false,
       "quality": 3
+    },
+    {
+      "title": "Credit card volumes more than double since 2021, debit card transactions shrink, RBI says",
+      "url": "https://bfsi.economictimes.indiatimes.com/articles/credit-card-volumes-more-than-double-since-2021-debit-card-transactions-shrink-rbi-says/136289738",
+      "source_name": "ETBFSI",
+      "source_domain": "bfsi.economictimes.indiatimes.com",
+      "source_type": "specialized_trade_publication",
+      "published": "2026-11-30T09:31:25+00:00",
+      "is_official": false,
+      "quality": 6
+    },
+    {
+      "title": "Credit card volumes more than double since 2021, debit card transactions shrink, RBI says",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQdzhLQWFjZ0ZzQUpXbVFjUXFHNDZDVG1CSGJ4WENWRm1tVktydHNLaWhKWmxwZGFYR3ktN2dQRVVtM1ZZdG5HVU9zSFlEc3F6VkVCb1JOdzVKYXRjU0FicnY4X0FkdTJXWXRPR3ZzVE8yZm1lT2hhUGpXUjh5VXo1Y3RFY0pVZjFUdXI4dUZHLUx1NDFDMUZyMWFTb25selBuRW84dTJ0MUo4Wl9CWjRqVzdnSXFrc2x1RGlKaG1CaHBnV2RWbW8yVktvSlpzM204c1QtU0xLWUF0Y0xEZno3dW130gHnAUFVX3lxTFA0MlJWN2h0UjFmb3czTGpCaElBcGRtR2pNSkZjZGlXX05zbmNWRU1sejJVU29GTGFGaDg2VlVqOWc0VUJldk02V0lOaWl2SVpJV1ktMWh1UmFjcm96eTRNd1lYaXEwU1NHcWFZcUlXYjlnQVVmQ3E5QzI0UFI0SVQ2dWFWU04wRkFzeEVjemFia2cweHdIM1RITzM0VU42MFYtclZKZmFZdXdiLXlwcjZIV29SSGx0cHhuZFM4bEJ1Vm9jYlAzY1ZXdC1sdk5qYTZzOGhocERYbl91bTR3MS1pNlF4TDA5TQ",
+      "source_name": "bfsi.economictimes.indiatimes.com",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-11-30T09:31:25+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "RBI Report Reveals Credit Card Transaction Boom, Debit Card Slump",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPX1NjMUZQMnZOUDZOUTN4VnJnTHhTUHhNTmlpQlA5emdvN3pqYktSdmFyR3VuOXpMWGMzTHcwMExuY0xNdzlxano4WFlXUTJuUXZiZ1ZJZG9nRWZEZVhMWjdKYnRTV1B4akc4RERKejNUMmlwS2V1eTgxOGlRRFUtQ3daT0tjVmQxelIwdDNVRXhqU09VWkIxRE5rOFR3STFDVkVXOUZEUHnSAagBQVVfeXFMT19TYzFGUDJ2TlA2TlEzeFZyZ0x4U1B4TU5paUJQOXpnbzd6amJLUnZhckd1bjl6TFhjM0x3MDBMbmNMTXc5cWp6OFhZV1EyblF2YmdWSWRvZ0VmRGVYTFo3SmJ0U1dQeGpHOERESnozVDJpcEtldXk4MThpUURVLUN3Wk9LY1ZkMXpSMHQzVUV4alNPVVpCMUROazhUd0kxQ1ZFVzlGRFB5",
+      "source_name": "Rediff.com",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-11-30T16:18:13+00:00",
+      "is_official": false,
+      "quality": 3
     }
   ],
-  "article_count": 1,
-  "source_count": 1,
+  "article_count": 4,
+  "source_count": 2,
   "primary_source": "Rediff.com",
   "cluster_key": "HDFCBANK+TMB|OTHER|cards-credit-debit-rbi-rules",
   "is_international": false,
   "tags": [],
   "first_seen": "2026-11-28T21:03:18.832736+00:00",
-  "last_updated": "2026-11-28T21:03:18.832802+00:00",
+  "last_updated": "2026-11-30T19:47:14.293496+00:00",
   "event_history": [
     {
       "timestamp": "2026-11-28T21:03:18.832792+00:00",
       "change": "created",
       "detail": "1 source(s) from 1 domain(s)"
+    },
+    {
+      "timestamp": "2026-11-30T19:45:28.293642+00:00",
+      "change": "sources added",
+      "detail": "ETBFSI, bfsi.economictimes.indiatimes.com"
+    },
+    {
+      "timestamp": "2026-11-30T19:45:28.293659+00:00",
+      "change": "impact raised",
+      "detail": "TMB 0 -> 2"
+    },
+    {
+      "timestamp": "2026-11-30T19:45:28.293664+00:00",
+      "change": "impact raised",
+      "detail": "HDFCBANK 0 -> 2"
+    },
+    {
+      "timestamp": "2026-11-30T19:47:14.293479+00:00",
+      "change": "sources added",
+      "detail": "Rediff.com"
     }
   ],
   "price_reaction": {}

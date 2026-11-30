@@ -9,14 +9,23 @@
   "stocks": {
     "TMB": {
       "ticker": "TMB",
-      "relationship": "SECTOR",
+      "relationship": "INDIRECT",
       "impact_score": 0,
       "impact_band": "NOISE",
-      "direction": "NEUTRAL",
-      "confidence": 0.28,
-      "business_impacts": [],
+      "direction": "UNCERTAIN",
+      "confidence": 0.41,
+      "business_impacts": [
+        "COMPETITION"
+      ],
       "time_horizon": "UNKNOWN",
       "exposures": [
+        {
+          "exposure_type": "COMPETITOR",
+          "term": "Axis Bank",
+          "relationship": "INDIRECT",
+          "weight": 2.5,
+          "detail": "in headline"
+        },
         {
           "exposure_type": "INDUSTRY",
           "term": "net interest margin",
@@ -26,35 +35,42 @@
         }
       ],
       "score_reasons": [
-        "+1 Industry-level relevance",
-        "+2 International market development",
-        "-3 Passing mention without a quantified development",
+        "+2 Indirect but real exposure",
         "-2 Single unverified source"
       ],
       "direction_reasons": [
-        "No company-specific directional signal"
+        "No clear directional signal in the available text"
       ],
       "confidence_reasons": [
         "best source quality 3/10",
-        "sector relationship",
-        "no quantified financial implication"
+        "indirect relationship",
+        "financial implication is quantified"
       ],
       "watch_next": [
-        "confirmation from an official or company source"
+        "Axis Bank's follow-up announcements"
       ],
-      "why_it_matters": "This is industry-level news rather than company news via its industry exposure to net interest margin. Classified as other.",
+      "why_it_matters": "This reaches the company indirectly via its competitor, industry exposure to Axis Bank, and net interest margin. The parts of the business most likely touched are competition. Classified as other.",
       "ai_analysis": null
     },
     "HDFCBANK": {
       "ticker": "HDFCBANK",
-      "relationship": "SECTOR",
+      "relationship": "INDIRECT",
       "impact_score": 0,
       "impact_band": "NOISE",
-      "direction": "NEUTRAL",
-      "confidence": 0.28,
-      "business_impacts": [],
+      "direction": "UNCERTAIN",
+      "confidence": 0.41,
+      "business_impacts": [
+        "COMPETITION"
+      ],
       "time_horizon": "UNKNOWN",
       "exposures": [
+        {
+          "exposure_type": "COMPETITOR",
+          "term": "Axis Bank",
+          "relationship": "INDIRECT",
+          "weight": 2.5,
+          "detail": "in headline"
+        },
         {
           "exposure_type": "INDUSTRY",
           "term": "net interest margin",
@@ -64,23 +80,21 @@
         }
       ],
       "score_reasons": [
-        "+1 Industry-level relevance",
-        "+2 International market development",
-        "-3 Passing mention without a quantified development",
+        "+2 Indirect but real exposure",
         "-2 Single unverified source"
       ],
       "direction_reasons": [
-        "No company-specific directional signal"
+        "No clear directional signal in the available text"
       ],
       "confidence_reasons": [
         "best source quality 3/10",
-        "sector relationship",
-        "no quantified financial implication"
+        "indirect relationship",
+        "financial implication is quantified"
       ],
       "watch_next": [
-        "confirmation from an official or company source"
+        "Axis Bank's follow-up announcements"
       ],
-      "why_it_matters": "This is industry-level news rather than company news via its industry exposure to net interest margin. Classified as other.",
+      "why_it_matters": "This reaches the company indirectly via its competitor, industry exposure to Axis Bank, and net interest margin. The parts of the business most likely touched are competition. Classified as other.",
       "ai_analysis": null
     }
   },
@@ -94,21 +108,46 @@
       "published": "2026-11-24T22:19:17+00:00",
       "is_official": false,
       "quality": 3
+    },
+    {
+      "title": "Axis Bank Reiterates 3.8% Net Interest Margin Goal and 16-18% ROE Target; Shares Rise 2.43%",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQZVdUMmRLSTRyQ3RiRWI3aGNsZjRLOFc0Y0huaWNXUUg2eU9WZk9QaGgxTVBJdkk2cUZBbkJXalpQdlZGRmNOVGdmc3ROSURkQ3NGejB1Y1UyY0hWYWNya2h0LW12MWo1cmJQeVYwY0RQemcySXBVYkREYUp1UVlsMmlNcV9uNmRZTk5YTVBuQkFrNXJ1Sk43MTcxMXU0aUhrcjRBLU5kdU5xNTlQRFMzc2lBYnZJUXllVnNBYkFoRGc",
+      "source_name": "HDFC Sky",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-11-30T07:58:19+00:00",
+      "is_official": false,
+      "quality": 3
     }
   ],
-  "article_count": 1,
+  "article_count": 2,
   "source_count": 1,
   "primary_source": "Yahoo Finance",
   "cluster_key": "HDFCBANK+TMB|OTHER|banking-interest-margin-net-share-support",
   "is_international": true,
   "tags": [],
   "first_seen": "2026-11-24T23:10:01.152401+00:00",
-  "last_updated": "2026-11-24T23:10:01.152470+00:00",
+  "last_updated": "2026-11-30T19:46:10.454730+00:00",
   "event_history": [
     {
       "timestamp": "2026-11-24T23:10:01.152460+00:00",
       "change": "created",
       "detail": "1 source(s) from 1 domain(s)"
+    },
+    {
+      "timestamp": "2026-11-30T19:46:10.454706+00:00",
+      "change": "sources added",
+      "detail": "HDFC Sky"
+    },
+    {
+      "timestamp": "2026-11-30T19:46:10.454722+00:00",
+      "change": "direction changed",
+      "detail": "TMB NEUTRAL -> UNCERTAIN"
+    },
+    {
+      "timestamp": "2026-11-30T19:46:10.454727+00:00",
+      "change": "direction changed",
+      "detail": "HDFCBANK NEUTRAL -> UNCERTAIN"
     }
   ],
   "price_reaction": {}

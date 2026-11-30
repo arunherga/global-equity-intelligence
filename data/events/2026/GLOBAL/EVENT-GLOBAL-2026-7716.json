@@ -323,15 +323,18 @@
     },
     "TMB": {
       "ticker": "TMB",
-      "relationship": "INDIRECT",
-      "impact_score": 0,
-      "impact_band": "NOISE",
-      "direction": "UNCERTAIN",
-      "confidence": 0.41,
+      "relationship": "INDIRECT_STRONG",
+      "impact_score": 10,
+      "impact_band": "HIGH",
+      "direction": "NEGATIVE",
+      "confidence": 0.46,
       "business_impacts": [
+        "BALANCE_SHEET",
+        "REVENUE",
+        "REGULATION",
         "COMPETITION"
       ],
-      "time_horizon": "UNKNOWN",
+      "time_horizon": "MEDIUM_TERM",
       "exposures": [
         {
           "exposure_type": "COMPETITOR",
@@ -348,31 +351,55 @@
           "detail": "in headline"
         },
         {
-          "exposure_type": "GEOGRAPHY",
-          "term": "India",
-          "relationship": "WEAK",
-          "weight": 0.7,
+          "exposure_type": "REGULATION",
+          "term": "RBI",
+          "relationship": "INDIRECT",
+          "weight": 2.3,
           "detail": "in headline"
         }
       ],
       "score_reasons": [
-        "+2 Indirect but real exposure",
+        "+3 Close, specific exposure to this company",
+        "+4 Regulatory or legal action",
+        "+2 Acquisition, merger or divestiture",
+        "+3 Strategically important competitor development",
         "-2 Single unverified source"
       ],
       "direction_reasons": [
-        "No clear directional signal in the available text"
+        "a competitor (Indian Bank, South Indian Bank) is doing well",
+        "ACQUISITION cuts both ways — growth against capital, cost or execution risk"
       ],
       "confidence_reasons": [
         "best source quality 3/10",
-        "indirect relationship",
+        "indirect strong relationship",
         "financial implication is quantified"
       ],
       "watch_next": [
-        "Indian Bank's follow-up announcements",
-        "South Indian Bank's follow-up announcements"
+        "formal order or circular text",
+        "compliance deadline",
+        "company response or clarification",
+        "precedent for peers"
       ],
-      "why_it_matters": "This reaches the company indirectly via its competitor exposure to Indian Bank, and South Indian Bank. The parts of the business most likely touched are competition. Classified as other.",
-      "ai_analysis": null
+      "why_it_matters": "This reaches the company through a close, specific exposure via its competitor exposure to Indian Bank, and South Indian Bank. The parts of the business most likely touched are balance sheet, revenue, regulation. Classified as acquisition.",
+      "ai_analysis": {
+        "provider": "gemini",
+        "model": "gemini-3.5-flash",
+        "revenue_effect": "Unclear in the short term. However, if South Indian Bank leverages enhanced institutional capital access to aggressively expand loan origination and deposit gathering in overlapping South Indian markets, TMB could face mild top-line pressure in MSME and retail lending segments.",
+        "margin_effect": "Unclear to slightly negative, as intensified competition for deposits and high-yield MSME loans among South Indian regional banks could put upward pressure on TMB's cost of funds or compress lending yields.",
+        "cost_effect": "Potential slight increase in customer acquisition, marketing, and deposit retention costs to prevent market share loss to better-capitalized regional competitors.",
+        "competitive_effect": "Negative. South Indian Bank gains strong institutional backing and market credibility from SBI Mutual Fund, strengthening its balance sheet flexibility relative to regional peers like TMB.",
+        "regulatory_effect": "No direct regulatory consequence for TMB, though the approval reinforces RBI's framework allowing domestic mutual funds to hold up to 9.99% voting equity in private sector banks.",
+        "short_term": "Minimal operational impact over the next 0-3 months, though TMB's stock performance may lag regional peers receiving strategic institutional interest.",
+        "medium_long_term": "Over 3 months to several years, South Indian Bank could accelerate branch network expansion, digital initiatives, and capital raises, increasing competitive pressure on TMB's core regional franchise.",
+        "second_order_effects": "Heightened investor speculation regarding whether domestic mutual funds will seek similar maximum permitted equity stakes (up to 9.99%) in other regional private lenders, including TMB.",
+        "key_uncertainty": "Whether SBI Mutual Fund's acquisition remains a passive portfolio investment or leads to broader institutional engagement that strengthens South Indian Bank's operational capabilities.",
+        "monitor_next": [
+          "Institutional and mutual fund shareholding pattern shifts in TMB during upcoming quarterly reporting",
+          "South Indian Bank's subsequent capital-raising activities and credit growth metrics",
+          "TMB's deposit growth rates and cost of funds relative to regional peers in Southern India",
+          "Further RBI approvals for institutional stake acquisitions in private sector banks"
+        ]
+      }
     },
     "SUPRIYA": {
       "ticker": "SUPRIYA",
@@ -698,16 +725,26 @@
       "published": "2026-11-27T00:21:00+00:00",
       "is_official": false,
       "quality": 3
+    },
+    {
+      "title": "RBI Approves SBI Mutual Fund to Acquire 9.99% Stake in South Indian Bank",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNT3RXdzVQRkpuN01hWTdvWGgyMW9LTUVKX1FHM0VpZkhjU2ZVWkJIMTdOaEI4V1NGYWRuOXc1Z1B2VFhMUkJ0SEJPaUN2RXMzV29ZOWVBdTJIWloyVFJJY2ZlMzI5WHhCaGZObTZVZTNWcktOYWxZTlRhcHBlLWdJY0ZCbWZhaUNnZW9rZnFzLWF4ZjNyQkdsVnlBRW9fSFBiSUxTRVVRZ2FMNTA",
+      "source_name": "Adda247",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-11-30T08:22:28+00:00",
+      "is_official": false,
+      "quality": 3
     }
   ],
-  "article_count": 16,
+  "article_count": 17,
   "source_count": 1,
   "primary_source": "scanx.trade",
   "cluster_key": "ASHOKA+COALINDIA+FRESHARA+HDFCBANK+JKIPL+KSOLVES+MSTCLTD+SUPRIYA+TMB+WAAREEENER|ACQUISITION+REGULATORY|bank-did-india-nse-south-southbank",
   "is_international": false,
   "tags": [],
   "first_seen": "2026-11-24T01:57:24.342855+00:00",
-  "last_updated": "2026-11-27T17:13:38.952180+00:00",
+  "last_updated": "2026-11-30T19:46:13.882142+00:00",
   "event_history": [
     {
       "timestamp": "2026-11-24T01:57:24.342932+00:00",
@@ -778,6 +815,16 @@
       "timestamp": "2026-11-27T17:13:38.952176+00:00",
       "change": "direction changed",
       "detail": "TMB NEGATIVE -> UNCERTAIN"
+    },
+    {
+      "timestamp": "2026-11-30T19:46:13.882119+00:00",
+      "change": "sources added",
+      "detail": "Adda247"
+    },
+    {
+      "timestamp": "2026-11-30T19:46:13.882136+00:00",
+      "change": "impact raised",
+      "detail": "TMB 0 -> 10"
     }
   ],
   "price_reaction": {}
