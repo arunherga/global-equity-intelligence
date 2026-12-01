@@ -102,6 +102,57 @@
       ],
       "why_it_matters": "This is an economy-wide development the company shares with others via its macro exposure to Federal Reserve. The parts of the business most likely touched are margin, demand. Classified as interest rate.",
       "ai_analysis": null
+    },
+    "KSOLVES": {
+      "ticker": "KSOLVES",
+      "relationship": "MACRO",
+      "impact_score": 0,
+      "impact_band": "NOISE",
+      "direction": "NEUTRAL",
+      "confidence": 0.26,
+      "business_impacts": [
+        "MARGIN",
+        "DEMAND"
+      ],
+      "time_horizon": "SHORT_TERM",
+      "exposures": [
+        {
+          "exposure_type": "MACRO",
+          "term": "US Federal Reserve rates",
+          "relationship": "MACRO",
+          "weight": 1.5,
+          "detail": "in headline"
+        },
+        {
+          "exposure_type": "GEOGRAPHY",
+          "term": "India",
+          "relationship": "WEAK",
+          "weight": 0.7,
+          "detail": "in headline"
+        }
+      ],
+      "score_reasons": [
+        "+1 Economy-wide relevance",
+        "+2 International market development",
+        "-3 Passing mention without a quantified development",
+        "-2 Single unverified source"
+      ],
+      "direction_reasons": [
+        "No company-specific directional signal"
+      ],
+      "confidence_reasons": [
+        "best source quality 3/10",
+        "macro relationship",
+        "no quantified financial implication"
+      ],
+      "watch_next": [
+        "deposit repricing lag",
+        "loan book mix (fixed versus floating)",
+        "credit demand response",
+        "margin guidance"
+      ],
+      "why_it_matters": "This is an economy-wide development the company shares with others via its geography, macro exposure to US Federal Reserve rates, and India. The parts of the business most likely touched are margin, demand. Classified as interest rate.",
+      "ai_analysis": null
     }
   },
   "sources": [
@@ -114,21 +165,41 @@
       "published": "2026-11-19T17:33:36+00:00",
       "is_official": false,
       "quality": 3
+    },
+    {
+      "title": "US Federal Reserve Rate Hike Raises FII Selling Risks India",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNLWlQY3VhZTR5eU1WWm01WjlHMmpSOTdfR2Z0UVJTNzdFOGlYcVJ6NEhKRy1yMzZrQzE4N2JBWmlWcjZWWWhnOWdZMlhLbUl5MWZIQmNERzNEZGt5ODhEUUZqaXR6ak80Q09PVzZfdVFrSGNHQmYxcm1UZTJaWm9SbU9KY2lhMC1aNGlzelMzV042WkdOeDBlQng5dUxYLVhy",
+      "source_name": "Multibagg AI",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-01T03:00:38+00:00",
+      "is_official": false,
+      "quality": 3
     }
   ],
-  "article_count": 1,
+  "article_count": 2,
   "source_count": 1,
   "primary_source": "Traders Union",
   "cluster_key": "HDFCBANK+TMB|INTEREST_RATE|ethereum-expectations-federal-rate-reserve-weakens",
   "is_international": true,
   "tags": [],
   "first_seen": "2026-11-19T21:38:41.206578+00:00",
-  "last_updated": "2026-11-19T21:38:41.206641+00:00",
+  "last_updated": "2026-12-01T04:02:12.675621+00:00",
   "event_history": [
     {
       "timestamp": "2026-11-19T21:38:41.206631+00:00",
       "change": "created",
       "detail": "1 source(s) from 1 domain(s)"
+    },
+    {
+      "timestamp": "2026-12-01T04:02:12.675598+00:00",
+      "change": "sources added",
+      "detail": "Multibagg AI"
+    },
+    {
+      "timestamp": "2026-12-01T04:02:12.675616+00:00",
+      "change": "stock added",
+      "detail": "KSOLVES (MACRO)"
     }
   ],
   "price_reaction": {}

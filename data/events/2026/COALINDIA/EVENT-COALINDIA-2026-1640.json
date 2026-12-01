@@ -84,17 +84,16 @@
     "COALINDIA": {
       "ticker": "COALINDIA",
       "relationship": "DIRECT",
-      "impact_score": 14,
-      "impact_band": "CRITICAL",
-      "direction": "MIXED",
-      "confidence": 0.68,
+      "impact_score": 9,
+      "impact_band": "HIGH",
+      "direction": "POSITIVE",
+      "confidence": 0.51,
       "business_impacts": [
         "REVENUE",
         "CAPACITY",
-        "MARGIN",
         "SUPPLY"
       ],
-      "time_horizon": "IMMEDIATE",
+      "time_horizon": "MEDIUM_TERM",
       "exposures": [
         {
           "exposure_type": "SUPPLIER",
@@ -113,18 +112,15 @@
       ],
       "score_reasons": [
         "+5 Direct company event",
-        "+3 Earnings or guidance",
         "+4 Major order or contract",
-        "+2 Company appears in the headline"
+        "+2 Company appears in the headline",
+        "-2 Single unverified source"
       ],
       "direction_reasons": [
-        "Positive and negative effects both present",
-        "ORDER_WIN is favourable for the company",
-        "reported results moving down"
+        "ORDER_WIN is favourable for the company"
       ],
       "confidence_reasons": [
-        "best source quality 6/10",
-        "two independent sources",
+        "best source quality 3/10",
         "direct relationship",
         "financial implication is quantified"
       ],
@@ -134,24 +130,24 @@
         "realised margin on the order",
         "whether extra capacity is needed"
       ],
-      "why_it_matters": "This is news about the company itself. The parts of the business most likely touched are revenue, capacity, margin. Classified as order win.",
+      "why_it_matters": "This is news about the company itself. The parts of the business most likely touched are revenue, capacity, supply. Classified as order win.",
       "ai_analysis": {
         "provider": "gemini",
         "model": "gemini-3.5-flash",
-        "revenue_effect": "Unclear in the short term as equipment procurement represents capital expenditure rather than direct revenue. In the long term, adding 190-tonne dumpers enhances coal evacuation capacity and overburden removal, potentially supporting higher production volumes and revenue growth.",
-        "margin_effect": "Operating margins may face minor short-term pressure from increased depreciation expenses following asset capitalization. However, newer, larger-capacity dumpers can improve fuel efficiency and haulage per trip, potentially lowering operational costs per tonne over time.",
-        "cost_effect": "Direct capital expenditure (CapEx) commitment of ₹320 crore for equipment acquisition. Operating costs will include maintenance and fuel for the new fleet, offset by potential reductions in maintenance costs for retired or older equipment.",
-        "competitive_effect": "Reinforces Coal India's dominant market position in domestic coal mining by upgrading heavy earth-moving machinery (HEMM) infrastructure and improving operational efficiency.",
-        "regulatory_effect": "Procurement supports Indian government mandates promoting domestic manufacturing ('Make in India') and public sector procurement compliance.",
-        "short_term": "Capital deployment phase of ₹320 crore with negligible immediate impact on production; focus will be on delivery schedules and equipment integration into active open-cast mines.",
-        "medium_long_term": "Increased overburden removal capacity and pit-to-surface transport efficiency over the next several years, supporting target coal production expansion and replacing aging fleet assets.",
-        "second_order_effects": "Higher owned fleet capacity may lessen reliance on external mining contractors for material transport and strengthen domestic supply chain security for mining equipment spares.",
-        "key_uncertainty": "The delivery schedule, deployment timeline across specific mining subsidiaries, and actual operational uptime and fuel efficiency of the dumpers in field conditions.",
+        "revenue_effect": "No immediate direct impact on revenue, but deployment of 190-tonne dumpers can enhance overburden removal and coal extraction capacity, supporting volume growth and long-term revenue targets.",
+        "margin_effect": "Unclear in the near term due to upfront capital outlay and depreciation, but high-capacity dumpers could lower operating cost per tonne of coal mined, potentially aiding operating margins over time.",
+        "cost_effect": "Incurs a capital outlay of Rs 320 crore for mining equipment, which will increase capital expenditure and subsequent depreciation costs on the income statement once assets are operational.",
+        "competitive_effect": "Reinforces Coal India's scale advantage and fleet modernization efforts in domestic opencast coal mining, solidifying its dominant position in Indian coal supply.",
+        "regulatory_effect": "Supports domestic equipment procurement initiatives (such as Make in India) by sourcing large mining dumpers from a domestic defense/engineering PSU (BEML).",
+        "short_term": "Cash outflow commitments for equipment capex; minimal immediate impact on production while orders are being manufactured and delivered.",
+        "medium_long_term": "Improved operational efficiency and higher material handling capacity across key opencast mines, helping meet long-term production and dispatch targets.",
+        "second_order_effects": "Potential decrease in fleet maintenance downtime if replacing aging smaller-capacity dumpers, alongside increased demand for specialized driver training and fleet management software.",
+        "key_uncertainty": "The delivery timeline of the dumpers and whether they will expand net operating capacity or replace retiring legacy equipment.",
         "monitor_next": [
-          "Delivery timeline and site deployment schedules for the 190-tonne dumpers",
-          "Quarterly capital expenditure (CapEx) updates from Coal India",
-          "Overburden removal (OBR) growth metrics in relevant open-cast mining subsidiaries",
-          "Quarterly raw coal production and off-take volume trends"
+          "Delivery timeline and site allocation for the 190-tonne dumpers",
+          "Coal India's monthly overburden removal (OBR) and production statistics",
+          "Annual capital expenditure execution against full-year capex guidance",
+          "Operational utilization and uptime rates of newly deployed fleet equipment"
         ]
       }
     },
@@ -792,16 +788,36 @@
       "published": "2026-11-30T05:09:56+00:00",
       "is_official": false,
       "quality": 3
+    },
+    {
+      "title": "BEML Bags Rs 320 Cr Coal India Order For 190-Tonne Mining Dumpers",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOSnN2blRaOUdDbGdPdGV3T05iLWVNaUtqVDRUMGxhZUtlLTgySEtLTHJvT1ExejcyMW50d0FVa2E1X1ZKX0w5WGVDM3QtalVMR1hVSGNGb0I4dnJDZEZnYUN5dHpBLVFoTHhsY3RoanZqZWNkVDl4UGkyUDBlVEV5QU9xdi1wNmVSNHdrcW1qdTBaY0ZBckRCeG1qYUNXSVlRRjhSQTB2OTBid0EwZlE",
+      "source_name": "BW Businessworld",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-11-30T14:10:54+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "BEML bags Rs 320 crore Coal India dump truck order",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOOGZpMFRBY3lPWWxxbVBuVlNnTnlVb19jb2Etek9pdVZMS0gzWTJyZTJWUkFxTkxZSGE3SVFqN1RPSU54QkVxNGRtSmxCQVdmWEdEZWt1MXVvXzBOM3JxYVBZYzQ4MEltQlZ5OUtDeUp5WnNXVGhvcXpYUENqOTFzZWdLelY1bFNR0gGWAUFVX3lxTE9QMnNLR3Rac0hTR3F0VU5STGVXMnBHMm1TR1FsUkRmSmR0RkJ4WWRBQ3BmUjRmdVpES1hYWmI1T0FHanBoamRqVUZLWEZhbHhnTFdXMlBfd0tyUlJqbGpadHhEeWtPaG9OQWRBVHl4ZFgwNUZvWGNoZ0hrVlVKekR2QlpHdlAwUDRMY3I2cE90TDZIT3RXdw",
+      "source_name": "The Pioneer",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-01T01:42:54+00:00",
+      "is_official": false,
+      "quality": 3
     }
   ],
-  "article_count": 22,
+  "article_count": 24,
   "source_count": 2,
   "primary_source": "ETEnergyWorld",
   "cluster_key": "ASHOKA+COALINDIA+FRESHARA+HDFCBANK+JKIPL+KSOLVES+MSTCLTD+SUPRIYA+TMB+WAAREEENER|EARNINGS+ORDER_WIN|320-beml-coal-india-order-win",
   "is_international": false,
   "tags": [],
   "first_seen": "2026-11-30T19:34:01.359941+00:00",
-  "last_updated": "2026-11-30T19:43:54.201958+00:00",
+  "last_updated": "2026-12-01T04:01:45.898940+00:00",
   "event_history": [
     {
       "timestamp": "2026-11-30T19:34:01.360099+00:00",
@@ -817,6 +833,16 @@
       "timestamp": "2026-11-30T19:43:54.201942+00:00",
       "change": "ai analysis",
       "detail": "MSTCLTD via gemini"
+    },
+    {
+      "timestamp": "2026-12-01T04:01:45.898917+00:00",
+      "change": "sources added",
+      "detail": "BW Businessworld, The Pioneer"
+    },
+    {
+      "timestamp": "2026-12-01T04:01:45.898935+00:00",
+      "change": "direction changed",
+      "detail": "COALINDIA MIXED -> POSITIVE"
     }
   ],
   "price_reaction": {}

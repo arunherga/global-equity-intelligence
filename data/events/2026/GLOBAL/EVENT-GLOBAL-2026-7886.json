@@ -15,46 +15,55 @@
       "relationship": "INDIRECT",
       "impact_score": 0,
       "impact_band": "NOISE",
-      "direction": "UNCERTAIN",
-      "confidence": 0.41,
+      "direction": "MIXED",
+      "confidence": 0.78,
       "business_impacts": [
-        "CUSTOMERS"
+        "REVENUE",
+        "DEBT",
+        "BALANCE_SHEET",
+        "MARGIN",
+        "DEMAND"
       ],
-      "time_horizon": "UNKNOWN",
+      "time_horizon": "SHORT_TERM",
       "exposures": [
         {
           "exposure_type": "REGULATION",
           "term": "RBI",
           "relationship": "INDIRECT",
-          "weight": 2.3,
-          "detail": "in headline"
+          "weight": 1.8,
+          "detail": ""
         },
         {
-          "exposure_type": "CUSTOMER",
-          "term": "traders",
+          "exposure_type": "PRODUCT",
+          "term": "deposits",
           "relationship": "SECTOR",
-          "weight": 1.0,
-          "detail": "generic role"
+          "weight": 0.9,
+          "detail": ""
         }
       ],
       "score_reasons": [
         "+2 Indirect but real exposure",
+        "+3 Government policy or tender development",
+        "+3 Original regulator announcement",
         "-6 Scheduled statistical release, not a development",
-        "-7 Share-price listing or roundup page, not a development",
-        "-2 Single unverified source"
+        "-7 Share-price listing or roundup page, not a development"
       ],
       "direction_reasons": [
-        "No clear directional signal in the available text"
+        "rate moves hit margins and credit demand in opposite directions"
       ],
       "confidence_reasons": [
-        "best source quality 3/10",
+        "best source quality 10/10",
+        "official confirmation available",
         "indirect relationship",
         "financial implication is quantified"
       ],
       "watch_next": [
-        "order flow from traders"
+        "bid outcome",
+        "order value",
+        "competing bidders",
+        "deposit repricing lag"
       ],
-      "why_it_matters": "This reaches the company indirectly via its customer, regulation exposure to RBI, and traders. The parts of the business most likely touched are customers. Classified as other.",
+      "why_it_matters": "This reaches the company indirectly via its product, regulation exposure to RBI, and deposits. The parts of the business most likely touched are revenue, debt, balance sheet. Classified as tender.",
       "ai_analysis": null
     },
     "HDFCBANK": {
@@ -62,38 +71,55 @@
       "relationship": "INDIRECT",
       "impact_score": 0,
       "impact_band": "NOISE",
-      "direction": "UNCERTAIN",
-      "confidence": 0.41,
-      "business_impacts": [],
-      "time_horizon": "UNKNOWN",
+      "direction": "MIXED",
+      "confidence": 0.78,
+      "business_impacts": [
+        "REVENUE",
+        "DEBT",
+        "BALANCE_SHEET",
+        "MARGIN",
+        "DEMAND"
+      ],
+      "time_horizon": "SHORT_TERM",
       "exposures": [
         {
           "exposure_type": "REGULATION",
           "term": "RBI",
           "relationship": "INDIRECT",
-          "weight": 2.3,
-          "detail": "in headline"
+          "weight": 1.8,
+          "detail": ""
+        },
+        {
+          "exposure_type": "PRODUCT",
+          "term": "deposits",
+          "relationship": "SECTOR",
+          "weight": 0.9,
+          "detail": ""
         }
       ],
       "score_reasons": [
         "+2 Indirect but real exposure",
-        "-2 Weak indirect connection",
+        "+3 Government policy or tender development",
+        "+3 Original regulator announcement",
         "-6 Scheduled statistical release, not a development",
-        "-7 Share-price listing or roundup page, not a development",
-        "-2 Single unverified source"
+        "-7 Share-price listing or roundup page, not a development"
       ],
       "direction_reasons": [
-        "No clear directional signal in the available text"
+        "rate moves hit margins and credit demand in opposite directions"
       ],
       "confidence_reasons": [
-        "best source quality 3/10",
+        "best source quality 10/10",
+        "official confirmation available",
         "indirect relationship",
         "financial implication is quantified"
       ],
       "watch_next": [
-        "confirmation from an official or company source"
+        "bid outcome",
+        "order value",
+        "competing bidders",
+        "deposit repricing lag"
       ],
-      "why_it_matters": "This reaches the company indirectly via its regulation exposure to RBI. Classified as other.",
+      "why_it_matters": "This reaches the company indirectly via its product, regulation exposure to RBI, and deposits. The parts of the business most likely touched are revenue, debt, balance sheet. Classified as tender.",
       "ai_analysis": null
     }
   },
@@ -167,16 +193,26 @@
       "published": "2026-11-30T06:20:58+00:00",
       "is_official": false,
       "quality": 3
+    },
+    {
+      "title": "Money Market Operations as on November 30, 2026",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64088",
+      "source_name": "Reserve Bank of India",
+      "source_domain": "rbi.org.in",
+      "source_type": "regulator",
+      "published": "2026-12-01T09:00:00+00:00",
+      "is_official": true,
+      "quality": 10
     }
   ],
-  "article_count": 7,
+  "article_count": 8,
   "source_count": 2,
   "primary_source": "Reserve Bank of India",
   "cluster_key": "HDFCBANK+TMB|DEBT+TENDER|2026-market-money-november-operations",
   "is_international": false,
   "tags": [],
   "first_seen": "2026-11-25T17:28:46.874745+00:00",
-  "last_updated": "2026-11-30T19:45:48.540003+00:00",
+  "last_updated": "2026-12-01T04:01:33.019215+00:00",
   "event_history": [
     {
       "timestamp": "2026-11-25T17:28:46.874809+00:00",
@@ -212,6 +248,21 @@
       "timestamp": "2026-11-30T19:45:48.539985+00:00",
       "change": "sources added",
       "detail": "Traders Union"
+    },
+    {
+      "timestamp": "2026-12-01T04:01:33.019184+00:00",
+      "change": "sources added",
+      "detail": "Reserve Bank of India"
+    },
+    {
+      "timestamp": "2026-12-01T04:01:33.019204+00:00",
+      "change": "direction changed",
+      "detail": "TMB UNCERTAIN -> MIXED"
+    },
+    {
+      "timestamp": "2026-12-01T04:01:33.019210+00:00",
+      "change": "direction changed",
+      "detail": "HDFCBANK UNCERTAIN -> MIXED"
     }
   ],
   "price_reaction": {}
