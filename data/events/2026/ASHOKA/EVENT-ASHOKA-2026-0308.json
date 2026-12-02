@@ -4,18 +4,22 @@
   "summary": "Ashoka Buildcon-SAM India JV Emerges L-1 for ₹2,758 Crore Jaipur Metro Phase-II Projects www.nationpathindia.com",
   "event_date": "2026-11-20",
   "event_types": [
-    "OTHER"
+    "OTHER",
+    "ORDER_WIN"
   ],
   "stocks": {
     "ASHOKA": {
       "ticker": "ASHOKA",
       "relationship": "DIRECT",
-      "impact_score": 5,
-      "impact_band": "RELEVANT",
-      "direction": "UNCERTAIN",
+      "impact_score": 9,
+      "impact_band": "HIGH",
+      "direction": "POSITIVE",
       "confidence": 0.51,
-      "business_impacts": [],
-      "time_horizon": "UNKNOWN",
+      "business_impacts": [
+        "REVENUE",
+        "CAPACITY"
+      ],
+      "time_horizon": "MEDIUM_TERM",
       "exposures": [
         {
           "exposure_type": "GEOGRAPHY",
@@ -27,11 +31,12 @@
       ],
       "score_reasons": [
         "+5 Direct company event",
+        "+4 Major order or contract",
         "+2 Company appears in the headline",
         "-2 Single unverified source"
       ],
       "direction_reasons": [
-        "No clear directional signal in the available text"
+        "ORDER_WIN is favourable for the company"
       ],
       "confidence_reasons": [
         "best source quality 3/10",
@@ -39,10 +44,32 @@
         "financial implication is quantified"
       ],
       "watch_next": [
-        "confirmation from an official or company source"
+        "order execution schedule",
+        "customer identity and concentration",
+        "realised margin on the order",
+        "whether extra capacity is needed"
       ],
-      "why_it_matters": "This is news about the company itself. Classified as other.",
-      "ai_analysis": null
+      "why_it_matters": "This is news about the company itself. The parts of the business most likely touched are revenue, capacity. Classified as order win.",
+      "ai_analysis": {
+        "provider": "gemini",
+        "model": "gemini-3.5-flash",
+        "revenue_effect": "Top-line revenue will increase as project construction progresses over the project timeline. The exact dollar impact depends on Ashoka Buildcon's specific equity/profit-sharing percentage in the joint venture, which is currently unstated.",
+        "margin_effect": "Unclear. Profit margins will depend on execution efficiency, raw material price stability, and the pricing aggressive level of the winning bid relative to Ashoka's traditional road/highway project margins.",
+        "cost_effect": "Input and operational costs will rise due to project mobilization, labor deployment, equipment leasing, and procurement of raw materials such as steel, cement, and specialized metro construction hardware.",
+        "competitive_effect": "Enhances Ashoka's competitive standing and pre-qualification credentials in the urban rail and mass rapid transit sector, supporting its strategic diversification beyond highway construction.",
+        "regulatory_effect": "Execution will be subject to local urban planning permits, municipal land acquisition, right-of-way clearances, traffic control approvals in Jaipur, and safety certifications from metro rail authorities.",
+        "short_term": "Implications over 0-3 months include contract signing, JV alignment, site setup, initial equipment mobilization, and minimal early revenue recognition.",
+        "medium_long_term": "Sustained revenue contribution across the 2-4 year execution window, expansion of the company's non-highway order book, and potential for higher pre-qualification capability for future large metro tenders.",
+        "second_order_effects": "Increased working capital requirements during the initial mobilization period; potential expansion of sub-contractor networks; potential credit rating or borrowing capacity enhancements based on a larger order book.",
+        "key_uncertainty": "Ashoka Buildcon's precise equity percentage share in the JV with SAM India, which dictates the exact share of the ₹2,758 crore contract value and revenue recognized by the company.",
+        "monitor_next": [
+          "Official exchange filings detailing Ashoka's specific percentage share in the joint venture",
+          "Project start date, execution timeline, and milestone payment schedules",
+          "Land acquisition progress and site handover status from the client/urban body",
+          "Price fluctuations in key civil construction inputs like steel and cement",
+          "Quarterly order book updates and revenue contribution from urban infrastructure segments"
+        ]
+      }
     }
   },
   "sources": [
@@ -65,21 +92,46 @@
       "published": "2026-11-20T19:19:09+00:00",
       "is_official": false,
       "quality": 3
+    },
+    {
+      "title": "Ashoka Buildcon–SAM India JV wins ₹2,758 crore civil contracts Jaipur Metro Phase 2 Project",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxObERNMXgtRm9LZDhRenotVU1UYjNSemVsNmFiVG9sMTFOdVhDYkZmM01kSm0tSmJyUU83ekNONG1XbmlIb2RZWWxzOF9lZk9ld1ZTN1RMU3Vnb1p6R2h2X3NYODB0cnpsSU9ic0NEZGZvMzF3aXZtZ1FwN1V3Z1k0X05LZFZWaGxiM0h0NW9KX2hFS09GSkh5YkdqQkcxQ2FLOTFnVm5MX080MzBEc1ZMYmRHdnBNZGNWT2c0Zg",
+      "source_name": "Metro Rail Today",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-01T21:11:15+00:00",
+      "is_official": false,
+      "quality": 3
     }
   ],
-  "article_count": 2,
+  "article_count": 3,
   "source_count": 1,
   "primary_source": "CNBC TV18",
   "cluster_key": "ASHOKA|OTHER|758-ashoka-buildcon-sam-emerges-india-l-1",
   "is_international": false,
   "tags": [],
   "first_seen": "2026-11-20T21:13:17.915256+00:00",
-  "last_updated": "2026-11-20T21:13:17.915324+00:00",
+  "last_updated": "2026-12-02T03:10:31.375783+00:00",
   "event_history": [
     {
       "timestamp": "2026-11-20T21:13:17.915316+00:00",
       "change": "created",
       "detail": "2 source(s) from 1 domain(s)"
+    },
+    {
+      "timestamp": "2026-12-02T03:10:31.375757+00:00",
+      "change": "sources added",
+      "detail": "Metro Rail Today"
+    },
+    {
+      "timestamp": "2026-12-02T03:10:31.375774+00:00",
+      "change": "categories added",
+      "detail": "ORDER_WIN"
+    },
+    {
+      "timestamp": "2026-12-02T03:10:31.375779+00:00",
+      "change": "impact raised",
+      "detail": "ASHOKA 5 -> 9"
     }
   ],
   "price_reaction": {}

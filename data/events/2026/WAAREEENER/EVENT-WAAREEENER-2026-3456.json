@@ -11,38 +11,37 @@
     "WAAREEENER": {
       "ticker": "WAAREEENER",
       "relationship": "DIRECT",
-      "impact_score": 5,
-      "impact_band": "RELEVANT",
-      "direction": "UNCERTAIN",
-      "confidence": 0.51,
-      "business_impacts": [],
-      "time_horizon": "UNKNOWN",
-      "exposures": [
-        {
-          "exposure_type": "SUBSIDIARY",
-          "term": "Waaree Renewable Technologies",
-          "relationship": "INDIRECT_STRONG",
-          "weight": 3.5,
-          "detail": "group company, separately reported; in headline"
-        }
+      "impact_score": 8,
+      "impact_band": "HIGH",
+      "direction": "POSITIVE",
+      "confidence": 0.4,
+      "business_impacts": [
+        "REVENUE",
+        "CAPACITY"
       ],
+      "time_horizon": "MEDIUM_TERM",
+      "exposures": [],
       "score_reasons": [
         "+5 Direct company event",
+        "+3 Order or contract",
         "+2 Company appears in the headline",
         "-2 Single unverified source"
       ],
       "direction_reasons": [
-        "No clear directional signal in the available text"
+        "ORDER_WIN is favourable for the company"
       ],
       "confidence_reasons": [
         "best source quality 3/10",
         "direct relationship",
-        "financial implication is quantified"
+        "no quantified financial implication"
       ],
       "watch_next": [
-        "confirmation from an official or company source"
+        "order execution schedule",
+        "customer identity and concentration",
+        "realised margin on the order",
+        "whether extra capacity is needed"
       ],
-      "why_it_matters": "This is news about the company itself. Classified as other.",
+      "why_it_matters": "This is news about the company itself. The parts of the business most likely touched are revenue, capacity. Classified as order win.",
       "ai_analysis": null
     }
   },
@@ -116,16 +115,26 @@
       "published": "2026-11-30T08:58:39+00:00",
       "is_official": false,
       "quality": 3
+    },
+    {
+      "title": "Waaree Renewable Wins 120 MWp Solar Project Order",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOS1hCVkpXaDJRSUNLV3NIeHlDODJWejRNMFo3QnNHMG5MUVVvZGxTMW9hRWNYRXZ5XzI2ckNGdDRvejdZNTd6MGpZSTFaY09waXFuX3EtV1BMOWpfbnpFcGZ5Yk9LSXgxblVKVmNWVUdDSl9PN1o5a0d1X3M3QUJYaWgyeFRYLVdPS1lIOEtQbVZZOFJ0N3g3UHdDMy1CUVhLQ3JoUkFSUXNYUUp1ZkUya1VXLVlPN1M3eDlWOXk2bEdJNm1uMjQ1el9XN0tlQ3kyb0g5ZQ",
+      "source_name": "Construction World",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-01T07:02:23+00:00",
+      "is_official": false,
+      "quality": 3
     }
   ],
-  "article_count": 7,
+  "article_count": 8,
   "source_count": 2,
   "primary_source": "Multibagg AI",
   "cluster_key": "WAAREEENER|ORDER_WIN|120-mwp-renewable-technologies-waaree-win",
   "is_international": false,
   "tags": [],
   "first_seen": "2026-11-26T22:31:53.277324+00:00",
-  "last_updated": "2026-11-30T19:46:18.748499+00:00",
+  "last_updated": "2026-12-02T03:09:09.245726+00:00",
   "event_history": [
     {
       "timestamp": "2026-11-26T22:31:53.277412+00:00",
@@ -156,6 +165,16 @@
       "timestamp": "2026-11-30T19:46:18.748495+00:00",
       "change": "direction changed",
       "detail": "WAAREEENER POSITIVE -> UNCERTAIN"
+    },
+    {
+      "timestamp": "2026-12-02T03:09:09.245705+00:00",
+      "change": "sources added",
+      "detail": "Construction World"
+    },
+    {
+      "timestamp": "2026-12-02T03:09:09.245721+00:00",
+      "change": "impact raised",
+      "detail": "WAAREEENER 5 -> 8"
     }
   ],
   "price_reaction": {}

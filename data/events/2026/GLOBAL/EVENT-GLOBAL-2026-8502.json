@@ -5,47 +5,71 @@
   "event_date": "2026-11-30",
   "event_types": [
     "TENDER",
-    "REGULATORY"
+    "REGULATORY",
+    "INDUSTRY_DEMAND",
+    "DEBT",
+    "INTEREST_RATE"
   ],
   "stocks": {
     "TMB": {
       "ticker": "TMB",
-      "relationship": "INDIRECT",
-      "impact_score": 4,
-      "impact_band": "LOW",
-      "direction": "UNCERTAIN",
-      "confidence": 0.84,
+      "relationship": "INDIRECT_STRONG",
+      "impact_score": 8,
+      "impact_band": "HIGH",
+      "direction": "MIXED",
+      "confidence": 0.79,
       "business_impacts": [
+        "DEMAND",
         "REVENUE",
-        "REGULATION"
+        "REGULATION",
+        "DEBT",
+        "BALANCE_SHEET",
+        "MARGIN"
       ],
-      "time_horizon": "MEDIUM_TERM",
+      "time_horizon": "SHORT_TERM",
       "exposures": [
+        {
+          "exposure_type": "COMPETITOR",
+          "term": "Axis Bank",
+          "relationship": "INDIRECT",
+          "weight": 2.5,
+          "detail": "in headline"
+        },
         {
           "exposure_type": "REGULATION",
           "term": "RBI",
           "relationship": "INDIRECT",
           "weight": 2.3,
           "detail": "in headline"
+        },
+        {
+          "exposure_type": "INDUSTRY",
+          "term": "repo rate",
+          "relationship": "SECTOR",
+          "weight": 2.0,
+          "detail": "in headline"
         }
       ],
       "score_reasons": [
-        "+2 Indirect but real exposure",
+        "+3 Close, specific exposure to this company",
         "+4 Regulatory or legal action",
         "+3 Government policy or tender development",
         "+3 Original regulator announcement",
-        "-2 Weak indirect connection",
+        "+2 3 independent sources",
+        "+2 Major industry-level development",
+        "-3 Speculative or unconfirmed report",
         "-6 Scheduled statistical release, not a development"
       ],
       "direction_reasons": [
-        "No clear directional signal in the available text"
+        "rate moves hit margins and credit demand in opposite directions"
       ],
       "confidence_reasons": [
         "best source quality 10/10",
-        "two independent sources",
+        "3 independent sources",
         "official confirmation available",
-        "indirect relationship",
-        "financial implication is quantified"
+        "indirect strong relationship",
+        "financial implication is quantified",
+        "speculative language"
       ],
       "watch_next": [
         "bid outcome",
@@ -53,21 +77,44 @@
         "competing bidders",
         "formal order or circular text"
       ],
-      "why_it_matters": "This reaches the company indirectly via its regulation exposure to RBI. The parts of the business most likely touched are revenue, regulation. Classified as tender.",
-      "ai_analysis": null
+      "why_it_matters": "This reaches the company through a close, specific exposure via its competitor, regulation exposure to Axis Bank, and RBI. The parts of the business most likely touched are demand, revenue, regulation. Classified as industry demand.",
+      "ai_analysis": {
+        "provider": "gemini",
+        "model": "gemini-3.5-flash",
+        "revenue_effect": "Unclear in the short term; direct impact on interest revenue is minimal as VRR is an overnight liquidity adjustment tool, though smoother systemic liquidity supports short-term credit deployment.",
+        "margin_effect": "Potentially stabilizing for Net Interest Margins (NIM) if the liquidity injection prevents spikes in interbank call rates and short-term funding costs.",
+        "cost_effect": "Directly affects short-term borrowing costs; participation in or benefit from the VRR window helps keep overnight funding and money market borrowing costs in check.",
+        "competitive_effect": "Larger private sector banks with bigger treasury operations may capture a larger share of repo liquidity, but system-wide easing indirectly relieves funding pressure across smaller private banks like TMB.",
+        "regulatory_effect": "Subject to RBI's Liquidity Adjustment Facility (LAF) guidelines and liquidity management framework; requires compliance with central bank bidding rules.",
+        "short_term": "Improves daily liquidity management over 0-3 months, helping TMB smooth out short-term cash flow mismatches and manage reserve requirements efficiently.",
+        "medium_long_term": "Minimal structural impact given the overnight nature of the instrument, though recurring VRR operations signal RBI's broader stance on banking system liquidity and monetary policy transmission.",
+        "second_order_effects": "Stabilized overnight rates can reduce short-term yield volatility, potentially dampening competitive pressures on short-term deposit rates and Certificate of Deposit (CD) yields.",
+        "key_uncertainty": "The auction cut-off yield determined by RBI and the actual systemic liquidity deficit level at the time of the auction.",
+        "monitor_next": [
+          "RBI VRR auction cut-off rate and total bid allotment ratio",
+          "Net systemic liquidity deficit/surplus figures published by the RBI",
+          "Overnight Call Money Market rates and weighted average call rates",
+          "TMB's quarterly Cost of Funds and Net Interest Margin (NIM) trends",
+          "Upcoming RBI Monetary Policy Committee (MPC) interest rate decisions"
+        ]
+      }
     },
     "HDFCBANK": {
       "ticker": "HDFCBANK",
-      "relationship": "INDIRECT",
-      "impact_score": 4,
-      "impact_band": "LOW",
-      "direction": "UNCERTAIN",
-      "confidence": 0.84,
+      "relationship": "INDIRECT_STRONG",
+      "impact_score": 7,
+      "impact_band": "RELEVANT",
+      "direction": "MIXED",
+      "confidence": 0.83,
       "business_impacts": [
+        "DEMAND",
         "REVENUE",
-        "REGULATION"
+        "REGULATION",
+        "DEBT",
+        "BALANCE_SHEET",
+        "MARGIN"
       ],
-      "time_horizon": "MEDIUM_TERM",
+      "time_horizon": "SHORT_TERM",
       "exposures": [
         {
           "exposure_type": "REGULATION",
@@ -75,25 +122,46 @@
           "relationship": "INDIRECT",
           "weight": 2.3,
           "detail": "in headline"
+        },
+        {
+          "exposure_type": "INDUSTRY",
+          "term": "repo rate",
+          "relationship": "SECTOR",
+          "weight": 2.0,
+          "detail": "in headline"
+        },
+        {
+          "exposure_type": "PRODUCT",
+          "term": "home loans",
+          "relationship": "SECTOR",
+          "weight": 1.7,
+          "detail": "in headline"
+        },
+        {
+          "exposure_type": "GEOGRAPHY",
+          "term": "India",
+          "relationship": "WEAK",
+          "weight": 0.2,
+          "detail": ""
         }
       ],
       "score_reasons": [
-        "+2 Indirect but real exposure",
-        "+4 Regulatory or legal action",
+        "+3 Close, specific exposure to this company",
+        "+2 Regulatory or legal action",
         "+3 Government policy or tender development",
         "+3 Original regulator announcement",
-        "-2 Weak indirect connection",
+        "+2 3 independent sources",
         "-6 Scheduled statistical release, not a development"
       ],
       "direction_reasons": [
-        "No clear directional signal in the available text"
+        "rate moves hit margins and credit demand in opposite directions"
       ],
       "confidence_reasons": [
         "best source quality 10/10",
-        "two independent sources",
+        "3 independent sources",
         "official confirmation available",
-        "indirect relationship",
-        "financial implication is quantified"
+        "indirect strong relationship",
+        "no quantified financial implication"
       ],
       "watch_next": [
         "bid outcome",
@@ -101,7 +169,7 @@
         "competing bidders",
         "formal order or circular text"
       ],
-      "why_it_matters": "This reaches the company indirectly via its regulation exposure to RBI. The parts of the business most likely touched are revenue, regulation. Classified as tender.",
+      "why_it_matters": "This reaches the company through a close, specific exposure via its industry, regulation exposure to RBI, and repo rate. The parts of the business most likely touched are demand, revenue, regulation. Classified as industry demand.",
       "ai_analysis": null
     }
   },
@@ -135,21 +203,851 @@
       "published": "2026-11-30T14:19:49+00:00",
       "is_official": false,
       "quality": 3
+    },
+    {
+      "title": "RBI",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64090",
+      "source_name": "Reserve Bank of India",
+      "source_domain": "rbi.org.in",
+      "source_type": "regulator",
+      "published": "2026-12-01T14:40:00+00:00",
+      "is_official": true,
+      "quality": 10
+    },
+    {
+      "title": "RBI to conduct Overnight Variable Rate Repo (VRR) auction under LAF on December 02, 2026",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64096",
+      "source_name": "Reserve Bank of India",
+      "source_domain": "rbi.org.in",
+      "source_type": "regulator",
+      "published": "2026-12-01T19:35:00+00:00",
+      "is_official": true,
+      "quality": 10
+    },
+    {
+      "title": "Rupee slips after RBI asks oil firms to partly tap market for dollars",
+      "url": "https://www.thehindubusinessline.com/markets/forex/rupee-slips-after-rbi-asks-oil-firms-to-partly-tap-market-for-dollars/article71764797.ece",
+      "source_name": "The Hindu BusinessLine Markets",
+      "source_domain": "thehindubusinessline.com",
+      "source_type": "established_newspaper",
+      "published": "2026-12-01T10:28:43+00:00",
+      "is_official": false,
+      "quality": 7
+    },
+    {
+      "title": "Stronger rupee aids govt bonds amid fears of larger RBI rate hike",
+      "url": "https://www.thehindubusinessline.com/markets/stronger-rupee-aids-govt-bonds-amid-fears-of-larger-rbi-rate-hike/article71763839.ece",
+      "source_name": "The Hindu BusinessLine Markets",
+      "source_domain": "thehindubusinessline.com",
+      "source_type": "established_newspaper",
+      "published": "2026-12-01T05:04:53+00:00",
+      "is_official": false,
+      "quality": 7
+    },
+    {
+      "title": "Bank Nifty Today Falls 1% as 50 bps RBI Rate Hike Fears Grow",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPanVKeExmZEFSNGtQYTJwcm9UcWFWUmcwdERxbS15UmdWUllTbldseXlXSUpETVhOVUZ3ZWZ3VUJjS01tRm1ycE0xa1JlemxaZXphWkwtbDVzd3JZa0Q2cFZUaGZTOGhVYmFIMXlncURndG1tY3I4alJISTJrdXNJRTNMRG9Nbk5NY0gzRkV1ZFVNVVBxM2c",
+      "source_name": "Univest",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-01T06:18:00+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "Bank Nifty falls 1% as analysts expect 50 bps rate hike by RBI post-strong Q2 GDP",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQVi1BX3RsS2tXLWpVdnNnUEZCYzUta21iRUdlTDM5dW5MeXMxSHVmRHlPREY0aTFnd0V3eVpzUkNMX0w2bXl2ZzZqNEdrVjYwUmJmenN2ZEtLanJ3ZHZnNV9BanZnMlJBT0JReVRJTi1CS1hUSkpjbHA0d1UtWkdseTlkT3lCTkplSHFyTHM2VW9fcXZKcWQwT041WFV4V19UY2tMOGZNc0RfSW5HSnVtT0tNUnNsellfM3VpQmd3ZHFaNVprSktFRUhBLTlKUkp4TFJWSHZvYXA4U1lya1HSAeMBQVVfeXFMTVl2ZlZvckt5ZXExNDQ3aENhSVctaFlTN0tMeVlSLW9SaHo2TmZHUXY0QUNuZEFoMG03UnhnNVJTV20zSzV5RHRNSGs1TGdmSno3bTNPY1pTWm4xbkdvYlE0cGhvZXNCSklLVmN2RG5IVWtESUNQNTZOZGd6Yl9kRnhxMDhjV294OFlHdkJnejhGamVvSE1Jd2lpbnMzX0RLU2d0VGFVYnJMVm9BdG9Gd2FrNkNod3RMamJWd3VJa3lPVkVxTW9XRkxxMHV4Z28tbkphTC1TLWNvM3V6ejV2WS16NVE",
+      "source_name": "Moneycontrol.com",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-01T06:06:16+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "Credit growth of scheduled commercial banks accelerates to 19.3% YoY in October 2026: RBI data",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNRG9wcWhTejJsbEJCbUtqUmV1bV9RVmdfYlFpY3VPdkcwbXhlS01rM2FPdWVQX3YtMUY1alY1ZWthWVZfVi1KeWdMNzFJclJ0TlZlN1B2a2pYcEI0S2xaRHhVVUpLdlREcjl6WHlNSU9qNmVoLW9nNUR0UEZ2M3pWTmNfQ1ZYeDE5em02cmRUY0g2ZlFNSGRLc0RVanNuRFBYQnk2WTNYUWdsamk2aDdNZ2p0M096WlUteE9KU1VjUUZvcl9MQ0RDOWlSZk85ZGc0RWkzZ3pBZW8",
+      "source_name": "Investment Guru",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-01T06:12:23+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "DCB Bank RBI Approval Bandhan Mutual Fund Stake 9.99%",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPekhjd1lyenVOR3J6Zy16X09QYzVncjZuVmFaVXRQbXFJTHNUcTkxQ2NNWWp4ZngtOUhFc2pTTEJIVFdYMGd2eGFlX3Q3Tm5yRGlxVzBjLS1LMDh3RkNvQlZLY3hrSFRmOF93YnZiSjYzWEttVGYxUFdWdGU0RHBud2s0ZDRDaVRNb3BDSkRiTmpONnVaNThPaTgyT1NDMnhkeVpMaUVuSklPOXpFUS0taFJET0pjN1Yzd3JJdWt4QS1yMF9w",
+      "source_name": "Kalkine India",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-01T13:25:00+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "Dalal Street On Edge Before RBI MPC, Sensex Opens 400 Points Down, Nifty Tests 25,950",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOSDZodEJsMnkyUWtQUUtxYTdjZEdwV1lyWTZDVVFYS2o2UnhQNG1qVEhFZm5oSnRUTkZzUzZOSjFrUDEzT2NzZk0zMW5TT2w0LTYyemFtSHJXcDZsbHdXNEs2clBha0FhLUVoVVBWeWxzUEpianVRYnJPLTJMcWJ5RTVNWjlib3pNc0d0Z0IzRDZ6eHVjbnR2eWxSdE9USWRRcUdacEZUWTZxcjZnMTdHb1RB0gG3AUFVX3lxTFBwOFBFMzVuMDRhaVpuZjR0SnlrYkxNc0xGNE1yREFJS1czTmZVZ1RneEI3SVNwM1Fxb0E2RlJhQ2JYRkd4UlhTUkZmcmJyY3VFUFJYX21pbFlHcDhNOUZBMW9OSlRXR3I5dW5Ta1o3eFpWbHlQTnc4RDZMaFVfdmJZMm9mM1gyVjNCZUNtLUZfSnBCa3R6d2wtTHZZbXhvQTNpU25QTDlOWEx4N1YxMVhEaHBlN3hDOA",
+      "source_name": "ABP Live English",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-01T03:47:21+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "December 2026: Key changes in motor insurance, RBI policy, EMIs, and tax rules",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOQUt1SUZqd2JvZFBZTjg2c3M2VUM0YWRzZHBvRzFKYmF0aERSXzNHMFpodmxfSklQeF8yaW9ZOXJGSTYzOUlHMDRMdE1XR2UzQlFRZlRpcjBHUzM4WHpyUDZXR3VlZm1sSUJNeHA5aFJQYVZxZl95ZkRwTmFvMGI3RHFsbGUwUjc3Qm1fR2RGakh4LVRaakhFdWJ3LU9SQTFQc2ZN",
+      "source_name": "FlipItMoney",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-01T07:43:51+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "Falling Gold Prices Put Lenders on RBI’s Radar, Test Growth Plans",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPYzFFVzhPT2lYbDdYTzdNbTVWSFkzekIwYVFJY2h0Z1JaemUwT3dxeW9kVW5VV0F1bmVmS2tkQlZBVVFfSG45dEEtZmhROUlqVGc5aWltb2hZb0FOVTAwQzR3TFItbjRBTVFYRXB4eGhiMVJYYVpJdUsyS0V5U214OFFBNDV1NTdBTzBzVnNhWW9DUVFZdVRRVnRpOWhjYnZFeXJSNXk3TQ",
+      "source_name": "Bloomberg.com",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-01T12:57:39+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "IBA, RBI Discuss Common Cybersecurity Sandbox to Strengthen Banking Sector Security",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQNUdMUUF1VEhhcmVJdWFqSGFzUkdTU0xCbnVOMGpoTkthcjlFM0RLTVVSdnYyRUxJeGRvUzB2eTVDSFl0MkwzbU9sT3c4TU1mM3N2ZURkVjhZMlNPWXhGeV83ZU0yUEt5UEd6Z0sxVjlNcXVnb3A5M3dUSmc5U1hFeVc1RHBCOEtON0JoY0hUZHE2Z0VleXZDVlJQWFhSdDRjYjBNUTVFcUJ3UzJ4ZVlMcDZ5S2xHQzFuZkxsdHpIalNCR051c1hOSFdtazRxZkNDYS1wRUVNMA",
+      "source_name": "Siliconindia",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-01T04:55:20+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "IBBI Directs Transfer of RTI Query on Bank Insolvency Haircut Policies to RBI and DFS",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPUFdsN0FvamNKbUhzaUhnSHA2eG1fQWFEZ1o1My1aeDB1ZHV5NGdwekJZZi1rUmNtNlcwY0hZd1FER0FoWndGOW9TLUZUcmpJOTJSUm91aTg5SjdqYVZwU09yOHRsOVNLaVpfWW4zT09pMFFwWjBLUmtraXNhM3BOTVhjNTNFY2IyNzdkbk11eE9CMkNkaGhvb0MxcXdINWFFb2lmOHFXUzFVS050X0xV",
+      "source_name": "TaxGuru",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-01T14:41:35+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "INDIA RUPEE-Indian rupee weakens past 92/USD as RBI asks oil firms to partly tap market for dollars",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPUE5iWF8tRHdrTEJHSHJoSVRvd3dGbFo5M1dkc1NxT0JNOTFDNnIzMkQ1akEta3QzQ0FqdTN6S3RLLU5SX1MzZlVSUExmSkhUN2hCVml0TlpDRVpGQzIyQ0FvWmRrdXlrbHRxRlB1MUFrWWkzRW9LY0hEZ1BVRlVVd295WVo0MndLOXNrdkxycU9jV0dWNEltaUltRVdBVkZfV29TRjZsYnd4MXhkRWZGaUg5U2JmT1Q2N0k5VDVVZGVXbG9xR2Z1WjNqamlNdmVsSk52NFVsWWdqSXppV3JkRTFTaU96QVU",
+      "source_name": "marketscreener.com",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-01T08:43:41+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "India VIX Falls 2.49% to 15.75 Despite Stock Market Decline Ahead of RBI Monetary Policy Meeting",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOdVVKM2xGNmJhczVaTDlLN2ZZWE9uVlVldWhMRUlhYnFiUmR5am9ZLXpZbURxbXZiazZuQ3lSNUk0OGFkVDltRVlhWGhQVUlXZ2lNazJhcWFIR2I0a3puWXhreUExcHQzZGFWS0NvRWZfa0ZXTjZBMTk5eVhIbVZfVkhsMElBd1FGb1VfYlprWnhCNFJreEwtb0NTcXBoYmVvOGxyMFpmYjhSdjZGSms0RGQ4Ykt4SENGam9tY0pONTJNZw",
+      "source_name": "Kotak Neo",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-01T10:25:18+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "India's GDP Growth Hits 7.9% Despite Global Challenges, Beats RBI's 7.2% Forecast",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPNXUzUk5zb3BCbkxmbk80ZnB6R1lBWkpObG94ZFJSb2RtaWpKYmFDVUNvbFNXaWpnWm5vRGVrcDVCdjdwSXpoc0hEeVVJVG9WLUZPY1VkenAwRVJhTUxFWDd4Tjdqa3RRd3gxbGRHT2E3YmcxMjJvNHBHOWJERmp2bE11b0s1MEZZRWJ2eHl3ci03V0JSQmJBbFRUSEx4UjV1OTA1SQ",
+      "source_name": "Dainik Jagran MP CG",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-01T07:49:37+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "Indian bonds inch up in thin trade ahead of RBI meet",
+      "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxQVE5CWjZCR1NvdEZzTFhqaW9Mc3ZSVG9VNG1KNjZwZGNpaVVBSHZFUWNCTFhpTlZVRkVLWmpYME8yUjRQRVBqWTUxY2xRVkpFRzZNRm5VSEtGREZ2VFIzMjRWa1dha3NmekV5YmZrbklTcVhlRFJTb3U0T0VXem5FdTN3ZlkxRTBOOUJCSERRR2ExUmFBcDZpZXNvcExBWFRQb2RBTEF4OGZManZwdFloRUJCd2FuaWstTHREaW9RMUJuNmJKZnh3eW4zWTc1Wl9fVEtCaUlJdUJsdnJDLWF2d0FXVTdVOE9zNkJFdEF4YkpCSUc5MTlSRmtVRkt1b1lBUWdtcFNCM1pxYXVqbGVMRW12NnNzTU1zZEHSAcIBQVVfeXFMT3dHalpwNzc2cDZobVM4aTQ2Qy1GQ28xS2JMVk4taDZXOXpLWm1IRVJwbEZyTTVqUlp4NUN1NGdIRmNGb2p5UzFPcG8yY0pMT1Y5SndxX0I3bzlIYlNKZTNfbTFKNTJvaVFmQkJOWlhPVWkxZVc1RFk5OUFhWHZjd3hGN0piaFljQW9fdXJNNkRvRi1QalFta24xRHppOUFNVjRmNVFxa2kyRlcxSXlwZXdFaFd6X08yV2ZVcW41aWp2RUE",
+      "source_name": "The Economic Times",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-01T12:44:19+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "Indian rupee slips after RBI asks oil firms to partly tap market for dollars",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPeThOb3Zsdm5OWXVsdVhNVXBnUVlFSGQ5MHVOdzN5ck0tY3NtSG9rQTNQTlVsN1pLSWJaUEpWTXR4Z0d0NVJRSWxreE5qRVJPRGlwTU0tUW9renZrNVB1THA3akx4OFdJVWdJVUZfczBlUWZBb3B6a3NQTzFkS3gxdzJtRnEtQ3hzb0RHcWtrUlVRaFVZLW1PVElzRnc2WDRZSmRpY1VQSDdsdkxNa3VyOXRXWE14Q0k",
+      "source_name": "Reuters",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-01T03:35:00+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "India’s Growth Momentum Strengthens, SBI Research Backs 50 Bps RBI Rate Hike Amid 7.7% GDP Outlook",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNSlFERW9vYnlGNGFyNFZPY3dNdklINUJzTnRnVE1aV1RFVnBjRUs0YlVBVGZRN3hLdVpJSUl4NFdkZmFSdl94TmF6azVvRF9DMFl1V2x0VDJieDVleVh4dFU5M21wQzdnRGNyeTB2R2IxNDVKWUtnei01S3ROaWhjVllVb0F6X0RpVzNRZkNCNzJhemdmUWJISVVGY0NETEhqUGJwR1dPVXJtMmNNYmtFMW92ZjdySkZUVmJCcHZuRjg5SmNjNzJLamtGYjBzWlNz0gHWAUFVX3lxTE5IOU5hVkdLeXZPZTJ6Z0p1U2tvWTFHWVV5OFRKc2w0aW1WNmNDQjA3b1IzVlNQVmlDTG90Zm01ajBONmxHaEpZY2FCeW82QUI0b25TQU1KbW1BMHZKQ1dhY2FCTVJwRG9NTC1JTlI3V0hoRTBaZTRvYnVoZ0QwemRhYWJaSWFWdXVzLUhLSUNyT2QzZ240SW1lLVZnSnN6YVZaODJjNW5QQ0M4eGtLZUFUREJiT3I3ZThiMEd4UUtVS2xERTdZSEdDRXFlNWQtdEpBZU1wTXc",
+      "source_name": "Free Press Journal",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-01T05:13:46+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "Nifty Outlook for December 2: Index faces resistance at higher levels ahead of expiry, RBI policy",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQR1JWOWwtUld0a0JiUEw0a0VJbjV3eE5PX1pvNVVxTlYxY1E2akk0VEgyV0RuS0tqT200dTVrVlZpYnBJb0FWTU12RjZtZUhUcFpIZHowRThzcnNpTDlGZkNPbWtKOEpYNm9YYVVfWVRFQkFYZ0FKN2ZRYjVzLUllV09MVFo2LVhTaGNCNDJzWHpFay1EU3YxbU9YZ0dRQ2RheWZOZlpJZmJpZnRDS1VIVURwYUh5ejJLbUkyc1JJT05LTUNZalhLZjBfV0x4X3hoR2R2UGpDUGNKZEl2TGRJ0gHkAUFVX3lxTE9wUC12aXdZWmg5TG9TbU11bW9MSktKZEs1RVh4bTNudVdyNk5QU0d5MFRfM0R5V1NlLWN4RnJ2NXBLc3Y3MHlnNVZRbHJOUVA1azN4LWJJQjNhQXBKazRsSlN3VXU4cU9QXzBucXNCR25jb1ltdVBVQ3czMGpIRDFxcmN3ck02dFNPbGhxeF9qd1BFTDBIcDFjWmxqMWNFSmFseFBMVlYwMVZRTWZ4SlR5ZWR2MUIwR25TT3BEcDFmbE8xd2EwRmpWTF9PUTNvMTdpMzlkSC1Mem1ZSlBvTjRLcUxCUA",
+      "source_name": "CNBC TV18",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-01T14:06:10+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "No Service Tax on Scheduled Banks Acting as RBI’s Statutory Agents: Supreme Court",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPVVVoNkF2ZUt0Ym1QWDhkNnV4S05vS0ctZy16bjZHc1h6MWZJTk8yRE1HbTZQNmtHNVBwTGdaN0kyd0taWTRTS2RaM0hra2lFVjRHVWhtQXF5WlV5SnRWVmxqWUhfTVloUElxMEpqQnpxejh3WGNBQ2Uwd09Kak9NYUlrNkFyLTE4RXBFSDJZcTBzY09Cdm9YNENhemxpYjYzLW5PbzdQNDU3Z2NNVkE",
+      "source_name": "TaxGuru",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-01T17:53:01+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "Nomura sees 50 bps RBI rate hike on December 4, raises FY27 GDP growth forecast to 7.5% but flags slowdown...",
+      "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOUXZFLW1hMy1sRXVVWDQ5MldidkZ0aHZuNGRGN3JvMmhnMlpQaUczWEdOTzFQWUxOMzdwWFhZWm5VZHhGVV9PYS1jYTl0bmJJdXpkWkZXRHZFdjZCcnU3clJPNmdrSl9PZV83RmNzWDFpSkxCdzkwdGZ2aVhHV2RYYnZ3V2RJVUFMSFBiYW5UTjRVXzFmVERqQ2ZwekJONVBvT0ZuajhyVHZ5cjlSb01oQnRYZjU4LUwxZVZ4d05YWEV0ZEdtZWNfcnU1TGRKMnZzVHpEcXVhcHlmZlBvZVVFb19QUl95Q25HcjhtV0pzNmk1T2hIbmV5QW1EWmphcjRBa1FPdHdqdDTSAYgCQVVfeXFMTlF2RS1tYTMtbEV1VVg0OTJXYnZGdGh2bjRkRjdybzJoZzJaUGlHM1hHTk8xUFlMTjM3cFhYWVpuVWR4RlVfT2EtY2E5dG5iSXV6ZFpGV0R2RXY2QnJ1N3JSTzZna0pfT2VfN0Zjc1gxaUpMQnc5MHRmdmlYR1dkWGJ2d1dkSVVBTEhQYmFuVE40VV8xZlREakNmcHpCTjVQb09Gbmo4clR2eXI5Um9NaEJ0WGY1OC1MMWVWeHdOWFhFdGRHbWVjX3J1NUxkSjJ2c1R6RHF1YXB5ZmZQb2VVRW9fUFJfeUNuR3I4bVdKczZpNU9oSG5leUFtRFpqYXI0QWtRT3R3anQ0",
+      "source_name": "Moneycontrol.com",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-01T03:59:56+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "OPINION | Household spending holds steady as GDP data arrives ahead of RBI rate decision",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOWnlMZUlpelRFb0VDVTMwZ1JFQ0Q0TTdqcGloNUFRRm5hcGppajNJSEtXekZicnBOREFvWEItOFhPVWdBVVF6OEo5S2xSQUluaDJJVUw4X3dRMzUyUVl3emhTMndTSkxDTnBMc3BFNVVhYWtXdlBqdEdOWDItdVlTZ2ZwNGk3OVU0U3NkOWZpc0N2bC00OGZxMFlaWF80RnhHTDl5ZU9UeFZ2REVGcm1KMWR5TWt0T0ctcWVxeERlWTUzeTdRRHhCWHIyNjFIRHfSAdQBQVVfeXFMUGZhWW1zMlBpcUpBaXg3Uk5hRWZYZFZFVWZGZjlWWnJNdnZRcjc1NzBBT3VyTkp6anhFLTRJTWxHR3ZwNkljQjJKQW0xN2Jzc0FqYnpjUVdLUWxZcGVUMUZIbkZ3RlRmaEZSaXFXTUpqd2FRRVJtamZLdkZrVndCT0MzT3BHUDhyUkFfWlR2TUlkaHZvcHJqRVdJM3h6ZXJkR0RRQVF4UWJYYmYtazV5V1VEV1BZTGtWYVhtVHh2RTgyUmtZLThRcVR4Si1sdGN0TFNHOVE",
+      "source_name": "Moneycontrol.com",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-01T05:23:35+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "RBI Allows Companies to Lend in Term Money Market and Eases Loan Norms for SPDs",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQTHdqVW1pajBCVGRCTHlVQjN3bWE3SlF1REdnZ202VnJGU1hxZEJOdDhPTmQ0dFRXbE1UTzdEWnA5ZE9taV82UUNUWUhsY0ZhMHJBNFFvek5WM0Q1V2VsUUZhNUVNVGd4VE5KeHhEUGhqblliQlRGY0U1dkRQQ2twNnZJSXFOLVhtVnVNVDlDSGZYbmROZHlRR216TE5sZm1XYVdNek9BVVg3ak9EMkFwSWFoYnphYkRiOUVwQVlTc1ViTmpuTW1TdUs3M0pHVThuVGUwTV9fajU3ajg",
+      "source_name": "Siliconindia",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-01T07:37:25+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "RBI Bank Holidays: Banks to remain closed for 13 days in December – Check dates & city-wise closure list",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxORFA5TUZCdWxqbWczZHM2ZG9hbWxUZHFqYkVXamhQYkxQQmtvMUdkczVqNUN1dkU0RkNHUGdJWnp2N1dyNzJ2aTFjbEg5b1gzeFhna2x4WFhjemUxQmtMUFYzbV9WdEx6cTJMV0g0aGNocUZuZkZoek13R1pwd0N4WnY4YUg0WGltcG1zcDdLR2stQ09VcWFBSXNxci1KaUV1VldUSlJHLWFUNTZxa2duOFV3OFFOblpCTE5udHB2MGNTaE5aaXFsc21ZRTBBdEw5MVZMUFBBVmtBRGppcXA0MTdLa9IB6gFBVV95cUxQVEdsb3o4SHhZQm8wQjVLTVpNeHZZNUd5MGxveVYxNDN3X3ZTcXk0anFzdV9TdG9HeWFTa2dla0hRd0xSS2FLQXdBZnNLYkJfQU1lX1pKbTNDTDY2WGM0WFQ2RkVjZVgwR3Y2TjB1SVB2UEw0cWJfRzA1MGZoMHlnaUR1ODVLUEo2QkFHSzdMbmZMMHVGZS15Q2RkeFJyWFJfQWFsTE5VYkVfWFlsR1E3b25YaEtNQjNkRFFkUVlFY3pMQ1liWlpBc3RPN0R1T29oRE1hRkhTdThZamhfTElNcVpmcjQzeGJ1b3c",
+      "source_name": "The Indian Express",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-01T11:31:11+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "RBI December MPC: 25 or 50 bps? What the rate decision could mean for your EMIs, loans and savings",
+      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxObWtNa2VfVlF4d3hIOHRxLTZZVHdUUnV2SHFmQjBoOVFNbUdCNHhUcWJOZW1UREJSaVNrWExYaUxwd0ZKLVZPNGZ5NHJtMHB2T1N2NzNhcWpvQ2VWYUNsM1FYQ251OERfVlJWTG1xcm5Qb21VSElpOHc3V2NGU3ltQlIyWF9IdUpxZ09EcDlMN1dmb2N1Q0syVkJLZll3R1hzb1NaeUJ2YzI2RGttVTFnaFJtejJKaG9EMHdlUzlPd0paMk9CRXF2ZzBXVXlmYXFSdEVQRUhZOHlJYWR1TlNCTUxHdEVEMDhSZUJ4bG0wcmZUeU9mZUxFQjlFZEI",
+      "source_name": "Upstox",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-01T04:29:16+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "RBI December policy: HSBC sees repo rate at 6%, expects calibrated tightening stance to stay",
+      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQN2lHamNRbko4RVQxbEJZa1MybUZ2THdYVUZSV014dzQzbi1YbzNRTnFmUmcyNGxZb0dfUEdoN3A1a0ozLUx6NnNEdC1xQzdZWHcwa3RRUlJBY3R4b2lZVHpvV2NlVWFtZHBzY2JLNE1jTkQyY2RWSVhDS21BMWdheV9zSlpCLXg5OE44NWNrUGNDVG5LeTM3Yng4OVFzY1dBVThKczdBOHdkNDN2VWhndi1XQ3loaXZVTFlBV1pmWE5lNXl4S0w1UVhZdHJBVV9NZzhEZUs4b1VsMy1pMzYxN0NxWGZaalVZbzZoaWZZUVcybUUxM0c1WDlpcjlYQkk",
+      "source_name": "Dailyhunt",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-01T23:26:14+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "RBI Defers Emirates NBD-RBL Bank Branch Merger To April 2027",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQVkhzNXlTc1BVZm5QM3VUYldTU1dIcWFac0kzTnlNNkdHZGVBNWZ5bVhCRm4xS0FZLWIxcGtHaUtmelFsMlMtOFhjck91TmkyN3RHNGlFMEp5MzA5MnJ1SDQ2dDBXYjBsNEZ2UXF4eWctVnpVY1FhS2tMMV80S0FzWnNZRlJmUHlWd3lxb004cGIwaHVxTXVvRFBrUG1CSmZrT0k2UmEzTkRqRjF5dm1IZUd2Z01QSU14",
+      "source_name": "TradingView",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-01T14:39:30+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "RBI Expected To Hike Repo Rate By 25 BPS Amid Rising Inflation Concerns, Putting Housing Sector Under Pressure",
+      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQdEtodURqbWNtS2NyVUhVR29tbjd4MkJuNTBiYkk0TlZ6b2RSb3hHcml2aXhxalNLTVpTUFcyY0hYUHNCUE9pUjFhMHE4V0QwV0IxN0tMUzFBaHNpTXhJNHpYUFJIQ2VvUF9KUDJYRFhzRFQ3b1RZOXVHTUx0ak5SSzhJc2xKTnVIeEpDU1BsT0ZSVnJJWXhJaVZjNk9BQTBiZ2h1VkVUcDVWV1NiZ2IwdWhxQ25JbEIxQm92X2dzbUktWW9PN1IxLTI0R0gtelJTdEpseC1YSlNadHV2R2draFIybVhZbDVpN0NHUUdPRXRjc21P0gH6AUFVX3lxTE5iOTIydmExcUxucWt4TmI3RjN4QjUyNk53c1RhdExOZmxfSlhSMDZuNUNzNnJWckVrUU1ycmJudmc0WTFhdl9oYXZPQ1drVEJLWVo1NkRwNEI3Wi1Pd080ajRDN0RWWm90ZnBKLUo3elI0Y09HUlNLbXRZVmtCNHFEVFJVZXFibUlzMlEwLXZPSlNJMUx0V1JrNjF5R21nZ3BMMDUtaXkyVGVOQTl1ZFVGUW0wSndZTzZNMTRVdWJZUHFLdkxkUmVWZGxKT2VCbE5mZFZXNnhteTd2Y1NwTDZ3azNfQjVhb3VBNWRpT0M0Tkd3bkpBcll5bXc",
+      "source_name": "ETV Bharat",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-01T10:21:06+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "RBI Grade A Recruitment Notification 2026 Out For 40 Vacancies, Check Eligibility and Exam Date",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1BaVcyOTkwTG1vUVBXWFNEMXJ3ZGE1dVVRaTk0aVdFelhiODRSNlZxbHE1SlFpTUQzODF2bklGNVlqVHQ2SlRnZkVCZHQzY0lnaGZYQWliNGg3OWlHNkZiME5ELW9TLWdacXh2enZrWllkUDlFVUtZUA",
+      "source_name": "Adda247",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-01T08:18:21+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "RBI Grade A Syllabus 2026 and Exam Pattern, Subject-Wise Topics, Selection Process",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBNY0JLWWtnbWdhUnFuSDUtaFRYTVdINHd3YTFKb2RKQlNDc3ViOGJXU3lyajNtMmx5TGFUbHlvYWxpUGdjSzJGZXkwZ0JQTWhBZ3hkdldrUzlFbmdYazdxblB2bURRRlE",
+      "source_name": "Adda247",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-01T23:22:29+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "RBI Introduces On-Tap Licensing and Regulatory Classification Framework for Urban Co-operative Banks",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPbTJEanlNZWNtMDhfckNsYWl0LUZFWUZ3XzZYVVNjRFk4dncyZHdMSXdqSGM4aHplUjZWZU1ZVldLcDk0LXIxZzZUQlhuWWp4UlNQdHJwTDlOUzVhaENYVExOZWJ3TWY3dE5aV01JV3dtNkhNTFNPeFlaeU0tSDBoVDZjOXRvY09Uamd3aHZuRUozampZOV9oWmJ5SGswX0NPbzJjaHR3NV92QkFIT190QTAzOUM",
+      "source_name": "TaxGuru",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-01T05:54:21+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "RBI MPC meeting: What could lead to a 50 bps rate hike and how will the markets react?",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQWUNfYWYtX3czWXRqT0RjWmo1OHdndWkzcmc0bWUtbWw3d3drRDQ1MS02U2JUa3Vxb2tuX0pWamhxWHpHWEhCNUpjYnRaVXB2NkVTWTFwanV3OU1kWmJQSm1JSGtIRzN2TUtSNDN2NUlZc3c1NzZ4aGhxNUFJWG05QVk0MEw2bmljU0doUTZtNjZMdnM0VFBNZWJSVjRxMTNFaGg5Qk1XUlZFTERwVVptVW1UNS1NUHgzUU5UTEg3M2haZzBudzlLODJRaWpfaEdRbnJDaWxsSllGMnlv",
+      "source_name": "Upstox",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-01T08:02:50+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "RBI MPC meeting: Why experts think 50 bps rate hike more likely in December",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxObVF4X3VCYUJfY0w1LWF2eW5NOWhjMlN3Yk90aktzaGVnY1hTVFUwQzFsVVNCWTZwdU9iY2NwRkxJZ1FKZk9PS0M5dkVhbHhtX19SVURlcjNIOWdpbnNlbHBCMHVBclVYd2E3cFhfVWgxeTFjTlBCblJxbkxmclI0dHZDQkFfRi1DbFh4V0IwejZVdE5XVG1Pb1piMm5MaHpsRzFCNi1oRHZqN3VDRV9idHFhV1ZsMjV6eU9TZG1PRkNxUUFNYkdIWmF5MEZJUGJkM3c",
+      "source_name": "Upstox",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-01T08:00:01+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "RBI MPC: Meeting to begin today; hike of Repo rate nearly certain | Will it be 25 bps?",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQSklyakJ0UzU2SEZBTXU5b3B3UTdBbnFlQmxORXViNHZJOXhjU3ZjVjFoZXRSemlSV2RCaVAwOThDYTNKbm9WaWRxQ3Exb1N2OEtEUGkyc3RpYUNocEZPTmYxNXg4TE8xQXdwTGNvdm1oNHNDOE9PN1A3YWZyXzF3RUZvRms4Qk5tUXh0eTc3bzVWR2Y5WjF5dzVvV2Q2VjBseDd5Si15bzRKVzMyQmNsUS1FbHZwbWx6OXIydEdvR3ozeW5hY1lyX19RV3Itd9IB0wFBVV95cUxQUHliR05MampWVUNLT3VnOXNiNWJlSDk3R3FRMUhVOVIxcFJlaTlWUVY3VzY3M3d6ZzZERFlBRVJjaXpaaERzcDI2T2FqeUtDcFVWbWJkRTVJUndkTW9Cbi1uMG1NU0tXRm9KS1FUVFBuLUlRLW9vbVJYaFNkOV9LdTNlb2V6M0pBcmgzR2VpR2ZJVXhTTHQ1V1RuZHROcGhGSmptMTFrV3g3ZXpWYUFrdkNMTWFpdXpqcFZWYy0tXzdxS0JYUkRxVkR3YS1TMlhYdFFR",
+      "source_name": "News9live",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-02T00:24:50+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "RBI Pushes Emirates NBD India Branch Merger With RBL Bank to 1 April 2027 From 1 December Deadline",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOb2ViVXhtZUpKSlpRRDNQYzlWa3dEUmtPLWRSZkhzM0UzYWxGeW93enhURnpRLThuNEQ3TlNwbE9SNU9UVDFmdHNsd3NFbXlIbFRLa29tZFgtV0x0NnVLX1p3cjFMSm8yMnh3ajVGU2QtaG5hQXRSV0JEQU9sNE52Qk53TEM3cHM2OEUyQW1Mb1EzM215M2U2c2tES1V5ZW9nbmpmRQ",
+      "source_name": "Kotak Neo",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-01T04:40:05+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "RBI Rate Call Divides Realty Sector As Developers Differ On Hike",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPUjdmbWRvWkQ2TENITm5EVDBnOXBoMld2WXBWZ25KbFdpZ200aVhxRkFOUi1qVjBiTjVUTE9lU3ZDQlJ6VTVud2hYYnU4NVk1YjQ0LVV6QlEtSTVXNnNHdV80UEtQYkdrM0prbnFCX3RWYmVsZjFBaTFGNGpPV1JsZHFlNV8yT1J0dWw2b2czMWNrcGJUTy01M2tjX1dDTTZyTzRucWg4cWxjZnB1aU1LcDNjMFVNSUVBeTVrei1B",
+      "source_name": "TradingView",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-01T11:01:21+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "RBI Repo Rate Decision: Home Loan EMI and Tenure Impact",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQSFBlVFI4QjkyQklBUl9hQ2VMR0pOSm5RSHlOZ29KbzFsUG1IM0tXSDd5YW1tYllYWDQyeF9SQTBFaVVWUGx5SlotQVRJZ05wZUF1WHl0T0RUdG9hU18yNXVRZE81OU80X2xpcTNHRmVtRVhwT1otTFZJS2VXQTNrNDBKNnE3ak54Slc0MUVCWjJobHpkeDBxVWQ2ZFFqak5IdTR0ejZEY2NnUklSRXp3OV9Dck9kWWxXLU1lTmVHY2dGNlRmZTZlYVN3",
+      "source_name": "Kalkine India",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-01T12:25:00+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "RBI Repo Rate Hike on the Cards: What it Means for Real Estate Sector?",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxONUpRTi0xWmVGRXZZanpXQ3ZYYlFjMTViTF9NUFEwZDFwYVpMY2EtanE4M0lxQmFIWUxwVTZveVpEZENrbUlnMjd0RlNSMlUweU1MdXlISTJ1NTNpQ1VEUEw0dzhpdjI3bDdoUWlmLXppSzgyWlQ3N3ZpbUJ6NDZoZkIwX0NIcG5rZXpwOGliQXZ4X0RqMGIxSHdkTEVoaks0a3NtMk9jSXVFdzNJNFVsVDE2WFJqcjIyeFluOQ",
+      "source_name": "Realty Plus Magazine",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-02T02:11:25+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "RBI Urges Banks to Expedite MSME Lending, Reduce Collateral Reliance",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQWWxtbms4aFc4ZFRnejdvaUpXSHJwcFEzeTBLck1XenQydmEzOXRvSXBZd0gwQVF6ekk0bFhFOE02ZUNxZkpSOXpETmt0TnVjUnJDUVB1enR6ajh2b1M2TC1XNGlBRVduZUU0S2NIMWp0czB5WFF1OTZUZWUtSHV0S1ZocWF0Y1RYcTJfbkRGVUlSOGJ5VmpRTTZPRms5RzB1SE5qdVZGVnBQWUk1T2FrQXV4LWlCenNsMHNjTTZPRTcxLThPeVNSTENTd0U1cEVQdDJNYkJQRQ",
+      "source_name": "Construction World",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-01T12:34:08+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "RBI Warns Banks and NBFCs Against Unilateral Appointment of Arbitrators in Loan Disputes",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPUnBOVlR6cGVnNDY0WFhnX2FELXRmX1Z3WnlhckkxNTVXb20xUTk2MkNtZWRGc3JQTEpfeV9QVTh3VFpwWXdaRVA1cXdqcDJtbThzRWR4ODBBNHVVd2tsYWUwZzM3QmVHbjI1R1U2ODctNUswNHFueWpsaHRnZ1VYclBsTTBmNUV6WmNuTUJhSFFKNlF1OEFueFFaSmVXQ0RLRUtIU0RmVlVHaHM",
+      "source_name": "The 420.in",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-02T02:29:40+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "RBI Widens Term Money Market Access to Eligible NBFCs, HFCs and AIFIs",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNby1XWkQwU1Q2QjloYUVfaVRsbEZTZkZ1T3pMdHQtQzRyd04tbWN0MWJPNHJvcnV5SXVWbUsyNjFXRFZqOGpIS21sdkZZdXFNMEJrS29VNTA5bXZ5TzI3RThCdVNPaHVTbWRiMU1lY1ROdmtuLVU2cUMtMjdCVjB6TFVOWFJDbUZXaEFiU1RhcFMzckdHRnlmY0ZYSThvbkxoQlpKaFR0a2FSVjZqRmZtVWVWSGw0ajQ",
+      "source_name": "KNN India",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-01T09:56:45+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "RBI asks state-run refiners to source half of dollar needs from state banks, source says",
+      "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNdDg1M2ROaHFCaFlMQm4tRXhqazdzR3ZCdk95eWJWOTU2MkxQV0ZrdjBvOUhWcGFpTF9tOFFqX19QdDNKRVJzdVZvaHFscmtvV1l6X3drQTZGTzV3eTdKQUthZ3ZMSFpTZXNUZGx1cGp4dzh0UmMxR3MyMmJaeDR4eEhldDdNa2FiMlVOdjNfTFlsTW9NNmZhcUQwOVRLX1JZVUgwVkpzVTJ6R3hjWmVaOWhqQTdwMDRQaFZtQ0VrRDhORFp1VlBxQzZENFRuYkM0VVJlMFMtZXhlWm9YcnhtcEZhUGh1UzdTVG1CTzFNNW9wN0h1MzM2bUtpLU56aUNya1VsdDB30gH_AUFVX3lxTFA4QTlZd1FZWmpXcHlnYVRLQ3FCbVIzdU96eWhNOHRyUWZiOHowdXlXZWN4TjNoSVo4c3ZxVVVhdS1lNUFTUkFyOTFCV0Q2eW1nRnl5YlZyVmVQWjh4MTBHWXNHRmNhVHBrOFBJOTY0NEhRajg4T1ptYjZ0Vzhlcm15c2NJc1ROQ3Nma3NnVXhNQ2w2M3JRbkZQU3hoTFU3aFVxR1c3UHZYU1lDSE5tMFJLckRJZ2l5ZENmT2FlNFM1bGhBRWh4R2JnaFZURUhwZGhic3labXVTY3hsNmdzOVpGYk5kMk1PUlAxREJ5TDFIank1TDA2NWJ6bHRzbU5Icw",
+      "source_name": "The Economic Times",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-01T07:38:25+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "RBI eases FX curbs, restores half of oil refiners' dollar demand to market",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxORVp2NkdFRDR1aFZTLXBWaTZNUl9NRDNHak5MWkl0c0dCbFFFTDJPT3RNOHp6VFRMZ3B6UzkxWHM0bHNpMG8wUkhIVTlKbUVfcFBNSGY5anBtM1gzSXgyc3Jjc291N1FhcjhsTVA5dXZ2cDI3VVBNTm9QSC1hNGVPYjZLZmlKTWF1am9iQnRrNWIxVGJ5Q29FVHNPeGtBS2g1d080ejdRRHhIcUJwc0tGTmowczZhak96SnhYY0ZLN1BLUEdFQnNIa0JKQQ",
+      "source_name": "Reuters",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-01T07:29:00+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "RBI expected to raise repo rate by 50 bps on December 4: Citizens’ MPC panel",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPdXRyeTFTOGgzS1NSVGdmZTVJc1RhS3B0Q21UaEpoSmt5WllkRWFDbDkweHNkUTNCQ0MyN1VNWXBNcjkyTEhYYjJJM0REN0FaU05hSDVEbmc5S1dXR2JZVnJHSmhUU2ZVWVJUa2UtcDdXTjBERVJvRS1VbTNyVWNWYVJYbDh5UllPLUo3RVIydUh0MHJNTzIyZjU3b2dFV0lfY0VrTEQyMlJ3YzU0bVVBcEdQb9IBuAFBVV95cUxPU0pwc1ZWdHVGTElKVEt5djVhRzlVcGZsY3Jkd2c2clg5Z3BNd2R3dGR4TUw3UUNxcGpLSkU4ZTV6ajdKdnZ4aVc1dGI1X2xSbGpSbzBtQXBGSVZ1OFJDck5SV3A4MHhlOUVoa2pTUENFX1hMTW03OW10cnZxYXJfbkJDUkZaTEJ0QXhVMzFXSFIzSjQtUUQ0ZkFOLUZyLU4zRG9KWHhBdFAzSjkzTGxXek80UkNqbXVZ",
+      "source_name": "CNBC TV18",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-01T07:31:09+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "RBI faces close call between 25-bps and 50-bps rate hike as inflation stays elevated",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPWk1HNXhfUUZ1QzJUa2NkRlB2ZERRX045M0xmdmJCa19Wb1M3TWJ2dzFTeGNFV1dERWUtam1hcHNpTFNlU3pjaG53SnBpeTBiUW92b2RzSF9sc3lzQU5ONmZCU2U0eWliNktneVR0cmxTRHBmcjM0c1ptdTUyQ2I5bmx6NmlNSklwMllWLVYyZHZ3eldpNnFva2pzdGtkSktTSTdZbjBVaGtHMnFyWXdBVENpYjRaQ1psS0lwZmhKU3g2TTM2MFROZFhBT2NSeXVMSWxiSzI2dXprTnFVU2fSAeMBQVVfeXFMTjlVdGpNMFItNEhoMGlmaFd5RzcwQWlBMGdNODBLZ2tkMk9SU0xNTWNELXdSRzMtN3V6eUtaRGNYcDR6TEwwZi1CLVlrWDZqZ3dwUXRNTGVQUkhyQzUyVzQ5cU9Gek9YbWlWV1JmOEZZWmNXTmwybjNPSHRVSDFVTkN1WnRGSEhUMGs2Yld0UlBWSjhtVjBUYWh2by1Ja3lmd3N0R1FJRWdWYWFfOXpzQ09sYU91c1FUOGVJZUJ0Qy1CcGNrWG5PRjBKLTdsSWl5Q093d3FOUzBhLTBaOHp5X2pPWjg",
+      "source_name": "bfsi.economictimes.indiatimes.com",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-02T02:23:04+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "RBI likely to unveil upwardly revised inflation, growth forecasts: HSBC",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOZE9qMzltb3UxTDJDZ1IyWS1yVlJkRldYZjhCRmlmdUY0cm5ibmlEZzZJeHdHeFBkeVdRVGFjakpFWFA0OUtqVTd3UlhTLVBDellNc3RaOGVlcGNjYnVWZkY0eE5xRTE0OTRvVWFKZ29PZl85ODJuZ01fU0hSa3F3YTlWT3JwcDNQS0RISkJCQ3FRMW1pcWFZMERoTDhpYlp4M2RUS0hSRS1HZERZYUZtN01rNmdTVHd4TGhwcmVIbmRnQlhwQUJxLTZB0gHPAUFVX3lxTFB6Q1dKdVNnRlRJcHg5bTRUMHNBSFVwZFA0R3dpWFF2REZaVkhlZXVMYXJRNXRsM21BLTBtbjNfMDhDWmZvcXlCODlCTjB5eENDWXVPb3J4TVVicGlQbl9tSHJyVHhWTGVUUlZ1S0pwZU42WWtONzgzVjhuWnlSZ19EVzBaX0NuTGc1VU16STE1V0dzenBsOWdMVE4zU2hkOW9XaFhzUk93TlVNV283Qk0zLTJMOVFzbDhlc19iVUNqOE5DOGxZWVRSRmZHQmxRNA",
+      "source_name": "bfsi.economictimes.indiatimes.com",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-01T19:47:31+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "RBI monetary policy meeting: 25 or 50 bps hike in December? 4 reasons why the rate hike cycle may be far from over",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNWHJFcmlVRUdRdnotdkpja0xSb2w0T0x6OE1KckxCdW0tVDRuRk5zdmhrTXV2UDdKWGh5THVQQmhNV3ozZERaMnFEOWhBTmxjNEk2MDFheUwtUkUxT2p2VlBFTm4ydEFnZVZSNDBRSl91bF9ET3RjdFp5U3ZDcXRXZWphb0VVVzZWd09jT2RxakpLVmZ2ZGI0T0dmb0piSmJkTnhHX3pGRlctTmxMWExvVFRZN25tM2dMV0NSV004anR6X3k0",
+      "source_name": "ET Now",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-01T07:28:49+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "RBI money market operations report shows net liquidity absorption of ₹30,388.80 crore on November 30",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQWnVQeTQ3Y29HSkhUdWh3OXpxYzRhVXNJeXpjMHY5dnpFWTdSRjFYSWVZMDdXcXNNWkNRQVQwaHNhUHZCd3U0VVpxM3k0NEpPY1RCUWZtU2F4dEpSa2szY1BjbEV0aXYxQkdZVnY2SG9pUHpfOFZ5S1oteEFZaG5lTzBIVFNxN1NXMmdudVk5S29lRVNsSVpjVkFJSQ",
+      "source_name": "Traders Union",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-01T04:19:43+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "RBI partially rolls back special dollar window for OMCs as rupee stabilises",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPTkV5X3RmY1ZTNXN0YVl3SmVtTEJYRWZzUldUZEdmcTE4Mjk1OVVwdzVhQUhCSE5NNmdscEdXcXljYTU1VkVFZUVGZXpkbWItNi1vWmU3V2tFM0wwRFVvNXFiLXNkaWRKRElXR3l3MG43N25NMEV3OGZfdGo2UXlJV01ydVA1ZkxiYW5tdGpLQ0dId1NLWHJCbXlONExJRjNsOTRTcDNHdmw3dldOS3J4WmFYbzNlWWRnSlJIZjFBZFZUS09xVW5YWnZsc0R3aGhXNU5jRNIB2gFBVV95cUxOY18wTmhBQ1pjbmp2bnVkb1k3YzdDU0ROVTl2TU13UFV4Q2hQTFZqNHJ1NklxeHVYSExKVWx5TkFtVzdnQkdfcHBKaFZ0eTA0QjdlUzhxUlowb0psY0dUamNMaS1OMXJfTjVyYm1ycU1VZ09BRkZBWU8tblZpek16T0l4TjJURTVoOHhMYnIzem9Cd1VmdTdDVHAyamtyS0ZzVmdOSnRDb3NWQ1Z4OEE2TUJvelhxVmNYQWtUQUN3dWd6clZpbXlSWkFvT0ZZY3M4SnN6RHpQVktvdw",
+      "source_name": "Moneycontrol.com",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-01T10:50:49+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "RBI policy on Dec 4: How a repo rate hike could impact your EMI and FD returns",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOeFlaUUVacjNaZXFVWm1STEdtQklGc3h1U2xVNjdrN2dtUzhiclAzUUNHUktHZGJaeHhPZVZPc0d0b3VqZ1ZUeG1ha3NHSnhISWlNYUkwRGhaYVlmaDBWcmduNmhmLXJDeFA2MXRiVE1qRjNVa0pkci1ycFBuaDdzOXhjSjlfTjRtRkFJWGhkS0NneWkxR1Zad0ZNNmJ6Vkp4RHNmLWoxTQ",
+      "source_name": "FlipItMoney",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-01T07:03:32+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "RBI policy on December 4: If the repo rate rises again, here's how your EMI and FD returns will...",
+      "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNLXVlV19PVmF5eHBxX082bzRDcDlTUE1wNGJvaFZXdWNySFAyY2Fkd0dZcGppUlZNbFZOejFadDVZZkhkb0xEMWdUZ0p5NzBSWU9NYmMwVXNQUno5d21iNU50YUI5YlgyU3BvQnpWZzByTzBIV2RweDJDeUlCVXpTYS1JaWdmOTBZY01WUjNYaEx4cHpSdkVNNFJzTldYNEIyc0dMdkNMYU9Kc3JPbE5IUkJVV0I4RnpoM3ZhZlk0aUh1QlU4ZS1xNEszYUs1TWdDSDRxTHNhLV9YNzlPZy00eWp0QXJ3RHA3dnJhSXdidjVsVVhfZzZaQ0pmLXNwZG1LZnhZM9IBigJBVV95cUxPckE2bjZqV3Ewa1dxS0pQY0poa0Z1YWxocC1VRGVhWWdpWVI3UGFGZlk2WUdsaUxDem9PWXhJVlJMU3M1aHU3V2xBS2dLWURKSldka0xXYUFLam16X1NTckdybGVlaFZyX2JsNndsbnhudXNpZjhxSU1Hc2ltdS11QkxwX2FNWGUxR0FkUFRUc1BySEJ4UWd3Ym9QMEVYRTFLZ2tvLUh2VGgySGxfRjRGRTVFTlg2UDNMX09CVFVMUFdBREJ6WVd6eUZSclBMZUNXQVYtQnFQNVVKbGZRWTZ4SG40UEhBcWtNZmxRdzluelNrVEN6SVQwWHlpWkwtWlJKOG03QUw4NHRZdw",
+      "source_name": "Moneycontrol.com",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-01T06:38:21+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "RBI rate decision | Why Citizens’ MPC panellists favour a 50-bps hike, but Pronab Sen disagrees",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNeDIwbmdTRnB5eHBzOFBtaXVzUXBJV0h6b1cwNzR1RHZDVVlkWEhKU0phREZaM2NadkV4b0dudGhRa1l0X3U3bWN0WFFUMUNzX080Tmc2NXNsNDhFNDMtSll0c0dodFhha28wWmdlRWRMdXJGanlDWU0wY1k5ZjJoaDQ0TllzZXVOc0pZVWg1SGM5X2VDblpjM1J5UlFVRVJrUlNneTVmZS0tbE9vMkNRdW5mdkpmLTdM0gG4AUFVX3lxTE14MjBuZ1NGcHl4cHM4UG1pdXNRcElXSHpvVzA3NHVEdkNVWWRYSEpTSmFERlozY1p2RXhvR250aFFrWXRfdTdtY3RYUVQxQ3NfTzROZzY1c2w0OEU0My1KWXRzR2h0WGFrbzBaZ2VFZEx1ckZqeUNZTTBjWTlmMmhoNDROWXNldU5zSllVaDVIYzlfZUNuWmMzUnlSUVVFUmtSU2d5NWZlLS1sT28yQ1F1bmZ2SmYtN0w",
+      "source_name": "CNBC TV18",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-01T05:37:35+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "RBI repo rate hike December 4: what Deutsche Bank, Emkay and Nirmal Bang expect",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPUU0xd2FKaEtMZGRnOTJpc1ZFQmZFR2NyMXdKTTAyUHB3OXlrYVZpazF0Z2pkQWJqbG81bVVDckcxbHhqN3JyM2Nud1JuUXJSaUJZSXUyS1ZheFRrdS1xNmtna19Gc21JRHUwR29HT2RqSFpTVGNDNXA1WFBCSHpNeEJDMi04Q0pNQXIxaXpVcmtKMExpbXEwYkJ3RnU3YXNiOGVYOGZJQjNlbUhrU0g5NVB4UDZ1eUVtUTJiYW5SYWZmT2dQOXJkWmNsNEhYVnFvVFlXZy1odU45eHNUNHBqdUQzX05QUQ",
+      "source_name": "Business Upturn",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-01T08:11:51+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "RBI scales back special dollar window for oil companies as rupee recovers",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNNWtUTU1RRTBrdG5FWEhmT2sxb2hhTmFnZV9ZcHFZZ2NkMUpvOWxUTE8yNjM5VGgyN1kzT096bU8tbkdQUk1BYUJuemFOUWE4MUthOWxsUzBKQ0plRExLQUVuTWs3UVQ2cDRFNDlJT2xMM0pwWXRkSkdTWXJpSFpRZjdFOEFFWHp3TndJWnFhMlBxZlJlSlFpcEFBS1R4MjRRa1BsZml1Zzk5Y2VfNVdQamtndWhmQVlLS25jNWRDQmc4SzFhLXBDLWQ5NGJ1ZmR0NXRtbVZ1b9IB3AFBVV95cUxObzgyN3NpU2Z6ZVJrOU5HeW15YkRxSmJUeF9mTHpRUFdwaUtvSkl4M3ZIeW1QYVBnSW1WY2FYV0ZiOHh3dzJLZWU0b3hPOWxocGkySUt3Y2JNWUp6NWFaakJwQjBBQWhGWExvMWVjWFg4bmtkaHFpZWVITURFTGJ2SXRhNHFLV2pqZmpSRGJ1NklXcGFiR1o0Q1J4V2Q3aE9MXzlGY2o3R3BWWkluZEJPa3V3Q09zdWMxVXU1b0x1LVRRclg4TnZrazlibXV1Qlh5SDVnTXFWUDFucTh2",
+      "source_name": "Business Standard",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-01T14:23:52+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "RBI to conduct an overnight VRR auction on December 2",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNQXMtU1VtMUxYOGlqWk8wSHM4NHdiVzhGTW54X2NaT3R3dE8ta3JyWk82UE5wLXBzcXUyRmN5ZTY4SWJ5UXVENW4yMmY4REp1OUJjWUFtUGVyS0JtbjZnd016TmtOM3BNbmpZeVlTVEk4bVFGcHB6alFQdkVIeXdkSDBxZmtxZUJYTkE5eA",
+      "source_name": "Traders Union",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-01T14:20:42+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "RBI to conduct ₹1 trillion overnight VRR auction to meet liquidity needs",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQQlJ5R0YyLWVGY2FaMzhwYkhSVDdjd09Lei11WHBlbFh5UmxGcElWU0NNdTByRjBUV05nN0ozTGhla0VXRzd0NHpuRDFXZnZZdWpRZllyamZsaXdGb0NsMXNqU2RPSktLT0E1aW5pSmxBODNLSFNGS2ZUYS1sR1RtWTVCenBEZ05aNjNoakxNR2loa2pRTjJmSnpvckZJXzZmRDFSQmlBazNRVGRjSTdWOXBhbHhfWlRYSWdHQUhtd2RrZ1VPUmhFQktDejNMdXVIRkFBddIB2gFBVV95cUxNOGtRV1JyVnRkNEJKeFlNMV9UNTBkZklXQ1FHd0ZBaWVxUDhvRDhacWN2MFdTempSX1JRaTZuWGJMUzlLWkpYQjRFNVBiVjNHUTBSSGliUG1DYWstRUJNR294TF9rN210RjhMTXE4TmZhV3U2eTV1c0xsSVRZZXU0UlRETXY2QW5NUlhMdmhzYW5oT3RJcVBhc3o4VW9mZ1hPTEpCVk1Hd1BpdHljQzNIWGpWVlo2WEV1VHRYRVExVmgwLUl3Mk5tQlZMMGJYTU9lbEM3S010WkM3QQ",
+      "source_name": "Business Standard",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-01T16:09:53+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "RBI's inflation fight could come at a cost to growth as investment momentum faces rate risk",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPSUd6dDNiaEVyYXZjdnhKbnJOQVhxMFR2Sm9MOVFkaWswdjNZand2WGZqemVnREdxbDh3SzZCYnpDNnBnc21oNTAycmZnS2tad0dQRi1mb0dJMzZnU3ljbFdaX2pTRmVabG51Rkt4MGlld3hoUFlqUlg2SDVyM2ZZbGNJWUJiengxTDBDOTFWcURSMllrOUdVazh1NFYxNkR1S2pOUERycmhfZjFfZkNsdDhETVpWU3dzanU4VnhCeVBZT2xWYVBQT0kzYmlFelU3QVBOTWNReFNKbUx0SXV6V0F4YXpPYkhDUGfSAe8BQVVfeXFMTV9mRFYwaEMwaHFWNkRDeWxWbzhOYXB2cUoybWFfVHlGdkliclhUSGdyTFNFX3NicG45LVB3OGxxNGFIcnJrRVR4VXM2TmdILWxnY1VfZldkSGRNaTRCYTExekFjWWt2eFhycGN6Q3RBWDE4U2hxX19ONjdLNnpzcDBTVi1WNVVBM2R6QkhhY3ZZV3BQRmlVM1M3M1ZVVnZaR3l5dk1YMlJJbVVtY0s0N0h4SFlqb0s5LUxTMFNmTVplMzFvRzlveURCemFPQlRKWjBnVG5kN3NNckJJck9Yd2loN0xkYXAxdklCOWtFUmM",
+      "source_name": "Moneycontrol.com",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-01T10:19:16+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "RBI: Listed Manufacturers’ Sales Rise 25.2% in Q2, but Input Costs Squeeze Margins",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZERaU3hmXy00RHBOYnBtRzdYRy0wa1M3Rkt1d1dhbk5MOUUtWXM4Z1dva1czakJiSjZrSm1zcWpYTGl2RkxLcTBVUGdvNDQ0QUU2VU5fa0hsdjRPQUNmbldBT0ttLUtqZzgzQzhneU1SY3BJRFlaazBXeUx2UHNLOW12dnVDSXB1eFNVVmJlS014VHRQckZkSnZ3dUxRMFRzb28yTUxHelc",
+      "source_name": "The Policy Edge",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-01T04:20:25+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "Real estate sector weighs impact of possible RBI rate hike",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOVjg4YmN4ejhiWWdFVkpoQWZxNHNPa3FMNURmS0dBanlfZm9oLUtGaVpjc0d1VlREVFpFRW5BZUtYc2ZucHo2ZC1xUTVlMVVyeEZnNTVRU0YzeXZFVzBreDZiVG9rdUVTVlgzZ2dpS0dlV1FjdmlLa1NXZzZVc0NwVWdTbjFPQjBxeF8ySUV5S3lMUERCcGtQZk1OSTl5SWU4cmQyQjNIQmZOREpSZVY5OFdULWl3am9TM2tBbVdqcmNYR19zNTktV1NNSXhFMHpEdXR2QzJn",
+      "source_name": "Construction World",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-01T14:34:25+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "Realty sector looks to RBI policy for rate stability, clarity on borrowing cost",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNWFFUMjNIYjk0NUp1TEtJZDlfS2h4N2JlWVdfR25rU0pHSmtzTF9QOUg2ejBDbVdIMFE1VlBPcG1nTGxvazlFb1p6bjdQbVVpTndOc0wwOHZOT1RMem5Tc1pOYjlpMENFdXZzRnduT0djcm10WGIwZ3V6aXNadjB3OG5kTlhHQllubmd1UEZSX0lvdGVxS3Vkb2Z3UlBIUVJFQmY2aGsyNDJYOU1RUGNjTTNJajdWOE9lY0ZWU3VCcEFkdkNG",
+      "source_name": "The Federal",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-01T09:02:52+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "Rupee dips 40 paise as RBI prepares to withdraw oil support window",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNUjBJdjFQSTJXbGJZNlRZajIwYnZBWEllWHpPUTE0N0NOdlhEMFlwbGNJTVVrY3l2MTRxV19wN2pzcGhNUUpSMkhzeURIdFBmNUJReEtlaWlyOWRsUzNOR3pqSlhHX1ItNU9lUzM3TlpFMFptX0dwdXJmb0paV01iX0liQzVNVFc1QzVTOGZVOVVVYzBkM1RtOG5PeHBmVUNvVXY2WW1JRnFfOTZrTlhFV2Y1bjl6YnJvQmhYeTZicUx5dmljdWpaM1hPRmM2bHlPeU9Gb0I3OFIzcDNxWmww0gHfAUFVX3lxTE1SMEl2MVBJMldsYlk2VFlqMjBidkFYSWVYek9RMTQ3Q052WEQwWXBsY0lNVWtjeXYxNHFXX3A3anNwaE1RSlIySHN5REh0UGY1QlF4S2VpaXI5ZGxTM05HempKWEdfUi01T2VTMzdOWkUwWm1fR3B1cmZvSlpXTWJfSWJDNU1UVzVDNVM4ZlU5VVVjMGQzVG04bk94cGZVQ29VdjZZbUlGcV85NmtOWEVXZjVuOXpicm9CaFh5NmJxTHl2aWN1alozWE9GYzZseU95T0ZvQjc4UjNwM3FabDA",
+      "source_name": "BusinessLine",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-01T14:58:18+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "Rupee slips after RBI asks oil firms to partly tap market for dollars",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNTzBPTDlkVDdCZFA0Wnd4N0ZsN0R3SlFuRDlWYVVDOGwwMkVFWmVCNHg3UUc0aFRwTDJQU3FqOXlDUm9pd1RUcUUwWWpzcjlEQWppOWdBNXR6TF81T3l2YzlNQjRBREhYZnh0VmdzTWdVNXo0b3lRcXJPclBSbGJ0S3UzSnpvM2FiMUoyeUk4YVRnSHJORlZHNnFubjR5S2x0UlRxTzhqWFZJeTFMbktaMVo5bWFtNlRTMnBVV1RmSWdQWVp5UHBVbXQzN3hxS0tHNE5wM0xIb9IB3gFBVV95cUxNNW1UQ1kyRUdxOUlhTmZtaXdLQjZvSUFHdXRWUWZZc3FEdzQtZ2tKbXcyUlJaRkdrU2xRU0hwY3o3bjhURGltZVZLZXd0d2JQZklpVVZKRGVwbEJ5bVBEMkktcXVkMWJpWHduVkE0RXkwR0xmcklOZm9hdGpoaXZjQzRyYndmamtCaVY1UE9NMTdPN094bEFzdENIUTR0cWpCeEZsdDduZXFFMWg0R2RhTHpjVk95cWdxUmRTLW50NTRoTlpmUFM1R3gxVVJxYjhjSHBackpFWlh1TDZpY3c",
+      "source_name": "BusinessLine",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-01T10:24:38+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "SBI research sees 7.7% FY27 growth, calls for 50 bps RBI rate hike in December",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQQzc3OGtIb3ZieVFBLXRkb3dyNkJhM2xFOTB3YWtyTndKdEwxVi1OZ0lpaExCUXIzanF3eHc2dE1KR0NjaUxZN1ZpWHh3WG5mVl9jdUE1QkVRbmJDajEwcUxDV3FkRVY3ZzlxM1E3QW1wcTd2eUFHbDA5d2UxYWpwd3JZeTZXOThLakswOEN2U2ZzQTBYYU1xT05DekRKaTU5MzdNakMzV29FVW5tcC10UWdZUFJaaFUwUmt3UVpFSmgxZFdC",
+      "source_name": "ANI News",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-01T05:02:00+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "School Assembly News Top Headlines December 2, 2026: BAN vs SA, Women Reservation Bill, RBI Grade A and Other News",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNQ2VFdmhxYU85WDRyckJncThqdHhrTlhoWERBenBqdzNrdDQ0UVBZUEVseHVpNVl5S3lwdXZkQXV3TWd6aF84c0NCazMyX0k0aWtqOEJSR09NYmhSUnlXWWh2UTBGdGNxNFRWZldCbVdrWnZNdzZHUVB6NHZzY3FEOUM3c25hbnZkYUl2N3FmYWdXdFVMbUp0WVk3ck1iSjc0X1VMei1rM3hPckx5YVk0TlBYTjRkSmQ2MXNFcXdoOUY4ZG93NGhYU3BhcG84eURSYWtSQm1ONWxLcEJ0QjNibUN2dTV0eUhJT2JFQUxaQWLSAfcBQVVfeXFMTWt4Q0JyNnNHNmQxOWJrbnlnYmFsdWJKb0VtSGV2YkkxcmdZY2ZfZlVDNFRUdzROaS1kOUh5amZyWHJKU1p1UHEzQTV5UUxWTm5wemc3R1VJWDI5TkxwbGJ2dVBVdm5YTGhsR3BuZGY1elR6aGlSaVJ6VEk3NlpJSUlhdldhSVM0SkVzaTBDOVRMa0V0YXpoNUdKaTVtUE1zTVk1MkpxU3lKWGtjSjdTbXZCTGl0UnRPenJIUER5VF8yS2VzUktJVDRRSEJPa0VCdlJodGN1RmlOY3BJa0h6ZGM3cnIzMzYtYVdhWGc0QW9FbUVjZHYzNA",
+      "source_name": "Jagran Josh",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-01T12:50:37+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "Sensex Sheds 538 Points as Profit-Taking Hits Autos, Realty Ahead of RBI Decision",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1XTTYtR1JiRGhrTENvT2UxbkNGR3NNUmlfXzFGRjZXT3FKX1g2Ylh3Y1AxbnVkS0VzU0xfYng0ZXVCUjExVmZPalI5c2NrME5ibnROX1EtemJqZXROZ1AtWWxFTjlsSm53UUQ0cWZSTVNGcFNGOUE",
+      "source_name": "BigGo Finance",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-01T11:06:00+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "Sensex falls, snaps 2-day rally as RBI policy stance, high crude prices dent sentiment",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNRVVzOWRUTExHTmJOUFhzX0tmWDdhWm8ycVpaZ0FrR1FIMElpOHhua2gxWHdJWnpDRHRhVWowY0lUdk1BakVGMVlBZHpqR3BtamRiS1FXWUptWW5sdVp1MGFWQzFFanBhTUJVdWxicVRQN1ZZV3hKa2VLNHNvTExKMklwaTN3TWVjdWRHQ3hjRzVUSEhvSzk2UjI5LVRHX0JFOEs3d1Ewb2MwOWt2UHIw",
+      "source_name": "DD News",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-01T09:16:27+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "Sensex tumbles 420 points in early trade, RBI rate jitters and profit-booking derail market rally",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNZUJEYWRHSGhPQWhLZGMtM1VuR3N0Ui1HeWxQcjQzRVJZeXdHb2R0eWVzd0F4V1R1Z0EwXzZYbEh4aTFBMG92WWlBVUN5NnZ3aHJvUjNDcU0tYmVNTUo2QndWdmRTR1owbm5VRmlCYnY4LXRRaGtrSGxYQ3gzM0Nhcm1XR3ZUajFRN1FITDFyZ0wyYUV5VVNzNHpwRUpqY0tKdXNFNmpTRTcyZzY4TkdGSnQ5WXFLV19JZmQzbERRZw",
+      "source_name": "IBTimes India",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-01T05:46:00+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "Sensex, Nifty Extend Losses Ahead of RBI Policy Decision - Tuesday Market Report",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNXy1PcEZreWFjYjBmRmw0bmpieElyeUNpbHdTb0lxWVk4UnFsemNudnh2TkRBTTZ4dTN2clN4QlZ2cE5FeWhBME9TT3RqdGRLMlduVzF4R3pSMTg3MjdoVmxqaTFUcExrMnJBa0ZXU2g2Sl9CM2VfaHQybTcyYlRvMFNybkpmbGg0cGFMcGZFM1NCNy11RW9yV2Z4Q0Z0ZVZPaVNaMHlralV6dEhMOUU0MTV0WVlzNWhsNXFkVGVn",
+      "source_name": "Moneylife",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-01T12:45:42+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "Stock markets decline amid profit-taking, RBI rate hike concerns; Sensex falls 538 points",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNTzdkVzBZaFZCQVNWRFdmYV92dDhKbDY2SWN4NnNoYUdjYWU3amY4cHJBU0d4VkJuaGIzc3RZMFl1UDc2S0txYXotSnpPMEZ5NEdqN1VMZlJGSVlDWWhXQVVSTmMxT1hVbmJNSXo3MGdZcndvTHZhQTNPZE50RlVFQlJPdExhd1d3ZXcteXpBVm5nbzBvdUQ0QXdOYmlZdUk0WUpRd0xNQU9xM0NPd09NLTdpTXRNczYycm52WVAzSk9kTUhMbTBOQWo3cERYRi1kQi1HREc3TEh0NVI0aEJvR1NBeW5HRlHSAecBQVVfeXFMTU83ZFcwWWhWQkFTVkRXZmFfdnQ4Smw2NkljeDZzaGFHY2FlN2pmOHByQVNHeFZCbmhiM3N0WTBZdVA3NktLcWF6LUp6TzBGeTRHajdVTGZSRklZQ1loV0FVUk5jMU9YVW5iTUl6NzBnWXJ3b0x2YUEzT2ROdEZVRUJST3RMYXdXd2V3LXl6QVZuZ28wb3VENEF3TmJpWXVJNFlKUXdMTUFPcTNDT3dPTS03aU10TXM2MnJudllQM0pPZE1ITG0wTkFqN3BEWEYtZEItR0RHN0xIdDVSNGhCb0dTQXluR0ZR",
+      "source_name": "bfsi.economictimes.indiatimes.com",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-01T12:32:54+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "Strong GDP Growth, Inflation Transmission Strengthen Case For 50 Bps RBI Rate Hike: Axis Bank Research",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxObFRlZU1Nb3M0X0l3MmI3dGFqaUNGdTVrdFA2UjN5Vk50Zi1wOFJaM3NpRWgxdW1FQlRKV01aTzV1NVdBZ2pkQW1Ba3NWYUZ6dUdaU0RFNlhzY25XU0JJR2dPY21Uckx4dnh6dVJmU09hVGg0NjhnMl9PdUhKZjR5OHVWNzEtdGRUc3ZRdjZwUjlPUFlFdkk5UjN2OEp3ZXhfSE9LaUhUalYxUkFBWTFCSWhwVC1ydUg4OXc1MFlxMldKcHFoN05iZGhvREp5REkzWVA3YWdEdWJlYVZa",
+      "source_name": "BW Businessworld",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-01T20:40:27+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "Strong GDP growth, rising inflation expectations strengthen case for 50-bps RBI rate hike: Report",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPQzZtQkxkWDlxYUJHSV9NTGxmUm5xTFlWdjEwbHhVRU9oRzZFSS02aDVGZkdrQnBTYmhUNnlQWlYwb0xRWDJhby16bjdwdEJORjA5M242UjV3N3RTS3VHQlV2WTU0dFNmVW9mN0Q0VzBQMnVMVGRDcXJOMF9rTkgtQ1FPX3N4QWoxbVZHXzVaUzl5YUJuNkU3MW5lQnplTTlvRjF3TG9vVTE1NGJaX1phalNtV0t0TnNiczcwZVpCRFV5cHU4d1VjMnBXMk5HUU3SAc8BQVVfeXFMT0M2bUJMZFg5cWFCR0lfTUxsZlJucUxZVnYxMGx4VUVPaEc2RUktNmg1RmZHa0JwU2JoVDZ5UFpWMG9MUVgyYW8tem43cHRCTkYwOTNuNlI1dzd0U0t1R0JVdlk1NHRTZlVvZjdENFcwUDJ1TFRkQ3FyTjBfa05ILUNRT19zeEFqMW1WR181WlM5eWFCbjZFNzFuZUJ6ZU05b0Yxd0xvb1UxNTRiWl9aYWpTbVdLdE5zYnM3MGVaQkRVeXB1OHdVYzJwVzJOR1FN",
+      "source_name": "Social News XYZ",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-02T02:01:47+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "Tata Capital Gets RBI Approval for 88.6% Yogloans Acquisition",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQQzQ4SlBXcG9XWEJzTDIxX0hmdGNKSzdncFctVHVhT0FaaUtGeUdyQWdoMEY0bEhzclZUbGdTYjRYM284dm9vV0xYSmRqcGNwUkZDMGo3UHo3d3NuVFVOM0oxOE1NOV85VE9WZVgtT0VJVUFJaEZsSGxWME5VRmE2ODJSZ1VNYmI3dWg4TmdjNFVOS29GVEF3OVN0M3VmWVNXZi0tczNwSy1zQ3pucTd3",
+      "source_name": "Multibagg AI",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-01T13:21:02+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "Tata Capital Receives RBI Approval to Acquire 88.6% Stake in Yogakshemam Loans",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPNWJIVUN1YUExQ1pQY3dRRlRYVkRIMVl5R0VuekowbXczeEl1TGg4aWRxblIzdHEwRUZrNHBUM0xVTzFzTV9UNlVLVkFtYXZjaVlaNlhja0FGeXV0YlFGdjBSQXlyeG02YjVfZERMZ0Z1SXZPTGR3bF9WdWlUXzZqMFQzdDZ6TFJ2STQwTDd0SG1nY1FtYjlha2NIQlZ6QVB4OXFJX1d3",
+      "source_name": "Sahi",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-01T14:42:41+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "Tata Sons Talking to Banks as It Prepares Listing Plan for RBI",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPMV93WEpMR0s2UEhRdmc0bk14aG0waVlvOE9VZjlvOXEtdDRzNTJLcG12V2dVTHItUndEVFMtRmx5MGh4b3MxVUVDSFJqeE1sVTZnWEpWSTlLdWMxMzNhNExsdC1MOVg4TVljVk0yUm43N2o0UzZCQ2tPUHhWbGY3cGRLczJkZjQ1ZG9EUWxSXzQtcmk1cm5US1B1Z3gySGQzTFN1WU82dkN4ZmNlSFd4anJVcw",
+      "source_name": "Bloomberg.com",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-01T12:12:24+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "The Rupee Faces Challenges Amid Rising Oil Prices and RBI’s December Decisions",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPcWNaRXJMREhoaXd4Yms0MnZBTTZsNHA2a2ctOUdfclc4dDhqYUJRdmMwaFpFXzFteGRvaV9iaTJ3YnFzWndLYkRMVlc1VjBqVWljck5FNi03U0hmX2Z0SjhvT1ZKNllMWHpMREFHZkU3MTBMLUNMUF9UeFl5OFhxSEN2UFRsTXNpZ29LRl9UbmpBUWVsOUE4bA",
+      "source_name": "The CSR Journal",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-01T16:52:36+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "The rupee, oil and RBI's December dilemma",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZzJiS1pEQkdleGVDcll5Yy1XcTVvQ2hCODRmTFFNYnU0TTdlVkFmNndJdDVPMl90ZUpSaFNWZGRCOWhXR0JUam9DeU5JZ3ZWcnRQQnBSeWNNcUlXVGRNXzQ5RGw4Uld1bjRGcTlJVUhmR3I3aXk3Tmc1ZFJXdHY3RWsxWHE4ZGJPYjVlM1l3T3dITlQ2TTVaRG83YTVCTHlXR3hBQU8tRFBBcDhybUVz0gG0AUFVX3lxTE5KbXJZT1dnWXl0WmhobXR2NUZCRTRpdEk5S3BhUVI2N09Hcll3Y04walN5cFNhdHhjRXNSX2h5dnlOemxGNE5NZWNBeG5CQ3I0TlduVHQ5QURWZE9UZVNaZHkwcjh5VTFMdVFFckJMMDR2WWRjQXZJd3NFTmNBUzFORWlvSE43ZFBPQWJ5dU1nejVYYnFHTzJPeUVBekdQRGxPbGlUYWNkWElvY3I2SkwwendHMQ",
+      "source_name": "India Today",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-01T12:38:49+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "Top economists expect bigger rate hike by RBI in Dec on growth, inflation",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPUFREUnFITFBrSFNCODV3d2dwQjRvekV0RWRyNEVLdWplLUpiVkdxWDRWRTlSakVFdWlGbHo0YnhDeW4wRi1xQjQ4WG9JdnBlaVp0dVBmU1hjOHlWWUxLZ0lKZlFVZGQwNU11RnBXbjcxMnVSOGFTM09XbTVESXRicGhQTmJwUmZGXzJnLW5zcWxjYVI4UHdMNlh2aXhWSmozTnV5WTZfUFhhaVNsd2I1UmxWekZSdVNfdERuVDVJN25sdTJaSGlyNl9HQWtfZWx3VjM1QlB30gHbAUFVX3lxTE0wY0hIUmwzUGliWkc0SFZPY1FlLWNUUFBYSWNfSFVOZG5GVjdkWVl1M183ZEl1VWFzNUZWNS1MMUwzWHR1SzlZUnlfUWJMd0U3VVg3aUIzSVNiLVNSRHFVbEw2bjRybF9LZThIa2JDNlN3MHFOVVNoTHprMlNrM3NKVWw3OUxiSVRzZzhSY1MtdWxUOTc4VUpYRV92NEYtVDBkenk5YlNaYWkwQkNNeEExdmE3c1FTYVgxRlFZUEJPWXkycW92QWdrd1Q0NTNBVFZHU0drcWdLZFFfUQ",
+      "source_name": "Business Standard",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-01T07:28:06+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "UPI Users May Be Paying Credit Card Costs Through MDR, Study Urges RBI Oversight",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNSGNyaHZZOHNLdldUUHB3VE9PZENmNlhWUktFYnNGQVdheDhvVFZneUZBREQ5TWlhMGlpbWc0dzZMQXB1Rm1yMEM2N1FGbmhSTzBqZnJraXpFZUlUaWZDZW45dGVsdEUwY2YzekxFZ2pxZGcxMHNjMmtMS2lLYUZUbzVMMDhWaXpXZ3JwbEFSVmRZTjBiZHNTREVKUU85UXk4Z2NTWFprY0N6ZHpUcEI3akdhZVA2NUXSAcQBQVVfeXFMT2ZtVGxiYVRpWFZqeGxMaTk5WE92ZUREbkRiT1RrZnZLeDU4TFVYU3JiSGFjNElFUjJTUkVSRm1wQmI2bnM2QXFQQU9PZWc2YTIwWW43SDRqSm5OcV9kYTFfTnJBbUF2MWdvQTVhMklsSE1ZMVlHZVoxc0FwVVc1bE5ibmhYRGNGdGoyT2JFYXNmWmFieWRSTXVNTER5bFVSZUNwbFNsTG1BR3hweThLQ1M4cnZWQVBVYmNsZ3MyQ1Z3Q0dCOQ",
+      "source_name": "Outlook Money",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-01T10:28:35+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "Will RBI hike rates by 25 bps or 50 bps? Economists weigh options",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNQTM0ODg5U0F3ckFFSHZmM3UtaFJFZDFCMHZPM1Zaa2p0SU5rbW1xZEYzUWx4a1pkaG1GT3VCWmtlV3VFVjJ0Skw2QWJHcXhKem11ZTFBcHJSX1V2NVpJLVVDbkdYald6UFFtUDZzLTAycFpVVU52bDNZTGdBeDA3MzJPdXZPaFlvU2c1TW04aEt6ZjlxMUJIcmx2dWNHQmdndVF3a2ZCSkNyemFvR1Y4YnFBTm1BMHUxckljVU5B0gHEAUFVX3lxTE1pRkduU3VKRXRIVjE2aThVT1ViV2FZVlZmNnhGOHlVZmZ1VTdPQUZ1clNuSUtqVGVTbUpyeGVBVFBNT0NXTXVHalVVb1NOMnh1eTd2Y0FRX3dqOW0xUWVUQlB3X2Jhb2RQTmUwVWtKbHdUMG52ZjVtSVlhY3Jyc3pGZl8wWVgzZmRsa1FnNjU0bXpLb2hUdVA2TWlPOVh6WGhJYUpSem92VVBIZVhVbEdMWWV2WUxTakJGakR0M2g3YmZhNE4",
+      "source_name": "The Financial Express",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-01T12:04:10+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "‘If demand doesn’t weaken, RBI may have to raise repo rate to 6.5%’: Axis Bank economist Tanay Dalal",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNbjIwdG9VeXlGLTZfb0xBYW1QME54UXd5a24yY05FT3JoMUVlWlNoNVlQc0FvWlBiZ1FXbjV6TmkycXFqZ3hxZ2laSDhkYS1wTkNoTlVnc1NfdmNDNjZ5cnZtNl80VnZHODltOFpOMUZPdWp6c1Q1SVBIZFU2MkFYSlNQTURzb1o2QmxwbWNBZE80UFJheTlhVWNQbndmTE5IV1ZnelA0UkFyV0Fl0gGzAUFVX3lxTE5UUFVremhWZE1vNkoxQmpZRlhrNDZ6WWptb0ZEVzJqS29zN3lrNkZHdEV2U2JYTGZmdkUwQlhzRFN4N29reURUSnFpYzUyUU85TkFza05vUExObU1pWHFQQWpzaHNtcnVwYWVYdHdKdWNvUnR2VUhtOWQ0Um4tOXF1cmpLNjJsb2FZVUFESjBWODdWaUczdkNIZWRsNFBnVFFNclVBREd0elZ2RUtTRWM2SHhR",
+      "source_name": "The Indian Express",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-02T02:04:07+00:00",
+      "is_official": false,
+      "quality": 3
     }
   ],
-  "article_count": 3,
-  "source_count": 2,
+  "article_count": 84,
+  "source_count": 3,
   "primary_source": "Reserve Bank of India",
   "cluster_key": "HDFCBANK+TMB|REGULATORY+TENDER|conduct-overnight-rate-rbi-repo-variable",
   "is_international": false,
   "tags": [],
   "first_seen": "2026-11-30T19:33:33.954986+00:00",
-  "last_updated": "2026-11-30T19:33:33.955084+00:00",
+  "last_updated": "2026-12-02T03:08:25.517256+00:00",
   "event_history": [
     {
       "timestamp": "2026-11-30T19:33:33.955074+00:00",
       "change": "created",
       "detail": "3 source(s) from 2 domain(s)"
+    },
+    {
+      "timestamp": "2026-12-02T03:08:25.517221+00:00",
+      "change": "sources added",
+      "detail": "ABP Live English, ANI News, Adda247, BW Businessworld"
+    },
+    {
+      "timestamp": "2026-12-02T03:08:25.517240+00:00",
+      "change": "categories added",
+      "detail": "INDUSTRY_DEMAND, DEBT, INTEREST_RATE"
+    },
+    {
+      "timestamp": "2026-12-02T03:08:25.517247+00:00",
+      "change": "impact raised",
+      "detail": "TMB 4 -> 8"
+    },
+    {
+      "timestamp": "2026-12-02T03:08:25.517252+00:00",
+      "change": "impact raised",
+      "detail": "HDFCBANK 4 -> 7"
     }
   ],
   "price_reaction": {}

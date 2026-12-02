@@ -10,45 +10,53 @@
   "stocks": {
     "MSTCLTD": {
       "ticker": "MSTCLTD",
-      "relationship": "SECTOR",
-      "impact_score": 0,
-      "impact_band": "NOISE",
-      "direction": "NEUTRAL",
-      "confidence": 0.28,
+      "relationship": "INDIRECT",
+      "impact_score": 3,
+      "impact_band": "LOW",
+      "direction": "UNCERTAIN",
+      "confidence": 0.15,
       "business_impacts": [
         "EXPORTS",
         "REGULATION",
-        "IMPORTS",
-        "SUPPLY"
+        "PRICING"
       ],
       "time_horizon": "UNKNOWN",
       "exposures": [
         {
-          "exposure_type": "SUPPLIER",
-          "term": "recyclers",
-          "relationship": "SECTOR",
-          "weight": 1.0,
-          "detail": "generic role; in headline"
+          "exposure_type": "COMMODITY",
+          "term": "aluminium scrap",
+          "relationship": "INDIRECT",
+          "weight": 2.5,
+          "detail": "throughput commodity; in headline"
+        },
+        {
+          "exposure_type": "GEOGRAPHY",
+          "term": "India",
+          "relationship": "WEAK",
+          "weight": 0.2,
+          "detail": ""
         }
       ],
       "score_reasons": [
-        "+1 Industry-level relevance",
-        "+2 Trade policy development",
-        "-3 Passing mention without a quantified development",
+        "+2 Indirect but real exposure",
+        "+4 Material international trade or tariff policy",
+        "+2 International market development",
+        "-3 Speculative or unconfirmed report",
         "-2 Single unverified source"
       ],
       "direction_reasons": [
-        "No company-specific directional signal"
+        "No clear directional signal in the available text"
       ],
       "confidence_reasons": [
         "best source quality 3/10",
-        "sector relationship",
-        "no quantified financial implication"
+        "indirect relationship",
+        "no quantified financial implication",
+        "speculative language"
       ],
       "watch_next": [
-        "supply terms from recyclers"
+        "aluminium scrap over the next few weeks"
       ],
-      "why_it_matters": "This is industry-level news rather than company news via its supplier exposure to recyclers. The parts of the business most likely touched are exports, regulation, imports. Classified as export restriction.",
+      "why_it_matters": "This reaches the company indirectly via its commodity, geography exposure to aluminium scrap, and India. The parts of the business most likely touched are exports, regulation, pricing. Classified as export restriction.",
       "ai_analysis": null
     },
     "WAAREEENER": {
@@ -153,16 +161,26 @@
       "published": "2026-11-30T09:46:22+00:00",
       "is_official": false,
       "quality": 3
+    },
+    {
+      "title": "MRAI urges zero duty on aluminium scrap as European Union mulls export curbs",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPUzdSTDFKaW5Bb2hOcnlrQUtUZlBNN2V6cUR6TERFbkxyNEJOYjFxRWNNcVVLV0JLbk5NY1FZTDhlV3Fqc1gzNVRuel9nMnF2VExVd0xnNXRfNTNyTnVRSEVBWFg1VU44ZXppMmxWcHFyd01TT0wzQU16b3BiUkFiZGd6Zktma0FzLVZoVDAtbk9TLVBoTmFzU015MlFEVWNZMXI2YVZxWXQxZnBYX2FLNXBRU08tY295QWQ0VE1rQ3U0V00wb3dpUS1BcUR0OWdzb3lJUi1rcndwcm11S0QyU1BjamFJQXI00gHuAUFVX3lxTE5aWjBxclpHN1cwdkRxRkxVSkJxODFwRURrWmF3S1pHc0o1YlRfalUzNEFhYUV1VldnYWVqc2pRdk4xUzJmUHNxNjB1S0FCZ3RkOGlZbGZZdC16akRsbURGemcydTloUEdVREVCZmp6dTA5Qk4zOUtORFRFMzljN204WHRjOXVKU3c5aVo4RW0xSEdMYWxqVV9zYUpWc28wMEJLTDJTd0tLTzU3LU43WmVCcWNIVUxBZjN6MTIxMmNuSHNOSm5ES0tNYUJfUGVqN3pJeUVrQnJwNXZ1VGlQaVA1Wk93TjJLS2xkR0hCbXc",
+      "source_name": "The Times of India",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-02T01:44:00+00:00",
+      "is_official": false,
+      "quality": 3
     }
   ],
-  "article_count": 5,
+  "article_count": 6,
   "source_count": 1,
   "primary_source": "TradingView",
   "cluster_key": "MSTCLTD+WAAREEENER|EXPORT_RESTRICTION+IMPORT_RESTRICTION|duty-import-india-recyclers-seek-zero",
   "is_international": true,
   "tags": [],
   "first_seen": "2026-11-28T15:51:31.757946+00:00",
-  "last_updated": "2026-11-30T19:46:23.748351+00:00",
+  "last_updated": "2026-12-02T03:10:42.310936+00:00",
   "event_history": [
     {
       "timestamp": "2026-11-28T15:51:31.758053+00:00",
@@ -183,6 +201,16 @@
       "timestamp": "2026-11-30T19:46:23.748334+00:00",
       "change": "sources added",
       "detail": "KNN India"
+    },
+    {
+      "timestamp": "2026-12-02T03:10:42.310912+00:00",
+      "change": "sources added",
+      "detail": "The Times of India"
+    },
+    {
+      "timestamp": "2026-12-02T03:10:42.310930+00:00",
+      "change": "impact raised",
+      "detail": "MSTCLTD 0 -> 3"
     }
   ],
   "price_reaction": {}

@@ -9,11 +9,11 @@
   "stocks": {
     "WAAREEENER": {
       "ticker": "WAAREEENER",
-      "relationship": "INDIRECT",
-      "impact_score": 0,
+      "relationship": "INDIRECT_STRONG",
+      "impact_score": 1,
       "impact_band": "NOISE",
       "direction": "UNCERTAIN",
-      "confidence": 0.3,
+      "confidence": 0.35,
       "business_impacts": [],
       "time_horizon": "UNKNOWN",
       "exposures": [
@@ -32,22 +32,22 @@
           "detail": "in headline"
         },
         {
+          "exposure_type": "PRODUCT",
+          "term": "solar cells",
+          "relationship": "SECTOR",
+          "weight": 1.7,
+          "detail": "in headline"
+        },
+        {
           "exposure_type": "INDUSTRY",
           "term": "ALMM",
           "relationship": "SECTOR",
           "weight": 0.9,
           "detail": "in headline"
-        },
-        {
-          "exposure_type": "GEOGRAPHY",
-          "term": "India",
-          "relationship": "WEAK",
-          "weight": 0.2,
-          "detail": ""
         }
       ],
       "score_reasons": [
-        "+2 Indirect but real exposure",
+        "+3 Close, specific exposure to this company",
         "-2 Single unverified source"
       ],
       "direction_reasons": [
@@ -55,13 +55,13 @@
       ],
       "confidence_reasons": [
         "best source quality 3/10",
-        "indirect relationship",
+        "indirect strong relationship",
         "no quantified financial implication"
       ],
       "watch_next": [
         "confirmation from an official or company source"
       ],
-      "why_it_matters": "This reaches the company indirectly via its regulation exposure to ALMM, and MNRE. Classified as other.",
+      "why_it_matters": "This reaches the company through a close, specific exposure via its regulation exposure to ALMM, and MNRE. Classified as other.",
       "ai_analysis": null
     }
   },
@@ -85,16 +85,26 @@
       "published": "2026-11-30T08:58:39+00:00",
       "is_official": false,
       "quality": 3
+    },
+    {
+      "title": "MNRE Mandates 12 Character Coding System to Track Solar Cell Origins Under ALMM",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQQjdYZzFyQ1l4VUhtTFk5eFMtSk5jZFYwT0x1SlJNRm5VOXVScmxYYl9xVEd5c0JFXzV2YkRENHJ5cTkzOEVuTFY4Si0yOUFQeXh1cWpCbXJFbGRDSDFtNjBRY2tMaFZwM3NBYXgwUU9wOGtOVG9ibnpJY29IMnhSMjd1bFFYZUlRbjB1cXRmU3pkdTBHWXJuWFhLWjZsSDNZTHEwZWh3bzNfY1h0N2RpbXZXQ2l2aGVFSmtROURQNXU3dUdhd2ctUDFxamV6UQ",
+      "source_name": "Saur Energy",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-01T05:41:11+00:00",
+      "is_official": false,
+      "quality": 3
     }
   ],
-  "article_count": 2,
+  "article_count": 3,
   "source_count": 1,
   "primary_source": "Energetica India Magazine",
   "cluster_key": "WAAREEENER|OTHER|cell-mandates-mnre-nomenclature-solar-standardised",
   "is_international": false,
   "tags": [],
   "first_seen": "2026-11-27T16:58:19.529523+00:00",
-  "last_updated": "2026-11-30T19:46:18.129463+00:00",
+  "last_updated": "2026-12-02T03:08:56.163190+00:00",
   "event_history": [
     {
       "timestamp": "2026-11-27T16:58:19.529594+00:00",
@@ -105,6 +115,16 @@
       "timestamp": "2026-11-30T19:46:18.129447+00:00",
       "change": "sources added",
       "detail": "Construction World"
+    },
+    {
+      "timestamp": "2026-12-02T03:08:56.163169+00:00",
+      "change": "sources added",
+      "detail": "Saur Energy"
+    },
+    {
+      "timestamp": "2026-12-02T03:08:56.163185+00:00",
+      "change": "impact raised",
+      "detail": "WAAREEENER 0 -> 1"
     }
   ],
   "price_reaction": {}

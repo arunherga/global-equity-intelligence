@@ -4,20 +4,22 @@
   "summary": "Why is Caterpillar stock soaring today TradingView",
   "event_date": "2026-11-23",
   "event_types": [
-    "OTHER"
+    "OTHER",
+    "INDUSTRY_DEMAND"
   ],
   "stocks": {
     "JKIPL": {
       "ticker": "JKIPL",
       "relationship": "INDIRECT",
-      "impact_score": 2,
-      "impact_band": "NOISE",
+      "impact_score": 7,
+      "impact_band": "RELEVANT",
       "direction": "UNCERTAIN",
-      "confidence": 0.3,
+      "confidence": 0.41,
       "business_impacts": [
+        "DEMAND",
         "SUPPLY"
       ],
-      "time_horizon": "UNKNOWN",
+      "time_horizon": "MEDIUM_TERM",
       "exposures": [
         {
           "exposure_type": "SUPPLIER",
@@ -29,7 +31,9 @@
       ],
       "score_reasons": [
         "+2 Indirect but real exposure",
+        "+3 Development at a known counterparty (Caterpillar)",
         "+2 International market development",
+        "+2 Major industry-level development",
         "-2 Single unverified source"
       ],
       "direction_reasons": [
@@ -38,12 +42,12 @@
       "confidence_reasons": [
         "best source quality 3/10",
         "indirect relationship",
-        "no quantified financial implication"
+        "financial implication is quantified"
       ],
       "watch_next": [
         "supply terms from Caterpillar"
       ],
-      "why_it_matters": "This reaches the company indirectly via its supplier exposure to Caterpillar. The parts of the business most likely touched are supply. Classified as other.",
+      "why_it_matters": "This reaches the company indirectly via its supplier exposure to Caterpillar. The parts of the business most likely touched are demand, supply. Classified as industry demand.",
       "ai_analysis": null
     }
   },
@@ -57,21 +61,46 @@
       "published": "2026-11-23T19:25:38+00:00",
       "is_official": false,
       "quality": 3
+    },
+    {
+      "title": "Caterpillar (NYSE:CAT) Stock Extends Rebound Pre-Market Today as Data Center Power Demand Lifts Sentiment and the Backlog Hits a Record $78 Billion",
+      "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQdU5MLUVtdjRlMDd2T3plbU5pU2dlblZjUS13VndMOVQyM0h6dWJvMXhqM1NRLXhnc1Rtdm1BTzdtZFRGRlZ2bUlnajdTNmNsMlBLci1Bc2lmbXdrU2ZKY2lRN1dNckg4ZHZtZllaRklUSmpHbGM1NjlsM2E1M19qWnZxVk1hNGRsY3YzTF9sZWJOQ0NvUGJPS2pUNzI2ci1ET3FjUzRERjVqd3lLaWtfWjRYYnU5X3lHaGJBMzhORFFVNTlzZVhwNFlka2hOeVFOSUs5emtsd0RueVFGZ0FoUjBiLXRQVFp6ZWNIaUZIaFNOVmVIUjVNeUc3cXMtdHJSTEFhN2x5YWN1MmJY",
+      "source_name": "kalkine.com",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-01T15:03:00+00:00",
+      "is_official": false,
+      "quality": 3
     }
   ],
-  "article_count": 1,
+  "article_count": 2,
   "source_count": 1,
   "primary_source": "TradingView",
   "cluster_key": "JKIPL|OTHER|caterpillar-share-soaring-today",
   "is_international": true,
   "tags": [],
   "first_seen": "2026-11-24T01:58:08.381992+00:00",
-  "last_updated": "2026-11-24T01:58:08.382051+00:00",
+  "last_updated": "2026-12-02T03:10:09.685826+00:00",
   "event_history": [
     {
       "timestamp": "2026-11-24T01:58:08.382045+00:00",
       "change": "created",
       "detail": "1 source(s) from 1 domain(s)"
+    },
+    {
+      "timestamp": "2026-12-02T03:10:09.685799+00:00",
+      "change": "sources added",
+      "detail": "kalkine.com"
+    },
+    {
+      "timestamp": "2026-12-02T03:10:09.685815+00:00",
+      "change": "categories added",
+      "detail": "INDUSTRY_DEMAND"
+    },
+    {
+      "timestamp": "2026-12-02T03:10:09.685821+00:00",
+      "change": "impact raised",
+      "detail": "JKIPL 2 -> 7"
     }
   ],
   "price_reaction": {}

@@ -47,23 +47,14 @@
     },
     "HDFCBANK": {
       "ticker": "HDFCBANK",
-      "relationship": "INDIRECT",
+      "relationship": "SECTOR",
       "impact_score": 0,
       "impact_band": "NOISE",
-      "direction": "UNCERTAIN",
-      "confidence": 0.3,
-      "business_impacts": [
-        "COMPETITION"
-      ],
+      "direction": "NEUTRAL",
+      "confidence": 0.28,
+      "business_impacts": [],
       "time_horizon": "UNKNOWN",
       "exposures": [
-        {
-          "exposure_type": "COMPETITOR",
-          "term": "ICICI Bank",
-          "relationship": "INDIRECT",
-          "weight": 2.5,
-          "detail": "in headline"
-        },
         {
           "exposure_type": "PRODUCT",
           "term": "savings accounts",
@@ -73,21 +64,22 @@
         }
       ],
       "score_reasons": [
-        "+2 Indirect but real exposure",
+        "+1 Industry-level relevance",
+        "-3 Passing mention without a quantified development",
         "-2 Single unverified source"
       ],
       "direction_reasons": [
-        "No clear directional signal in the available text"
+        "No company-specific directional signal"
       ],
       "confidence_reasons": [
         "best source quality 3/10",
-        "indirect relationship",
+        "sector relationship",
         "no quantified financial implication"
       ],
       "watch_next": [
-        "ICICI Bank's follow-up announcements"
+        "confirmation from an official or company source"
       ],
-      "why_it_matters": "This reaches the company indirectly via its competitor, product exposure to ICICI Bank, and savings accounts. The parts of the business most likely touched are competition. Classified as other.",
+      "why_it_matters": "This is industry-level news rather than company news via its product exposure to savings accounts. Classified as other.",
       "ai_analysis": null
     }
   },
@@ -121,16 +113,26 @@
       "published": "2026-11-17T10:30:08+00:00",
       "is_official": false,
       "quality": 3
+    },
+    {
+      "title": "Best Banks for Savings Accounts for December 2026",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE15S29ib3BKcTBfTURXZXNHSkVHc3NOVjVBaGJ6cU5Nb1NidkhKbXZ3S1JTT21kQWQxRldta3FmVnZEUXZLQkpidURVcTc0Ykg4Rmc",
+      "source_name": "MONEY",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-01T15:28:12+00:00",
+      "is_official": false,
+      "quality": 3
     }
   ],
-  "article_count": 3,
+  "article_count": 4,
   "source_count": 1,
   "primary_source": "The Economic Times",
   "cluster_key": "HDFCBANK+TMB|OTHER|account-bank-icici-nri-revises-savings",
   "is_international": false,
   "tags": [],
   "first_seen": "2026-11-16T16:08:39.118670+00:00",
-  "last_updated": "2026-11-17T16:41:55.172004+00:00",
+  "last_updated": "2026-12-02T03:10:12.383670+00:00",
   "event_history": [
     {
       "timestamp": "2026-11-16T16:08:39.118747+00:00",
@@ -141,6 +143,16 @@
       "timestamp": "2026-11-17T16:41:55.171984+00:00",
       "change": "sources added",
       "detail": "Business Standard"
+    },
+    {
+      "timestamp": "2026-12-02T03:10:12.383650+00:00",
+      "change": "sources added",
+      "detail": "MONEY"
+    },
+    {
+      "timestamp": "2026-12-02T03:10:12.383666+00:00",
+      "change": "direction changed",
+      "detail": "HDFCBANK UNCERTAIN -> NEUTRAL"
     }
   ],
   "price_reaction": {}

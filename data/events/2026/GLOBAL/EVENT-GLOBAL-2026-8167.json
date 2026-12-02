@@ -10,38 +10,39 @@
     "MSTCLTD": {
       "ticker": "MSTCLTD",
       "relationship": "INDIRECT",
-      "impact_score": 0,
+      "impact_score": 2,
       "impact_band": "NOISE",
       "direction": "UNCERTAIN",
-      "confidence": 0.55,
-      "business_impacts": [],
+      "confidence": 0.61,
+      "business_impacts": [
+        "PRICING"
+      ],
       "time_horizon": "UNKNOWN",
       "exposures": [
         {
-          "exposure_type": "REGULATION",
-          "term": "NSE",
+          "exposure_type": "COMMODITY",
+          "term": "steel scrap",
           "relationship": "INDIRECT",
-          "weight": 1.8,
-          "detail": ""
+          "weight": 2.5,
+          "detail": "throughput commodity; in headline"
         }
       ],
       "score_reasons": [
-        "+2 Indirect but real exposure",
-        "-2 Weak indirect connection",
-        "-1 Single source, unconfirmed"
+        "+2 Indirect but real exposure"
       ],
       "direction_reasons": [
-        "No clear directional signal in the available text"
+        "steel scrap is handled rather than bought or sold; volume matters more than price"
       ],
       "confidence_reasons": [
         "best source quality 7/10",
+        "two independent sources",
         "indirect relationship",
         "financial implication is quantified"
       ],
       "watch_next": [
-        "confirmation from an official or company source"
+        "steel scrap over the next few weeks"
       ],
-      "why_it_matters": "This reaches the company indirectly via its regulation exposure to NSE. Classified as other.",
+      "why_it_matters": "This reaches the company indirectly via its commodity exposure to steel scrap. The parts of the business most likely touched are pricing. Classified as other.",
       "ai_analysis": null
     },
     "WAAREEENER": {
@@ -388,21 +389,51 @@
       "published": "2026-11-27T07:07:00+00:00",
       "is_official": false,
       "quality": 7
+    },
+    {
+      "title": "Tata Steel scraps ₹28,000 crore APL Apollo deal after stakeholder feedback, scales down share purchase",
+      "url": "https://www.livemint.com/companies/news/tata-steel-scraps-28-000-crore-apl-apollo-deal-after-stakeholder-feedback-scales-down-share-purchase-11796128597686.html",
+      "source_name": "Livemint Companies",
+      "source_domain": "livemint.com",
+      "source_type": "established_newspaper",
+      "published": "2026-12-01T12:39:20+00:00",
+      "is_official": false,
+      "quality": 7
+    },
+    {
+      "title": "Tata Steel scraps ₹28,000 crore APL Apollo deal after stakeholder feedback, scales down share purchase",
+      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPRzNRSW9CZHF3bzlCb25xU0w4Q2ozZUwyb3JfN09mN3ZuOURFVjNLZGpWS0Yza0lTS3l5M2o4NHA1OXd6ZVBTVmxDTG9yUG9wSDlVSU5CVjloei12X3ozOF83SEFrZUZ1SThwclM3MTVzYWRWS21tYXJzS2VRckRNM2VxTkJLVXJva0Q2QkczRklFWWk4QW9qekg0NThseVJwTTUxNmMtR1FjNWxfZWZNOFNjSFhwS3A1ZTVnOTBKUTBaUURUanVZTF8zQzB6aks3N0tHQXBfOXNCWkJ0bVo0bTI5LV9jVGxyeHI2Qk1rZEFoUdIB9wFBVV95cUxQbW1ET0V1YWxpWmh4ejQyRjc5NU9yNkNjVjItN2dlbk02T1U0UEpqNjRZX1VQYzZHT3FNeVp1eWR5R3k4aHJnSFBfRTc3cEJxaEl2TGZkdlJCdFVhU0dqNlRJSktBZFFDcXdPeVBQY1JlVFlSV0VZNmp6emhJVGExUHZ0cTU4U3dmWWdoQ3Y4azZEU1FZVGVXVm9FNjNSbTZ6RUlxcWhwUkdGLUU4Rk5xc0JUZTZRZTZ4bzNOSlg0STZPVGc1QlVNT1JZMk1Dakc3TWxuZEpfZEVMQ29MNUNVdU1UbWctdXJ3a2VKTWdEVzJsTU41V0pj",
+      "source_name": "Livemint",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-01T12:39:20+00:00",
+      "is_official": false,
+      "quality": 3
     }
   ],
-  "article_count": 1,
-  "source_count": 1,
+  "article_count": 3,
+  "source_count": 3,
   "primary_source": "The Hindu BusinessLine Markets",
   "cluster_key": "ASHOKA+COALINDIA+FRESHARA+HDFCBANK+JKIPL+KSOLVES+MSTCLTD+SUPRIYA+TMB+WAAREEENER|OTHER|apl-apollo-contract-draws-steel-tata",
   "is_international": false,
   "tags": [],
   "first_seen": "2026-11-27T16:56:15.873385+00:00",
-  "last_updated": "2026-11-27T16:56:15.873469+00:00",
+  "last_updated": "2026-12-02T03:08:33.391793+00:00",
   "event_history": [
     {
       "timestamp": "2026-11-27T16:56:15.873458+00:00",
       "change": "created",
       "detail": "1 source(s) from 1 domain(s)"
+    },
+    {
+      "timestamp": "2026-12-02T03:08:33.391771+00:00",
+      "change": "sources added",
+      "detail": "Livemint, Livemint Companies"
+    },
+    {
+      "timestamp": "2026-12-02T03:08:33.391788+00:00",
+      "change": "impact raised",
+      "detail": "MSTCLTD 0 -> 2"
     }
   ],
   "price_reaction": {}
