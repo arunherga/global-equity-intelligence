@@ -13,63 +13,41 @@
   "stocks": {
     "TMB": {
       "ticker": "TMB",
-      "relationship": "INDIRECT_STRONG",
-      "impact_score": 8,
-      "impact_band": "HIGH",
-      "direction": "MIXED",
-      "confidence": 0.79,
+      "relationship": "INDIRECT",
+      "impact_score": 4,
+      "impact_band": "LOW",
+      "direction": "UNCERTAIN",
+      "confidence": 0.78,
       "business_impacts": [
-        "DEMAND",
         "REVENUE",
-        "REGULATION",
-        "DEBT",
-        "BALANCE_SHEET",
-        "MARGIN"
+        "REGULATION"
       ],
-      "time_horizon": "SHORT_TERM",
+      "time_horizon": "MEDIUM_TERM",
       "exposures": [
-        {
-          "exposure_type": "COMPETITOR",
-          "term": "Axis Bank",
-          "relationship": "INDIRECT",
-          "weight": 2.5,
-          "detail": "in headline"
-        },
         {
           "exposure_type": "REGULATION",
           "term": "RBI",
           "relationship": "INDIRECT",
           "weight": 2.3,
           "detail": "in headline"
-        },
-        {
-          "exposure_type": "INDUSTRY",
-          "term": "repo rate",
-          "relationship": "SECTOR",
-          "weight": 2.0,
-          "detail": "in headline"
         }
       ],
       "score_reasons": [
-        "+3 Close, specific exposure to this company",
+        "+2 Indirect but real exposure",
         "+4 Regulatory or legal action",
         "+3 Government policy or tender development",
         "+3 Original regulator announcement",
-        "+2 3 independent sources",
-        "+2 Major industry-level development",
-        "-3 Speculative or unconfirmed report",
+        "-2 Weak indirect connection",
         "-6 Scheduled statistical release, not a development"
       ],
       "direction_reasons": [
-        "rate moves hit margins and credit demand in opposite directions"
+        "No clear directional signal in the available text"
       ],
       "confidence_reasons": [
         "best source quality 10/10",
-        "3 independent sources",
         "official confirmation available",
-        "indirect strong relationship",
-        "financial implication is quantified",
-        "speculative language"
+        "indirect relationship",
+        "financial implication is quantified"
       ],
       "watch_next": [
         "bid outcome",
@@ -77,44 +55,21 @@
         "competing bidders",
         "formal order or circular text"
       ],
-      "why_it_matters": "This reaches the company through a close, specific exposure via its competitor, regulation exposure to Axis Bank, and RBI. The parts of the business most likely touched are demand, revenue, regulation. Classified as industry demand.",
-      "ai_analysis": {
-        "provider": "gemini",
-        "model": "gemini-3.5-flash",
-        "revenue_effect": "Unclear in the short term; direct impact on interest revenue is minimal as VRR is an overnight liquidity adjustment tool, though smoother systemic liquidity supports short-term credit deployment.",
-        "margin_effect": "Potentially stabilizing for Net Interest Margins (NIM) if the liquidity injection prevents spikes in interbank call rates and short-term funding costs.",
-        "cost_effect": "Directly affects short-term borrowing costs; participation in or benefit from the VRR window helps keep overnight funding and money market borrowing costs in check.",
-        "competitive_effect": "Larger private sector banks with bigger treasury operations may capture a larger share of repo liquidity, but system-wide easing indirectly relieves funding pressure across smaller private banks like TMB.",
-        "regulatory_effect": "Subject to RBI's Liquidity Adjustment Facility (LAF) guidelines and liquidity management framework; requires compliance with central bank bidding rules.",
-        "short_term": "Improves daily liquidity management over 0-3 months, helping TMB smooth out short-term cash flow mismatches and manage reserve requirements efficiently.",
-        "medium_long_term": "Minimal structural impact given the overnight nature of the instrument, though recurring VRR operations signal RBI's broader stance on banking system liquidity and monetary policy transmission.",
-        "second_order_effects": "Stabilized overnight rates can reduce short-term yield volatility, potentially dampening competitive pressures on short-term deposit rates and Certificate of Deposit (CD) yields.",
-        "key_uncertainty": "The auction cut-off yield determined by RBI and the actual systemic liquidity deficit level at the time of the auction.",
-        "monitor_next": [
-          "RBI VRR auction cut-off rate and total bid allotment ratio",
-          "Net systemic liquidity deficit/surplus figures published by the RBI",
-          "Overnight Call Money Market rates and weighted average call rates",
-          "TMB's quarterly Cost of Funds and Net Interest Margin (NIM) trends",
-          "Upcoming RBI Monetary Policy Committee (MPC) interest rate decisions"
-        ]
-      }
+      "why_it_matters": "This reaches the company indirectly via its regulation exposure to RBI. The parts of the business most likely touched are revenue, regulation. Classified as tender.",
+      "ai_analysis": null
     },
     "HDFCBANK": {
       "ticker": "HDFCBANK",
-      "relationship": "INDIRECT_STRONG",
-      "impact_score": 7,
-      "impact_band": "RELEVANT",
-      "direction": "MIXED",
-      "confidence": 0.83,
+      "relationship": "INDIRECT",
+      "impact_score": 4,
+      "impact_band": "LOW",
+      "direction": "UNCERTAIN",
+      "confidence": 0.78,
       "business_impacts": [
-        "DEMAND",
         "REVENUE",
-        "REGULATION",
-        "DEBT",
-        "BALANCE_SHEET",
-        "MARGIN"
+        "REGULATION"
       ],
-      "time_horizon": "SHORT_TERM",
+      "time_horizon": "MEDIUM_TERM",
       "exposures": [
         {
           "exposure_type": "REGULATION",
@@ -122,46 +77,24 @@
           "relationship": "INDIRECT",
           "weight": 2.3,
           "detail": "in headline"
-        },
-        {
-          "exposure_type": "INDUSTRY",
-          "term": "repo rate",
-          "relationship": "SECTOR",
-          "weight": 2.0,
-          "detail": "in headline"
-        },
-        {
-          "exposure_type": "PRODUCT",
-          "term": "home loans",
-          "relationship": "SECTOR",
-          "weight": 1.7,
-          "detail": "in headline"
-        },
-        {
-          "exposure_type": "GEOGRAPHY",
-          "term": "India",
-          "relationship": "WEAK",
-          "weight": 0.2,
-          "detail": ""
         }
       ],
       "score_reasons": [
-        "+3 Close, specific exposure to this company",
-        "+2 Regulatory or legal action",
+        "+2 Indirect but real exposure",
+        "+4 Regulatory or legal action",
         "+3 Government policy or tender development",
         "+3 Original regulator announcement",
-        "+2 3 independent sources",
+        "-2 Weak indirect connection",
         "-6 Scheduled statistical release, not a development"
       ],
       "direction_reasons": [
-        "rate moves hit margins and credit demand in opposite directions"
+        "No clear directional signal in the available text"
       ],
       "confidence_reasons": [
         "best source quality 10/10",
-        "3 independent sources",
         "official confirmation available",
-        "indirect strong relationship",
-        "no quantified financial implication"
+        "indirect relationship",
+        "financial implication is quantified"
       ],
       "watch_next": [
         "bid outcome",
@@ -169,7 +102,7 @@
         "competing bidders",
         "formal order or circular text"
       ],
-      "why_it_matters": "This reaches the company through a close, specific exposure via its industry, regulation exposure to RBI, and repo rate. The parts of the business most likely touched are demand, revenue, regulation. Classified as industry demand.",
+      "why_it_matters": "This reaches the company indirectly via its regulation exposure to RBI. The parts of the business most likely touched are revenue, regulation. Classified as tender.",
       "ai_analysis": null
     }
   },
@@ -1013,16 +946,26 @@
       "published": "2026-12-02T02:04:07+00:00",
       "is_official": false,
       "quality": 3
+    },
+    {
+      "title": "RBI to conduct Second Overnight Variable Rate Repo (VRR) auction under LAF on December 02, 2026",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64099",
+      "source_name": "Reserve Bank of India",
+      "source_domain": "rbi.org.in",
+      "source_type": "regulator",
+      "published": "2026-12-02T10:35:00+00:00",
+      "is_official": true,
+      "quality": 10
     }
   ],
-  "article_count": 84,
+  "article_count": 85,
   "source_count": 3,
   "primary_source": "Reserve Bank of India",
   "cluster_key": "HDFCBANK+TMB|REGULATORY+TENDER|conduct-overnight-rate-rbi-repo-variable",
   "is_international": false,
   "tags": [],
   "first_seen": "2026-11-30T19:33:33.954986+00:00",
-  "last_updated": "2026-12-02T03:08:25.517256+00:00",
+  "last_updated": "2026-12-02T11:54:40.913753+00:00",
   "event_history": [
     {
       "timestamp": "2026-11-30T19:33:33.955074+00:00",
@@ -1048,6 +991,21 @@
       "timestamp": "2026-12-02T03:08:25.517252+00:00",
       "change": "impact raised",
       "detail": "HDFCBANK 4 -> 7"
+    },
+    {
+      "timestamp": "2026-12-02T11:54:40.913727+00:00",
+      "change": "sources added",
+      "detail": "Reserve Bank of India"
+    },
+    {
+      "timestamp": "2026-12-02T11:54:40.913744+00:00",
+      "change": "direction changed",
+      "detail": "TMB MIXED -> UNCERTAIN"
+    },
+    {
+      "timestamp": "2026-12-02T11:54:40.913749+00:00",
+      "change": "direction changed",
+      "detail": "HDFCBANK MIXED -> UNCERTAIN"
     }
   ],
   "price_reaction": {}

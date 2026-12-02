@@ -4,16 +4,17 @@
   "summary": "Axis Bank flags sharp rise in market rates on non-retail term deposits bfsi.economictimes.indiatimes.com",
   "event_date": "2026-12-02",
   "event_types": [
-    "COMMODITY"
+    "COMMODITY",
+    "COMPETITOR"
   ],
   "stocks": {
     "TMB": {
       "ticker": "TMB",
       "relationship": "INDIRECT",
-      "impact_score": 0,
+      "impact_score": 1,
       "impact_band": "NOISE",
       "direction": "UNCERTAIN",
-      "confidence": 0.41,
+      "confidence": 0.52,
       "business_impacts": [
         "PRICING",
         "INPUT_COST",
@@ -38,13 +39,13 @@
       ],
       "score_reasons": [
         "+2 Indirect but real exposure",
-        "-2 Single unverified source"
+        "-1 Single source, unconfirmed"
       ],
       "direction_reasons": [
         "No clear directional signal in the available text"
       ],
       "confidence_reasons": [
-        "best source quality 3/10",
+        "best source quality 6/10",
         "indirect relationship",
         "financial implication is quantified"
       ],
@@ -60,10 +61,10 @@
     "HDFCBANK": {
       "ticker": "HDFCBANK",
       "relationship": "INDIRECT",
-      "impact_score": 0,
+      "impact_score": 1,
       "impact_band": "NOISE",
       "direction": "UNCERTAIN",
-      "confidence": 0.41,
+      "confidence": 0.52,
       "business_impacts": [
         "PRICING",
         "INPUT_COST",
@@ -88,13 +89,13 @@
       ],
       "score_reasons": [
         "+2 Indirect but real exposure",
-        "-2 Single unverified source"
+        "-1 Single source, unconfirmed"
       ],
       "direction_reasons": [
         "No clear directional signal in the available text"
       ],
       "confidence_reasons": [
-        "best source quality 3/10",
+        "best source quality 6/10",
         "indirect relationship",
         "financial implication is quantified"
       ],
@@ -118,21 +119,51 @@
       "published": "2026-12-02T02:30:31+00:00",
       "is_official": false,
       "quality": 3
+    },
+    {
+      "title": "Axis Bank flags sharp rise in market rates on non-retail term deposits",
+      "url": "https://bfsi.economictimes.indiatimes.com/articles/axis-bank-flags-sharp-rise-in-market-rates-on-non-retail-term-deposits/136354233",
+      "source_name": "ETBFSI",
+      "source_domain": "bfsi.economictimes.indiatimes.com",
+      "source_type": "specialized_trade_publication",
+      "published": "2026-12-02T02:09:33+00:00",
+      "is_official": false,
+      "quality": 6
     }
   ],
-  "article_count": 1,
-  "source_count": 1,
+  "article_count": 2,
+  "source_count": 2,
   "primary_source": "bfsi.economictimes.indiatimes.com",
   "cluster_key": "HDFCBANK+TMB|COMMODITY|axis-bank-flags-market-rate-rise",
   "is_international": false,
   "tags": [],
   "first_seen": "2026-12-02T03:06:34.291570+00:00",
-  "last_updated": "2026-12-02T03:06:34.291651+00:00",
+  "last_updated": "2026-12-02T11:54:47.607459+00:00",
   "event_history": [
     {
       "timestamp": "2026-12-02T03:06:34.291639+00:00",
       "change": "created",
       "detail": "1 source(s) from 1 domain(s)"
+    },
+    {
+      "timestamp": "2026-12-02T11:54:47.607429+00:00",
+      "change": "sources added",
+      "detail": "ETBFSI"
+    },
+    {
+      "timestamp": "2026-12-02T11:54:47.607447+00:00",
+      "change": "categories added",
+      "detail": "COMPETITOR"
+    },
+    {
+      "timestamp": "2026-12-02T11:54:47.607452+00:00",
+      "change": "impact raised",
+      "detail": "TMB 0 -> 1"
+    },
+    {
+      "timestamp": "2026-12-02T11:54:47.607456+00:00",
+      "change": "impact raised",
+      "detail": "HDFCBANK 0 -> 1"
     }
   ],
   "price_reaction": {}

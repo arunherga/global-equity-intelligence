@@ -9,20 +9,34 @@
   "stocks": {
     "WAAREEENER": {
       "ticker": "WAAREEENER",
-      "relationship": "SECTOR",
-      "impact_score": 0,
+      "relationship": "INDIRECT",
+      "impact_score": 1,
       "impact_band": "NOISE",
-      "direction": "NEUTRAL",
-      "confidence": 0.49,
+      "direction": "UNCERTAIN",
+      "confidence": 0.52,
       "business_impacts": [],
       "time_horizon": "UNKNOWN",
       "exposures": [
         {
-          "exposure_type": "INDUSTRY",
-          "term": "rooftop solar",
+          "exposure_type": "REGULATION",
+          "term": "Approved List of Models and Manufacturers",
+          "relationship": "INDIRECT",
+          "weight": 1.8,
+          "detail": ""
+        },
+        {
+          "exposure_type": "PRODUCT",
+          "term": "solar cells",
           "relationship": "SECTOR",
-          "weight": 2.0,
-          "detail": "in headline"
+          "weight": 1.2,
+          "detail": ""
+        },
+        {
+          "exposure_type": "PRODUCT",
+          "term": "solar modules",
+          "relationship": "SECTOR",
+          "weight": 1.2,
+          "detail": ""
         },
         {
           "exposure_type": "GEOGRAPHY",
@@ -33,21 +47,21 @@
         }
       ],
       "score_reasons": [
-        "+1 Industry-level relevance",
+        "+2 Indirect but real exposure",
         "-1 Single source, unconfirmed"
       ],
       "direction_reasons": [
-        "No company-specific directional signal"
+        "No clear directional signal in the available text"
       ],
       "confidence_reasons": [
         "best source quality 6/10",
-        "sector relationship",
+        "indirect relationship",
         "financial implication is quantified"
       ],
       "watch_next": [
         "confirmation from an official or company source"
       ],
-      "why_it_matters": "This is industry-level news rather than company news via its geography, industry exposure to rooftop solar, and India. Classified as other.",
+      "why_it_matters": "This reaches the company indirectly via its product, regulation exposure to Approved List of Models and Manufacturers, and solar cells. Classified as other.",
       "ai_analysis": null
     }
   },
@@ -61,21 +75,41 @@
       "published": "2026-11-27T11:04:24+00:00",
       "is_official": false,
       "quality": 6
+    },
+    {
+      "title": "Daily News Wrap-Up: India’s Solar Imports Drop Nearly 60% in Q3 2026",
+      "url": "https://www.mercomindia.com/daily-news-wrap-up-indias-solar-imports-drop-nearly-60-in-q3-2026",
+      "source_name": "Mercom India",
+      "source_domain": "mercomindia.com",
+      "source_type": "specialized_trade_publication",
+      "published": "2026-12-02T10:56:10+00:00",
+      "is_official": false,
+      "quality": 6
     }
   ],
-  "article_count": 1,
+  "article_count": 2,
   "source_count": 1,
   "primary_source": "Mercom India",
   "cluster_key": "WAAREEENER|OTHER|additions-daily-india-rooftop-solar-wrap-up",
   "is_international": false,
   "tags": [],
   "first_seen": "2026-11-27T16:56:44.308109+00:00",
-  "last_updated": "2026-11-27T16:56:44.308184+00:00",
+  "last_updated": "2026-12-02T11:54:53.394183+00:00",
   "event_history": [
     {
       "timestamp": "2026-11-27T16:56:44.308174+00:00",
       "change": "created",
       "detail": "1 source(s) from 1 domain(s)"
+    },
+    {
+      "timestamp": "2026-12-02T11:54:53.394159+00:00",
+      "change": "sources added",
+      "detail": "Mercom India"
+    },
+    {
+      "timestamp": "2026-12-02T11:54:53.394179+00:00",
+      "change": "impact raised",
+      "detail": "WAAREEENER 0 -> 1"
     }
   ],
   "price_reaction": {}
