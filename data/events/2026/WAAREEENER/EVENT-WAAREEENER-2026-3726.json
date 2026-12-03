@@ -4,18 +4,21 @@
   "summary": "Govt to push for 10% green hydrogen use by oil refineries: MNRE secretary Business Standard",
   "event_date": "2026-12-01",
   "event_types": [
-    "OTHER"
+    "OTHER",
+    "REGULATORY"
   ],
   "stocks": {
     "WAAREEENER": {
       "ticker": "WAAREEENER",
       "relationship": "INDIRECT",
-      "impact_score": 0,
-      "impact_band": "NOISE",
+      "impact_score": 4,
+      "impact_band": "LOW",
       "direction": "UNCERTAIN",
       "confidence": 0.41,
-      "business_impacts": [],
-      "time_horizon": "UNKNOWN",
+      "business_impacts": [
+        "REGULATION"
+      ],
+      "time_horizon": "MEDIUM_TERM",
       "exposures": [
         {
           "exposure_type": "REGULATION",
@@ -23,11 +26,18 @@
           "relationship": "INDIRECT",
           "weight": 2.3,
           "detail": "in headline"
+        },
+        {
+          "exposure_type": "GEOGRAPHY",
+          "term": "India",
+          "relationship": "WEAK",
+          "weight": 0.2,
+          "detail": ""
         }
       ],
       "score_reasons": [
         "+2 Indirect but real exposure",
-        "-2 Weak indirect connection",
+        "+4 Regulatory or legal action",
         "-2 Single unverified source"
       ],
       "direction_reasons": [
@@ -39,9 +49,12 @@
         "financial implication is quantified"
       ],
       "watch_next": [
-        "confirmation from an official or company source"
+        "formal order or circular text",
+        "compliance deadline",
+        "company response or clarification",
+        "precedent for peers"
       ],
-      "why_it_matters": "This reaches the company indirectly via its regulation exposure to MNRE. Classified as other.",
+      "why_it_matters": "This reaches the company indirectly via its geography, regulation exposure to MNRE, and India. The parts of the business most likely touched are regulation. Classified as regulatory.",
       "ai_analysis": null
     }
   },
@@ -65,21 +78,46 @@
       "published": "2026-12-01T12:54:25+00:00",
       "is_official": false,
       "quality": 3
+    },
+    {
+      "title": "Govt Rules Out 10% Green Hydrogen Mandate for Oil Refineries, Cites Higher Fuel Costs: MNRE Secretary",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPV2ExbFA1Mjd6b3oxZnpJTDZ4T2FFaG9SRFlfdUNOTWI0TmV5cW9BNjduSHFnRFl5STNRSk5lOTY1NGZaSXotTVdDd1pQWFBiZXJ1Z3BiUWxQalk4NmkzNnlBM0pHbzhZMjR5MjhqaTFHdzNLc1Q4TzBlODdPdl9NSXFHcnlQbGIzR1Z5RlFNcGloeXdzaUYtV284b192dFRvcFBRanlqRGlCSTlLNGxrQkczc24tU0hLSTFTS0Z2dGxhS0d2bDdPdVQ1blNoLUdxS3dja1NzWnI3aVFVWDc0",
+      "source_name": "KNN India",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-02T10:34:42+00:00",
+      "is_official": false,
+      "quality": 3
     }
   ],
-  "article_count": 2,
+  "article_count": 3,
   "source_count": 1,
   "primary_source": "BW Businessworld",
   "cluster_key": "WAAREEENER|OTHER|10%-govt-green-hydrogen-push-use",
   "is_international": false,
   "tags": [],
   "first_seen": "2026-12-02T03:03:32.193603+00:00",
-  "last_updated": "2026-12-02T03:03:32.193686+00:00",
+  "last_updated": "2026-12-03T08:05:16.584089+00:00",
   "event_history": [
     {
       "timestamp": "2026-12-02T03:03:32.193676+00:00",
       "change": "created",
       "detail": "2 source(s) from 1 domain(s)"
+    },
+    {
+      "timestamp": "2026-12-03T08:05:16.584049+00:00",
+      "change": "sources added",
+      "detail": "KNN India"
+    },
+    {
+      "timestamp": "2026-12-03T08:05:16.584077+00:00",
+      "change": "categories added",
+      "detail": "REGULATORY"
+    },
+    {
+      "timestamp": "2026-12-03T08:05:16.584084+00:00",
+      "change": "impact raised",
+      "detail": "WAAREEENER 0 -> 4"
     }
   ],
   "price_reaction": {}

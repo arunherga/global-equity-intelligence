@@ -10,46 +10,90 @@
   "stocks": {
     "RAVEL": {
       "ticker": "RAVEL",
-      "relationship": "SECTOR",
+      "relationship": "INDIRECT_STRONG",
       "impact_score": 0,
       "impact_band": "NOISE",
-      "direction": "NEUTRAL",
-      "confidence": 0.28,
+      "direction": "NEGATIVE",
+      "confidence": 0.35,
       "business_impacts": [
         "REVENUE",
-        "DEMAND"
+        "DEMAND",
+        "INPUT_COST"
       ],
       "time_horizon": "MEDIUM_TERM",
       "exposures": [
         {
-          "exposure_type": "INDUSTRY",
-          "term": "premium beauty",
-          "relationship": "SECTOR",
-          "weight": 2.0,
-          "detail": "in headline"
+          "exposure_type": "COMMODITY",
+          "term": "specialty chemicals",
+          "relationship": "INDIRECT",
+          "weight": 3.0,
+          "detail": "input commodity; in headline"
         }
       ],
       "score_reasons": [
-        "+1 Industry-level relevance",
+        "+3 Close, specific exposure to this company",
         "+2 Earnings or guidance at a related company",
-        "+2 International market development",
-        "-3 Passing mention without a quantified development",
         "-7 Syndicated market-research advertisement, not a development",
         "-2 Single unverified source"
       ],
       "direction_reasons": [
-        "No company-specific directional signal"
+        "specialty chemicals is an input cost and is moving up"
       ],
       "confidence_reasons": [
         "best source quality 3/10",
-        "sector relationship",
+        "indirect strong relationship",
         "no quantified financial implication"
       ],
       "watch_next": [
         "assumptions behind the guidance",
-        "execution track record"
+        "execution track record",
+        "specialty chemicals over the next few weeks"
       ],
-      "why_it_matters": "This is industry-level news rather than company news via its industry exposure to premium beauty. The parts of the business most likely touched are revenue, demand. Classified as guidance.",
+      "why_it_matters": "This reaches the company through a close, specific exposure via its commodity exposure to specialty chemicals. The parts of the business most likely touched are revenue, demand, input cost. Classified as guidance.",
+      "ai_analysis": null
+    },
+    "SUPRIYA": {
+      "ticker": "SUPRIYA",
+      "relationship": "INDIRECT_STRONG",
+      "impact_score": 0,
+      "impact_band": "NOISE",
+      "direction": "NEGATIVE",
+      "confidence": 0.35,
+      "business_impacts": [
+        "REVENUE",
+        "DEMAND",
+        "INPUT_COST"
+      ],
+      "time_horizon": "MEDIUM_TERM",
+      "exposures": [
+        {
+          "exposure_type": "COMMODITY",
+          "term": "specialty chemicals",
+          "relationship": "INDIRECT",
+          "weight": 3.0,
+          "detail": "input commodity; in headline"
+        }
+      ],
+      "score_reasons": [
+        "+3 Close, specific exposure to this company",
+        "+2 Earnings or guidance at a related company",
+        "-7 Syndicated market-research advertisement, not a development",
+        "-2 Single unverified source"
+      ],
+      "direction_reasons": [
+        "specialty chemicals is an input cost and is moving up"
+      ],
+      "confidence_reasons": [
+        "best source quality 3/10",
+        "indirect strong relationship",
+        "no quantified financial implication"
+      ],
+      "watch_next": [
+        "assumptions behind the guidance",
+        "execution track record",
+        "specialty chemicals over the next few weeks"
+      ],
+      "why_it_matters": "This reaches the company through a close, specific exposure via its commodity exposure to specialty chemicals. The parts of the business most likely touched are revenue, demand, input cost. Classified as guidance.",
       "ai_analysis": null
     }
   },
@@ -63,21 +107,46 @@
       "published": "2026-11-12T05:26:08+00:00",
       "is_official": false,
       "quality": 3
+    },
+    {
+      "title": "Corn Steep Liquor Market Forecast to 2035: Fermentation Demand for Bio-Specialty Chemicals Drives Growth",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNYS1Lb1VrME9IWTdFQ0FNbk84OTNRUzVacktlZE44Tm5QRGpNUUNCYjJ3WHhQRFJDSjdMWERaOWVnczFheTNTUlpqQV9tX2R5Y0JZWEgySFVyQ3p0VXFTRjBPTEkyZXZHc0xkVUI0RUNBZlNlZTQ0QV83ZXpyU2xSZmVKcWh6VXVEeEZIMFRYa1IxU2NIY2h4WG5NanhmSnB3WEEzUGdTX0lVeXVvajZJQ2J5WHc5UDdlWkRVazY2T3E4bmo1MjJYQVJxbktLQQ",
+      "source_name": "IndexBox",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-03T05:26:04+00:00",
+      "is_official": false,
+      "quality": 3
     }
   ],
-  "article_count": 1,
+  "article_count": 2,
   "source_count": 1,
   "primary_source": "IndexBox",
   "cluster_key": "RAVEL|GUIDANCE+INDUSTRY_DEMAND|2035-astaxanthin-beauty-from-within-forecast-market-premium",
   "is_international": true,
   "tags": [],
   "first_seen": "2026-11-12T15:33:57.837241+00:00",
-  "last_updated": "2026-11-12T15:33:57.837328+00:00",
+  "last_updated": "2026-12-03T08:07:22.029108+00:00",
   "event_history": [
     {
       "timestamp": "2026-11-12T15:33:57.837318+00:00",
       "change": "created",
       "detail": "1 source(s) from 1 domain(s)"
+    },
+    {
+      "timestamp": "2026-12-03T08:07:22.029080+00:00",
+      "change": "sources added",
+      "detail": "IndexBox"
+    },
+    {
+      "timestamp": "2026-12-03T08:07:22.029097+00:00",
+      "change": "direction changed",
+      "detail": "RAVEL NEUTRAL -> NEGATIVE"
+    },
+    {
+      "timestamp": "2026-12-03T08:07:22.029104+00:00",
+      "change": "stock added",
+      "detail": "SUPRIYA (INDIRECT_STRONG)"
     }
   ],
   "price_reaction": {}

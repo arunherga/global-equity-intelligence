@@ -5,58 +5,54 @@
   "event_date": "2026-11-28",
   "event_types": [
     "IMPORT_RESTRICTION",
-    "EXPORT_RESTRICTION"
+    "EXPORT_RESTRICTION",
+    "OTHER"
   ],
   "stocks": {
     "MSTCLTD": {
       "ticker": "MSTCLTD",
-      "relationship": "INDIRECT",
-      "impact_score": 3,
-      "impact_band": "LOW",
-      "direction": "UNCERTAIN",
-      "confidence": 0.15,
+      "relationship": "SECTOR",
+      "impact_score": 0,
+      "impact_band": "NOISE",
+      "direction": "POSITIVE",
+      "confidence": 0.28,
       "business_impacts": [
-        "EXPORTS",
-        "REGULATION",
-        "PRICING"
+        "SUPPLY"
       ],
       "time_horizon": "UNKNOWN",
       "exposures": [
         {
-          "exposure_type": "COMMODITY",
-          "term": "aluminium scrap",
-          "relationship": "INDIRECT",
-          "weight": 2.5,
-          "detail": "throughput commodity; in headline"
+          "exposure_type": "SUPPLIER",
+          "term": "recyclers",
+          "relationship": "SECTOR",
+          "weight": 1.0,
+          "detail": "generic role; in headline"
         },
         {
           "exposure_type": "GEOGRAPHY",
           "term": "India",
           "relationship": "WEAK",
-          "weight": 0.2,
-          "detail": ""
+          "weight": 0.7,
+          "detail": "in headline"
         }
       ],
       "score_reasons": [
-        "+2 Indirect but real exposure",
-        "+4 Material international trade or tariff policy",
-        "+2 International market development",
-        "-3 Speculative or unconfirmed report",
+        "+1 Industry-level relevance",
+        "-3 Passing mention without a quantified development",
         "-2 Single unverified source"
       ],
       "direction_reasons": [
-        "No clear directional signal in the available text"
+        "a platform or supplier the company depends on is investing"
       ],
       "confidence_reasons": [
         "best source quality 3/10",
-        "indirect relationship",
-        "no quantified financial implication",
-        "speculative language"
+        "sector relationship",
+        "no quantified financial implication"
       ],
       "watch_next": [
-        "aluminium scrap over the next few weeks"
+        "supply terms from recyclers"
       ],
-      "why_it_matters": "This reaches the company indirectly via its commodity, geography exposure to aluminium scrap, and India. The parts of the business most likely touched are exports, regulation, pricing. Classified as export restriction.",
+      "why_it_matters": "This is industry-level news rather than company news via its geography, supplier exposure to recyclers, and India. The parts of the business most likely touched are supply. Classified as other.",
       "ai_analysis": null
     },
     "WAAREEENER": {
@@ -171,16 +167,26 @@
       "published": "2026-12-02T01:44:00+00:00",
       "is_official": false,
       "quality": 3
+    },
+    {
+      "title": "India Aluminium Recyclers Seek Scrap Duty Relief",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE02N2V1bFBDSzVKM2lMdUcydzRZSDIwNkdfSF9XZGgyaGpYXzM1bWdQRDFyOEloTUZDOTF4a29QNGtJRkt5ZkVBaktVRTNteEFDNGtSU0xJeW5kRkttczZLc2NqU2JlN3Q4TmZNWi1ZSjRNZDJyQk9pdnBB",
+      "source_name": "urbanacres.in",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-03T07:07:33+00:00",
+      "is_official": false,
+      "quality": 3
     }
   ],
-  "article_count": 6,
+  "article_count": 7,
   "source_count": 1,
   "primary_source": "TradingView",
   "cluster_key": "MSTCLTD+WAAREEENER|EXPORT_RESTRICTION+IMPORT_RESTRICTION|duty-import-india-recyclers-seek-zero",
   "is_international": true,
   "tags": [],
   "first_seen": "2026-11-28T15:51:31.757946+00:00",
-  "last_updated": "2026-12-02T03:10:42.310936+00:00",
+  "last_updated": "2026-12-03T08:07:36.471966+00:00",
   "event_history": [
     {
       "timestamp": "2026-11-28T15:51:31.758053+00:00",
@@ -211,6 +217,21 @@
       "timestamp": "2026-12-02T03:10:42.310930+00:00",
       "change": "impact raised",
       "detail": "MSTCLTD 0 -> 3"
+    },
+    {
+      "timestamp": "2026-12-03T08:07:36.471940+00:00",
+      "change": "sources added",
+      "detail": "urbanacres.in"
+    },
+    {
+      "timestamp": "2026-12-03T08:07:36.471952+00:00",
+      "change": "categories added",
+      "detail": "OTHER"
+    },
+    {
+      "timestamp": "2026-12-03T08:07:36.471960+00:00",
+      "change": "direction changed",
+      "detail": "MSTCLTD UNCERTAIN -> POSITIVE"
     }
   ],
   "price_reaction": {}

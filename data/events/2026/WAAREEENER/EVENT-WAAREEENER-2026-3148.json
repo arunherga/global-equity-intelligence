@@ -10,10 +10,10 @@
     "WAAREEENER": {
       "ticker": "WAAREEENER",
       "relationship": "INDIRECT_STRONG",
-      "impact_score": 1,
-      "impact_band": "NOISE",
+      "impact_score": 7,
+      "impact_band": "RELEVANT",
       "direction": "UNCERTAIN",
-      "confidence": 0.46,
+      "confidence": 0.68,
       "business_impacts": [
         "PRICING",
         "INPUT_COST"
@@ -30,13 +30,15 @@
       ],
       "score_reasons": [
         "+3 Close, specific exposure to this company",
-        "-2 Single unverified source"
+        "+2 International market development",
+        "+2 3 independent sources"
       ],
       "direction_reasons": [
         "No clear directional signal in the available text"
       ],
       "confidence_reasons": [
-        "best source quality 3/10",
+        "best source quality 6/10",
+        "3 independent sources",
         "indirect strong relationship",
         "financial implication is quantified"
       ],
@@ -60,21 +62,71 @@
       "published": "2026-11-20T12:19:23+00:00",
       "is_official": false,
       "quality": 3
+    },
+    {
+      "title": "US module prices reach over $0.40/W after Section 232 rules",
+      "url": "https://www.pv-magazine.com/2026/12/02/u-s-module-prices-reach-over-0-40-per-watt-after-section-232-rules-as-global-oversupply-hits-430-gw-to-1190-gw",
+      "source_name": "PV Magazine",
+      "source_domain": "pv-magazine.com",
+      "source_type": "specialized_trade_publication",
+      "published": "2026-12-02T15:31:32+00:00",
+      "is_official": false,
+      "quality": 6
+    },
+    {
+      "title": "US module prices reach over $0.40/W after Section 232 rules",
+      "url": "https://www.pv-magazine-india.com/2026/12/03/us-module-prices-reach-over-0-40-w-after-section-232-rules",
+      "source_name": "PV Magazine India",
+      "source_domain": "pv-magazine-india.com",
+      "source_type": "specialized_trade_publication",
+      "published": "2026-12-03T05:30:00+00:00",
+      "is_official": false,
+      "quality": 6
+    },
+    {
+      "title": "U.S. module prices reach over $0.40 per watt after Section 232 rules as global oversupply hits 430 GW to 1,190 GW",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPU0pTWlJLVm9yTVlZUVJWSEk5b0dXTk5RQW0zdFpXc0JiNDJZbnlwMnJ2WHBjZTFXemg2ZjYwZTdZcHJKamFrUDNra2xUMmJ5R2pBSnNNeGxZcjZqUU1ndEl0YjcyS2NpZHdRa19qWnBoOGJhei1MSUY0YktZZC1Td2puSFhwcE4tWTVfdHd5emltQUhXbE9JMlNHN2NUREgyWE43V2hiY2FxQVJ4bzVNbURKVUtXeTRDTnVqZUdrMHY3cFRzYjZiMVM0R2hOWVpvNDdGWG9NS3dzWTVTMXhCWWtYRlM",
+      "source_name": "pv magazine USA",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-02T13:56:11+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "US module prices reach over $0.40/W after Section 232 rules",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOMU52QXJpbE1yY203d2c2TFEzejlDcXRoZFR5dmhrWjhCU2RiSFpQS0ZkVUJkaDdKT3EyY3dfQlFkU3JwVHVrQk9xUVo4ZHdmRUVFaE1wcFZ3RWpuZ01PaEVoUzdQaF9hWkZFc0R6a1ZxSzdRdHhIZjg0OERMZXA0RGRsM1FZNUVLTGRYUC13WFd3SE1QWHcydXNMdE53X18tb2U5UnB6ZmE5SUdsTFNLS3FSWEdWbFMxYlhtYUVjYm1DcDBhQ21zREgwb2tGOXFfOVhTWDUzWURXSEo1Y09oYVpScnA",
+      "source_name": "pv magazine Global",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-02T15:49:19+00:00",
+      "is_official": false,
+      "quality": 3
     }
   ],
-  "article_count": 1,
-  "source_count": 1,
+  "article_count": 5,
+  "source_count": 3,
   "primary_source": "PV Tech",
   "cluster_key": "WAAREEENER|COMMODITY|232-module-price-rise-section-usa",
-  "is_international": false,
+  "is_international": true,
   "tags": [],
   "first_seen": "2026-11-20T15:45:52.790563+00:00",
-  "last_updated": "2026-11-20T15:45:52.790627+00:00",
+  "last_updated": "2026-12-03T08:04:42.162131+00:00",
   "event_history": [
     {
       "timestamp": "2026-11-20T15:45:52.790616+00:00",
       "change": "created",
       "detail": "1 source(s) from 1 domain(s)"
+    },
+    {
+      "timestamp": "2026-12-03T08:04:42.162107+00:00",
+      "change": "sources added",
+      "detail": "PV Magazine, PV Magazine India, pv magazine Global, pv magazine USA"
+    },
+    {
+      "timestamp": "2026-12-03T08:04:42.162125+00:00",
+      "change": "impact raised",
+      "detail": "WAAREEENER 1 -> 7"
     }
   ],
   "price_reaction": {}

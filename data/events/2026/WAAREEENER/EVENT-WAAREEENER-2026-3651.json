@@ -4,30 +4,22 @@
   "summary": "Adani Green Energy signs agreements to sell 10,258 MWh of stored power Business Standard",
   "event_date": "2026-11-30",
   "event_types": [
-    "CONTRACT_WIN"
+    "CONTRACT_WIN",
+    "OTHER"
   ],
   "stocks": {
     "WAAREEENER": {
       "ticker": "WAAREEENER",
-      "relationship": "INDIRECT_STRONG",
-      "impact_score": 9,
-      "impact_band": "HIGH",
-      "direction": "MIXED",
-      "confidence": 0.35,
+      "relationship": "INDIRECT",
+      "impact_score": 0,
+      "impact_band": "NOISE",
+      "direction": "UNCERTAIN",
+      "confidence": 0.3,
       "business_impacts": [
-        "REVENUE",
-        "COMPETITION",
         "CUSTOMERS"
       ],
-      "time_horizon": "MEDIUM_TERM",
+      "time_horizon": "UNKNOWN",
       "exposures": [
-        {
-          "exposure_type": "COMPETITOR",
-          "term": "Adani Green Energy",
-          "relationship": "INDIRECT",
-          "weight": 2.5,
-          "detail": "in headline"
-        },
         {
           "exposure_type": "CUSTOMER",
           "term": "Adani",
@@ -37,46 +29,22 @@
         }
       ],
       "score_reasons": [
-        "+3 Close, specific exposure to this company",
-        "+2 Order activity at a related company",
-        "+3 Strategically important competitor development",
-        "+3 Development at a known counterparty (Adani)",
+        "+2 Indirect but real exposure",
         "-2 Single unverified source"
       ],
       "direction_reasons": [
-        "Positive and negative effects both present",
-        "a competitor (Adani Green Energy) is doing well",
-        "a customer's business is strengthening"
+        "No clear directional signal in the available text"
       ],
       "confidence_reasons": [
         "best source quality 3/10",
-        "indirect strong relationship",
+        "indirect relationship",
         "no quantified financial implication"
       ],
       "watch_next": [
-        "Adani Green Energy's follow-up announcements",
         "order flow from Adani"
       ],
-      "why_it_matters": "This reaches the company through a close, specific exposure via its competitor, customer exposure to Adani Green Energy, and Adani. The parts of the business most likely touched are revenue, competition, customers. Classified as contract win.",
-      "ai_analysis": {
-        "provider": "gemini",
-        "model": "gemini-3.5-flash",
-        "revenue_effect": "Unclear in the short term. While growing battery storage capacity accelerates overall utility-scale solar-plus-storage deployment and expands total addressable market (TAM) for PV modules, it is unknown whether Adani Green will procure solar modules from Waaree Energies or rely on internal sourcing from sister company Adani Solar.",
-        "margin_effect": "Unclear. Demand shifts toward integrated solar-plus-storage projects may place pricing pressure on standalone module manufacturers, though demand for higher-efficiency, premium modules could offer modest margin protection.",
-        "cost_effect": "Negligible direct impact on Waaree's module manufacturing input costs, though increased industry-wide demand for battery storage integrated equipment may alter supply chain logistics and balance-of-system integration costs if Waaree expands into turnkey solutions.",
-        "competitive_effect": "Slightly negative to neutral. Adani Green's milestone reinforces the competitive advantage of vertically integrated developers with in-house module manufacturing capabilities (Adani Solar), potentially limiting third-party module suppliers like Waaree from winning large-scale Adani utility contracts.",
-        "regulatory_effect": "Neutral to positive. Successful execution of large-scale battery energy storage system (BESS) power supply agreements (PSAs) supports India's regulatory push for round-the-clock (RTC) renewable energy and grid stability standards.",
-        "short_term": "Minimal direct operational impact over 0-3 months, as storage agreement execution spans longer delivery timelines and module procurement schedules remain to be confirmed.",
-        "medium_long_term": "Accelerates domestic market transition toward round-the-clock (RTC) solar-plus-storage projects over 3+ years, expanding overall demand for high-wattage, reliable modules while favoring integrated module-and-storage vendors.",
-        "second_order_effects": "Rising adoption of grid-scale storage could prompt utility developers to demand specialized high-bifaciality solar modules designed to optimize battery charging windows, driving product mix shifts for manufacturers like Waaree.",
-        "key_uncertainty": "Whether Adani Green will source the underlying solar PV module capacity for these storage projects from third-party domestic suppliers like Waaree Energies or rely exclusively on Adani Solar's in-house manufacturing capacity.",
-        "monitor_next": [
-          "Module supply contract announcements for the solar capacity linked to Adani Green's 10,258 MWh BESS projects",
-          "Waaree Energies' order book growth and wins in the utility-scale solar-plus-storage segment",
-          "Capacity expansion and internal capture rates of Adani Solar relative to Adani Green's development portfolio",
-          "Tender requirements from SECI and state DISCOMs regarding domestic content requirement (DCR) rules for BESS-paired solar projects"
-        ]
-      }
+      "why_it_matters": "This reaches the company indirectly via its customer exposure to Adani. The parts of the business most likely touched are customers. Classified as other.",
+      "ai_analysis": null
     }
   },
   "sources": [
@@ -139,16 +107,26 @@
       "published": "2026-12-01T08:16:29+00:00",
       "is_official": false,
       "quality": 3
+    },
+    {
+      "title": "Adani Green Signs Battery Storage Agreements Covering 10,258 MWh",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE03d1B0NXJXMUpYVnowdXgyZTA1ZnlSSzAxa05zRTh5QjVjQ1RnV19YaUtyWjQ2MDhBYTZfc2xzd3NmWVVDbkZydVBZMVl2MWZ4N0NMQ2RQRWhpM0gzenZXRll1MVVyME1EaGdQWWgxTEhJXzJlUzFLWlhOTQ",
+      "source_name": "Business Outreach Magazine",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-02T16:55:46+00:00",
+      "is_official": false,
+      "quality": 3
     }
   ],
-  "article_count": 6,
+  "article_count": 7,
   "source_count": 1,
   "primary_source": "Rediff MoneyWiz",
   "cluster_key": "WAAREEENER|CONTRACT_WIN|adani-agreements-energy-green-sell-sign",
   "is_international": false,
   "tags": [],
   "first_seen": "2026-11-30T19:38:11.190893+00:00",
-  "last_updated": "2026-12-02T03:09:23.429065+00:00",
+  "last_updated": "2026-12-03T08:06:14.249954+00:00",
   "event_history": [
     {
       "timestamp": "2026-11-30T19:38:11.190973+00:00",
@@ -164,6 +142,21 @@
       "timestamp": "2026-12-02T03:09:23.429049+00:00",
       "change": "sources added",
       "detail": "ET EnergyWorld"
+    },
+    {
+      "timestamp": "2026-12-03T08:06:14.249925+00:00",
+      "change": "sources added",
+      "detail": "Business Outreach Magazine"
+    },
+    {
+      "timestamp": "2026-12-03T08:06:14.249941+00:00",
+      "change": "categories added",
+      "detail": "OTHER"
+    },
+    {
+      "timestamp": "2026-12-03T08:06:14.249949+00:00",
+      "change": "direction changed",
+      "detail": "WAAREEENER MIXED -> UNCERTAIN"
     }
   ],
   "price_reaction": {}
