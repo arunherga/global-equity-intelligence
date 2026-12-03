@@ -5,26 +5,35 @@
   "event_date": "2026-12-02",
   "event_types": [
     "GUIDANCE",
-    "EARNINGS"
+    "EARNINGS",
+    "INDUSTRY_DEMAND"
   ],
   "stocks": {
     "KSOLVES": {
       "ticker": "KSOLVES",
       "relationship": "INDIRECT_STRONG",
-      "impact_score": 8,
+      "impact_score": 10,
       "impact_band": "HIGH",
       "direction": "UNCERTAIN",
       "confidence": 0.46,
       "business_impacts": [
         "REVENUE",
+        "MARGIN",
         "DEMAND",
         "SUPPLY"
       ],
-      "time_horizon": "MEDIUM_TERM",
+      "time_horizon": "IMMEDIATE",
       "exposures": [
         {
           "exposure_type": "SUPPLIER",
           "term": "Salesforce",
+          "relationship": "INDIRECT",
+          "weight": 2.5,
+          "detail": "in headline"
+        },
+        {
+          "exposure_type": "SUPPLIER",
+          "term": "Snowflake",
           "relationship": "INDIRECT",
           "weight": 2.5,
           "detail": "in headline"
@@ -42,6 +51,7 @@
         "+2 Earnings or guidance at a related company",
         "+3 Development at a known counterparty (Salesforce)",
         "+2 International market development",
+        "+2 Major industry-level development",
         "-2 Single unverified source"
       ],
       "direction_reasons": [
@@ -53,12 +63,31 @@
         "financial implication is quantified"
       ],
       "watch_next": [
-        "assumptions behind the guidance",
-        "execution track record",
-        "supply terms from Salesforce"
+        "margin trend versus the previous quarter",
+        "management commentary on demand",
+        "order book or loan book disclosure",
+        "any guidance change"
       ],
-      "why_it_matters": "This reaches the company through a close, specific exposure via its supplier, technology exposure to Salesforce, and Salesforce. The parts of the business most likely touched are revenue, demand, supply. Classified as guidance.",
-      "ai_analysis": null
+      "why_it_matters": "This reaches the company through a close, specific exposure via its supplier exposure to Salesforce, and Snowflake. The parts of the business most likely touched are revenue, margin, demand. Classified as earnings.",
+      "ai_analysis": {
+        "provider": "gemini",
+        "model": "gemini-3.5-flash",
+        "revenue_effect": "Mixed impact; potential deceleration in Salesforce-related consulting revenue if enterprise clients delay CRM implementations, partially offset by accelerating growth in Snowflake data engineering and integration services.",
+        "margin_effect": "Unclear; potential gross margin compression if Salesforce project bench time increases, though high demand for specialized Snowflake and AI talent could support premium pricing.",
+        "cost_effect": "Increased operating costs driven by upskilling programs to pivot software engineers from traditional Salesforce practices toward Snowflake and emerging AI platforms.",
+        "competitive_effect": "Ksolves' multi-platform exposure (both Salesforce and Snowflake) provides a competitive hedge compared to pure-play Salesforce system integrators, allowing it to capture budget shifts toward data and AI workloads.",
+        "regulatory_effect": "None identified from this earnings event.",
+        "short_term": "Clients may lengthen sales cycles and scrutinize budgets for core Salesforce rollout projects, while interest and pipeline for Snowflake-based data solutions may see immediate uplift.",
+        "medium_long_term": "A potential shift in Ksolves' revenue mix toward data architecture, AI integration, and Snowflake practice areas, reducing historical dependency on traditional Salesforce ecosystem growth.",
+        "second_order_effects": "Internal reallocation of technical staff from Salesforce implementation teams to Snowflake and AI practices, alongside increased pressure to bundle CRM and data analytics offerings.",
+        "key_uncertainty": "Whether Salesforce's weak guidance reflects broader IT spending cuts across enterprise clients or a specific shift in client capital allocation toward data platforms like Snowflake.",
+        "monitor_next": [
+          "Ksolves' quarterly revenue breakdown and growth rates across its Salesforce vs. Snowflake practices.",
+          "Management commentary from Ksolves regarding deal sign-off timelines and pipeline conversion.",
+          "Salesforce's subsequent enterprise bookings and adoption metrics for its AI products.",
+          "Snowflake's net revenue retention rate and consumption trends among system integrator partners."
+        ]
+      }
     }
   },
   "sources": [
@@ -111,16 +140,76 @@
       "published": "2026-12-02T21:03:40+00:00",
       "is_official": false,
       "quality": 3
+    },
+    {
+      "title": "Salesforce Stock Falls 11% on Weak Forecast as Snowflake Jumps: What Software Earnings Say About AI Demand",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQTFZldVBkYW1JMC1RMkZLSl9CdEFLaFdwNzdKTFRyMjV2U2FqaWs5QWJnQVo5anQwSHFROUxwVy1rR1ZVZWxzTG11d3F2NUtpVHd2MFJpYng4cU5QYVMtTHVqa0tSMllObElxQmxBZ0RBYWVSWGxJMEZtRWVmM0UzVjQ4YkZ5UkdUdTRjd3VSMXdEejE2NTlVZWNYbVFpbVhC",
+      "source_name": "Admirals",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-03T10:45:47+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "Salesforce Stock Plunges 10% After Earnings: What Spooked Wall Street?",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQbTdUQ1RTMkY0cnJnRmRBVXJ5eGFzUXNGNndETmpHTkc0SEpxOTd0M1RKOXZMa3hUUGR1WkdxLTJGUld4a3Vvb3V0Q0UzRHdLcWxreDFmRlRKOVRfLWp2dFBHb01sU3BnVEYyLXo2bVY5VzRWY0JOenQ5OWJnc0duOERCZkd1X0FReE9sS1IwaHk5dnJkU09mYkFqYWtYTk9LMDJvN2N1blVMUUNUZndvWHR30gGyAUFVX3lxTFBtN1RDVFMyRjRycmdGZEFVcnl4YXNRc0Y2d0ROakdORzRISnE5N3QzVEo5dkxreFRQZHVaR3EtMkZSV3hrdW9vdXRDRTNEd0txbGt4MWZGVEo5VF8tanZ0UEdvTWxTcGdURjItejZtVjlXNFZjQk56dDk5YmdzR244REJmR3VfQVF4T2xLUjBoeTl2cmRTT2ZiQWpha1hOT0swMm83Y3VuVUxRQ1Rmd29YdHc",
+      "source_name": "Coinpedia",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-03T12:38:36+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "Salesforce Stock Tumbles After Weak Q4 Forecast Overshadows Earnings Beat",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPbDZsRThSQzBvQTdHM1Z6OVFqYU1hbkF5ZkdfVWlCdmxGNDEtV1R0S0ZwUWtyTVdObjJFZTRwWUpKd2tJNzJDdVFKYlVPVWZhUGRQNVJPOTlDY2hSR0tRUTdIbFlRTXkzbTZaM1VVNTlFWkJwb2E1LUxSZkNFM1NZZ0ZFWE1PZXlJbWxBZk1xOFY1cWpRSVVOUjNsaVFWZw",
+      "source_name": "Yahoo Finance",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-03T11:17:39+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "Salesforce shares fall after earnings, company files shelf registration",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQYTRvM3JtbHZmNC1uRXFGbW5lWkdLX2VOLWNncWVUWm0zSHZjLWdOSUdzSHItSG9rbEFmQml0ci16NERZWU4yVlhTclJnbTUzM1lHZ01SR0cybDgzRFRvUTZNdGE3a19lS1ROYUpUdWxRMWtKT25CSUVBMzN6bVZ4UTNRWnJQQUJlWGhCeXdabVUyT1NoZ0NLcXVxMUdRbV9acGhQOHFxbkdhWDMyU0NtcEtuR2RYREs1SDNCcm1NSnZOWUdSUkp1RjBwTm5LQQ",
+      "source_name": "TradingView",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-03T11:25:53+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "Salesforce stock sinks on weak earnings and revenue forecast",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQWS1fS25QR0N6NldWZnJMYW1mNXJ4XzlDVzlsM3B2b19YcG5HVmxLbFhnVEVVdERIaFFxRFZxYXJSbjh5MjhDT1lnV2VmWFlKZ3dsaEgyc29aN29MS25ISDd0a0UzOWw4SFFfTUxwME9NY2dGUXJ6aHJuZkotdDVVc19PNW1CaE1hWUttNm9jeGhlR0RKVmItMnpJN0hfRVFIeFd5YmtR",
+      "source_name": "CNBC",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-03T11:45:20+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "Sam Altman Showed Up on Salesforce’s Earnings Call. CRM Stock Still Sank 10% - 24/7 Wall St.",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQbnVpQ0RMZEZINmh5ZXNQY2NFZTZ3VzY1WUdOZWRTWnVob1JDQVJfVmw4aFFtakVkbnBfbzRCWDJ2T2RRVTNVYWJfRGp4cjFDYnVmN3psOVMycnl0MW9ZUGtjUFRJN29IZlZhcVRpU1ZhYUJIRm0wT1prMDZOaTlib3RfQTh6eWVhNE93QkhJX0Vjd3pfNUFoYV9wNEEteENwX3FaTS1GUEFhMWYzX2lLNDRyM2o3OEhp",
+      "source_name": "24/7 Wall St.",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-03T12:57:00+00:00",
+      "is_official": false,
+      "quality": 3
     }
   ],
-  "article_count": 5,
+  "article_count": 11,
   "source_count": 1,
   "primary_source": "The Tech Buzz",
   "cluster_key": "KSOLVES|GUIDANCE|11%-fall-forecast-salesforce-share-weak",
   "is_international": true,
   "tags": [],
   "first_seen": "2026-12-03T07:52:18.196474+00:00",
-  "last_updated": "2026-12-03T08:06:28.185238+00:00",
+  "last_updated": "2026-12-03T16:18:05.951009+00:00",
   "event_history": [
     {
       "timestamp": "2026-12-03T07:52:18.196555+00:00",
@@ -136,6 +225,21 @@
       "timestamp": "2026-12-03T08:06:28.185230+00:00",
       "change": "categories added",
       "detail": "EARNINGS"
+    },
+    {
+      "timestamp": "2026-12-03T16:18:05.950985+00:00",
+      "change": "sources added",
+      "detail": "24/7 Wall St., Admirals, CNBC, Coinpedia"
+    },
+    {
+      "timestamp": "2026-12-03T16:18:05.950997+00:00",
+      "change": "categories added",
+      "detail": "INDUSTRY_DEMAND"
+    },
+    {
+      "timestamp": "2026-12-03T16:18:05.951004+00:00",
+      "change": "impact raised",
+      "detail": "KSOLVES 8 -> 10"
     }
   ],
   "price_reaction": {}

@@ -115,6 +115,55 @@
           "Operational capacity and contracted power purchase agreement (PPA) pipeline of BluPine Energy."
         ]
       }
+    },
+    "WAAREEENER": {
+      "ticker": "WAAREEENER",
+      "relationship": "INDIRECT_STRONG",
+      "impact_score": 6,
+      "impact_band": "RELEVANT",
+      "direction": "UNCERTAIN",
+      "confidence": 0.46,
+      "business_impacts": [
+        "BALANCE_SHEET",
+        "REVENUE",
+        "CUSTOMERS"
+      ],
+      "time_horizon": "LONG_TERM",
+      "exposures": [
+        {
+          "exposure_type": "CUSTOMER",
+          "term": "SECI",
+          "relationship": "INDIRECT",
+          "weight": 2.5,
+          "detail": "in headline"
+        },
+        {
+          "exposure_type": "GEOGRAPHY",
+          "term": "India",
+          "relationship": "WEAK",
+          "weight": 0.7,
+          "detail": "in headline"
+        }
+      ],
+      "score_reasons": [
+        "+3 Close, specific exposure to this company",
+        "+2 Acquisition, merger or divestiture",
+        "+3 Development at a known counterparty (SECI)",
+        "-2 Single unverified source"
+      ],
+      "direction_reasons": [
+        "ACQUISITION cuts both ways — growth against capital, cost or execution risk"
+      ],
+      "confidence_reasons": [
+        "best source quality 3/10",
+        "indirect strong relationship",
+        "financial implication is quantified"
+      ],
+      "watch_next": [
+        "order flow from SECI"
+      ],
+      "why_it_matters": "This reaches the company through a close, specific exposure via its customer, geography exposure to SECI, and India. The parts of the business most likely touched are balance sheet, revenue, customers. Classified as acquisition.",
+      "ai_analysis": null
     }
   },
   "sources": [
@@ -157,16 +206,26 @@
       "published": "2026-12-01T04:58:34+00:00",
       "is_official": false,
       "quality": 3
+    },
+    {
+      "title": "Coal India and SECI Explore Joint Bid to Acquire BluPine Energy in Potential $1.8 Billion Deal",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQQlVkNlVNRW01R0hKa2poU1pEV2FtR0MxOHBTZXV0dFNUZ1NXVlR3Xy1GN05ZY2JBRUpnQ29mNWpuYlIyNFJfSER3bWxLZlJxN0UzbU1ORGY0WXFFMnUwdEtMamR0MGNwckt6bGtjVTA5Yk1GLXU0aXc5bGpkc2RPS1dSQldHOERvOWVEcUxQWEF1bTRYVWZJWDlaU3Z2c1ZNd19pUndjb2FVdmVR",
+      "source_name": "Indian Masterminds",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-03T10:33:07+00:00",
+      "is_official": false,
+      "quality": 3
     }
   ],
-  "article_count": 4,
+  "article_count": 5,
   "source_count": 2,
   "primary_source": "Livemint Companies",
   "cluster_key": "COALINDIA+MSTCLTD|ACQUISITION|actis-owned-blupine-coal-enters-india-race",
   "is_international": false,
   "tags": [],
   "first_seen": "2026-11-30T19:33:39.276202+00:00",
-  "last_updated": "2026-12-02T03:08:52.507685+00:00",
+  "last_updated": "2026-12-03T16:18:04.372524+00:00",
   "event_history": [
     {
       "timestamp": "2026-11-30T19:33:39.276274+00:00",
@@ -182,6 +241,16 @@
       "timestamp": "2026-12-02T03:08:52.507668+00:00",
       "change": "sources added",
       "detail": "Venture Intelligence News"
+    },
+    {
+      "timestamp": "2026-12-03T16:18:04.372501+00:00",
+      "change": "sources added",
+      "detail": "Indian Masterminds"
+    },
+    {
+      "timestamp": "2026-12-03T16:18:04.372518+00:00",
+      "change": "stock added",
+      "detail": "WAAREEENER (INDIRECT_STRONG)"
     }
   ],
   "price_reaction": {}

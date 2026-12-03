@@ -10,10 +10,10 @@
     "COALINDIA": {
       "ticker": "COALINDIA",
       "relationship": "SECTOR",
-      "impact_score": 0,
+      "impact_score": 1,
       "impact_band": "NOISE",
       "direction": "NEUTRAL",
-      "confidence": 0.28,
+      "confidence": 0.39,
       "business_impacts": [],
       "time_horizon": "UNKNOWN",
       "exposures": [
@@ -23,11 +23,18 @@
           "relationship": "SECTOR",
           "weight": 2.0,
           "detail": "in headline"
+        },
+        {
+          "exposure_type": "GEOGRAPHY",
+          "term": "Australia",
+          "relationship": "WEAK",
+          "weight": 0.9,
+          "detail": "in headline"
         }
       ],
       "score_reasons": [
         "+1 Industry-level relevance",
-        "-3 Passing mention without a quantified development",
+        "+2 International market development",
         "-2 Single unverified source"
       ],
       "direction_reasons": [
@@ -36,12 +43,12 @@
       "confidence_reasons": [
         "best source quality 3/10",
         "sector relationship",
-        "no quantified financial implication"
+        "financial implication is quantified"
       ],
       "watch_next": [
         "confirmation from an official or company source"
       ],
-      "why_it_matters": "This is industry-level news rather than company news via its industry exposure to mine expansion. Classified as other.",
+      "why_it_matters": "This is industry-level news rather than company news via its geography, industry exposure to mine expansion, and Australia. Classified as other.",
       "ai_analysis": null
     }
   },
@@ -65,16 +72,26 @@
       "published": "2026-11-24T07:35:40+00:00",
       "is_official": false,
       "quality": 3
+    },
+    {
+      "title": "Australia Approves the Biggest Coal Mine Expansion in NSW History, Letting Hunter Valley Operations Run to 2045",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQeVNwTlhqSW03aUpVMXFad2tsY2ZTSWgwakROcExFcFd0N0NMMndTaVN6R29YTnhXbjdpZ2ctWjNnNXdETUp1SWpKRHRqeGV2QXN3UGdPZHoza3RzZTFrajBnVFozNE5CTHZYekxMUmdlb2RxNFRJLTdFc1JmMmlVNXlyak5fc01UeXhXN0paRkJpVC1DRlFPa3B6SVpxYUlqQXNCM1ZOUURNLWtLbEtxWmEzdUwxVjh6LWMwdlBBMVNrc1pleEtUbmxldm95clNLX1NqYmlzT3g0M3NycjZVQ2N4MEdJUzdTZ0FV",
+      "source_name": "Nature World News",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-03T15:47:26+00:00",
+      "is_official": false,
+      "quality": 3
     }
   ],
-  "article_count": 2,
+  "article_count": 3,
   "source_count": 1,
   "primary_source": "Mirage News",
   "cluster_key": "COALINDIA|OTHER|approve-before-coal-expand-government-mine",
-  "is_international": false,
+  "is_international": true,
   "tags": [],
   "first_seen": "2026-11-24T01:53:01.863123+00:00",
-  "last_updated": "2026-11-24T18:06:43.069945+00:00",
+  "last_updated": "2026-12-03T16:18:47.248840+00:00",
   "event_history": [
     {
       "timestamp": "2026-11-24T01:53:01.863204+00:00",
@@ -85,6 +102,16 @@
       "timestamp": "2026-11-24T18:06:43.069931+00:00",
       "change": "sources added",
       "detail": "Echonetdaily"
+    },
+    {
+      "timestamp": "2026-12-03T16:18:47.248793+00:00",
+      "change": "sources added",
+      "detail": "Nature World News"
+    },
+    {
+      "timestamp": "2026-12-03T16:18:47.248832+00:00",
+      "change": "impact raised",
+      "detail": "COALINDIA 0 -> 1"
     }
   ],
   "price_reaction": {}

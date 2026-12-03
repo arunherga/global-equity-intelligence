@@ -9,23 +9,14 @@
   "stocks": {
     "TMB": {
       "ticker": "TMB",
-      "relationship": "INDIRECT",
-      "impact_score": 0,
-      "impact_band": "NOISE",
+      "relationship": "DIRECT",
+      "impact_score": 5,
+      "impact_band": "RELEVANT",
       "direction": "UNCERTAIN",
-      "confidence": 0.3,
-      "business_impacts": [
-        "COMPETITION"
-      ],
+      "confidence": 0.51,
+      "business_impacts": [],
       "time_horizon": "UNKNOWN",
       "exposures": [
-        {
-          "exposure_type": "COMPETITOR",
-          "term": "Federal Bank",
-          "relationship": "INDIRECT",
-          "weight": 2.5,
-          "detail": "in headline"
-        },
         {
           "exposure_type": "PRODUCT",
           "term": "deposits",
@@ -35,7 +26,8 @@
         }
       ],
       "score_reasons": [
-        "+2 Indirect but real exposure",
+        "+5 Direct company event",
+        "+2 Company appears in the headline",
         "-2 Single unverified source"
       ],
       "direction_reasons": [
@@ -43,13 +35,13 @@
       ],
       "confidence_reasons": [
         "best source quality 3/10",
-        "indirect relationship",
-        "no quantified financial implication"
+        "direct relationship",
+        "financial implication is quantified"
       ],
       "watch_next": [
-        "Federal Bank's follow-up announcements"
+        "confirmation from an official or company source"
       ],
-      "why_it_matters": "This reaches the company indirectly via its competitor, product exposure to Federal Bank, and deposits. The parts of the business most likely touched are competition. Classified as other.",
+      "why_it_matters": "This is news about the company itself. Classified as other.",
       "ai_analysis": null
     },
     "HDFCBANK": {
@@ -108,21 +100,41 @@
       "published": "2026-11-29T03:02:17+00:00",
       "is_official": false,
       "quality": 3
+    },
+    {
+      "title": "TMB Tax Savings Fixed Deposit: 5-Year Lock-In, 6.70% Rate, Deduction, TDS and DICGC",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQdmljV0hXb2NDeVFkMDhYVktNVmFYVTRqbFhGV3VwRGtabnR0Q3pFWnJXbkdZWm9yY0lUYmZUd3NFeFRGWDljSm9QamtDcFN5ODBMVkluektWb2o1RHBMOHZ5LVRrRlpSdDdCNWdHU1ZGZEVBSW9YdGVSVEt5UVNVd1NWVlBhQ0YxU3pzTzBNVkMxRmQtMGhueFk2MDIzZzVMaHpxYUlucFlodXFLWjFJNQ",
+      "source_name": "TaxGuru",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-03T08:50:56+00:00",
+      "is_official": false,
+      "quality": 3
     }
   ],
-  "article_count": 1,
+  "article_count": 2,
   "source_count": 1,
   "primary_source": "TaxGuru",
   "cluster_key": "HDFCBANK+TMB|OTHER|5-year-bank-deposit-federal-savings-tax",
   "is_international": false,
   "tags": [],
   "first_seen": "2026-11-29T15:48:42.980916+00:00",
-  "last_updated": "2026-11-29T15:48:42.980997+00:00",
+  "last_updated": "2026-12-03T16:17:48.121942+00:00",
   "event_history": [
     {
       "timestamp": "2026-11-29T15:48:42.980987+00:00",
       "change": "created",
       "detail": "1 source(s) from 1 domain(s)"
+    },
+    {
+      "timestamp": "2026-12-03T16:17:48.121921+00:00",
+      "change": "sources added",
+      "detail": "TaxGuru"
+    },
+    {
+      "timestamp": "2026-12-03T16:17:48.121937+00:00",
+      "change": "impact raised",
+      "detail": "TMB 0 -> 5"
     }
   ],
   "price_reaction": {}

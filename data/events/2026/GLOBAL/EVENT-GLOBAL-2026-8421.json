@@ -4,33 +4,55 @@
   "summary": "RBI Policy: Poll shows second 25-bps rate hike a given Dec, 50-bps a whisper Informist",
   "event_date": "2026-11-28",
   "event_types": [
-    "INTEREST_RATE"
+    "INTEREST_RATE",
+    "MACRO"
   ],
   "stocks": {
     "TMB": {
       "ticker": "TMB",
-      "relationship": "INDIRECT",
-      "impact_score": 0,
+      "relationship": "INDIRECT_STRONG",
+      "impact_score": 1,
       "impact_band": "NOISE",
       "direction": "MIXED",
-      "confidence": 0.3,
+      "confidence": 0.35,
       "business_impacts": [
         "MARGIN",
-        "DEMAND"
+        "DEMAND",
+        "PRICING"
       ],
       "time_horizon": "SHORT_TERM",
       "exposures": [
+        {
+          "exposure_type": "COMMODITY",
+          "term": "gold prices",
+          "relationship": "INDIRECT",
+          "weight": 2.5,
+          "detail": "throughput commodity; in headline"
+        },
         {
           "exposure_type": "REGULATION",
           "term": "RBI",
           "relationship": "INDIRECT",
           "weight": 2.3,
           "detail": "in headline"
+        },
+        {
+          "exposure_type": "INDUSTRY",
+          "term": "RBI monetary policy",
+          "relationship": "SECTOR",
+          "weight": 2.0,
+          "detail": "in headline"
+        },
+        {
+          "exposure_type": "INDUSTRY",
+          "term": "repo rate",
+          "relationship": "SECTOR",
+          "weight": 2.0,
+          "detail": "in headline"
         }
       ],
       "score_reasons": [
-        "+2 Indirect but real exposure",
-        "-2 Weak indirect connection",
+        "+3 Close, specific exposure to this company",
         "-2 Single unverified source"
       ],
       "direction_reasons": [
@@ -38,7 +60,7 @@
       ],
       "confidence_reasons": [
         "best source quality 3/10",
-        "indirect relationship",
+        "indirect strong relationship",
         "no quantified financial implication"
       ],
       "watch_next": [
@@ -47,7 +69,7 @@
         "credit demand response",
         "margin guidance"
       ],
-      "why_it_matters": "This reaches the company indirectly via its regulation exposure to RBI. The parts of the business most likely touched are margin, demand. Classified as interest rate.",
+      "why_it_matters": "This reaches the company through a close, specific exposure via its commodity, regulation exposure to gold prices, and RBI. The parts of the business most likely touched are margin, demand, pricing. Classified as interest rate.",
       "ai_analysis": null
     },
     "HDFCBANK": {
@@ -104,21 +126,126 @@
       "published": "2026-11-28T17:32:28+00:00",
       "is_official": false,
       "quality": 3
+    },
+    {
+      "title": "Indian shares extend losses on caution ahead of RBI policy; rate-sensitives drag",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNMU5qOHk2SkFPSEYtcGdET1RkNmlIVXVMLVI5Z29NRU9iT0NiVC05ejBGU2NydzRhVkxENDQ1VFdJVk1lY0pGd19VZmRqUjNDamVxckpsbTA0MDJzNHo2YWM0a19NS2xxc2lzMjVqbC0xVTlyeFdfakh5aVV3eVJla1VWY1hoRXdGS3k4aFl5UnRBa1p5MjRsWGUyNG5semFjNVM1aHczdmVpV2ozczMxeW85QV9VUQ",
+      "source_name": "Reuters",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-03T02:25:00+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "Nifty stages late recovery to close flat ahead of RBI monetary policy meet | EquityBulls",
+      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFB0aFhwWG1JaEFDNV9UaElwd3UySE5xZ0RRYVQ0UDltaFRJMUdOZWUzdzJVVFRpX0RSRGtr",
+      "source_name": "Howl.Link",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-03T12:08:14+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "PNB, SBI Share Prices Under Pressure as PSU Bank Stocks Extend Losses Ahead of RBI Monetary Policy Decision",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQRWRsaGhOanFURjhzTDRBY0FQbDNPZnNTbnF4OE1oNGJHMmQtV3VZcHFPbEN4Y3RLamdvMkYzUHBGOE1uY1N6MEdwQ19hb0hVNlpGQkdvLXZOV1NSMTNaMUJsTVh3cUx6R25ZNmRGZ2pNZVVrLWlDVWFETGlWUnRjeXQybzQxc2NjY3BHdGZFM25kdlBMYVZIbnZRNXQxM1hPa0RlSldBUWFOMHV5a1pxWWpVM3NXVk4yLWN1SjU3aXBVcy1xR19qZ1ZyWE12a2c",
+      "source_name": "Kotak Neo",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-03T07:42:42+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "RBI December monetary policy and inflation",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOd3UzU1NaVXVLVWhxZncxWE1yQkpxM2FjbGZLSnUtRWl5LXh0UUZBRlh4TC1KaHl4bzFCM3RYRGZDRmRqVXJGT3pxQVhDbGw3UWNaSEhTd2J3WWpCU0RrdVgxMVBRXzNRTEFqU0t3SEk5azJyZnduQjE5bkItZ25PckhCakdUMDliTjVOemtyNEltSUJaQTJSOEZURWVrc1VCQWs1XzgxOWhkYnBIeEFVbVY0dllxQXJESXRWeVFVckZnaDN5MEE",
+      "source_name": "Kalkine India",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-03T08:56:00+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "RBI MPC December Policy Preview: Repo Rate Hike Expected Amid Inflation Concerns",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNTng0bGRScjd1NGVFR2FZb0drZi1kNFNMUlNsY21NbThpcmdyLVdvV1V3cUhndEZZTDVMM1lDRUpScXkwWmZyVzZOemc2U2lmSndfQVJkOGVHNnYxaVFzSzJBcjJweEJVYk1ZUHIyTlZNRnptLS1JN213YlF3ajQwRFMtYnhrN0ZrVUVBREpheVJRRGZGSjlVTUN5ZXV0cEx3WVYwV3BTdWpYX3hNak9FMHVrS19HT1AzbE51eE1B0gHDAUFVX3lxTE1ubXNSRUZ0TnVRSjBaTms5YXJCWms3R2xXRFFob3FmS1M3WTVTdXZKanJ6RjZveTl6Y3NCdHVzSDRvNnd0SlFqU1ZGU1E3WTNkX0Jqa0otY0pUSUpyZkRVWHk0eWtfSVI4VHJoLUhHX1RrZkRYWGxDN2dkYzhmYk55d1VPUXFxX3lQYTFBWXhfTEwxLUcydlRwd2Y3a2NHb01oZHlYQkpTNEczdkI1SUlKLVBnWUxwa0N3OWZDVmFKYndwcw",
+      "source_name": "CNBC TV18",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-03T15:14:25+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "RBI Monetary Policy Date and Time: Check December 4 Repo Rate Decision Schedule and Rate Hike Expectations",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOdFJ1ZTluajNEdi12czJ1dFlQa1JHYWk2aHlUa3ViampiaTBRLXFYczJCd0l5M2V0UnBvU193ekRrSFRjX09yR1FIaVpCYXpZckw0UUgxNERQQUtHcVdIRnZTSUFEWERZV1IyOGxUNUVqOWIyQWtxcmJuZVM2S19kT0JkMmF5VGFIRDFidms5VDB1bU1tMW5pUVFldWptZWdjOFhUZWpybF9vaElKZ0NnaFk3eFctV3dvRGRmSWVOXzA5YkxJZUc2U2JwUUlETHBNdmRORXBn",
+      "source_name": "Kotak Neo",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-03T13:34:23+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "RBI Monetary Policy December 2026 Meeting: How does repo rate impact gold prices? Experts decode hike decision impact",
+      "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNeG16M29lNjB0bFh2Qk41MkxCcHlGOHlCUzRfVzQ3Q2g1VkdsZ3lKLTNSTUZvdDVRbjdnSi10T3dQWGhocy1ib2NiLTQtYkdjeElZaGJDa052R0dVbURHaVBseUxlQkRiQVUwWmtObnZmdEd0bWxkNWozLWdfVTd4MURUeDNQRG9fM19YNDlJUUh0cFE5aUR6eDNaQ3A5UWdyZjkzSUZlLUxwcWJHWUZmUmJiME5BZXBKQ0I5amhydXF2X1J3dFdfODIxV1RfWDY1dU90LU1QTmRYVV91TXFMOTQ2Q3NQdVJ3Nzk5a2RXRjJaemx6alhfQ2RZVjdJa1VWRUpydjBxXzhRSkRZZHlTYtIBlgJBVV95cUxQMWdFdTJISmZOa1hwbnhMekhXc2RwT0hCWld3VHY2STJXQXRKU0h0QzN0RmV6N1BEVkRsY0FpZUdiWXBodWJfR21Ub2VaUGEtWVMxMmJ3OG1CODdBMXFrdHkxNUxFMzlqdVhLek1rVExwbWdpLVJGamJtdlQ4V0s4YUNqVnhZNXQwb2lQUmtjNTYtRGJNaDhyQlRuYTRZWV9rZHo1ckdlbmVQaW5Wa3NaVGNzZk9xWXFfWHlJTlExR0I2QWVQUEstc3gzbjFYSE9NbVVtWlpncm9seUtCSTZmS0xWVUFMR2loMzh4d3FhbDZrQ2ozTjhLSVZrOGVYcUtYcG1nT2NkMk90eU13LWl6RkZkUlRVZw",
+      "source_name": "Livemint",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-03T10:07:51+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "RBI Repo Rate Hike December 2026: Will the MPC Raise Interest Rates by 25 or 50 Basis Points?",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNQmI3ZWRLb2p2QXZNN2tJa0FzcUwxeXpkY3F5WUF0UzhUUFcwT05Mc0F4UlN6SnJibGFTYm5uUjJnYmVzelMwNlpFX3JEX04tSVVETmZBWEhUMHBNRGxBNHlPY0hFQjFNWUhWZVJCUkJvLU9GTE03bU5FTVp1S0VPWHV0NjdjNmR3R3ppTQ",
+      "source_name": "Equitypandit",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-03T11:08:38+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "The RBI's next monetary policy decision is due tomorrow, with most economists and bankers anticipating a repo rate hike. A CNBC-TV18 poll shows 80% expect a 25-bps hike, while the remaining respondents see a sharper 50-bps increase. Ritu Singh reports",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPZHA1V2xwY1VveFVlQVBHT1cwbV81b0NYV1Z0NTV1OFBjU0gydjRaaFc1Y3Fnay1BaUM3d1ZWcV9PcDBGVFQ3cURKTG9INW5uSUFoZVpfUlJGbFRyX051bGpIdGV4cnJHbnZVamh6M3ItaGNPb3BYcVhnYjhEdTY2ZmJOb0VKX0NSRkZ5YVFBbE1MeVVIQlgtcHNTQWNndw",
+      "source_name": "LinkedIn",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-03T15:28:52+00:00",
+      "is_official": false,
+      "quality": 3
     }
   ],
-  "article_count": 1,
+  "article_count": 10,
   "source_count": 1,
   "primary_source": "Informist",
   "cluster_key": "HDFCBANK+TMB|INTEREST_RATE|25-bps-policy-poll-rbi-second-shows",
   "is_international": false,
   "tags": [],
   "first_seen": "2026-11-28T21:03:42.942999+00:00",
-  "last_updated": "2026-11-28T21:03:42.943074+00:00",
+  "last_updated": "2026-12-03T16:17:08.973548+00:00",
   "event_history": [
     {
       "timestamp": "2026-11-28T21:03:42.943064+00:00",
       "change": "created",
       "detail": "1 source(s) from 1 domain(s)"
+    },
+    {
+      "timestamp": "2026-12-03T16:17:08.973519+00:00",
+      "change": "sources added",
+      "detail": "CNBC TV18, Equitypandit, Howl.Link, Kalkine India"
+    },
+    {
+      "timestamp": "2026-12-03T16:17:08.973535+00:00",
+      "change": "categories added",
+      "detail": "MACRO"
+    },
+    {
+      "timestamp": "2026-12-03T16:17:08.973542+00:00",
+      "change": "impact raised",
+      "detail": "TMB 0 -> 1"
     }
   ],
   "price_reaction": {}
