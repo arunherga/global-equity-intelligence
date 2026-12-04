@@ -5,18 +5,21 @@
   "event_date": "2026-12-01",
   "event_types": [
     "TENDER",
-    "COMMODITY"
+    "COMMODITY",
+    "DEBT"
   ],
   "stocks": {
     "TMB": {
       "ticker": "TMB",
       "relationship": "INDIRECT",
-      "impact_score": 5,
-      "impact_band": "RELEVANT",
+      "impact_score": 9,
+      "impact_band": "HIGH",
       "direction": "UNCERTAIN",
-      "confidence": 0.3,
+      "confidence": 0.47,
       "business_impacts": [
         "REVENUE",
+        "DEBT",
+        "BALANCE_SHEET",
         "PRICING",
         "INPUT_COST"
       ],
@@ -41,13 +44,14 @@
         "+2 Indirect but real exposure",
         "+2 Movement in a relevant commodity",
         "+3 Government policy or tender development",
-        "-2 Single unverified source"
+        "+2 International market development"
       ],
       "direction_reasons": [
-        "gold prices is handled rather than bought or sold; volume matters more than price"
+        "No clear directional signal in the available text"
       ],
       "confidence_reasons": [
-        "best source quality 3/10",
+        "best source quality 6/10",
+        "two independent sources",
         "indirect relationship",
         "no quantified financial implication"
       ],
@@ -57,18 +61,39 @@
         "competing bidders",
         "whether the price move persists"
       ],
-      "why_it_matters": "This reaches the company indirectly via its commodity, product exposure to gold prices, and gold loans. The parts of the business most likely touched are revenue, pricing, input cost. Classified as tender.",
-      "ai_analysis": null
+      "why_it_matters": "This reaches the company indirectly via its commodity, product exposure to gold prices, and gold loans. The parts of the business most likely touched are revenue, debt, balance sheet. Classified as tender.",
+      "ai_analysis": {
+        "provider": "gemini",
+        "model": "gemini-3.5-flash",
+        "revenue_effect": "Interest income from the gold loan portfolio could decline if borrower defaults rise or if new gold loan disbursements slow down due to falling collateral values and cautious borrowing.",
+        "margin_effect": "Net interest margins and net profitability could compress due to elevated credit costs, loss of interest accruals on non-performing gold loans, and potential shortfalls during collateral liquidations.",
+        "cost_effect": "Operating expenses will likely increase due to administrative costs associated with margin calls, collateral revaluation, legal notifications, and public auction management, alongside higher NPA provisioning costs.",
+        "competitive_effect": "While systemic stress impacts all regional banks and gold-loan NBFCs, TMB could maintain relative stability compared to aggressive NBFCs if it maintained conservative loan-to-value (LTV) margins, though overall segment growth may decelerate.",
+        "regulatory_effect": "Increased RBI surveillance over LTV cap compliance, fair practice codes for collateral auctions, periodic asset revaluation processes, and adherence to guidelines ensuring auctions remain a last resort.",
+        "short_term": "Immediate requirement to issue margin calls to borrowers whose LTVs exceed regulatory thresholds, potential increase in early-stage delinquencies, and heightened administrative workload around collateral tracking.",
+        "medium_long_term": "Potential tightening of gold loan underwriting norms, reduced reliance on gold loans for asset growth, and potential portfolio rebalancing toward other retail or MSME segments until gold prices stabilize.",
+        "second_order_effects": "Reduced credit availability or distressed collateral sales could weaken rural and semi-urban household liquidity in TMB's primary southern Indian markets, indirectly dampening local deposit growth and micro-business loan repayments.",
+        "key_uncertainty": "The exact share of high-LTV gold loans in TMB's total loan book and the trajectory of domestic gold prices.",
+        "monitor_next": [
+          "TMB's quarterly gross NPA and slippage ratio in the retail gold loan portfolio",
+          "Average LTV ratio and collateral coverage metrics of TMB's outstanding gold loans",
+          "Domestic gold price movements and volatility trends",
+          "RBI regulatory circulars regarding gold loan auction procedures and valuation standards",
+          "Quarterly growth rate of TMB's gold loan book relative to overall credit growth"
+        ]
+      }
     },
     "HDFCBANK": {
       "ticker": "HDFCBANK",
       "relationship": "INDIRECT",
-      "impact_score": 1,
-      "impact_band": "NOISE",
+      "impact_score": 5,
+      "impact_band": "RELEVANT",
       "direction": "UNCERTAIN",
-      "confidence": 0.41,
+      "confidence": 0.47,
       "business_impacts": [
         "REVENUE",
+        "DEBT",
+        "BALANCE_SHEET",
         "PRICING",
         "INPUT_COST"
       ],
@@ -85,16 +110,17 @@
       "score_reasons": [
         "+2 Indirect but real exposure",
         "+3 Government policy or tender development",
-        "-2 Weak indirect connection",
-        "-2 Single unverified source"
+        "+2 International market development",
+        "-2 Weak indirect connection"
       ],
       "direction_reasons": [
         "No clear directional signal in the available text"
       ],
       "confidence_reasons": [
-        "best source quality 3/10",
+        "best source quality 6/10",
+        "two independent sources",
         "indirect relationship",
-        "financial implication is quantified"
+        "no quantified financial implication"
       ],
       "watch_next": [
         "bid outcome",
@@ -102,7 +128,7 @@
         "competing bidders",
         "whether the price move persists"
       ],
-      "why_it_matters": "This reaches the company indirectly via its regulation exposure to RBI. The parts of the business most likely touched are revenue, pricing, input cost. Classified as tender.",
+      "why_it_matters": "This reaches the company indirectly via its regulation exposure to RBI. The parts of the business most likely touched are revenue, debt, balance sheet. Classified as tender.",
       "ai_analysis": null
     }
   },
@@ -146,16 +172,96 @@
       "published": "2026-12-03T11:11:12+00:00",
       "is_official": false,
       "quality": 3
+    },
+    {
+      "title": "Gold loan stress",
+      "url": "https://bfsi.economictimes.indiatimes.com/articles/gold-loan-stress/136438229",
+      "source_name": "ETBFSI",
+      "source_domain": "bfsi.economictimes.indiatimes.com",
+      "source_type": "specialized_trade_publication",
+      "published": "2026-12-04T03:04:23+00:00",
+      "is_official": false,
+      "quality": 6
+    },
+    {
+      "title": "Gold Loan Borrowers on Alert as Falling Gold Prices Raise Risk of Jewellery Auctions",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9qWkRCb24tWEpVNFJhOHpmR3B5UHlJOUZjTjlSZFNCd0xHd29OTnVOUnB2Umh3dkhRT1hCQkVPMEpWSnozVDQ5YTdsR21MTmRRUjBzU2ZpMVZySFlMUnVxaTJXZHU2S25XblMxcjhSbERGQQ",
+      "source_name": "LiveChennai",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-03T17:09:09+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "Gold auctions should be the last resort, no stress seen in systemic level, RBI says",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQZVI2dE5mWkp4ZVRqLW1CbmdYYlY1Z05BYkpLNklDY001UWdrRU0xcFZyTGlLTHpXU0ZndUY3N2FqOUFGckFtOVgzbWhCM1hSRzlmbmU5SEVrNHl0cTczNWR2anVfT1hoeDFSdGhoQU14T3d4dHNRS3l6dEZtdlRlRy1RMzNGR3c0VEVkM2x4bUpJMkdnVE5wd3pDdS1OT05oVmhQU0xySl90RFNOSjBzOGVpNGZIVlBxMjNfc3F0Z21VTW1iLTFDeDU2NVN1NnlsVUZ6bF91UEdCQnI50gHiAUFVX3lxTE9JTDBqcXRUejgwX1kyU0VhbUtaTTdDUE1pTThVY3lJb2xMNWE1eVl0VHNwRnZ5ZHdaVTBTWlVGaEtlQWFFQVhGZDludFdnbHZNcFNEN1V1S251NXgwRXdqRDNoTG5JelBZNEJZV1dkMVNETDJXdGJxeXBvcFg3aHFBODJBemhLT1FIdzk5LURYcnBnV1NvY2ZJMzV4a0lBTjhzR0VWUVI2TzlDSGNtdGs5SzVwVjAyd1NwVjIxd2FmRXhjcXIxTUNrQjJFa3JuaDlGZXRRcTZoekllR3B6Sk9tVkE",
+      "source_name": "Moneycontrol.com",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-04T09:41:02+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "Gold price crash puts pledged jewellery at risk: What Zerodha warns gold loan borrowers about as jewellery auctions rise",
+      "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNcHFOVmZXcjZvWFFCZHpnU1ZvNklGVkRPUWFzSzM0blprSFRTMU12ZzlXcTgzc20xRXJCSzN4T0NqUnBBVmN3UEJfVThzUk82YVk2SFppUENyWkJfSnVxbkNMX2xySjV3Wmg3dHhHX0M0UEppY3BZSmRrVUFWODcxWExLNDI0THlDY0VnUUJEbG9BN2trQXUwbzM0YXJpWWdrZExmWTRsVVpmUWhhSDVkdlhxeTFnbHVjYThYV21pQi12aFNUUTdKcHVOSGVnT0xubHF0NllCYTQ0eDFkalJjLXpSb1pyQ21oUjk4SEIwQUx0RXVIdHV0Z3RtSUpRWkpLYVdDSVBqVWVLRk9YbGFib9IBlgJBVV95cUxQanlvV3ppeTV2YlNYcHR2d0dIYkx2c2R1QnhnWkNOZHhIYll5akpSMWtuN185c2xvQTZ2WFJOaDBnOElMUk1lNUl2X2RjanhlQzlzSzdNYTNBUTFIaFotZzVjSEFQdWIyeFJyZ0x1MlZkWW8tSjVuei1oMDJ1YlFucEFEdUp4amNQeG1QQW5IRFluUGU1TVFzZWUzR0lSVTUtMUtNQmFLY1ZUU1ZnZm1pWjZDRnE3REJtWS0zamxsQ05hbmRIWlpZM1U5RE53bWUzQXZZWmNIenNVWk9VZUFKZ3lpcFM3OVRVamJUWDVPYjNCSFFNbThqZ0RvejZKV0w2eUhkV2JpQXlnLVF6SWdwWGtxNWY2UQ",
+      "source_name": "Livemint",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-04T07:53:35+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "Gold prices fall nearly 29% from January peak: What happens to your pledged jewellery and gold loan if values decline?",
+      "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQcVA0aklUVFRBYTFzaHJKTmdkcDJGZEppQ2ZISGhDcWswN3lNTTJ2dmVFV3JYZXJ6TzVPei1HVExLMlN5WGJ3bnZvRzNDalhXUTZ1TXBOTW5NLXF4OUhLcTB4UHRrZW81eHlyd0h1eXgyTm14RFFpMU54b1M2MFphM040bHZibU1RQUlQTmluMUtJLU9uNXY5WFV0M1lPS0pqM2g2c0E3OWtpVnRFZGFMVHduMUtTZDhYUG9MN2xtMWtNNVN2RnlWaVMwU2o5ai1OMGxOQnJ1RlU2NFlsekZmS1ZyU09zWXpiSjFkRUtFcENTSFcyLU5IRTIwQUJxaE14eVRXM2RyTXh6LXVRSTQ4dNIBlgJBVV95cUxPZGpmNFh5Q0tPTHFKNXh5aWZOQU5rdHFPU25ZZGxCajJTQjc1Q0lwQzNTSW1IeU5Fdy1tSXpBRUZyVWt1TEM3YWpFNGlhdmVhYzJPbHRjZUltdVhidzlSOE1zUnF2T3VsMkdDc01HaGNDYzNwZXdxRnY1UWNPUkdDcTNtUWc4NUxpbUk3OTlQQUR1M3NfTnpGTG41cVB2TXJ6WUIzRmxrSWtEQ2U3WnJaQ2ZrUGJWUW9qMFl1OE9WX2pfeGZ6Q1lyU1hDdV9FcVNxRkNtSE0xQ2JyQmhvLVplbmpkZEZFN3kxbVdlVUNJZ3lpVk9ubmtDQVVYWlJJY1BYaHNmRkl0eGZfcU1nZ0Fvb1pmUHdnQQ",
+      "source_name": "Livemint",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-04T10:37:50+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "RBI Governor On Gold Loans: Auction is the last option anyone should use",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQdzJGcXhsSDZJc3hGZGVKb0phMkctd1gzZ2V6TzE3ZnFoLWNoU1F1dkFKaDZGVjkyNjhIdFI1c2lobll4X3Q4dWU2b3BXTElUV1RrMHlDUlI3aTZZSEpPcTlJajBsQ2JhaGwwV0Z1T1NoNTZDcTFkQVVsVXdiY3pZOHAxSHNXRlM1WF9yRUpkSUF0MnpoMzRpOVVmYWc1QnpaaXotV043dEw3WlI5bC1KYXZheTVoNmVGb2M3R0NpbEhnOUxNcmJz0gHMAUFVX3lxTE91WmRSSnUwZWJPem1RTU02UVExZGN4ZXVodEhFMzM1S0t0bnRaOHlLR3ppWHdoZV81V0NnMXA4ZVVMc29TS1J6ei1ocFJmdFF1enBvT18zOXo0c3EtNDVnOFNMc2JnVWZwdU1CX2l3YmtxdUpQRGlKdm8tbE0xX09WNVNZRy1TNngxR0RoSU01LUF2WTNOQnBCZG1zX0JJdlQzVnZHUlZ0M1dlakVQbUF5LUtyT0I5ZExDZDhYX2xZQmR5bE9BeGljRENNag",
+      "source_name": "CNBC TV18",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-04T07:14:52+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "RBI not worried about gold loan stress, monitoring specific cases: Governor Sanjay Malhotra",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNdEhMcnNmWlFfMzYzSUROTEdhYjJ0YmI5M0Q0T2w5cGc5RHU1MXZtMXphLVlVREJWMGxVV1dHYUlrUWR4a1YwY05HMUFfSkZVbDE1cUJDYVdRajduWHZlLXp1Y0tSRy1zb19Tci10clg4RVZHV0UyZ3FEUXFlUmcyUEZKVzl2NTFZdmV6cTZsRExXVnJhOUFxbTNIdE5NWFJOcnJSd3VYNzlPYUJURHJOQXZydG1TWC00bHVqN0FKZGJCdDVmajI00gHHAUFVX3lxTE10SExyc2ZaUV8zNjNJRE5MR2FiMnRiYjkzRDRPbDlwZzlEdTUxdm0xemEtWVVEQlYwbFVXV0dhSWtRZHhrVjBjTkcxQV9KRlVsMTVxQkNhV1FqN25YdmUtenVjS1JHLXNvX1NyLXRyWDhFVkdXRTJncURRcWVSZzJQRkpXOXY1MVl2ZXpxNmxETFdWcmE5QXFtM0h0Tk1YUk5yclJ3dVg3OU9hQlREck5BdnJ0bVNYLTRsdWo3QUpkYkJ0NWZqMjQ",
+      "source_name": "The Indian Express",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-04T10:50:25+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "RBI sees no systemic risk in gold loans, flags stress at select NBFCs",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNN19FTExjQmpEQjY1bGhEQ3hZUnV4TExEM2JWSjFHMmhJekNkZW5KV0Q3dTU0ZFlmcTFNUWJ2eDFCUnliUW9sS2x6elJBQnVxUmhiSmtrTnJGWk5US20xZGoxVWVwbWM2NzRsOXZiQmFxRVN0U1Rzd2kwZ3F4alNrbElCMWNmLWpSM0pFeXJCd242SkVla2FLbmY3aTVYMGNFVkhjRnlBOGl6UDM3Y2xLVHhwNUpFSmFrXzJyRG5SeG5WV0VZczVxWDlIVXZvZ9IBzgFBVV95cUxNN19FTExjQmpEQjY1bGhEQ3hZUnV4TExEM2JWSjFHMmhJekNkZW5KV0Q3dTU0ZFlmcTFNUWJ2eDFCUnliUW9sS2x6elJBQnVxUmhiSmtrTnJGWk5US20xZGoxVWVwbWM2NzRsOXZiQmFxRVN0U1Rzd2kwZ3F4alNrbElCMWNmLWpSM0pFeXJCd242SkVla2FLbmY3aTVYMGNFVkhjRnlBOGl6UDM3Y2xLVHhwNUpFSmFrXzJyRG5SeG5WV0VZczVxWDlIVXZvZw",
+      "source_name": "bfsi.economictimes.indiatimes.com",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-04T08:57:39+00:00",
+      "is_official": false,
+      "quality": 3
     }
   ],
-  "article_count": 4,
-  "source_count": 1,
+  "article_count": 12,
+  "source_count": 2,
   "primary_source": "CNBC TV18",
   "cluster_key": "TMB|COMMODITY+TENDER|fall-gold-jewellery-pledged-price-puts",
-  "is_international": false,
+  "is_international": true,
   "tags": [],
   "first_seen": "2026-12-02T03:04:55.992204+00:00",
-  "last_updated": "2026-12-03T16:17:25.181482+00:00",
+  "last_updated": "2026-12-04T15:25:39.925354+00:00",
   "event_history": [
     {
       "timestamp": "2026-12-02T03:04:55.992276+00:00",
@@ -171,6 +277,26 @@
       "timestamp": "2026-12-03T16:17:25.181477+00:00",
       "change": "stock added",
       "detail": "HDFCBANK (INDIRECT)"
+    },
+    {
+      "timestamp": "2026-12-04T15:25:39.925319+00:00",
+      "change": "sources added",
+      "detail": "CNBC TV18, ETBFSI, LiveChennai, Livemint"
+    },
+    {
+      "timestamp": "2026-12-04T15:25:39.925339+00:00",
+      "change": "categories added",
+      "detail": "DEBT"
+    },
+    {
+      "timestamp": "2026-12-04T15:25:39.925345+00:00",
+      "change": "impact raised",
+      "detail": "TMB 5 -> 9"
+    },
+    {
+      "timestamp": "2026-12-04T15:25:39.925350+00:00",
+      "change": "impact raised",
+      "detail": "HDFCBANK 1 -> 5"
     }
   ],
   "price_reaction": {}

@@ -9,47 +9,39 @@
   "stocks": {
     "RAVEL": {
       "ticker": "RAVEL",
-      "relationship": "INDIRECT",
+      "relationship": "SECTOR",
       "impact_score": 0,
       "impact_band": "NOISE",
-      "direction": "NEGATIVE",
-      "confidence": 0.3,
-      "business_impacts": [
-        "INPUT_COST"
-      ],
+      "direction": "NEUTRAL",
+      "confidence": 0.28,
+      "business_impacts": [],
       "time_horizon": "UNKNOWN",
       "exposures": [
         {
-          "exposure_type": "COMMODITY",
-          "term": "fragrance",
-          "relationship": "INDIRECT",
-          "weight": 3.0,
-          "detail": "input commodity; in headline"
-        },
-        {
-          "exposure_type": "GEOGRAPHY",
-          "term": "India",
-          "relationship": "WEAK",
-          "weight": 0.7,
-          "detail": "in headline"
+          "exposure_type": "INDUSTRY",
+          "term": "premium beauty",
+          "relationship": "SECTOR",
+          "weight": 1.5,
+          "detail": ""
         }
       ],
       "score_reasons": [
-        "+2 Indirect but real exposure",
+        "+1 Industry-level relevance",
+        "-3 Passing mention without a quantified development",
         "-2 Single unverified source"
       ],
       "direction_reasons": [
-        "fragrance is an input cost and is moving up"
+        "No company-specific directional signal"
       ],
       "confidence_reasons": [
         "best source quality 3/10",
-        "indirect relationship",
+        "sector relationship",
         "no quantified financial implication"
       ],
       "watch_next": [
-        "fragrance over the next few weeks"
+        "confirmation from an official or company source"
       ],
-      "why_it_matters": "This reaches the company indirectly via its commodity, geography exposure to fragrance, and India. The parts of the business most likely touched are input cost. Classified as other.",
+      "why_it_matters": "This is industry-level news rather than company news via its industry exposure to premium beauty. Classified as other.",
       "ai_analysis": null
     }
   },
@@ -73,16 +65,26 @@
       "published": "2026-12-03T14:36:28+00:00",
       "is_official": false,
       "quality": 3
+    },
+    {
+      "title": "IFF opens new Scent Creative Center in Mumbai amid market boom",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE85TEc5b0lOeEFPWWpCSVl0YVdWbGRqNHR4cWxwa0VWR09iTUVZVDl4Y1NRdFhUcHR5SU1zbG5HYkZuVlBGdllsel9nb1RFeDIxTGp5MFFqWmhqdmVReVd0Vll6US13cnY1WVU5REN3bDI1SUFVQ2JxVEJSaw",
+      "source_name": "Premium Beauty News",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-03T17:44:01+00:00",
+      "is_official": false,
+      "quality": 3
     }
   ],
-  "article_count": 2,
+  "article_count": 3,
   "source_count": 1,
   "primary_source": "Business Wire",
   "cluster_key": "RAVEL|OTHER|center-creative-iff-mumbai-opens-scent",
   "is_international": false,
   "tags": [],
   "first_seen": "2026-12-03T07:57:19.549958+00:00",
-  "last_updated": "2026-12-03T16:18:37.947343+00:00",
+  "last_updated": "2026-12-04T15:26:02.017393+00:00",
   "event_history": [
     {
       "timestamp": "2026-12-03T07:57:19.550040+00:00",
@@ -98,6 +100,16 @@
       "timestamp": "2026-12-03T16:18:37.947338+00:00",
       "change": "direction changed",
       "detail": "RAVEL UNCERTAIN -> NEGATIVE"
+    },
+    {
+      "timestamp": "2026-12-04T15:26:02.017367+00:00",
+      "change": "sources added",
+      "detail": "Premium Beauty News"
+    },
+    {
+      "timestamp": "2026-12-04T15:26:02.017388+00:00",
+      "change": "direction changed",
+      "detail": "RAVEL NEGATIVE -> NEUTRAL"
     }
   ],
   "price_reaction": {}

@@ -12,15 +12,13 @@
     "KSOLVES": {
       "ticker": "KSOLVES",
       "relationship": "INDIRECT_STRONG",
-      "impact_score": 8,
-      "impact_band": "HIGH",
-      "direction": "UNCERTAIN",
+      "impact_score": 5,
+      "impact_band": "RELEVANT",
+      "direction": "POSITIVE",
       "confidence": 0.35,
       "business_impacts": [
         "REVENUE",
         "MARGIN",
-        "DEMAND",
-        "REPUTATION",
         "SUPPLY"
       ],
       "time_horizon": "IMMEDIATE",
@@ -43,12 +41,11 @@
       "score_reasons": [
         "+3 Close, specific exposure to this company",
         "+2 Earnings or guidance at a related company",
-        "+3 Development at a known counterparty (Salesforce)",
         "+2 International market development",
         "-2 Single unverified source"
       ],
       "direction_reasons": [
-        "No clear directional signal in the available text"
+        "a platform or supplier the company depends on is investing"
       ],
       "confidence_reasons": [
         "best source quality 3/10",
@@ -61,7 +58,7 @@
         "order book or loan book disclosure",
         "any guidance change"
       ],
-      "why_it_matters": "This reaches the company through a close, specific exposure via its supplier, technology exposure to Salesforce, and Salesforce. The parts of the business most likely touched are revenue, margin, demand. Classified as earnings.",
+      "why_it_matters": "This reaches the company through a close, specific exposure via its supplier, technology exposure to Salesforce, and Salesforce. The parts of the business most likely touched are revenue, margin, supply. Classified as earnings.",
       "ai_analysis": null
     }
   },
@@ -85,16 +82,36 @@
       "published": "2026-11-26T18:09:29+00:00",
       "is_official": false,
       "quality": 3
+    },
+    {
+      "title": "Salesforce (NYSE:CRM) Q3 Earnings Beat Estimates as Revenue Climbs 13%, FY27 Guide Raised",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNY1IxYi1LZWt2c3dnY3AzTDM0OWJuMEJNT2txYzJ0X1dfaW8tY0RpdlpzUFpwdGFvVFVmeEJjb3BNTGp4NHZ4RjJ2X0M2OE9BSzl3Nk5Jd3dueVY2SEVCWEE3OW5FTVpxY2tCOU56Y0lpTzhGTUNoSFJuUXFQSkpSMzlqTGhJMUFYdnE0V0p1WkRzZU50TWRvcVdkMDdsckJwOXNUSjlHSUxSblB1V1l4Y1lhYmItTXVvYlE",
+      "source_name": "kalkine.com",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-03T19:43:00+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "Salesforce Q3 Earnings Beat on Strong Sales & Investment Gains",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOanVrMWtYXzlFUTk4SHlmVjUydDB3NzRNNDRZU25PRHhuVDV1Sk5uWkF2SGpzeUFIU2lGTjNSMHVxa0wzNzdrOVRFSUdWalUzZEJuRE5SQnRzTGE5VGcxS0tUeWNXTjZJWTlfYnp3TXVneXBzRmFvTm5yLXpQb2I3WnBzUEY4TVNSX3pqb2hNbE1LeGV5Skhaa0N0ZUp4VGxzWE9F",
+      "source_name": "Zacks Investment Research",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-03T15:55:55+00:00",
+      "is_official": false,
+      "quality": 3
     }
   ],
-  "article_count": 2,
+  "article_count": 4,
   "source_count": 1,
   "primary_source": "AlphaStreet",
   "cluster_key": "KSOLVES|EARNINGS|earning-expect-fy27-salesforce-when",
   "is_international": true,
   "tags": [],
   "first_seen": "2026-11-24T23:09:54.784600+00:00",
-  "last_updated": "2026-11-26T22:45:53.465634+00:00",
+  "last_updated": "2026-12-04T15:25:49.830812+00:00",
   "event_history": [
     {
       "timestamp": "2026-11-24T23:09:54.784648+00:00",
@@ -115,6 +132,16 @@
       "timestamp": "2026-11-26T22:45:53.465630+00:00",
       "change": "impact raised",
       "detail": "KSOLVES 1 -> 8"
+    },
+    {
+      "timestamp": "2026-12-04T15:25:49.830786+00:00",
+      "change": "sources added",
+      "detail": "Zacks Investment Research, kalkine.com"
+    },
+    {
+      "timestamp": "2026-12-04T15:25:49.830807+00:00",
+      "change": "direction changed",
+      "detail": "KSOLVES UNCERTAIN -> POSITIVE"
     }
   ],
   "price_reaction": {}

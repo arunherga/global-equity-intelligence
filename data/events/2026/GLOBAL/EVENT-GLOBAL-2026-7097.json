@@ -12,15 +12,17 @@
   "stocks": {
     "RAVEL": {
       "ticker": "RAVEL",
-      "relationship": "INDIRECT",
-      "impact_score": 1,
-      "impact_band": "NOISE",
+      "relationship": "INDIRECT_STRONG",
+      "impact_score": 10,
+      "impact_band": "HIGH",
       "direction": "POSITIVE",
-      "confidence": 0.55,
+      "confidence": 0.59,
       "business_impacts": [
-        "INPUT_COST"
+        "PRICING",
+        "INPUT_COST",
+        "MARGIN"
       ],
-      "time_horizon": "UNKNOWN",
+      "time_horizon": "SHORT_TERM",
       "exposures": [
         {
           "exposure_type": "COMMODITY",
@@ -31,7 +33,10 @@
         }
       ],
       "score_reasons": [
-        "+2 Indirect but real exposure",
+        "+3 Close, specific exposure to this company",
+        "+4 Severe supply-chain or raw-material disruption",
+        "+3 Price shock in a commodity this company is exposed to",
+        "+1 The commodity (crude oil) is the subject of the headline",
         "-1 Single source, unconfirmed"
       ],
       "direction_reasons": [
@@ -39,27 +44,49 @@
       ],
       "confidence_reasons": [
         "best source quality 7/10",
-        "indirect relationship",
+        "indirect strong relationship",
         "financial implication is quantified"
       ],
       "watch_next": [
-        "crude oil over the next few weeks"
+        "whether the price move persists",
+        "contract repricing lag",
+        "inventory position",
+        "hedging disclosure"
       ],
-      "why_it_matters": "This reaches the company indirectly via its commodity exposure to crude oil. The parts of the business most likely touched are input cost. Classified as other.",
-      "ai_analysis": null
+      "why_it_matters": "This reaches the company through a close, specific exposure via its commodity exposure to crude oil. The parts of the business most likely touched are pricing, input cost, margin. Classified as commodity.",
+      "ai_analysis": {
+        "provider": "gemini",
+        "model": "gemini-3.5-flash",
+        "revenue_effect": "Unclear; while lower input costs do not directly drive sales, any resulting promotional price cuts could stimulate consumer demand and volume growth, whereas stable retail pricing would keep top-line revenues unaffected.",
+        "margin_effect": "Positive expansion potential; lower raw material derivative and packaging costs should improve gross margins and operating margins if finished product prices remain steady.",
+        "cost_effect": "Direct reduction in input and packaging costs over time, as crude oil derivatives (such as liquid paraffin, synthetic surfactants, and plastic packaging materials) and freight charges become cheaper.",
+        "competitive_effect": "Industry-wide cost relief may prompt competitors to increase advertising spend or lower consumer prices, potentially intensifying market competition for market share.",
+        "regulatory_effect": "No direct regulatory or compliance consequences expected from routine commodity price fluctuations.",
+        "short_term": "Limited immediate impact over 0-3 months due to existing high-cost raw material inventory, though freight and logistics costs may see quicker moderation.",
+        "medium_long_term": "Sustained lower crude prices over several quarters could significantly lower Cost of Goods Sold (COGS), enabling higher profitability or reinvestment into brand building, R&D, and market expansion.",
+        "second_order_effects": "Petrochemical suppliers may pass on savings with a lag; personal care peers might shift strategies from margin preservation to aggressive promotional spending, driving up industry-wide marketing costs.",
+        "key_uncertainty": "The magnitude and time lag with which lower crude oil benchmark prices translate into reduced purchase prices for specialized personal care ingredients and plastic packaging.",
+        "monitor_next": [
+          "Trends in Brent crude prices and downstream petrochemical derivative costs (such as HDPE and surfactants)",
+          "Ravelcare's gross profit margin trajectories in upcoming quarterly financial results",
+          "Pricing and promotional discount strategies adopted by key domestic personal care competitors",
+          "Management guidance regarding inventory turnover cycles and raw material contract renegotiation timelines"
+        ]
+      }
     },
     "SUPRIYA": {
       "ticker": "SUPRIYA",
-      "relationship": "INDIRECT",
-      "impact_score": 3,
-      "impact_band": "LOW",
+      "relationship": "INDIRECT_STRONG",
+      "impact_score": 10,
+      "impact_band": "HIGH",
       "direction": "POSITIVE",
-      "confidence": 0.55,
+      "confidence": 0.59,
       "business_impacts": [
+        "PRICING",
         "INPUT_COST",
-        "EXPORTS"
+        "MARGIN"
       ],
-      "time_horizon": "UNKNOWN",
+      "time_horizon": "SHORT_TERM",
       "exposures": [
         {
           "exposure_type": "COMMODITY",
@@ -69,16 +96,18 @@
           "detail": "input commodity; in headline"
         },
         {
-          "exposure_type": "GEOGRAPHY",
-          "term": "Asia",
-          "relationship": "WEAK",
-          "weight": 0.7,
-          "detail": "in headline"
+          "exposure_type": "PRODUCT",
+          "term": "intermediates",
+          "relationship": "SECTOR",
+          "weight": 0.9,
+          "detail": ""
         }
       ],
       "score_reasons": [
-        "+2 Indirect but real exposure",
-        "+2 Names a key geography for this company",
+        "+3 Close, specific exposure to this company",
+        "+4 Severe supply-chain or raw-material disruption",
+        "+3 Price shock in a commodity this company is exposed to",
+        "+1 The commodity (crude oil) is the subject of the headline",
         "-1 Single source, unconfirmed"
       ],
       "direction_reasons": [
@@ -86,14 +115,35 @@
       ],
       "confidence_reasons": [
         "best source quality 7/10",
-        "indirect relationship",
+        "indirect strong relationship",
         "financial implication is quantified"
       ],
       "watch_next": [
-        "crude oil over the next few weeks"
+        "whether the price move persists",
+        "contract repricing lag",
+        "inventory position",
+        "hedging disclosure"
       ],
-      "why_it_matters": "This reaches the company indirectly via its commodity, geography exposure to crude oil, and Asia. The parts of the business most likely touched are input cost, exports. Classified as other.",
-      "ai_analysis": null
+      "why_it_matters": "This reaches the company through a close, specific exposure via its commodity, product exposure to crude oil, and intermediates. The parts of the business most likely touched are pricing, input cost, margin. Classified as commodity.",
+      "ai_analysis": {
+        "provider": "gemini",
+        "model": "gemini-3.5-flash",
+        "revenue_effect": "Neutral to slightly negative if lower input costs lead to industry-wide price reductions that are passed on to API buyers, or neutral if contract pricing remains stable.",
+        "margin_effect": "Positive potential for gross and EBITDA margin expansion in the short term, as lower crude-derived raw material and solvent costs reduce cost of goods sold before finished product pricing adjusts.",
+        "cost_effect": "Input costs for basic chemical intermediates, petrochemical-based key starting materials (KSMs), solvents, and logistics/freight are expected to decrease.",
+        "competitive_effect": "Broadly neutral across the active pharmaceutical ingredient (API) sector, though manufacturers with higher in-house integration or less rigid long-term contract pricing may capture a temporary margin advantage over peers.",
+        "regulatory_effect": "No direct regulatory or compliance impact expected from crude oil price fluctuations.",
+        "short_term": "0-3 months: Existing higher-cost inventory will be consumed first; cost relief will gradually manifest as lower-priced raw materials and solvents are procured and processed.",
+        "medium_long_term": "3+ months: If crude oil prices remain subdued, market prices for APIs may adjust downward across the industry, neutralizing early margin gains and shifting focus back to volume growth and operational efficiency.",
+        "second_order_effects": "API customers might delay placing large procurement orders in anticipation of further price declines for intermediates, potentially impacting working capital cycles and inventory turnover.",
+        "key_uncertainty": "The duration of the crude oil price decline and the speed with which cost savings are passed through to end customers via contractual price adjustments.",
+        "monitor_next": [
+          "Prices of key solvents and petrochemical-derived starting materials used in API synthesis",
+          "Quarterly gross margin and EBITDA margin trends in upcoming financial results",
+          "Customer contract terms regarding raw material cost pass-through mechanisms",
+          "Global Brent crude oil price trajectories over subsequent weeks"
+        ]
+      }
     }
   },
   "sources": [
@@ -156,16 +206,26 @@
       "published": "2026-12-03T04:39:36+00:00",
       "is_official": false,
       "quality": 7
+    },
+    {
+      "title": "Crude oil price today: Brent futures fall as US production increases",
+      "url": "https://www.thehindubusinessline.com/markets/commodities/crude-oil-price-today-brent-futures-fall-as-us-production-increases/article71775808.ece",
+      "source_name": "The Hindu BusinessLine Markets",
+      "source_domain": "thehindubusinessline.com",
+      "source_type": "established_newspaper",
+      "published": "2026-12-04T04:41:32+00:00",
+      "is_official": false,
+      "quality": 7
     }
   ],
-  "article_count": 6,
+  "article_count": 7,
   "source_count": 1,
   "primary_source": "The Hindu BusinessLine Markets",
   "cluster_key": "RAVEL+SUPRIYA|COMMODITY+RAW_MATERIAL|brent-crude-futures-oil-price-today",
   "is_international": false,
   "tags": [],
   "first_seen": "2026-11-19T16:00:39.853537+00:00",
-  "last_updated": "2026-12-03T08:04:34.912599+00:00",
+  "last_updated": "2026-12-04T15:25:29.426359+00:00",
   "event_history": [
     {
       "timestamp": "2026-11-19T16:00:39.853602+00:00",
@@ -256,6 +316,21 @@
       "timestamp": "2026-12-03T08:04:34.912595+00:00",
       "change": "direction changed",
       "detail": "SUPRIYA NEGATIVE -> POSITIVE"
+    },
+    {
+      "timestamp": "2026-12-04T15:25:29.426329+00:00",
+      "change": "sources added",
+      "detail": "The Hindu BusinessLine Markets"
+    },
+    {
+      "timestamp": "2026-12-04T15:25:29.426349+00:00",
+      "change": "impact raised",
+      "detail": "RAVEL 1 -> 10"
+    },
+    {
+      "timestamp": "2026-12-04T15:25:29.426355+00:00",
+      "change": "impact raised",
+      "detail": "SUPRIYA 3 -> 10"
     }
   ],
   "price_reaction": {}

@@ -11,48 +11,42 @@
   "stocks": {
     "MSTCLTD": {
       "ticker": "MSTCLTD",
-      "relationship": "SECTOR",
+      "relationship": "INDIRECT",
       "impact_score": 0,
       "impact_band": "NOISE",
-      "direction": "POSITIVE",
-      "confidence": 0.28,
+      "direction": "UNCERTAIN",
+      "confidence": 0.15,
       "business_impacts": [
-        "SUPPLY"
+        "PRICING"
       ],
       "time_horizon": "UNKNOWN",
       "exposures": [
         {
-          "exposure_type": "SUPPLIER",
-          "term": "recyclers",
-          "relationship": "SECTOR",
-          "weight": 1.0,
-          "detail": "generic role; in headline"
-        },
-        {
-          "exposure_type": "GEOGRAPHY",
-          "term": "India",
-          "relationship": "WEAK",
-          "weight": 0.7,
-          "detail": "in headline"
+          "exposure_type": "COMMODITY",
+          "term": "aluminium scrap",
+          "relationship": "INDIRECT",
+          "weight": 2.5,
+          "detail": "throughput commodity; in headline"
         }
       ],
       "score_reasons": [
-        "+1 Industry-level relevance",
-        "-3 Passing mention without a quantified development",
+        "+2 Indirect but real exposure",
+        "-3 Speculative or unconfirmed report",
         "-2 Single unverified source"
       ],
       "direction_reasons": [
-        "a platform or supplier the company depends on is investing"
+        "No clear directional signal in the available text"
       ],
       "confidence_reasons": [
         "best source quality 3/10",
-        "sector relationship",
-        "no quantified financial implication"
+        "indirect relationship",
+        "no quantified financial implication",
+        "speculative language"
       ],
       "watch_next": [
-        "supply terms from recyclers"
+        "aluminium scrap over the next few weeks"
       ],
-      "why_it_matters": "This is industry-level news rather than company news via its geography, supplier exposure to recyclers, and India. The parts of the business most likely touched are supply. Classified as other.",
+      "why_it_matters": "This reaches the company indirectly via its commodity exposure to aluminium scrap. The parts of the business most likely touched are pricing. Classified as other.",
       "ai_analysis": null
     },
     "WAAREEENER": {
@@ -177,16 +171,26 @@
       "published": "2026-12-03T07:07:33+00:00",
       "is_official": false,
       "quality": 3
+    },
+    {
+      "title": "EU to Restrict Aluminium Scrap Exports From May 2027",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOS2E1dDNaeUFLVHBpSTZxVm1WdGhCS0ZISnJXNDU5anZpT3VZZk05NERyekRtazd5TWNqQ2F6U0dVUjYtY2VHMTFQYnEwZzAyczJicmJMaGRBTVFGOEtDM2U2Y3FrbjV6V2U2TXNvcDkyR0xXWFl4ZzE3azI5cmRJYkNLeHpmR1hFZkE",
+      "source_name": "Wisevoter",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-03T18:50:21+00:00",
+      "is_official": false,
+      "quality": 3
     }
   ],
-  "article_count": 7,
+  "article_count": 8,
   "source_count": 1,
   "primary_source": "TradingView",
   "cluster_key": "MSTCLTD+WAAREEENER|EXPORT_RESTRICTION+IMPORT_RESTRICTION|duty-import-india-recyclers-seek-zero",
   "is_international": true,
   "tags": [],
   "first_seen": "2026-11-28T15:51:31.757946+00:00",
-  "last_updated": "2026-12-03T08:07:36.471966+00:00",
+  "last_updated": "2026-12-04T15:26:04.363412+00:00",
   "event_history": [
     {
       "timestamp": "2026-11-28T15:51:31.758053+00:00",
@@ -232,6 +236,16 @@
       "timestamp": "2026-12-03T08:07:36.471960+00:00",
       "change": "direction changed",
       "detail": "MSTCLTD UNCERTAIN -> POSITIVE"
+    },
+    {
+      "timestamp": "2026-12-04T15:26:04.363385+00:00",
+      "change": "sources added",
+      "detail": "Wisevoter"
+    },
+    {
+      "timestamp": "2026-12-04T15:26:04.363406+00:00",
+      "change": "direction changed",
+      "detail": "MSTCLTD POSITIVE -> UNCERTAIN"
     }
   ],
   "price_reaction": {}

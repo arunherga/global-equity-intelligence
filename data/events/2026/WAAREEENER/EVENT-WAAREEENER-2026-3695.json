@@ -11,13 +11,11 @@
     "WAAREEENER": {
       "ticker": "WAAREEENER",
       "relationship": "INDIRECT_STRONG",
-      "impact_score": 5,
+      "impact_score": 7,
       "impact_band": "RELEVANT",
       "direction": "POSITIVE",
-      "confidence": 0.35,
+      "confidence": 0.46,
       "business_impacts": [
-        "MARGIN",
-        "DEMAND",
         "PRICING",
         "INPUT_COST"
       ],
@@ -33,7 +31,8 @@
       ],
       "score_reasons": [
         "+3 Close, specific exposure to this company",
-        "+2 Movement in a relevant commodity",
+        "+3 Price shock in a commodity this company is exposed to",
+        "+1 The commodity (silver) is the subject of the headline",
         "+2 International market development",
         "-2 Single unverified source"
       ],
@@ -43,15 +42,15 @@
       "confidence_reasons": [
         "best source quality 3/10",
         "indirect strong relationship",
-        "no quantified financial implication"
+        "financial implication is quantified"
       ],
       "watch_next": [
-        "deposit repricing lag",
-        "loan book mix (fixed versus floating)",
-        "credit demand response",
-        "margin guidance"
+        "whether the price move persists",
+        "contract repricing lag",
+        "inventory position",
+        "hedging disclosure"
       ],
-      "why_it_matters": "This reaches the company through a close, specific exposure via its commodity exposure to silver. The parts of the business most likely touched are margin, demand, pricing. Classified as interest rate.",
+      "why_it_matters": "This reaches the company through a close, specific exposure via its commodity exposure to silver. The parts of the business most likely touched are pricing, input cost. Classified as commodity.",
       "ai_analysis": null
     }
   },
@@ -65,21 +64,41 @@
       "published": "2026-12-01T05:49:16+00:00",
       "is_official": false,
       "quality": 3
+    },
+    {
+      "title": "Gold falls below Rs 1.25 lakh; silver tumbles over 5% as stronger dollar, Fed rate outlook weigh",
+      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNRUtLQ3lxbk5YRzRQY2I3ejU5bGpuREhMMTM0VU85MWFhRE9wOWxhWmxuYzFFTWFjRWpmejd3dXRVS1hpUUhGa0txVlljYnE0OVpmclBIMlBnTXk1OXFIX29SanJmdFpJUXUwMEViUjJIeUtpY2tGZ254ay14eE44MkMzaEgxeTZjRTBUU3kwRk9Fd3JDdzBXMXJmMnhFZFhuVnY4dGp1cmVCS1ZTMllXc1lwNHBVdE4xX3Z3Wm9KS0tkemJCcXlVbEpOQWgyNElPMmJDMEZ5S19vOHBobGJPNVd3cW10bzd4dUtXby1DZUt1V2c2cmRBc2RyRdIBgAJBVV95cUxPV3c4NHJKLXdzSGE4V09mMnNnNUNOaWliR3laaGMzWHNwUmtIMlYxaV94MUpHYjlMNURUV1RGaXRieFpJbnRINUYybEF5YVo5eld2MV9XY19iLW5nZXljNG5YNnJDZFVuYjdfUFlHa3VWOGM3OWVTeXVSaklBMzYzV1FBQ28tWjJjS29MeTlsaHdyb3M5QUpkSHVYNWQyRWNsYnBiTVBkNjdEaUNueDZucTBEc1AwZmxvWTRMRXZWZmJvSzZpWWpwalBJTEYxTHROTXNKTEtXY2E1YzlzcjZGMFFhMlpEZGh3Q1VBeVVfVU9IdGs0QkFvNjl5V3drS19r",
+      "source_name": "Moneycontrol.com",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-04T11:17:59+00:00",
+      "is_official": false,
+      "quality": 3
     }
   ],
-  "article_count": 1,
+  "article_count": 2,
   "source_count": 1,
   "primary_source": "Business Standard",
   "cluster_key": "WAAREEENER|COMMODITY+INTEREST_RATE|dollar-fall-fed-gold-stronger-usa",
   "is_international": true,
   "tags": [],
   "first_seen": "2026-12-02T03:00:17.970590+00:00",
-  "last_updated": "2026-12-02T03:00:17.970668+00:00",
+  "last_updated": "2026-12-04T15:28:14.927246+00:00",
   "event_history": [
     {
       "timestamp": "2026-12-02T03:00:17.970658+00:00",
       "change": "created",
       "detail": "1 source(s) from 1 domain(s)"
+    },
+    {
+      "timestamp": "2026-12-04T15:28:14.927223+00:00",
+      "change": "sources added",
+      "detail": "Moneycontrol.com"
+    },
+    {
+      "timestamp": "2026-12-04T15:28:14.927242+00:00",
+      "change": "impact raised",
+      "detail": "WAAREEENER 5 -> 7"
     }
   ],
   "price_reaction": {}

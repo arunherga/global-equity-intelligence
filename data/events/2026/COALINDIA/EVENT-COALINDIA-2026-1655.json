@@ -4,18 +4,21 @@
   "summary": "CMPDI reports superannuation of senior management personnel scanx.trade",
   "event_date": "2026-11-30",
   "event_types": [
-    "OTHER"
+    "OTHER",
+    "MANAGEMENT_CHANGE"
   ],
   "stocks": {
     "COALINDIA": {
       "ticker": "COALINDIA",
       "relationship": "DIRECT",
-      "impact_score": 5,
-      "impact_band": "RELEVANT",
+      "impact_score": 9,
+      "impact_band": "HIGH",
       "direction": "UNCERTAIN",
       "confidence": 0.4,
-      "business_impacts": [],
-      "time_horizon": "UNKNOWN",
+      "business_impacts": [
+        "MANAGEMENT"
+      ],
+      "time_horizon": "LONG_TERM",
       "exposures": [
         {
           "exposure_type": "SUBSIDIARY",
@@ -27,11 +30,12 @@
       ],
       "score_reasons": [
         "+5 Direct company event",
+        "+4 Senior management or promoter development",
         "+2 Company appears in the headline",
         "-2 Single unverified source"
       ],
       "direction_reasons": [
-        "No clear directional signal in the available text"
+        "MANAGEMENT_CHANGE cuts both ways — growth against capital, cost or execution risk"
       ],
       "confidence_reasons": [
         "best source quality 3/10",
@@ -39,9 +43,11 @@
         "no quantified financial implication"
       ],
       "watch_next": [
-        "confirmation from an official or company source"
+        "reason for the change",
+        "successor's background",
+        "further exits"
       ],
-      "why_it_matters": "This is news about the company itself. Classified as other.",
+      "why_it_matters": "This is news about the company itself. The parts of the business most likely touched are management. Classified as management change.",
       "ai_analysis": null
     }
   },
@@ -55,21 +61,46 @@
       "published": "2026-11-30T11:47:45+00:00",
       "is_official": false,
       "quality": 3
+    },
+    {
+      "title": "CMPDI appoints Shashi Shekhar as Senior Management Personnel",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQaGt5d1NBUjlGWm5sWlNVOWNBWFVRMW5xS0RseF84SU5sMS1KVDBkOEdCVDQ1bHY4bjlNYldua3E5NWx0c0FNNE9DM1JKU2w5QndDdXZJcmw5MDJmdGdYeC1WN0FxaXJMOHNPaUFyMFYzNllzdHoxT0RBdEtXX2tNSFFxOHl3YjA1NjNRYkRrbmNMS1pCdEhjRXp1YXpkRGVrQld4bE1pM1lUZ28yeDNGYlpJLVQ",
+      "source_name": "scanx.trade",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-04T04:50:59+00:00",
+      "is_official": false,
+      "quality": 3
     }
   ],
-  "article_count": 1,
+  "article_count": 2,
   "source_count": 1,
   "primary_source": "scanx.trade",
   "cluster_key": "COALINDIA|OTHER|cmpdi-management-personnel-senior-superannuation",
   "is_international": false,
   "tags": [],
   "first_seen": "2026-11-30T19:38:10.370418+00:00",
-  "last_updated": "2026-11-30T19:38:10.370484+00:00",
+  "last_updated": "2026-12-04T15:27:01.997762+00:00",
   "event_history": [
     {
       "timestamp": "2026-11-30T19:38:10.370475+00:00",
       "change": "created",
       "detail": "1 source(s) from 1 domain(s)"
+    },
+    {
+      "timestamp": "2026-12-04T15:27:01.997733+00:00",
+      "change": "sources added",
+      "detail": "scanx.trade"
+    },
+    {
+      "timestamp": "2026-12-04T15:27:01.997751+00:00",
+      "change": "categories added",
+      "detail": "MANAGEMENT_CHANGE"
+    },
+    {
+      "timestamp": "2026-12-04T15:27:01.997757+00:00",
+      "change": "impact raised",
+      "detail": "COALINDIA 5 -> 9"
     }
   ],
   "price_reaction": {}

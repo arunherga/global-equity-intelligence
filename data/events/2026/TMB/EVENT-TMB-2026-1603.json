@@ -9,46 +9,55 @@
   "stocks": {
     "TMB": {
       "ticker": "TMB",
-      "relationship": "SECTOR",
+      "relationship": "INDIRECT",
       "impact_score": 0,
       "impact_band": "NOISE",
-      "direction": "NEUTRAL",
-      "confidence": 0.28,
-      "business_impacts": [],
+      "direction": "UNCERTAIN",
+      "confidence": 0.3,
+      "business_impacts": [
+        "COMPETITION"
+      ],
       "time_horizon": "UNKNOWN",
       "exposures": [
+        {
+          "exposure_type": "COMPETITOR",
+          "term": "DCB Bank",
+          "relationship": "INDIRECT",
+          "weight": 2.5,
+          "detail": "in headline"
+        },
+        {
+          "exposure_type": "COMPETITOR",
+          "term": "Indian Bank",
+          "relationship": "INDIRECT",
+          "weight": 2.5,
+          "detail": "in headline"
+        },
         {
           "exposure_type": "PRODUCT",
           "term": "gold loans",
           "relationship": "SECTOR",
           "weight": 1.7,
           "detail": "in headline"
-        },
-        {
-          "exposure_type": "GEOGRAPHY",
-          "term": "India",
-          "relationship": "WEAK",
-          "weight": 0.7,
-          "detail": "in headline"
         }
       ],
       "score_reasons": [
-        "+1 Industry-level relevance",
-        "-3 Passing mention without a quantified development",
+        "+2 Indirect but real exposure",
         "-2 Single unverified source"
       ],
       "direction_reasons": [
-        "No company-specific directional signal"
+        "No clear directional signal in the available text"
       ],
       "confidence_reasons": [
         "best source quality 3/10",
-        "sector relationship",
+        "indirect relationship",
         "no quantified financial implication"
       ],
       "watch_next": [
-        "confirmation from an official or company source"
+        "DCB Bank's follow-up announcements",
+        "Indian Bank's follow-up announcements"
       ],
-      "why_it_matters": "This is industry-level news rather than company news via its geography, product exposure to gold loans, and India. Classified as other.",
+      "why_it_matters": "This reaches the company indirectly via its competitor exposure to DCB Bank, and Indian Bank. The parts of the business most likely touched are competition. Classified as other.",
       "ai_analysis": null
     }
   },
@@ -72,16 +81,26 @@
       "published": "2026-11-26T10:52:20+00:00",
       "is_official": false,
       "quality": 3
+    },
+    {
+      "title": "Citi Union Bank, KVB, DCB Bank, Federal, Indian Bank: Lenders with high gold loan exposure; targets",
+      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOVlVLcXVSUUVXTHNhLUdFaDM2Qi1CcE90REo0UDZ2bGZRb1hEV05nT0ZlMkllRUxNT3NCTjVpMXZTUkJLOWZYR2FQbUJsTzJDMzlvdmxxaG1XOWtzQjNVS0UwMlpWeVZJaTMtZjMtWlJfLXpyWEpOY0JOb0otbExZWG5hNm52NmNMNC1uU2QzLS04Nm1lLUtJYlRNbjZrN2dQc2ZfOTBfWEFxRDRwWVJCbkVJMkNzZmFrNVczdlhQblhmdHlEX2VOVlJibkw2amp4Zloxd2htMHJQSTFQZjI2X3RITTRyS2ZtTUp2c3VHczhRaXPSAfgBQVVfeXFMUFRhazVkSkI0N1lEVDlWcEdwWXVHQVFBWmczMlpWWUJjUWJId1M4THY5a2NtMnA3TVNVT0xkUHhaU0Fybm16Rk00QlVwdXpJNVJfMHFrcHY1N21EcFZGTGJGV2RPMHEyQUk5ZkRYNHVQUjkzdXY0NFMwelFLWGVFR25USkpIUFhJOHd6MzAtcmNqWk83d0NuQlBuVlpRb1B3a2tmU25INVFHeXZGbkRkV3hkaTZIRjc2THg2RUU3dmR4ZlN0WlI2U2VpTFhJVG9NeDkxYlZKdXVDblFyOEpSMmMwZFlOOE1MalEwRkg3cnBhcFRGakdWME8",
+      "source_name": "Business Today",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-04T04:04:51+00:00",
+      "is_official": false,
+      "quality": 3
     }
   ],
-  "article_count": 2,
+  "article_count": 3,
   "source_count": 1,
   "primary_source": "openPR.com",
   "cluster_key": "TMB|OTHER|bank-best-gold-india-loan-safest",
   "is_international": false,
   "tags": [],
   "first_seen": "2026-11-24T01:55:19.571882+00:00",
-  "last_updated": "2026-11-26T22:45:23.516882+00:00",
+  "last_updated": "2026-12-04T15:26:49.398950+00:00",
   "event_history": [
     {
       "timestamp": "2026-11-24T01:55:19.571943+00:00",
@@ -92,6 +111,16 @@
       "timestamp": "2026-11-26T22:45:23.516865+00:00",
       "change": "sources added",
       "detail": "openPR.com"
+    },
+    {
+      "timestamp": "2026-12-04T15:26:49.398915+00:00",
+      "change": "sources added",
+      "detail": "Business Today"
+    },
+    {
+      "timestamp": "2026-12-04T15:26:49.398945+00:00",
+      "change": "direction changed",
+      "detail": "TMB NEUTRAL -> UNCERTAIN"
     }
   ],
   "price_reaction": {}

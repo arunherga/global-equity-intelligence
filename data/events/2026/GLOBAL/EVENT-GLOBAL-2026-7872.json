@@ -157,25 +157,25 @@
     },
     "COALINDIA": {
       "ticker": "COALINDIA",
-      "relationship": "INDIRECT",
-      "impact_score": 0,
-      "impact_band": "NOISE",
+      "relationship": "DIRECT",
+      "impact_score": 5,
+      "impact_band": "RELEVANT",
       "direction": "UNCERTAIN",
-      "confidence": 0.3,
+      "confidence": 0.4,
       "business_impacts": [],
       "time_horizon": "UNKNOWN",
       "exposures": [
         {
-          "exposure_type": "REGULATION",
-          "term": "NSE",
-          "relationship": "INDIRECT",
-          "weight": 2.3,
+          "exposure_type": "GEOGRAPHY",
+          "term": "India",
+          "relationship": "WEAK",
+          "weight": 0.7,
           "detail": "in headline"
         }
       ],
       "score_reasons": [
-        "+2 Indirect but real exposure",
-        "-2 Weak indirect connection",
+        "+5 Direct company event",
+        "+2 Company appears in the headline",
         "-2 Single unverified source"
       ],
       "direction_reasons": [
@@ -183,13 +183,13 @@
       ],
       "confidence_reasons": [
         "best source quality 3/10",
-        "indirect relationship",
+        "direct relationship",
         "no quantified financial implication"
       ],
       "watch_next": [
         "confirmation from an official or company source"
       ],
-      "why_it_matters": "This reaches the company indirectly via its regulation exposure to NSE. Classified as other.",
+      "why_it_matters": "This is news about the company itself. Classified as other.",
       "ai_analysis": null
     },
     "KSOLVES": {
@@ -388,21 +388,61 @@
       "published": "2026-11-24T13:59:00+00:00",
       "is_official": false,
       "quality": 3
+    },
+    {
+      "title": "Coal India Announces Special Window for Equity Share Transfer Requests",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQTmxMTm1MQVVNZnZieWZlaGhuV3FsQWY3MHhzUGVZdXlOLVNBWUNnWWpvaG82SEsxQzRkd21yUEU0SE1aWFExd2tEV1diajI1eEdmUW9RU2Z2ZldJcFItREVPZmh3WWZISDhpMTBHbGxqTktNVlVGd1RrUUR2cVdtcHZGeHM2LTdkenpnbHB1clhHcGRGZVpGcERCbndNNFIzal9KaEFaVHNaLWJkaHVITQ",
+      "source_name": "TaxGuru",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-04T08:00:15+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "Coal India Special Window: Re-Lodge Physical Share Transfers by 4 Feb 2027",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPNFdIRzR5S2pUZGEzdEFTZmpIdXJtRnlzTXNZcnd3ZUJQMUtvMWpTMWxJVmJzcUZvWGpLX2pkQUlvV1dBWldPMXhGTVRpUzFwOUs4a2JMaUNYV2NMbW5IaThmSzFTRk5yTVpQbDZQU2V5ODV5TVowV2JraGRnOG8xR3ZKUFZwOVk2SzBRYV8tbDNtQnVqbExfbnA3aHVzenlDSjdfTUdMUUNSV25rUGxvakEteGo",
+      "source_name": "PSU Connect",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-04T10:02:00+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "Coal India announces special window for re-lodgement of physical share transfer requests",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOeGlGVHg2bGdBQjhOazEwLXpCM1FfcEhLOWhNTDdSQkZxckRxcVBhQ0dPWkhZdnh5cHMxZW05U0lYWTZ4NWZUNkpheWFUN1FUTnZMcE5uSjBLTllweWtxZ2R5eWQ2MkpWQk9qc2daekdyVlJmcUlZbVNlY3B0dFdtdnQ0U0RZWjFTSmR5dEVXenRRbnNweUdHSElNYlc3a1gyaTBPNGd6YW9PTXR3VFF5cWZSM0NnUmNhUjF1Yi16VHc3Nms",
+      "source_name": "Business Upturn",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-04T08:10:28+00:00",
+      "is_official": false,
+      "quality": 3
     }
   ],
-  "article_count": 1,
+  "article_count": 4,
   "source_count": 1,
   "primary_source": "Kalkine Media",
   "cluster_key": "ASHOKA+COALINDIA+FRESHARA+HDFCBANK+JKIPL+KSOLVES+MSTCLTD+SUPRIYA+TMB+WAAREEENER|OTHER|announce-fincorp-nse-poonawalla-poonawalla-special",
   "is_international": false,
   "tags": [],
   "first_seen": "2026-11-24T23:09:29.839835+00:00",
-  "last_updated": "2026-11-24T23:09:29.839903+00:00",
+  "last_updated": "2026-12-04T15:27:36.572926+00:00",
   "event_history": [
     {
       "timestamp": "2026-11-24T23:09:29.839893+00:00",
       "change": "created",
       "detail": "1 source(s) from 1 domain(s)"
+    },
+    {
+      "timestamp": "2026-12-04T15:27:36.572891+00:00",
+      "change": "sources added",
+      "detail": "Business Upturn, PSU Connect, TaxGuru"
+    },
+    {
+      "timestamp": "2026-12-04T15:27:36.572912+00:00",
+      "change": "impact raised",
+      "detail": "COALINDIA 0 -> 5"
     }
   ],
   "price_reaction": {}

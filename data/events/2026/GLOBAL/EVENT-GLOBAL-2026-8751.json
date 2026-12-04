@@ -47,26 +47,17 @@
     },
     "HDFCBANK": {
       "ticker": "HDFCBANK",
-      "relationship": "INDIRECT",
-      "impact_score": 0,
-      "impact_band": "NOISE",
+      "relationship": "DIRECT",
+      "impact_score": 5,
+      "impact_band": "RELEVANT",
       "direction": "UNCERTAIN",
-      "confidence": 0.3,
-      "business_impacts": [
-        "COMPETITION"
-      ],
+      "confidence": 0.4,
+      "business_impacts": [],
       "time_horizon": "UNKNOWN",
-      "exposures": [
-        {
-          "exposure_type": "COMPETITOR",
-          "term": "ICICI Bank",
-          "relationship": "INDIRECT",
-          "weight": 2.5,
-          "detail": "in headline"
-        }
-      ],
+      "exposures": [],
       "score_reasons": [
-        "+2 Indirect but real exposure",
+        "+5 Direct company event",
+        "+2 Company appears in the headline",
         "-2 Single unverified source"
       ],
       "direction_reasons": [
@@ -74,13 +65,13 @@
       ],
       "confidence_reasons": [
         "best source quality 3/10",
-        "indirect relationship",
+        "direct relationship",
         "no quantified financial implication"
       ],
       "watch_next": [
-        "ICICI Bank's follow-up announcements"
+        "confirmation from an official or company source"
       ],
-      "why_it_matters": "This reaches the company indirectly via its competitor exposure to ICICI Bank. The parts of the business most likely touched are competition. Classified as other.",
+      "why_it_matters": "This is news about the company itself. Classified as other.",
       "ai_analysis": null
     }
   },
@@ -104,16 +95,36 @@
       "published": "2026-12-03T10:56:51+00:00",
       "is_official": false,
       "quality": 3
+    },
+    {
+      "title": "Rs 1,650 Puts Draw Over 4,000 Contracts on ICICI Bank Ltd. as Stock Holds Near 52-Week High",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQU3hrejFER1JrZTV4V05Tcm9VM3RBa3QzNEF2Z3MyNmlQSWhubF9EYlRzZTZHWEt3UmtBa0VVdWE4M056MlBMZmIyLU02dkRPMUhRaG5ZRkg0b1RFZG5DNnJXNDlUdWxYZXhWNXZWMG15MFBqVmdTNjdTMGk5QkNJdUhUVGdOcEZWdGJaS25BMVpHVDZ4WFhRRDlJa1JiVFpvZlBzZGpmV3FFWXhMZ2JycklvbmtrX1ZFMmdLcWFCYW1lVTQ",
+      "source_name": "MarketsMojo",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-04T10:53:38+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "Rs 820 and Rs 830 Puts Draw Over 2,000 Contracts on HDFC Bank Ltd. as Stock Holds Above Key Moving Averages",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOTm9KVEpkUTV6YTJXWFFRQVZ2dmZhMjlSR2QwaW9ESEFxdk5ZZGRDYm0zVjJlbmNFZ0FpR012alh6ZWhadnhFdElsYXBlWWhEVl9NMnE2RFVib3E5cDhuODg2aDVMOU5HdnhxQjV6YXYyQWJYVEdlYXVoeEYzN3B0SFZMVVB6aDlCck9LYnRIS0hIdG4zVFVKTTBINnpwSUJzQzhtQ3Izb1NVOWR6S2ExRVN1M25MZm9jUWg2Vm91U1prRHlN",
+      "source_name": "MarketsMojo",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-04T00:00:39+00:00",
+      "is_official": false,
+      "quality": 3
     }
   ],
-  "article_count": 2,
+  "article_count": 4,
   "source_count": 1,
   "primary_source": "MarketsMojo",
   "cluster_key": "HDFCBANK+TMB|OTHER|265-660-contract-draw-icici-puts",
   "is_international": false,
   "tags": [],
   "first_seen": "2026-12-02T03:01:05.360729+00:00",
-  "last_updated": "2026-12-03T16:18:07.289583+00:00",
+  "last_updated": "2026-12-04T15:26:20.009897+00:00",
   "event_history": [
     {
       "timestamp": "2026-12-02T03:01:05.360800+00:00",
@@ -124,6 +135,16 @@
       "timestamp": "2026-12-03T16:18:07.289566+00:00",
       "change": "sources added",
       "detail": "MarketsMojo"
+    },
+    {
+      "timestamp": "2026-12-04T15:26:20.009870+00:00",
+      "change": "sources added",
+      "detail": "MarketsMojo"
+    },
+    {
+      "timestamp": "2026-12-04T15:26:20.009892+00:00",
+      "change": "impact raised",
+      "detail": "HDFCBANK 0 -> 5"
     }
   ],
   "price_reaction": {}

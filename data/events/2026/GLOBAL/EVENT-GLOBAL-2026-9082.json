@@ -4,19 +4,27 @@
   "summary": "RBI likely to hike repo rate by 25 bps to 5.75% in December, retain tightening stance: Union Bank Research bfsi.economictimes.indiatimes.com",
   "event_date": "2026-12-03",
   "event_types": [
-    "INTEREST_RATE"
+    "INTEREST_RATE",
+    "MACRO",
+    "REGULATORY",
+    "COMMODITY",
+    "DEBT"
   ],
   "stocks": {
     "TMB": {
       "ticker": "TMB",
-      "relationship": "INDIRECT",
-      "impact_score": 0,
-      "impact_band": "NOISE",
+      "relationship": "INDIRECT_STRONG",
+      "impact_score": 9,
+      "impact_band": "HIGH",
       "direction": "MIXED",
-      "confidence": 0.27,
+      "confidence": 0.62,
       "business_impacts": [
         "MARGIN",
-        "DEMAND"
+        "DEMAND",
+        "REGULATION",
+        "PRICING",
+        "INPUT_COST",
+        "DEBT"
       ],
       "time_horizon": "SHORT_TERM",
       "exposures": [
@@ -33,21 +41,28 @@
           "relationship": "SECTOR",
           "weight": 2.0,
           "detail": "in headline"
+        },
+        {
+          "exposure_type": "PRODUCT",
+          "term": "deposits",
+          "relationship": "SECTOR",
+          "weight": 0.9,
+          "detail": ""
         }
       ],
       "score_reasons": [
-        "+2 Indirect but real exposure",
-        "-3 Speculative or unconfirmed report",
-        "-2 Single unverified source"
+        "+3 Close, specific exposure to this company",
+        "+4 Regulatory or legal action",
+        "+2 International market development"
       ],
       "direction_reasons": [
         "rate moves hit margins and credit demand in opposite directions"
       ],
       "confidence_reasons": [
-        "best source quality 3/10",
-        "indirect relationship",
-        "financial implication is quantified",
-        "speculative language"
+        "best source quality 6/10",
+        "two independent sources",
+        "indirect strong relationship",
+        "financial implication is quantified"
       ],
       "watch_next": [
         "deposit repricing lag",
@@ -55,19 +70,42 @@
         "credit demand response",
         "margin guidance"
       ],
-      "why_it_matters": "This reaches the company indirectly via its industry, regulation exposure to RBI, and repo rate. The parts of the business most likely touched are margin, demand. Classified as interest rate.",
-      "ai_analysis": null
+      "why_it_matters": "This reaches the company through a close, specific exposure via its industry, regulation exposure to RBI, and repo rate. The parts of the business most likely touched are margin, demand, regulation. Classified as interest rate.",
+      "ai_analysis": {
+        "provider": "gemini",
+        "model": "gemini-3.5-flash",
+        "revenue_effect": "Interest income from repo-linked floating-rate loans will increase as lending rates reprice upward, boosting interest revenue, though total loan demand in retail and MSME segments may slow.",
+        "margin_effect": "Net Interest Margins (NIM) may expand briefly in the short term as floating-rate loans reprice faster than deposits, but could normalize or compress as fixed deposit rates rise over time.",
+        "cost_effect": "Interest expense (cost of funds) will rise as the bank increases fixed deposit rates to stay competitive and retain liquidity.",
+        "competitive_effect": "As a deposit-taking bank, TMB holds an advantage over non-bank financial companies (NBFCs) in funding costs, but faces strong deposit competition from larger private and public sector banks.",
+        "regulatory_effect": "Direct compliance required to reprice External Benchmark-based Lending Rates (EBLR) in line with the RBI's 50 bps repo rate hike.",
+        "short_term": "Immediate upward revision of repo-linked loan yields leading to higher interest income, alongside announcements of higher fixed deposit interest rates over the next 0-3 months.",
+        "medium_long_term": "Deposit costs fully catch up over 3 to 12 months, potentially narrowing NIMs; higher debt-servicing costs for borrowers could suppress overall credit growth and elevate asset quality risks.",
+        "second_order_effects": "Customers may shift funds from savings/current accounts (CASA) to higher-yielding term deposits, lowering TMB's CASA ratio; debt-servicing pressure could lead to increased slippages in SME and retail loan books.",
+        "key_uncertainty": "The degree to which rising cost of deposits and potential credit provisioning in regional MSME books will offset initial gains in loan yields.",
+        "monitor_next": [
+          "Quarterly Net Interest Margin (NIM) trajectory",
+          "Changes in cost of deposits and yield on advances",
+          "CASA ratio trends and shift toward term deposits",
+          "Asset quality indicators (Gross/Net NPAs and slippage rates in MSME/retail books)",
+          "Credit growth rate in TMB's core regional markets"
+        ]
+      }
     },
     "HDFCBANK": {
       "ticker": "HDFCBANK",
-      "relationship": "INDIRECT",
-      "impact_score": 0,
-      "impact_band": "NOISE",
+      "relationship": "INDIRECT_STRONG",
+      "impact_score": 9,
+      "impact_band": "HIGH",
       "direction": "MIXED",
-      "confidence": 0.27,
+      "confidence": 0.62,
       "business_impacts": [
         "MARGIN",
-        "DEMAND"
+        "DEMAND",
+        "REGULATION",
+        "PRICING",
+        "INPUT_COST",
+        "DEBT"
       ],
       "time_horizon": "SHORT_TERM",
       "exposures": [
@@ -84,21 +122,28 @@
           "relationship": "SECTOR",
           "weight": 2.0,
           "detail": "in headline"
+        },
+        {
+          "exposure_type": "PRODUCT",
+          "term": "deposits",
+          "relationship": "SECTOR",
+          "weight": 0.9,
+          "detail": ""
         }
       ],
       "score_reasons": [
-        "+2 Indirect but real exposure",
-        "-3 Speculative or unconfirmed report",
-        "-2 Single unverified source"
+        "+3 Close, specific exposure to this company",
+        "+4 Regulatory or legal action",
+        "+2 International market development"
       ],
       "direction_reasons": [
         "rate moves hit margins and credit demand in opposite directions"
       ],
       "confidence_reasons": [
-        "best source quality 3/10",
-        "indirect relationship",
-        "financial implication is quantified",
-        "speculative language"
+        "best source quality 6/10",
+        "two independent sources",
+        "indirect strong relationship",
+        "financial implication is quantified"
       ],
       "watch_next": [
         "deposit repricing lag",
@@ -106,7 +151,7 @@
         "credit demand response",
         "margin guidance"
       ],
-      "why_it_matters": "This reaches the company indirectly via its industry, regulation exposure to RBI, and repo rate. The parts of the business most likely touched are margin, demand. Classified as interest rate.",
+      "why_it_matters": "This reaches the company through a close, specific exposure via its industry, regulation exposure to RBI, and repo rate. The parts of the business most likely touched are margin, demand, regulation. Classified as interest rate.",
       "ai_analysis": null
     }
   },
@@ -120,21 +165,261 @@
       "published": "2026-12-03T13:08:43+00:00",
       "is_official": false,
       "quality": 3
+    },
+    {
+      "title": "RBI MPC hikes repo rate by 50 bps to 6% in Dec policy, maintains calibrated tightening stance",
+      "url": "https://bfsi.economictimes.indiatimes.com/articles/rbi-mpc-hikes-repo-rate-by-50-bps-to-6-in-dec-policy-maintains-calibrated-tightening-stance/136439856",
+      "source_name": "ETBFSI",
+      "source_domain": "bfsi.economictimes.indiatimes.com",
+      "source_type": "specialized_trade_publication",
+      "published": "2026-12-04T04:34:10+00:00",
+      "is_official": false,
+      "quality": 6
+    },
+    {
+      "title": "Banks vs NBFCs after 50 bps hike: Who wins and who loses if the RBI keeps raising rates into 2027?",
+      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPTS1UYlRjWkNxcjhUMjZXLXN2dy1vTl9IWlhJTEpDemdJR2JfeXhDUmRJU3loa3BHZ25rRmNKM1l0V25zdVdHTEppU3JyWWt5Qkp0YWt2Z0kyNWctVHZVek9wU3B4cVE3LUJkRFVNWVhrX0lTbTBiUm9GNWZCMW5lWWRKdXVuUFBDQWpPZlpHd3V5QkszdUgyUndWM0lzM0pkOGlyejJtOEhqODNhUHVWYzlqc1J1LXZreWJzdU1xdlJUVkJlbmc4SS1ZeFg2M284azhSMUdQbFlmUHhGZ21YTEFuSXQyZmwyWEdCOFJuTUZIdTZjNEdKMloyWVFOZEXSAYQCQVVfeXFMTkpyUTRvcjJfMHhuTDNCS1haS201QVMwS3l4ZWE5RHJpd0hPaDlPZXV5VHBEVVBoaW9OOVFDVjJELWFwM1lEXzRCQnNsQ0FGOXlaS0NoMVJoZ2RINm9uYUZudjZWZVN4N25TOGNxVUtJTzFzVVJqOE5BWU9PN1lwendreEdpYmVxcHhuU3B2RFVaSldObjgwSDh5OXRvNlFlaVRPcjNXVFlzOUQ5cmJHTzU0V1N5WjJpSHJINUJyRTVxczNQd1pLTnZfamtVQlNzSEtxSDJyZFJQVE5UeUVaUHhXbURSNG5hT2J6SEw1c01xTmxpenF2NkxTOUNRNmJVRzhtbHI",
+      "source_name": "The Economic Times",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-04T04:57:44+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "Loans may get costlier as RBI hikes repo rate to 6%, biggest increase in 4 years",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNaWtveEF6S2xLRGpzR2xWY1A4RTc1THFubXBSVVZCdEN1YkszVHVpSVR5ZkVoRklkSGlKekxlVWlBdlZ0YVdiSDFYTkJJWTZHNWpoYXNJSHRuNGFHODhaSnJUOFI0UGJuNzFnMHBvdUxjSVZBUXlGbUNVUXpUWHBCUXdHVDEyWDJaYVcyYjU2WFFKSmNzSGFSZGY5NXIxcWdsME5MbFIzMDU0ekp4Q3pNVElTMnhOQmE4bUt4bEZnc2dGVVFOWnhFREtzRHYtNGQwelBzeEVBMEdjSnR2bk9YMmtxOThKSDQ2UVBhbG9uY9IB9AFBVV95cUxNSEFlLTFpT0JXNEZuQ0cwMEZPWXVrRzRHY3Q1dm1oMl8zTVFMODg4eUN3NGhWXzdfajNnT1pyQVJ5ZGNOc1VxMlNMUTA4VEhhZ2dTUzFYTklqZmFvMExBV2FqMkJNX1F2bVpJNGYzOFhnSFY4RkFRWDgyNmZ3QXpGY0htaWNjZWNqUTU2d0g1R1NQTVQ0S19GQTg5U2NkMnFHbUVxakVNZEJ1R01lSkxQU19tZnV3REtuM0E2eHBvdXZlMF84VkN1NXpZODZuZU5CbkZ1T0Rxdy1ib0pvWmQ2ang1TE1VdUJDNjV5bndRS1dyb0pf",
+      "source_name": "India Today",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-04T04:34:35+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "RBI December Monetary Policy: Real Estate Industry Reacts to 50 Basis Point Repo Rate Hike",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNZ3JHM1pNTjNiN25fcVZyX2hFeFNtLVNBSTZkVTRVY2t4cmlIeVRYcEdleG9hNGNYbjdhVi1ubjdpbXJjNzBFR2RpN1diWmhpdVFDQ3FWVFRMYmtiMGQ1ek1QcHl5Rm5wcElZVDBydEREVmtYM292R3NzX3JEWmRBLUNqTUJOaTdhQmxtYnUtaUtSMWVBME0wb3pqcEJkQ19UeXBBSVc5R3hUaG5hcmZ6OXNuNFhoUGZNNHkyRGwwc3RxcEFjT0RqOV81SzY5aGVrNEE",
+      "source_name": "The Realty Today",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-04T13:01:58+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "RBI MPC 50 bps rate hike impact on FD interest amount: New vs renewed vs existing fixed deposits compared",
+      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPOENEcUdUMnYyZS16QTVuYTluRUwzaTNHZ1pHM18tMG9qMllrTk52TkYxOXB0NkZlUFlrUlNhTjJpZENzZzNub25teUl3REpSYldYc1lQOTlKMnpVS1NyQi1qMnRHYlhnNjBiS0tVVWdISlMtMjlpYWpCU01FRklWLUttYXhoV21NcTVDRS1GdUkzdFpFbTNmV1ItSzRuei1md3RnVVVyMF9VSUJQMEpKVlpTNkdlTk1RWXRlQmFxTXFqRmVWOTNqZ05wRGdCSXVYWjRNNjh6cFVTYW5IaWJ3LVkxWWx4Y3NhY25EcHVvSWtIc2VzeHVNakJaaTVRaTdaWXfSAYcCQVVfeXFMTUtUaTMwbUctdGRxcGxqTDg0OW1SRjE3aXQzc0lKU2dIWU93bVlJaU1sWGthdFVtUWc4V0hhVFI3Tm9EcDhFRU1leHdwaWozSkpiWG1SUUhwMWRLOFVScFVxWUt6Um8teFhiQUFwVVgwelVsdE5NY0M3ay1FLUhhOTlkWlBOVERUQVVxU3hLNXgzS2J0YzBBMlNkTVRCYjBRaUlPVU5oczlpX0pwSENyVmIwZnNSeGpSOUxfNVFNMTJsaFM5aEFDX0xmeFh1ZUNaSnM4V2V1VTNSRjZYeVRjMWdmYkRsLWc0WDJXUTlUdVh6N2FZVktkWFROamxHeDFHZS16UVBmdms",
+      "source_name": "Livemint",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-04T05:15:30+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "RBI MPC decision: 50 bps repo rate hike to 6% — what does it mean for your equity investments and gold returns?",
+      "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQUlNhcXhRZHVfak1JcndqazhmbHVIZnBUcHE4U0tScVlOMEIzQXRDMDRZM1FIUmFxTTBDNW1VQXlJY0FKa2JvUUdzWGRDRlE4UzQ3ODNBempIOEZtcXlIeGpjQ0JSb2ZBU0lKMDMzelFGcXBlWWtjQl9EVFBKSURsVHJhZS1aQlhFaDhDNlltSWV2cjVEaUVDeXRzSXdOaXJ5TlNVSVBwSmhhbDh6dDlyTlI1VXZ3WlUyMGYySVlHTThZVUZtQURmc3otd251OWFpajRaTmYwcXVYMzZxRGFESnFhNDl5NXgwRGFjV01Rc29zcm5zV1ZCVlVuY1FqZEVHOHZGONIBigJBVV95cUxNNXFEd3RHTVRuRFNQZXJiVlI1QVZvcVJlTVVYbm9iWVlKRGRRTzZwQ2RROFBITUJHZU1aUl9XcXIydEhRbENUZG1Rb3VnQXRNWW1Dd1k1bjdJOUxWcnNUMlpzVkxxcTZIeVFnZzAxY3hIeDZZcU9CU2Vja3Jib1NtVlJpZlB5OFg5UVAyUWt0LVBrMUlyMndocGlpU2dLcFFMMlRIb1dmQk9BSFRLV3VOX18xanI2NUhBZ09GSW52OGRva0FKcU9vaGdyZUFUQ3d4VjlwRDZtYzIwYVRDb1p4R0ZyVzluMlVJSnNjRmlhaFpzclVIa2pjSWE4VUIwN1BBazJWdmZveGc3UQ",
+      "source_name": "Livemint",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-04T06:33:10+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "RBI MPC hikes repo rate by 50 bps to 6% in Dec policy, maintains calibrated tightening stance",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNNExMNnFOWkZXUG5CbFA3V0VJbGJLbFJfd0QxS1lnaDZ1MXZDV0l5UUVtU3A5NGs0VWRSTGU5UFhOdGtFUHVid3RNUEM1ajVXYmlfeW5NLUY1WW4xMjJ6S0RSanNRS19LUklGOGVEQjU3YXVFakdTM002b19HTWkwZmZqSnBrdVliLVJpNW9MaXZZOEV1S0JTYk5pS01ndmRhOU9zekduYU9YUkRhZ1dTWWJmNGFEc3hBRF9UeGJuZWJsekNFeVR2VS1abER4SmlsV0RiaGRRY1FkRjRnOHhoaGc1bVVuak3SAewBQVVfeXFMUGZCUjdBdnRmMDRoRksyV2luTHg0WUNsYk1OX01qQWtJajBJSkp2MmYtLVV2WmVOWUg0YkRxSDJsUl9udXhZMFR5OHZxNDNOd0hCNjh2WUR6WUM3aS04ZmhyQXZ0YTZrdUVITU5CcDJzV1o1aENDVVpzQ21DZU55V0V0d3dRdlVIdEFFX3dWdk51YndxMHJMbzBVbGx2SUFiZ3VRM3dZWXdqSXppU1hkNUYxamg3VXpHY1ducEZiVnBJY0VLdVNuTDRXbFg0dW5paVVNVnhCM3ZIRXpsTHZ0QkZhNjI5aU5nMWJQYzY",
+      "source_name": "bfsi.economictimes.indiatimes.com",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-04T04:56:32+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "RBI MPC raises repo rate by 50 bps to 6% in December policy",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQaUNGakVvTEdEYWNxRWVESnFRS2lpamF3S1FjeE5JcGZwaDRvb2VZSTgtSUJvMlFpWUJoa3I5SjFvM2V2UURTVDZoQUFUYmFiREQtaDk4bTJBY0ExSlRjWU9PdHpHVGQ0Tzg5VG4ybDdwcGFDei1zb05MRFI2b3BHNkpnS1JIMWhHNEROMkhhRFh5TXBWMXlNSWtEQTF6VFV2OUZLNFpSN2lEMWNjQzBsNTYxYkppdHdYQkhBYlhuTlBDV2xXaU1Pc2x6VjhlWWtLZVFweG5GWGE0VnlNdmfSAeMBQVVfeXFMTTdPMjg3bnlibkhfZXlEZU9EcGY4clkyMVRkWDgxbEh5ZDRYei1LZnI1RVhZMTdfbW1hQUlJT2RDWDdiVzJTVUdibEw2Z3F6aVctZFdxMFBNZ1hQZ2pSTXhFZ1E3eTM5VUc4TjhTUF8xeEp3dDJLOXNMTmppckw2ZFp0LWVncWtxd1VCeHloUEFOMmItYTRGQXB3Mk5jLTI4RW1SbFd1LUJvQVYtZlp5QWhEaERPZmM3dU8xNU9tOS1aX19Sdk9zMFlMUXU1UlhaVFFUNWVnTTBGemN4eUNKbElPbk0",
+      "source_name": "ETCFO.com",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-04T05:52:22+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "RBI MPC raises repo rate by 50 bps to 6% in second consecutive hike; retains ‘calibrated tightening’ stance",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOOWlPVnBDT3M4eHRmSk5QYXVGRHQwLUlFUDhibXdPVG52dDVCTnhNWW1iY2JXbmRQQk41RUgxcDJRTjg4cGdrejJpc1pOeXFxVTg5YWlocXpKNW5mOUh2ejRqMVRpMnhZdlFDb2dHVzhPUzVMc1ZaZG02d2duV21FclJyWE9BRXo2dGdRZG1kbHE0ZGpIWVJpWVdCdTZTUXMzZ1lWN2FRR3VyUFlacFA1Wnltc2l0NlFpYzRQUEFzVEhNQmhVV043SzhlQlFuNDRRbkhzakRmTHI0SlFmS2wtcdIB7gFBVV95cUxOZVhQd0Zrd1VMS1FqSjFoUW9Ec3NNeWpsUmY2NVdweWc1T0djMkdDVnk3WmJ3YWJLbkFNUk1oMXBJd2ZJSEVxcWljdWpCaXlCclo1ck93eDVhNmgyMHVlVFFyZ0hLOVhJRzI2MDQyWnVXQTdhT2xMdDZSbWxGMVFlZEtYV0FEcWFDYzJpS2tRX0FEY1VOMG1zRUhyUmlHcURFVXBNSzJtLS1lV0VHZGtqaUhpem5YUkRVOWdQdVNjN1FfX2tWR1B0a0NXUjI0Wk95VklJN2IxOGtKMmVlV1MyZkNiQkF1eGM4S2RFV3VR",
+      "source_name": "Fortune India",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-04T04:35:12+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "RBI MPC raises repo rate by 50 bps: What it means for fixed deposit savers",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQSTg3Q2R1Y04xRjEwNnBrS0s0UGJLWHJXRnFsNzdhOHZ3NDBpelp6dFI5TGpWY0JRMW5CSnlDbTBFdUJwMENwV2xkV3lSNjQzTF9aWXVmdEN6OThFU2xzYUpIUkFBWldCMS1Sajk0M0lrUkZrcEhucGt1QzhvaE5vazNDMnlTdHNtVHNMTjdfTXlCQXNsLUstcU9TdEdHN3VOczl0X3BHeVRXRGdrUWlGR2lFYklxQmRLeGZoZjJ5ZXluT3U1ajk4UTNRSXpwejQtRjl6ZEh5SlVmWUF3WDdOdQ",
+      "source_name": "Moneycontrol.com",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-04T04:33:40+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "RBI MPC repo rate hike: Rethink loans, fixed deposits and debt funds",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxObHFxSUVsblJQRDdERXV5NWZTSUlHOEplUDFpb2ZrX2pORWZFZGRpSVpmd2Zla2cyR08yaTk4emg4TnE5Wi1IaW5hVEw1c2szZ252dS1ydmd5b29VNUE2Q0lFTUxpQTBSR3ZQTkZZWUV3dkM2akFudnRGbzVTcm1wWWdGOEZzT2JXMXV3dXFWdGszV2ZtdGRYMXNWTTJ3N2M4NkpOU0RuNVhLSjNMbklBc3FvQWlQcEZJYTF4SjdoMHowVThJSzFENHcyVGItbi1rbFZSUjE3Z3h6NlVWdlHSAeMBQVVfeXFMTkJIa1kyT2gwaFgwLXZvN3pDaEZPRHA1QjNiT3BWUXpDUjVDVmp2TC1UQXJjV1VHM3FaYkNtSDNBUWdqOVlxWFJVeGQxY1NnZVZhMXZycXAxMnczWUxTakY5Z0NrTE52UWR5ZTBkYVZnQ0t6V2VlQnVsM1ItbFhJYV9Jc2poa2paQV9HNzkxYU5xcTlWSXF2bmdpUGdsRTRYckREejBUazZoSE9aR1ptcnZ4Tnp6OVJqVV9NU2p4VUdvdmc5Qi1VRFN2bi1qenY0Z09FdnNYQ2V3ZVNhTUtLVm1YWnc",
+      "source_name": "Business Standard",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-04T14:30:53+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "RBI Monetary Policy: MPC Raises Repo Rate By 50 Bps To 6% In Stronger Push To Curb Inflation",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQSWdTWGt4eXVhMzZjeU1EZU56WkNnWW9ORDVFOFEtaU1rRVp2LWNBb2hsdDN4WUpmV3lJTDR0YXExY1RITGxZX1p6dEtkM2N2TXVFLXg3Q2ZDV29lY05JcVE4czN3U2ZZaTJnOFcxeG1BQkhFb3VBSER3RUh0MUl1S3pmaEFOTC01Z0FqZzRkWXZxb3NVM3M5V1R3Z21MS3JJLUhZVTB4Qy1KSXNWejFvNm5tclAyUkxUTUEwT0xwaFp0X2RTSDd3NlM5cndUUHfSAdcBQVVfeXFMTXN4VFFhbWdzOElURUhaWGp5MXVvNUhJN0R6LWFCanhQMVpNUFJ2aFdzSjhCUDBCbHRWRTlPZkdJSnBHdVk4SkhicFVwdmtEU1VQM3UzZDU4bFI2OE1DUGZ6Z0psdVZmb1hpT1NKbDc4bjU3c3dNcVhVN2s1UDBIcEt1eDRWVkd0Ynh1S1A3ZDNrRk9nTjNBcW94TjRQODlScFV6d0tKYnBmNVREN0xfbENXM1VnVXh6cXAzWkl2T1JybnkySU9RUlEyWEJKYW1RRW5UcG12cUk",
+      "source_name": "NDTV Profit",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-04T04:33:55+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "RBI Raises Repo Rate by 50bps to 6%, Retains Calibrated Tightening Stance",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQYUtNa18zMWkxWTBqRXI0MFVxVWl2ZVNtbml6NUYweHhoTkYxR3JQWXptSGs4RFJwT1dZRWNvRkpCYWRkYlVmOTBYZmE1djFPaHZhUFJ0cUhSU0tCVjdUWi1YV210X1pTMFFMOFAtZXF4TkxMM2xJbks3S2xLcWlFT0tRS1diOGVadkJrM3pRM25RbjQ4czlGV2VDMzIxNlgzNXNVRXlVNGQwSzk2aW8wQ2Fvc2l6dUszSE9uZFc1UW9EWGpx",
+      "source_name": "Moneylife",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-04T05:32:41+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "RBI Repo Rate Hike to 6%: Impact on EMIs, Inflation and Fixed Deposits",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZERYTG5TbUtVejNUYzYzY2QzYjBYQWZrUnNTVFZvaThzTWtCU1prTnFMSDVhakFGdzlhb09qNVJzMTJueXhkYktBbGI5Rk9RcEo3R20zWS1XdkhLM3ZXdGpwaG9saU5KSEhnUGtuMnBvMVp0RVZ4eVNXZ0xvbW9DSnpWWUNPRVd4b29iYkVVSFcxWXNPb05mVVlPaXI2eUgyTkhYSFdva21SVEt0cGRrbWx3",
+      "source_name": "Sanskriti IAS",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-04T12:16:45+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "RBI hikes repo rate by 50 bps to 6%, retains 'calibrated tightening' stance",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNMGZVcm5xdzdmOW5DOE1vWHNueGNpNldHT0xKOEtQRHhPVXlVWGF1UHAtM1lZZWJKYTBCcGJvazhhTFBZblB3cHMwMDFVZHV0NHpvYUhsVWlvcjZScUJvT0RXVEI5U1BvbHFfbG8wQ01OYm53UnA3ZkNVbU5McXRXWllNNXlEX3p0NEJ0TUptalg3MnpOWUI3bG1GTEZvaFpwUW44N3dJRTNPS3JGamItYTQtU2QtcmJxVnpyN3NqdTB1anhPV1FzTjBFZlRNNzZ5VWdLT2FlNNIB3AFBVV95cUxNUEc5Wnd1RGpmU1NIOUktNG52UUJDVzVtZk05RjJVVWppWmduNEh6akd2RTFBU3N2WVZZQUJxUU41dTBWeUMyS3FRWkJEWXJfaEdHNXZTNmFqUTdqVU0wdWJfWEdRbm4yeHhiaEZmWFBwUElxZW5kZThGdzZIWHh3djlJODd6c2tEYUhCTVgwTFI3dDdHemtsbmFtV2I3T0xLMGE1YnRmUllmMnkteGZGWmZLcHhIX1RLaGlFaWUxVHBqdEVYQmR2ZWJNdUhtS1VOSVJrbk5fZG1KSXNj",
+      "source_name": "Business Standard",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-04T04:34:15+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "RBI hikes repo rate by 50 bps: Who gains and who loses?",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQUlZzQTJMNERuaDlJRWxzQ3A5cUplUEVEb3I0Rk82VXpRR1dSMlBWMjlyZVZMTkhVX2V5SktqZGZfY2dFOWhBZ3NZOGh2MVdCWGF1RzlaWXdkY085aFcwUzdZaXFQTXA5V1B2X2Y5ckFUSkpHa0duenU4QUlZZDJWYmRZOF8xTEktVGtNOFlzWUZzTXhxNkJrLVB3YVp2UFN1alBPNUVQa1Jlb2ZsNFBOV1NTNUltUURtYXF6LQ",
+      "source_name": "Upstox",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-04T04:52:22+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "RBI raises interest rate to 6%: What it means for your EMIs, savings",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQRjE1bktsb0F4RGF2clh5cGVJTzRkMDhTbjRycko0d0NXRVlLYW4tS2szNF84U0U1SjAxc2tIYmtLQjBuOWdBeXZzS21WbWZpOTFsNl9WbUtGWF9zUzZZU3lhSEFrNU40azVRdlZsRjVqa0RCdk9BWUxEYmRjaFpFV2l0Y0tFX25haExDV19hUmlyTXhtMXVEVnFXOE9HWmExbVVLcW93VVN1a21VdGJKMUtTVmF4czRzM2pLbTZHd9IBxgFBVV95cUxNU1ZLOXhCZC0yTmQwaUNjbHRiYkpCTFlwQVl3NFVsVzctSDVHTTNXVGJGQTQtdnFfOENXMzdZVjFzbzV0aVFtUUJvWm9vNV9oMWtaVlo1ZUp6Q1Y4OFl2UmduR05oZXN1TFFXX0N4NVdCdE82N0MzTmd4bnJnUEhZNUp5X2lQUEF3aTk0cHItMmVCSnlSVEVrZWtmbVp6eDJSTDM2bVJVQmZEYXlQQ0tlU0NYaDdhMG02c29FOVBXeXhHMTZ2R1E",
+      "source_name": "The Indian Express",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-04T05:34:04+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "RBI raises repo rate by 50 bps to 6%, first such hike in over four years",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPMGFidHh5NkhjZjNLZjF1LW9UazdDMi1tcDVMempwTFFSUGdPdHg0cktSLTRDcE9xSWpTYm4ycDlaNHdFeVBSN1h6OVFSX2t3STBTYUsyalJTX0YwVklEbXl4OFJLZG5rdURTcXJJLXNjeXZ5dDVBTnZEQlF2ZWQ5djZSQ2MtdkQwa1l1QUtzV2VGN3czNnJMStIBngFBVV95cUxNajBJeXhUTU5wS0lLMkRDdFpta2JtVjdMYVZ4eTZCcDR3azJVUGM3Yk1BQnB1RDVSMExoTUVsZ2NndjB2ZG1sVWI2dkVGdjduSEE3RkIzYVdNTThFRUVEb0drOXJneFI1eDNHUm9Za2NBUEprSlVnaFVuZW5RTWxVQ1JkRkZ3ZzJMVHRKdFQ0clJ3OElteWZ6WGlodFVFQQ",
+      "source_name": "Firstpost",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-04T04:34:20+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "RBI raises repo rate by 50 bps to 6%: Will your mutual fund portfolio gain or lose? Experts decode the likely impact",
+      "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNdnNqOUtnT3preHVfenZ6UERSdkMzczJmLUUyTjB5clAwZjRNMmVCbEJja1c5WUZ1bkpYNGdUNVpHVTAxVDJVdmZzaGdvMGw4RHlMWnUwTV9QU3RoV0h3Nk1ja0lVMWVtazQ1V09QclQ4cXRuYjd4WFhzMzd5bkJUbEtNeGNhYzMxeTN1VFFwUGFpcHFFaDl2WkJmeG5DUGpJRl9ZZ3QwMmtnRXJmb3FEcWJ4cFc1WWhLTXR4WFVhbDFvd1JLcTlfVGVidkZtT1FWTzFneW5uSm9nSWo5bW9iZkppSEZsMlZZTWpWQ0N2aFpicy1la21ldW9aNWNvTi1ocXJzT2FzcTZIYVVYaVHSAZMCQVVfeXFMUFRNektJQ3lhVEhZcGp0ZVVKNGtodExzRDlxSmRVbTc5bDJKYnNtYVJ1MzVNVndGZG5TRnhyQ1AtbVltRWNOVDVBWDVEUVFkUkdCU2xrMExyZ1g1TUhrUHUzLVZKZnZhSmRocmxBX0lSRE9oOUNHaGxHaVZ5T3lVd3dJeTVCRE9ZUzA1VlJGQnJOVTdhUzN1ZmtqUmUwUGs5VHBiRE4zeTVvdHBZdmdpcTNrbDRGTk5ycFEzN202VmkwTkdLWEIwbUVVNTRyLTRveHpSUkhNYTJJQUpaNFZ1dnRDNDVxZzkwOFJDdDZWdmdGbG9VVC16anE3S1JXUGI5aEJoVjAxOURJaU9ENjVVWnJKWTg",
+      "source_name": "Livemint",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-04T09:20:51+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "RBI raises repo rate by 50 bps: Bank Nifty rises 1,700 points from day's low, reclaims 64,000; what...",
+      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNMnV2SWJZTTltUUF5LW8wWm81eVBtbEVtZlg4NmkwRGZYS0pGZC1pTFU3b09lRTFpS09KMkNvVkw0SUpkTmZ0ejlLZHVnNDZja1o1SHhRampxbTFGSXBHTzVCbC1hMVczWlMxelZnSkpwRG1VT3VpSWRyeU8tNXJYVm5kMXYzQXYzOVVoN1lBYWRLbUpjWHdneTNEem9ESHlsR003ZFFEY21ZejlTNmpSYW5GTkRxM2cxbWtxT3RWV2pqZDd5VTF6WmM0TzhXNjRjOU1UTHBpSnZZM0ZuMWpYakthQjMtMFRvNndEcTB4SWZ5MjhWTlBMaENPYlFvLWI0aUHSAYcCQVVfeXFMTkNOLTlIM3hZY2Q1dHhjdENJSzdYSUg1X2p6UGRQaUFMOFI5RV9hOFpUZENvVnE4VWtkY2RNVlZxdlRPRXlxb3BxREZSNTBXU3pvSmtKOUZyNnRjb21oUlBKZ25YbEp3WWdsM1FTUElocWtTQ2dVNGZ2cURucWw4cmJtU1JTYWhZSDY4Rks5dmxPdXI2aEk5TVJuX09QUWtObjNJSWFGTU9JbnNvQUJaREVFeUl0VGF0eUNlZEMtb0UzOHlGSmtxem9LMnc3WFpNYmNlem1VeU9GNEFIaTVyb3M0bFVOMGk0UXM1QWRUR0xPVUxxa1pUNXpWMjRkYXdLNUp6czJFaGc",
+      "source_name": "Moneycontrol.com",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-04T05:42:18+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "RBI repo rate in 2026: MPC raises rates by 75 bps in two consecutive hikes",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNaE5acFRsbVUyWmp5OG84c3BXeUk1dW1rclA4M0Fac0NqVjNDa3BoOFFhZnQyVWlDWVFMZ3p6ZU50UHZOTnRBZ2xCRGtseGd1LVJXdTRhRlk3UDJDT19FcEtwX0x5QzBFNmpORlRpLWhmc1IwdUhzREpnMDhRWlpXVkJaQ2hPeDh4Sk1LN3pfbXZvS1MtNzJfaFZsYURtVC16cTFTVnpNVkIzQW0tMmk3NlVkNU1xM2lDREtBZ2JBM2VvNlR5YldobVNfNGpXRVBVQVNldWxPQkF6LVlJUmZpbjRn0gHoAUFVX3lxTE5lSzhUNFpEVjBfNVZwSUk4Y0Z2bk8weEZfUC1HdWI2NmYzSnRYTVJOVXBVMzE1MlhHcnNlVDNsbkFIU0w4RlVILXZUWU9Sa3FCcGZyVXJfSjMwYjg3VWhrMUNNNERyZTM5S1pDNm84c3hjRG4tMzJSR3FwTDZZX2hQUThTZEFVeXAtMHpXV2FrWFJENzNPd2JSUTU1UWpDZkdta0NCazFEb1AwVElqdEpScUZKcmFWeHZaSHhmQWZXZHZwNjZjblIzNDd1Q3B6WHNpcTJXVVN5Q3l6RHlkRnN3VWZFaUowU1E",
+      "source_name": "BusinessLine",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-04T13:22:29+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "Zee Business. . RBI Monetary Policy ब्याज दरों में क्यों हुई 0.50% की बढ़ोतरी? Repo Rate 5.5% से बढ़कर 6% क्या आगे भी ब्याज दरों में बढ़ोतरी होगी? महंगाई को लेकर क्या बोले RBI Governor? 0.50% Rate Hike के बाद भी बाजार में क्यों आई Recovery? RBI Policy पर क्या बोले बाजार के दिग्गज? देखिए Anil Singhvi के साथ #RBIPolicy #RepoRateHike #RepoRate #RBIRateHike #StockMarketIndia #MarketRecovery #Nifty #Inflation",
+      "url": "https://news.google.com/rss/articles/CBMi1wRBVV95cUxORXFVQ0pFdWxzYktnVDYzT1hydUFVLVlPLWstMlRNY0QzNHNYb0Zxc2lTTmFiX2JXUEYyNmpwQ3ZiclVqWGZlc1pfU1ZxVXdwMXRoMFRLRnFkN0hKTGtTaDB0QVFJcEhnd2ZNVFh1VkNzZFhKdWFOelMwTjBvZkJudExjOE1HR0w2NmktMU5GcEJUY0xvU25Wck94Wktwa3YwTnhsV1ZxSWVMWldfVm91bHRqQmtSMVpNSE4tTklTMloxa2dNVmVuZUVBRHFlWVd5akxxU3BDdVVncEtNU2ZsQlhiMHNHbXNQQktHR3lDSFJvZVN6WlRINkZJZzRVN0c4b1pkZDNkNFZCWUFJZmdiWnRyME54ek1mcjlmZWVWbnMzeUJ0bmlUUkd3RzEzU0JHY2pXX1ZYWnUwU3ZaU2hGZGY1a05kNC1DMW9LMjBNYlctSWkzcTEtQ0EtdkYtMDhlcUUxMVJIRUNZZm1DYlVtM0RXTWItbVFRRDNTY3JqaTd2ZklyNWo4Z3ktVU8xb0Q0b2IwYVUyWmxmVlRObVExOGxWZDFEZ3hFTGtVUTg1aUIxMUd0cThFVk5zNGtNOWthVEtJRTJoWFlpeGdOMldvNW1EMFNmS2l1ZDRsbGszQWtGOVZtUGxzYTNWalM2ME4za2NpQmIzUXRlcFZfaFdNelgwZVRYQ0RlZXlwcloyTFVYOVB4ekcxb3hOMlFpdUxWd3lYT0o0VVEwVHJ0YXlqX3FfZGs1ZllidzloR3FhS21WUFowR3NRQjhRMUVlVjJZMFl5cl94MA",
+      "source_name": "Facebook",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-04T05:42:59+00:00",
+      "is_official": false,
+      "quality": 3
     }
   ],
-  "article_count": 1,
-  "source_count": 1,
+  "article_count": 23,
+  "source_count": 2,
   "primary_source": "bfsi.economictimes.indiatimes.com",
   "cluster_key": "HDFCBANK+TMB|INTEREST_RATE|bps-likely-raise-rate-rbi-repo",
-  "is_international": false,
+  "is_international": true,
   "tags": [],
   "first_seen": "2026-12-03T16:07:10.509440+00:00",
-  "last_updated": "2026-12-03T16:07:10.509532+00:00",
+  "last_updated": "2026-12-04T15:25:40.518766+00:00",
   "event_history": [
     {
       "timestamp": "2026-12-03T16:07:10.509522+00:00",
       "change": "created",
       "detail": "1 source(s) from 1 domain(s)"
+    },
+    {
+      "timestamp": "2026-12-04T15:25:40.518729+00:00",
+      "change": "sources added",
+      "detail": "Business Standard, BusinessLine, ETBFSI, ETCFO.com"
+    },
+    {
+      "timestamp": "2026-12-04T15:25:40.518749+00:00",
+      "change": "categories added",
+      "detail": "MACRO, REGULATORY, COMMODITY, DEBT"
+    },
+    {
+      "timestamp": "2026-12-04T15:25:40.518757+00:00",
+      "change": "impact raised",
+      "detail": "TMB 0 -> 9"
+    },
+    {
+      "timestamp": "2026-12-04T15:25:40.518762+00:00",
+      "change": "impact raised",
+      "detail": "HDFCBANK 0 -> 9"
     }
   ],
   "price_reaction": {}

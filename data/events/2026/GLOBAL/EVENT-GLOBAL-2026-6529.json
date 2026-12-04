@@ -7,7 +7,9 @@
     "MACRO",
     "INTEREST_RATE",
     "COMMODITY",
-    "DEBT"
+    "DEBT",
+    "EARNINGS",
+    "GUIDANCE"
   ],
   "stocks": {
     "FRESHARA": {
@@ -72,17 +74,42 @@
     },
     "TMB": {
       "ticker": "TMB",
-      "relationship": "INDIRECT",
-      "impact_score": 0,
-      "impact_band": "NOISE",
+      "relationship": "INDIRECT_STRONG",
+      "impact_score": 7,
+      "impact_band": "RELEVANT",
       "direction": "MIXED",
-      "confidence": 0.41,
+      "confidence": 0.54,
       "business_impacts": [
         "MARGIN",
-        "DEMAND"
+        "DEMAND",
+        "PRICING",
+        "INPUT_COST",
+        "REVENUE",
+        "DEBT"
       ],
-      "time_horizon": "SHORT_TERM",
+      "time_horizon": "IMMEDIATE",
       "exposures": [
+        {
+          "exposure_type": "COMPETITOR",
+          "term": "Axis Bank",
+          "relationship": "INDIRECT",
+          "weight": 2.5,
+          "detail": "in headline"
+        },
+        {
+          "exposure_type": "COMPETITOR",
+          "term": "HDFC Bank",
+          "relationship": "INDIRECT",
+          "weight": 2.5,
+          "detail": "in headline"
+        },
+        {
+          "exposure_type": "COMPETITOR",
+          "term": "ICICI Bank",
+          "relationship": "INDIRECT",
+          "weight": 2.5,
+          "detail": "in headline"
+        },
         {
           "exposure_type": "REGULATION",
           "term": "RBI",
@@ -99,16 +126,18 @@
         }
       ],
       "score_reasons": [
-        "+2 Indirect but real exposure",
-        "-2 Single unverified source"
+        "+3 Close, specific exposure to this company",
+        "+2 Earnings or guidance at a related company",
+        "+2 International market development"
       ],
       "direction_reasons": [
         "rate moves hit margins and credit demand in opposite directions"
       ],
       "confidence_reasons": [
-        "best source quality 3/10",
-        "indirect relationship",
-        "financial implication is quantified"
+        "best source quality 7/10",
+        "two independent sources",
+        "indirect strong relationship",
+        "no quantified financial implication"
       ],
       "watch_next": [
         "deposit repricing lag",
@@ -116,22 +145,40 @@
         "credit demand response",
         "margin guidance"
       ],
-      "why_it_matters": "This reaches the company indirectly via its industry, regulation exposure to RBI, and repo rate. The parts of the business most likely touched are margin, demand. Classified as interest rate.",
+      "why_it_matters": "This reaches the company through a close, specific exposure via its competitor exposure to Axis Bank, and HDFC Bank. The parts of the business most likely touched are margin, demand, pricing. Classified as interest rate.",
       "ai_analysis": null
     },
     "HDFCBANK": {
       "ticker": "HDFCBANK",
-      "relationship": "INDIRECT",
-      "impact_score": 0,
-      "impact_band": "NOISE",
+      "relationship": "DIRECT",
+      "impact_score": 12,
+      "impact_band": "VERY_HIGH",
       "direction": "MIXED",
-      "confidence": 0.41,
+      "confidence": 0.6,
       "business_impacts": [
         "MARGIN",
-        "DEMAND"
+        "DEMAND",
+        "PRICING",
+        "INPUT_COST",
+        "REVENUE",
+        "DEBT"
       ],
-      "time_horizon": "SHORT_TERM",
+      "time_horizon": "IMMEDIATE",
       "exposures": [
+        {
+          "exposure_type": "COMPETITOR",
+          "term": "Axis Bank",
+          "relationship": "INDIRECT",
+          "weight": 2.5,
+          "detail": "in headline"
+        },
+        {
+          "exposure_type": "COMPETITOR",
+          "term": "ICICI Bank",
+          "relationship": "INDIRECT",
+          "weight": 2.5,
+          "detail": "in headline"
+        },
         {
           "exposure_type": "REGULATION",
           "term": "RBI",
@@ -148,16 +195,19 @@
         }
       ],
       "score_reasons": [
-        "+2 Indirect but real exposure",
-        "-2 Single unverified source"
+        "+5 Direct company event",
+        "+3 Earnings or guidance",
+        "+2 International market development",
+        "+2 Company appears in the headline"
       ],
       "direction_reasons": [
         "rate moves hit margins and credit demand in opposite directions"
       ],
       "confidence_reasons": [
-        "best source quality 3/10",
-        "indirect relationship",
-        "financial implication is quantified"
+        "best source quality 7/10",
+        "two independent sources",
+        "direct relationship",
+        "no quantified financial implication"
       ],
       "watch_next": [
         "deposit repricing lag",
@@ -165,8 +215,27 @@
         "credit demand response",
         "margin guidance"
       ],
-      "why_it_matters": "This reaches the company indirectly via its industry, regulation exposure to RBI, and repo rate. The parts of the business most likely touched are margin, demand. Classified as interest rate.",
-      "ai_analysis": null
+      "why_it_matters": "This is news about the company itself. The parts of the business most likely touched are margin, demand, pricing. Classified as interest rate.",
+      "ai_analysis": {
+        "provider": "gemini",
+        "model": "gemini-3.5-flash",
+        "revenue_effect": "Interest income from floating-rate loans linked to the repo rate will reprice upward quickly, boosting yields on advances. However, higher loan rates could temper demand for retail credit (such as home and auto loans), partially offsetting volume-driven revenue growth.",
+        "margin_effect": "Net Interest Margins (NIMs) may expand in the short term as floating-rate loans reprice faster than liabilities. Over time, margins could compress as deposit rates are hiked to maintain liquidity.",
+        "cost_effect": "Interest expenses will rise as the bank is forced to increase term deposit rates to retain and attract funds in a tighter interest rate environment.",
+        "competitive_effect": "HDFC Bank's substantial low-cost CASA deposit base offers a cost advantage over smaller banks during rate hikes, though competition for term deposits with peers like ICICI Bank and Axis Bank will intensify.",
+        "regulatory_effect": "Requires compliance with RBI guidelines on mandatory and timely transmission of repo rate changes to External Benchmark Linked Lending Rates (EBLR).",
+        "short_term": "Immediate boost to loan yields on repo-linked portfolios over 0-3 months, alongside potential mark-to-market (MTM) losses on treasury bond holdings due to rising yields.",
+        "medium_long_term": "Higher borrowing costs across the economy could lead to a moderation in credit demand and potential asset quality deterioration or higher slippages in retail and SME portfolios over 6-18 months.",
+        "second_order_effects": "Mark-to-market hit on the bank's investment portfolio of government securities; potential inflows into bank fixed deposits from retail investors seeking higher risk-free yields over mutual funds.",
+        "key_uncertainty": "The extent to which higher interest rates will slow retail credit growth demand and impact borrower repayment capacity.",
+        "monitor_next": [
+          "Quarterly Net Interest Margin (NIM) trajectory and cost of deposits",
+          "Slippage rates and gross NPAs in retail and SME loan segments",
+          "Deposit growth rates compared to total credit expansion",
+          "Competitive deposit rate hikes by peers such as ICICI Bank and Axis Bank",
+          "Treasury segment performance and MTM adjustments on government securities"
+        ]
+      }
     }
   },
   "sources": [
@@ -329,16 +398,256 @@
       "published": "2026-12-02T12:13:40+00:00",
       "is_official": false,
       "quality": 3
+    },
+    {
+      "title": "Banks lift markets after RBI’s surprise 50 bps rate hike",
+      "url": "https://www.thehindubusinessline.com/markets/banks-lift-markets-after-rbis-surprise-50-bps-rate-hike/article71776317.ece",
+      "source_name": "The Hindu BusinessLine Markets",
+      "source_domain": "thehindubusinessline.com",
+      "source_type": "established_newspaper",
+      "published": "2026-12-04T08:19:43+00:00",
+      "is_official": false,
+      "quality": 7
+    },
+    {
+      "title": "Home, Auto Loans Set To Become Costlier As RBI Springs 50-Bps Rate Hike Surprise",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOenJ1MFVRSkxDUVhreWJOZkpUVHJKbm1YWVcyTk9XdkhxcF81YXFBN1VENE8zZG9MMHBDSUFCd3YtYlNUbVpEZmFpbE9DMW1PS0ZmOGhNYWRNMXgwbUVMS3JFOWpMZGt5eHJNWGxyQU1rbU1vbFRlS1NMUG5ZQjB2LWRoVHFuTDZuQm9PRnkwVkxLRjBYYUtQR1VZdVdwS3lfMkZ0R3A3MjM4bmtLSFpQUtIBtAFBVV95cUxQNmthSnhZU3A3dkVWVlZ1LXp6cHg1QWMzM1lVc2ZyNVRVc0JxSnE5ejFxOEppRlRqUWlTOGtPVlZTYW5CeUN4bU9lR28yNGFSb1Y2cG5jMUtra1U0c3pMOEdaNlI4MEFiSkxkcjZJSHVDOVJzUG1GNkFnMEV4VElpUHM2cmFzZEd5MmRTSHk3bC1YRmNjM2trd1ZOSmpFeFI5RkFfd3lEdHp6R0JQZkxUeHE1NTU",
+      "source_name": "Daily Excelsior",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-04T06:43:29+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "INDIA RUPEE-Outsized RBI rate hike helps Indian rupee hold ground in face of firmer dollar",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPYUVJMS0wMnY2alhjcnFmVnlXVjFIOHNob182Y0xiQS01SWxsbEJBeGpMTnVMa1A0YV9HM1VuY05zWWRibFVWbHRDNWRMMEo3ZmtTVmRzcEhsLWwtbW5PNDAxcUVsdEF2U2IxZTMzR2FhdmpoeFl3WHZFT0NQbkp4XzJvaHFWanF6SURpT1d0UmRfWTdfNk8ydXBfaW8yM2kteU1KSzlBSGFnRUV1OGpkcVFhZzFLZk4zeDE5WXJzWnNhcEJmNlBIR3hLQXZ4ZFZGdkRZQ3B0MHJfT1Q5eEJsTXhySi1iUdIB6wFBVV95cUxPTG93NkFoa2hibHRTOGdqN3NlLXlSOS1fRkFZNFdrSThKM0hjZ3R1cEZmVmJ4Z0dvYnlubmNZNGFEcTdGbVNfcnFGcFFJcTRZOWNyQVF6TXFlWU10UWEweDd1elo5dUVmbE5KMzJwRUNfNzNnci1kUHpvejBocmp2ZVJQeF9qR1pLZVA5NWZzb1EyS044LTd1S2MwaHQ3cmJzZEJZbjFCYldxY3NLUTAxUzhyemVPZEswVWZCUmNiZktpYXB5OTJRaHdNeTEtNUljQlhKeHVFemNPd1c0S0JZOVViVmZDWXVvd3lj",
+      "source_name": "bfsi.economictimes.indiatimes.com",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-04T12:00:00+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "Indian Rupee remains choppy on Friday even as RBI delivers jumbo rate hike",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQdlh4WWsxTnp5UC02c2wtVVRuSllnaUNWNWZ0TjBiU0NvUU5rczAtLVptaHBuVktoOFhSTUp1VUhLc1pzemc4SkVlRDdmbHJGZ1FlRVZfd3FCalh0NG9WcWU4WDRMWmx4bklHdlhKMnlUdzg0SW5SVFhnWGN3Sk1SZ0ExWGlxVHZTbE9ZNms3QU1qRVNGeG81VU95RnZuLUN0WWU4em1RckNiRFJKOG16UmlGV2ZqT192TnVoS1QwR1JoTzA",
+      "source_name": "FXStreet",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-04T11:33:30+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "Indian Rupee: RBI jumbo hike underpins carry appeal – BBH",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQYzVHVXRYbGtZX2JOZkF3NW91QTMzSU9fT29OcUtHM2VVc0U1UlV3TERnWExwTG10ZGQ4TEFWcnA5eFBSRmtBZFRMMGJRY3Y2MjUySnE1dkhTaXd6Vi1UTG1wM1N5NU5ENUJHUGVLbk00NDkzSFh2QTVybldUUl9TSDJ1cw",
+      "source_name": "Mitrade",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-04T12:49:53+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "Markets rally after RBI rate hike",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1fVmprTGg2bnZCMTFGeGJqM2NHT3R4b0UwbmxSdWNIWFNKUk9BZ213U3YwazVtX2drUEtGa09tWm5zZEJoTEZPMDZvcl9HU1VHRHczeS1YUmtYY29ocFBaaW5GLTJrOG5sbTdQZQ",
+      "source_name": "Telangana Today",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-04T06:03:54+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "OPINION | RBI’s rate hike to boost banks’ margins; twin market reforms broaden funding options",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPWHNscGVXR0dhNTBJbEJTOUhKVWZUWWZLSTRUX0dUOFYzbWZPekhYWG4zX0JXcWgyckY4a2JxSVZXVDJDRlFBZTVaSEVxS2dKZlo1U3pXaHUwYlFGN2p2Mks2dF9seEJGNzNNMnVnT2xsbExKbkxlZ09ILXZiaHF4bHh1OUR0QUNxQ3B3b3h5SC0xXzdsYXF1Zjc5R2VfbFc5ZFJyM2x1bGV4V0I0MUVtaHBXWTlIR2FKNmVPbGFYSDgyNlAxaTVDLWs3RW1oQ20yXzh5MW41VTVJUdIB2gFBVV95cUxPWHNscGVXR0dhNTBJbEJTOUhKVWZUWWZLSTRUX0dUOFYzbWZPekhYWG4zX0JXcWgyckY4a2JxSVZXVDJDRlFBZTVaSEVxS2dKZlo1U3pXaHUwYlFGN2p2Mks2dF9seEJGNzNNMnVnT2xsbExKbkxlZ09ILXZiaHF4bHh1OUR0QUNxQ3B3b3h5SC0xXzdsYXF1Zjc5R2VfbFc5ZFJyM2x1bGV4V0I0MUVtaHBXWTlIR2FKNmVPbGFYSDgyNlAxaTVDLWs3RW1oQ20yXzh5MW41VTVJUQ",
+      "source_name": "Moneycontrol.com",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-04T10:22:46+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "RBI 50-Bps Rate Hike: BofA Cuts FY28 Growth Forecast To 7%, Morgan Stanley Picks Four Private Banks",
+      "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxONjJOM1VUZDA3T1RSdXNSUEc0WHpFdFhLSjFidVNTYmVXUjBGRlJ0eWRaSFg5bjRoTlV6WElaakZwbHlHTjhlbkZKWm80bzFlN2ZhdFJ5Q3ZkMHdrWUJmVjR5aWloa1pEZmRMVEhMMG53dTdFOENqcWFWbkF5Wjd1bktndWthUWx2ZkRFc1gwMXQtaXRRcjluMldjTVNSaGE5WEE5R1NLRzlMWnVaNVRvVGJFaGNYZmZ5NV96NVh4RDVtbGZIa1UzbUNKLWlLamFlWFV6eUVEam9YelZTTWZFWkJackprZkllV3pyVnRYWkxibU45eGlyMV9VUHNkSXdXeWFVd1JIRTVINGlyV19xVXRDRWszWkFx0gGgAkFVX3lxTE1PQm52Y2VQTU96NkY0UlgtOExTNkRMNldHUzBKdndrVkpIQlZNWERITnJNclh2aEJTVmwxVUtRalBvQ2EwU1FHM1l3NkJiaDExYU4yM19HNUNYNnY1Z05pRUk4SzdWdmpVbmpIQ1RSNlI2ZDRIQm5DOXM0RnFaYzFxMEZLNzViRDNFNGhEcm16NW9ha2Q1bTQ4SWFBS29TRjgtVkFpOFZnTDNTSm1ZbE9RaF95d2g5dGJHN0NqSWY2LTRHRzV1THFpZlR2VnVTX25wSjVleUZ3ZW9jZGlEbVpsQjVNakVVNS1fUGZrS1N3U1lPbHpzVTEyZ0g0d0FoVDl5al8zeDZSR0ZfaVBNem9oejZXTlFyRHFaX2NULXE1Mw",
+      "source_name": "NDTV Profit",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-04T08:02:08+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "RBI Hikes Repo Rate, Bank Stocks Rally: Why are Axis Bank, HDFC Bank, ICICI Bank & others rising?",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPS3F4R3R5R2hxd2VHaktUdExwVElXZ2lXWXRGc1NsWmFqTXc3OWhPYkJUWnI4dFJycG1xR2ZFQUExTkZ6eElESThDUmhOdHhocUJ2S05lR3JiaVBKVGtBdDlWMkdXM3l1djlSVHhNZXJHU25yOUxSd0VUUkpQbTZGdG0tSGhxdGhHejZpQXk5UTlpV0ZKbnc0VFJ2aUpTcF8tTGN4TTNlZmtULW1XcG1FU3ZiNTkyZmdCVVVrbnhzZzQ1aEMtWE1laTBzM1NXS2dpUjlSSWdhbWU",
+      "source_name": "Zee Business",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-04T07:44:03+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "RBI Repo Rate Hike to 6%: Impact on Inflation, Rupee, Loans & Stock Markets",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPbl9NajVrbGc2ZXgzbFlFVi1veG5NaWU0UDAzbHB4NU9wZmZobUhzRGNkRDhSWGZJcHNfc05md01RZ2FsbXZiakp4aFNOMDJOakRjR2xjZkZkTVR5UEtfY0c5SGVyVlhCRHI1TC1QLWxzaHpLQUVjWUNBRnNwQlZuMGJjYTRFRjE2THNhUTI2MElfSVNTb2JkY3lkTlI4V25COVhZSDVZdzhWREM3T3p3UHRneXFkTTQ",
+      "source_name": "TaxGuru",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-04T12:05:03+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "RBI Revises Penal Interest Rates on CRR and SLR Shortfalls Following Bank Rate Hike to 6.25%",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQVzA5b1RCT3hfNzg4UTdEMm41MlFUVTRGY2h2VzdKVmgyMVZ4UWZzbWlwUFNDZEt4a2I5bGtaYnFtcDRGZVdERUlUUjBaMFJ0bUNueXRmaDRuaUZfempldy02eGxmR2hRMTZhd0FaRk5wOTVZTFI4aVVHSGsxbUpxZzFpWW13U25PRHZiVmNNZXBEeHp4eEYzdVdKenFLLXU0SHVKNzF5STV3Uk0",
+      "source_name": "TaxGuru",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-04T14:17:35+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "RBI rate hike impact: Nifty Bank jumps 1%; Realty, Auto skid up to 2%",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNS2NYemdwVnVZeGQxWm9sM3hYQkM3SFVPb3d6b0w4bWlzMEk5VEVYWUw4Z1JXel9ldWdlV2xqa0Rnd3U4OEp1eXhOaWQ0d1Y2NE0wdkktb0Z1cjFpbHJhX1lYQWtyWmdHOS1wT2RnNW84VFkyQzU4V1JaSEszZWRtOVpvU0ZMUFgtVnJCcGd1Z2otNGlfX2EzVlNZbHAyUDlUSEpjM21xamc3UmkxZkhWZFpQTm5LNndZWkl6U05kMFhhUXo3VHc3YzlMNNIB0AFBVV95cUxOcUJYUHcxR2hUbjkwcjlQdm4wd1NnZFdlNU9pZXJvSm9iVENqdE5pbk9uY1FDVnFEMFZraGVwZlJnck41S2wxczVZTjFtTHNOdXlWR2Ntek5HczJuME9iSDZMa3NmQWpYcV9iNnVzck1UaGdYMFczODQwazU2WGJJUXBFcHRwa0hKTDNNdEpaNXEyT3llMHNScnc3ZU40TTdPMVRsR2c0TTZmZlZBdXk5czQ0YktxVlJiZ3FzQUNvU3BSNk1tblFDQW02dldPYk1U",
+      "source_name": "Business Standard",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-04T05:22:00+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "RBI rate hike not expected to disrupt housing demand? What real-estate experts say",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQaUZIa1h3TnFCSnZpQXFMRzJFVVdYSF9mV0xhVnN2TE40MWVPRWdscG90dzJ6Y2hXUndxRXZTY1pUeEx6dDZDZDlYQzFGQXI4UVB0dVlvbVYweUJjZlRlMkVoZDZqaVprWURLbUZyRW5KWGZySGZicENMQ3FQLWFuUlZHeXNyOGJSTERuWjNDQkZfd2NXZ3k1VkUxSkZQbWhJUFdFQUtsONIBrAFBVV95cUxOQnh2ZFFhcW1Wbm9KMEo2RnFlZXVWX0dlNm5oMDVXV2NJbDh5VFFiSUxoeHpQNmJid2J0dGFGWS1fRDJpZ25FZ01JYl9hWVNRSnNhNkcwc25CcDloc0tsSjIzS2FwTFVzSG1MRm9NdUVHWnBrRWVCUlY5eU1Xa2xadHBuMzVRWkhlYjRpbS12RnlDQWVCbmo5ei02a0tWd2d2QUNiY3JmOVBVRXJn",
+      "source_name": "The Week",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-04T07:35:00+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "RBI rate hike to make home, auto and education loans costlier; 10-year G-Sec yield seen at 7.4%: Canara Bank chief economist",
+      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQa2JKNWJyRGMycXdlZ2xEdTY2SjN1dExXX01ZNGhUR1g2TlYxM1pucXpoM1F4dUJPREpYR09ycVo4NTRHNGFTaVdidmZKbTJRaktlSjBJbHRnVnZqRWEwMW5pdl80U1Q1UnNYbXEtVW9pMGxkZUJDLUhLTllHdXE1QWhDdEIxbm5DaEJsTFdHNEFNeFBOUWZ6X2lCeE1rcEVQTmIwTGdrWmJ3VjhtZE9sTHJ2QVlVeGJEMjZUcTktZ1I0dlZXTzJ3NVB1OTVyMTk0RURLcVBIUS15N0lFT1J2SEg0RDlLWjV0eERDRGtiRFlQNHZjc0MxbDFjQdIB-wFBVV95cUxQa2JKNWJyRGMycXdlZ2xEdTY2SjN1dExXX01ZNGhUR1g2TlYxM1pucXpoM1F4dUJPREpYR09ycVo4NTRHNGFTaVdidmZKbTJRaktlSjBJbHRnVnZqRWEwMW5pdl80U1Q1UnNYbXEtVW9pMGxkZUJDLUhLTllHdXE1QWhDdEIxbm5DaEJsTFdHNEFNeFBOUWZ6X2lCeE1rcEVQTmIwTGdrWmJ3VjhtZE9sTHJ2QVlVeGJEMjZUcTktZ1I0dlZXTzJ3NVB1OTVyMTk0RURLcVBIUS15N0lFT1J2SEg0RDlLWjV0eERDRGtiRFlQNHZjc0MxbDFjQQ",
+      "source_name": "The Tribune",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-04T13:58:17+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "RBI sees no major growth hit from 50-bps rate hike, warns of possible slowdown in bank credit",
+      "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQUkxQTEtWTmxDcVZIeXI4NUMxd0lNc3lQakdiLXBYVVVleU03dmtfbEl4bk00T2M2MF8zTHFEY0wwbnRZMkhqZVZvaDlWRnpOQTNJRU96Z2pZcndlTTlOTXFPUlVJcU9QaUJIclZReUFOTGFQUmE3MjJIaDE1UXljYnlGOWpmMzJmYlRNaTl1RjBZUmtqendYcmZ5eFdPWTI5ZTFlTlUyNTcyZWlpSUEzWHo5WG1ha1FPcXprT0JTYlA1UWpvTHRmcFNJMHlReHFVNWpXb1RWRU8zdVlfcWdxTjJFT3FTY3gtakVVTFA4T185TzVwaHFkQXBIWXBBTUtUMkpNc3diNEl1cGfSAYQCQVVfeXFMTnQwSWk4cS1rV3QzUG1FSlEzbURaX3RjYnRIOFJMYU5KV1BJaEF5QTNRSElRdE1aZzFVbkgyLVM5TDVWdXVNZ0tnTHVrNUZqcVFzY2tJWi1jSjJocUNYSWU0cE5jUFp5eEVLX20tT2lkdEwtLWl0azYwWnhGRUtscGRQMjFjQ2hPanNMSVRsNVRhNkFvay1XTEhtWjVLTkhja25pTmFCSTJuT3p0eEdOb25uMmRNYnpjSTUyd2hOaXFSNmVHN1llMU1jeUdBOExKX19hQWg4MWJVSkRMQVVYSEhMdFhfNDViLWFTYzBNOUhFeGFNbzJiOEVWZUZ4SUFrUi11OFI",
+      "source_name": "The Economic Times",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-04T12:22:53+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "RBI's 50-bps rate hike: Why borrowers feel the pinch faster while depositors wait 2-4 months for higher re",
+      "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPcEN2NEhXeHRadGlDOGlqeHVCUjkzdW92Y3g5ZWMxNVEwRkhKOVpqcW1KTXJLVFVjRFNUN29YVEhEelJhblE1T3NLcnRTeEVRTjNpUUtXb1RKaW9IVTlLdGQ3ZFVPaHktYUFsLUk3dlZnVnBUcmNJUE93ZXhvaEs3ZFhfSlVoUjN0VTY1Xzh2bzdxTGtCalRKdGw1bG9ubHdmZmhfdWJMWnhGdUVNM1lsbjJkY3g5R0YtdkxicnlsQml1QlVDVnFhQk1idFlaMkp6M2k1R0QxNEFHU0pWR2FWb1lvRHZEa1BLU3U5XzRaeHdCVUhteHBvTUJYMDVLc3FhU040R3cxMNIBjAJBVV95cUxOR3JvYnhMbjV6ZVhrT0VKSkFvM1g0VWlOc0l2MWdLem96VUtEdDVGbVdYQWRweXI1a3FNZWFnOTkxLXRNNktocjRRZmlPbnpUSlYxSnZQTmdCSHFKdnZQVTEwUUdvM25Nejd0X01uRGVYeTZxN2dZRGxiQkotTnc0aXI1UjhOVkxUTWEwNlhMRm4tSWdmZklXeWU5NFdJWTNEMUJGTllEMV9WVlpITGdGR1NWeTVJVnB6RW5zYi1od3BZTjloVFZMUUYyUUlEeVVJUUo2MzhvelJ4UkJwd05HRnkwNkswaTZKazFOcEVGa2dKTTlTY3VtaFV6RmZkeXhWSFZpVFduSXFnQjlD",
+      "source_name": "The Economic Times",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-04T13:41:46+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "RBI's Rate Hike Shock: Home Loan, Fixed Deposits And Stocks Face A New Test",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNOE84VGZKWHFmMmJsTThLM2VkNkNfSWJhVUJtM081cGU0aWpwUjZLVDNibnRPeUtlU3RRU1hESmJGUFBqNlA4N2NjWFVwY2dVTEFJaUxBaTZEMWF2UmpTbl9wam9pNWZBRG1YT1JjWHVVMW5URm02VG1JcTBrcHM2b2tDR0pGXzFMNUZGZld5TzMxUF9oSjVQcXpqcUNlVEp0U3hvYTEzN1g4SXRqZWJXVlUyMUc0QWPSAb8BQVVfeXFMUHVzdHo0cmg1bVVOZ2liYm5qeFBkcHlpdkxGM2VOQ0MyNldoZ2U5WF9uTnR1Q0tpYmZXbk9yRFF1a3Nnam5XQWNjUXJXRUtBX3ktbTZaU0x1djBZUndkN2VySEhjbWdRWW1ybEVKR0k5cWcxUGJlS3ROU2U1Q25wcUc1LTBaeGJnSkJvTFoydmFXN1dacnI3RHlpaDUtRVlyY3pkdFVOT0d5Vi13akh1Yl9lbzVzMmFFMHhZMjdpTk0",
+      "source_name": "NDTV",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-04T07:46:56+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "RBI’s 50-bps rate hike raises borrowing costs, puts growth outlook to test: Experts",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxONzM4NmVCU0pIMkRtNTBLQ29GQXBZOS1YSFVwWHQ4NUF4WmNYYXJwN3k5MmRzUjY4S1dCWGJNWGQ0WTVlQmFGY0NIaDV2OUF3UV8wVEM5WFFHSXhBSDd0TUtScmhBcEo2WW5maGUzR0tyT0JxMzJOTzhtVHczVi1vTktycjVtN0xoQ2UyUUt1OFRTWUM5bFpfeC12aTZ3ejdNeEZzaEZVdkJRQWFDTmVNYkVRbXhBa0tWZ0cxeVZNOW9rQU9sT0F6dU80NnIybFHSAc8BQVVfeXFMTjczODZlQlNKSDJEbTUwS0NvRkFwWTktWEhVcFh0ODVBeFpjWGFycDd5OTJkc1I2OEtXQlhiTVhkNFk1ZUJhRmNDSGg1djlBd1FfMFRDOVhRR0l4QUg3dE1LUnJoQXBKNlluZmhlM0dLck9CcTMyTk84bVR3M1Ytb05LcnI1bTdMaENlMlFLdThUU1lDOWxaX3gtdmk2d3o3TXhGc2hGVXZCUUFhQ05lTWJFUW14QWtLVmdHMXlWTTlva0FPbE9BenVPNDZyMmxR",
+      "source_name": "Fortune India",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-04T08:05:23+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "Rupee Falls to 93 vs USD After RBI Rate Hike Decision",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQT2RRa0p1dTBGVkxOU0I5bDdqX1lfaExmeVU1RWotejVIMEJMZFdTYWJnSVhNckRLWWRIbS1ZZFFuZ2s4d3hjR0FpaHI1Q3lEejlQejgzVUNQYkRSNkNwdmFCZWZucVRLQzd1eE4xemZTS1RwbXhWSUFNMTl3NzJFVE04Zlk3MWxIZFBodzY4QjUwd1M2Ynl6TWdfUjVoWWlPRE9Lc2ZzWm3SAa4BQVVfeXFMTjV4R1I1c0Etd29OamplcUlFRkFXRkNYS0FfU3c3QlFDOHdZa2o3TEVuQUNzR1Y5RmlJQkgxbEpzbWU5YnMxU3JSMW9zWGxucnpqRGdrSGRfVmpQZzFyNkt0VzZEN3RwVDlOVDAzSTZGeEd3VnZ4dUlRdUl0ZTVEdjE4OFNENmFMRlNMdUtvYXI2TkszLWlpbFFzdGgycl9NTHBJeDNJVy15LVlrVEVR",
+      "source_name": "Rediff MoneyWiz",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-04T10:47:49+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "SBI's Tewari sees limited impact on credit demand from RBI's 50-bps rate hike",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOOU1CR3NtdS00Wk9ZblpVOXVMZlBZeHZzZkgxVXJqRG1hOTZMMTF6M0dEZk42a1VzNlVTRi1Ic1VzcWpSYUZvd1M3aE5kRDFNWDhWSGl0QWdETXE5NGVPVW5LVURIc0M5ckY5ZDJ3TkpPdmV1QXhtTjVLM3VXcDdwVXlSXzJvaDdPTGZ4dHVWSlNVeDhSMVJSaUVTX3JST3EwcEh0VlVLaTR3bk1XLVlNeXdvV0pfOWZ4Q3VycTdISmlHSExGN09R0gHHAUFVX3lxTE45TUJHc211LTRaT1luWlU5dUxmUFl4dnNmSDFVcmpEbWE5NkwxMXozR0RmTjZrVXM2VVNGLUhzVXNxalJhRm93UzdoTmREMU1YOFZIaXRBZ0RNcTk0ZU9VbktVREhzQzlyRjlkMndOSk92ZXVBeG1ONUszdVdwN3BVeVJfMm9oN09MZnh0dVZKU1V4OFIxUlJpRVNfclJPcTBwSHRWVUtpNHduTVctWU15d29XSl85ZnhDdXJxN0hKaUdITEY3T1E",
+      "source_name": "CNBC TV18",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-04T08:53:29+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "Sanjay Parekh sees banks benefiting from RBI rate hike; expects 18% earnings growth",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPRVJCcUZqZVExMFlxYnJyTWpmamszZ0ZSYXJMQTJGa2ozVFU0MkVwSWdzSTBtNFpCcE5ZdW1uamd2MXh3WmxOSTIwMUFVMWNFTmlCTWFYOUE4a3hxM2Y1QTNZR0t0cmExT2hJMU1MVWplNWNSRG1kR3o3MDdBUTVsSkJBRkxRY3JBMXlxZXMyVHNwUklaQ2ttbGpiY0s5aURkbThid1h5NFRCc1R4VjlqWDF6RHNaYnRVQWFuV0diMjhCaE5xQ3ZJLXdhTWluXzZEWnlFSDBKbTFoV1JBS1Jpa3Rn0gHnAUFVX3lxTFB3SWpBM2k4eEJDZl9rTWdXNDJzRFFidXFKSElRYU0tYUVwNHlRMm8tcGQxb21Ia1dhYk00WnlGa0xGS0puRk9uSVVhS3FXUG1sbERoRmdKVm96dl9PVElMV1E0eXpVcDdibWMxb2JDOHVJMWVrQmltcXphRDM2dGlsZGkxN053bEFMaGo1d0IyVHNWMDJtY0JuLXBhSlQ3QWZtWmVuRklLTTZOMkpZdE9DVlEyMFNnblBOSmE4NG1sd1JRa2lzZExKQ1RvekNrQm9qVWpjZ2Q0S1pyMlhLYVJWTXVfMkUzMA",
+      "source_name": "CNBC TV18",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-04T06:44:06+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "Sensex, Nifty rebound after RBI's surprise 50 bps rate hike; Bank stocks lead gains",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPU01OelJpcmRlQjhxMFdDV0o0dUpCRGN0aTVndWFIUldZWElVSlNoM2NqTkdkaThaOHktZTZlWXN1aVNXOVFYWTU3ZTduZjRYOHdGVzhxR0VaUFNoSDUzbVFaVlNvaTlIRUkwZlJWZWxzTzcwNFNBalhnd3V2Q0p5LUZwNUdKdDV0elFpTmwtRDNxLUJqcWVCWDlBQ2dHM1JUZ3p4RGFTbWpjY2VPX3NJNkVtUkJCandZTHRKcEp4Njh3aTNjbHc",
+      "source_name": "Zee Business",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-04T05:02:25+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "Why banks are celebrating the RBI rate hike while consumers could feel the pinch",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNckRyT0ZRM3dqN2ktdkZxRG0yNERjMlF1MnJzejhESExId1ktNlpOUF9qbFduWHZLMlFlNlRUYzFXUnZESlZIRUNnUVJRQk93NlpUc3FfSGlCNmZwSkR0RUY2LUxiR0U1Ym5TZENER1dKSGZSaVFXZ3dkM0dTdWdrczRkeTBEZ2txQl9aVTNVTVV5bFFnWHpDSXJtWVp5ZGVLVC1lVTlyVWpXN1Fzd1J6a0xSdm9Rd19LVHUzMFlWeEHSAcYBQVVfeXFMT2cxaHFYSUkxUWJNWXN0S2J2bnkzcTBUMXVDVks3RzA0UDlXLWtlWVRsQ3RvYzJ6QzJSeUxZUFhvd1NzRUJfY3U0d1pQWFJDd2FyZXBLdFBweVdseGNNSlBRNEdYcTItS3lmYjVUSDMxenBhMFdDakJnRVctYUVMOFdUbEtQbW5iVGttVzdYVTQtSXlpQURSdGVPTm41UUl3bDU2S2EyQk41RGtVLXBkUGN2cEV0OFNiNWlKbGJMSVhlY1c5d2lR",
+      "source_name": "CNBC TV18",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-04T10:21:01+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "Yes Bank, PNB Share Price Gain as Bank Nifty Rises Over 800 Points After RBI Rate Hike",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPUDViNGtxa3M4aEdDU3RfTkZ4N1ppdzRwbXNYb0EyWVlfY0dmaHFwZ2VVWUV5QUcxcHgwVGI3bGZVVXdKM1lXS05OYVpJanhLRnVLQm9KOUVlaktNbkN3S1lvSzA1UzcyTkU0WkpLMVd3NGVvemNsbGJtVkNSTkc0dTdQcFhWUFNvTVoxTmRGNzdmWXlPNFNUZTZqVlFkQWFBSkxOT1Y1c2ZfWDlNSVoyVkhqb0hGNEdrVlprMXBtUENzclNTUXc",
+      "source_name": "Kotak Neo",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-04T10:57:23+00:00",
+      "is_official": false,
+      "quality": 3
     }
   ],
-  "article_count": 16,
-  "source_count": 3,
+  "article_count": 40,
+  "source_count": 4,
   "primary_source": "ETRetail",
   "cluster_key": "FRESHARA+HDFCBANK+TMB|INTEREST_RATE+MACRO|bank-elevated-food-icici-inflation-stay",
   "is_international": true,
   "tags": [],
   "first_seen": "2026-11-14T13:48:01.107647+00:00",
-  "last_updated": "2026-12-03T08:05:20.068552+00:00",
+  "last_updated": "2026-12-04T15:25:32.649447+00:00",
   "event_history": [
     {
       "timestamp": "2026-11-14T13:48:01.107744+00:00",
@@ -424,6 +733,26 @@
       "timestamp": "2026-12-03T08:05:20.068535+00:00",
       "change": "sources added",
       "detail": "Fortune India, Sarkaritel.com, TradingView"
+    },
+    {
+      "timestamp": "2026-12-04T15:25:32.649411+00:00",
+      "change": "sources added",
+      "detail": "Business Standard, CNBC TV18, Daily Excelsior, FXStreet"
+    },
+    {
+      "timestamp": "2026-12-04T15:25:32.649430+00:00",
+      "change": "categories added",
+      "detail": "EARNINGS, GUIDANCE"
+    },
+    {
+      "timestamp": "2026-12-04T15:25:32.649438+00:00",
+      "change": "impact raised",
+      "detail": "TMB 0 -> 7"
+    },
+    {
+      "timestamp": "2026-12-04T15:25:32.649443+00:00",
+      "change": "impact raised",
+      "detail": "HDFCBANK 0 -> 12"
     }
   ],
   "price_reaction": {}
