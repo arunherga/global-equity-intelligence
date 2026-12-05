@@ -9,33 +9,17 @@
   "stocks": {
     "MSTCLTD": {
       "ticker": "MSTCLTD",
-      "relationship": "INDIRECT",
-      "impact_score": 0,
-      "impact_band": "NOISE",
+      "relationship": "DIRECT",
+      "impact_score": 5,
+      "impact_band": "RELEVANT",
       "direction": "UNCERTAIN",
-      "confidence": 0.3,
-      "business_impacts": [
-        "CUSTOMERS"
-      ],
+      "confidence": 0.4,
+      "business_impacts": [],
       "time_horizon": "UNKNOWN",
-      "exposures": [
-        {
-          "exposure_type": "CUSTOMER",
-          "term": "Coal India",
-          "relationship": "INDIRECT",
-          "weight": 2.5,
-          "detail": "in headline"
-        },
-        {
-          "exposure_type": "GEOGRAPHY",
-          "term": "India",
-          "relationship": "WEAK",
-          "weight": 0.7,
-          "detail": "in headline"
-        }
-      ],
+      "exposures": [],
       "score_reasons": [
-        "+2 Indirect but real exposure",
+        "+5 Direct company event",
+        "+2 Company appears in the headline",
         "-2 Single unverified source"
       ],
       "direction_reasons": [
@@ -43,13 +27,13 @@
       ],
       "confidence_reasons": [
         "best source quality 3/10",
-        "indirect relationship",
+        "direct relationship",
         "no quantified financial implication"
       ],
       "watch_next": [
-        "order flow from Coal India"
+        "confirmation from an official or company source"
       ],
-      "why_it_matters": "This reaches the company indirectly via its customer, geography exposure to Coal India, and India. The parts of the business most likely touched are customers. Classified as other.",
+      "why_it_matters": "This is news about the company itself. Classified as other.",
       "ai_analysis": null
     },
     "COALINDIA": {
@@ -100,21 +84,41 @@
       "published": "2026-11-26T22:13:59+00:00",
       "is_official": false,
       "quality": 3
+    },
+    {
+      "title": "MSTC Ltd is Rated Hold by MarketsMOJO",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOOVM3UUVtZ1lTMDYzaXRVTzFZTG1RbnYzMnByaXhCc09HZ2FNdFYzZUs2VXhqOVN2QzBnWnJWV1hNUHZ4d3pMOF9ZMkdURGs3RXkzWnlwRFB5b29VUlNXOTJ0Uy1FdExvSnZyaHhUeGExUTExU2JyUDVzbXRySVdwM0FkQnpLNkVpM2RzTVNNaVc0T0I4RWdTOTJPay11VlA4",
+      "source_name": "MarketsMojo",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-04T19:09:14+00:00",
+      "is_official": false,
+      "quality": 3
     }
   ],
-  "article_count": 1,
+  "article_count": 2,
   "source_count": 1,
   "primary_source": "MarketsMojo",
   "cluster_key": "COALINDIA+MSTCLTD|OTHER|coal-hold-india-ltd.-marketsmojo-rated",
   "is_international": false,
   "tags": [],
   "first_seen": "2026-11-27T16:57:01.737879+00:00",
-  "last_updated": "2026-11-27T16:57:01.737938+00:00",
+  "last_updated": "2026-12-05T16:03:38.686137+00:00",
   "event_history": [
     {
       "timestamp": "2026-11-27T16:57:01.737930+00:00",
       "change": "created",
       "detail": "1 source(s) from 1 domain(s)"
+    },
+    {
+      "timestamp": "2026-12-05T16:03:38.686115+00:00",
+      "change": "sources added",
+      "detail": "MarketsMojo"
+    },
+    {
+      "timestamp": "2026-12-05T16:03:38.686131+00:00",
+      "change": "impact raised",
+      "detail": "MSTCLTD 0 -> 5"
     }
   ],
   "price_reaction": {}

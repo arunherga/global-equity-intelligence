@@ -4,18 +4,21 @@
   "summary": "Indoco Remedies Limited (NSE:INDOCO) Goa Plant II Receives EIR With VAI Classification Kalkine India",
   "event_date": "2026-12-04",
   "event_types": [
-    "OTHER"
+    "OTHER",
+    "REGULATORY"
   ],
   "stocks": {
     "SUPRIYA": {
       "ticker": "SUPRIYA",
       "relationship": "INDIRECT",
-      "impact_score": 0,
+      "impact_score": 2,
       "impact_band": "NOISE",
       "direction": "UNCERTAIN",
       "confidence": 0.3,
-      "business_impacts": [],
-      "time_horizon": "UNKNOWN",
+      "business_impacts": [
+        "REGULATION"
+      ],
+      "time_horizon": "MEDIUM_TERM",
       "exposures": [
         {
           "exposure_type": "REGULATION",
@@ -23,11 +26,18 @@
           "relationship": "INDIRECT",
           "weight": 2.3,
           "detail": "in headline"
+        },
+        {
+          "exposure_type": "INDUSTRY",
+          "term": "USFDA inspection",
+          "relationship": "SECTOR",
+          "weight": 2.0,
+          "detail": "in headline"
         }
       ],
       "score_reasons": [
         "+2 Indirect but real exposure",
-        "-2 Weak indirect connection",
+        "+2 Regulatory or legal action",
         "-2 Single unverified source"
       ],
       "direction_reasons": [
@@ -39,9 +49,12 @@
         "no quantified financial implication"
       ],
       "watch_next": [
-        "confirmation from an official or company source"
+        "formal order or circular text",
+        "compliance deadline",
+        "company response or clarification",
+        "precedent for peers"
       ],
-      "why_it_matters": "This reaches the company indirectly via its regulation exposure to USFDA. Classified as other.",
+      "why_it_matters": "This reaches the company indirectly via its industry, regulation exposure to USFDA, and USFDA inspection. The parts of the business most likely touched are regulation. Classified as regulatory.",
       "ai_analysis": null
     },
     "MSTCLTD": {
@@ -462,21 +475,46 @@
       "published": "2026-12-04T09:05:00+00:00",
       "is_official": false,
       "quality": 3
+    },
+    {
+      "title": "Indoco Remedies Goa Facility Receives USFDA Inspection Report",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxObXJXM3c3UXFZdFBYNUVPSkdVSFp2SXpULXRnanAycTNBQUMwSGdBbU5fUlNVcVV2aTNhaE4xdHJGeDNyUXNIbHdxZDdGRkpEdjVHWVlrSm9nX0R4WFdGZG10ZzAxbUVCQzl4VDZqaTUtT3dEdHpyMmxqZmFqYnZoaWFVaXEwd1k4cHVxaXRFaXlTMlBtMkxyZWZLRQ",
+      "source_name": "Machine Maker",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-05T05:21:26+00:00",
+      "is_official": false,
+      "quality": 3
     }
   ],
-  "article_count": 3,
+  "article_count": 4,
   "source_count": 1,
   "primary_source": "TipRanks",
   "cluster_key": "ASHOKA+COALINDIA+FRESHARA+HDFCBANK+JKIPL+KSOLVES+MSTCLTD+SUPRIYA+TMB+WAAREEENER|OTHER|goa-indoco-indoco-nse-plant-remedies",
   "is_international": false,
   "tags": [],
   "first_seen": "2026-12-04T15:14:56.397757+00:00",
-  "last_updated": "2026-12-04T15:14:56.397857+00:00",
+  "last_updated": "2026-12-05T16:04:30.735045+00:00",
   "event_history": [
     {
       "timestamp": "2026-12-04T15:14:56.397846+00:00",
       "change": "created",
       "detail": "3 source(s) from 1 domain(s)"
+    },
+    {
+      "timestamp": "2026-12-05T16:04:30.735019+00:00",
+      "change": "sources added",
+      "detail": "Machine Maker"
+    },
+    {
+      "timestamp": "2026-12-05T16:04:30.735034+00:00",
+      "change": "categories added",
+      "detail": "REGULATORY"
+    },
+    {
+      "timestamp": "2026-12-05T16:04:30.735040+00:00",
+      "change": "impact raised",
+      "detail": "SUPRIYA 0 -> 2"
     }
   ],
   "price_reaction": {}

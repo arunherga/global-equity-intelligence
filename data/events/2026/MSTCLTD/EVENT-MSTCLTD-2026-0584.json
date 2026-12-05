@@ -10,13 +10,14 @@
     "MSTCLTD": {
       "ticker": "MSTCLTD",
       "relationship": "INDIRECT_STRONG",
-      "impact_score": 2,
-      "impact_band": "NOISE",
+      "impact_score": 4,
+      "impact_band": "LOW",
       "direction": "UNCERTAIN",
       "confidence": 0.2,
       "business_impacts": [
         "EXPORTS",
-        "REGULATION"
+        "REGULATION",
+        "SUPPLY"
       ],
       "time_horizon": "UNKNOWN",
       "exposures": [
@@ -26,11 +27,26 @@
           "relationship": "SECTOR",
           "weight": 2.3,
           "detail": "international topic; in headline"
+        },
+        {
+          "exposure_type": "INDUSTRY",
+          "term": "circular economy",
+          "relationship": "SECTOR",
+          "weight": 2.0,
+          "detail": "in headline"
+        },
+        {
+          "exposure_type": "SUPPLIER",
+          "term": "recyclers",
+          "relationship": "SECTOR",
+          "weight": 1.0,
+          "detail": "generic role; in headline"
         }
       ],
       "score_reasons": [
         "+3 Close, specific exposure to this company",
         "+4 Material international trade or tariff policy",
+        "+2 International market development",
         "-3 Speculative or unconfirmed report",
         "-2 Single unverified source"
       ],
@@ -46,7 +62,7 @@
       "watch_next": [
         "confirmation from an official or company source"
       ],
-      "why_it_matters": "This reaches the company through a close, specific exposure via its industry exposure to scrap export restrictions. The parts of the business most likely touched are exports, regulation. Classified as export restriction.",
+      "why_it_matters": "This reaches the company through a close, specific exposure via its industry exposure to scrap export restrictions, and circular economy. The parts of the business most likely touched are exports, regulation, supply. Classified as export restriction.",
       "ai_analysis": null
     }
   },
@@ -60,21 +76,41 @@
       "published": "2026-11-18T08:35:00+00:00",
       "is_official": false,
       "quality": 3
+    },
+    {
+      "title": "European metal recyclers warn scrap export restrictions could undermine circular economy",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQTWxtdVl6VkxncnlydWVUSmdsbVVocmlGenc5cmhqWEVaeDJLNkpQTUJzcFhnMVY0SEI4c3UwRnVXVEJHMXh2OVp5N1Vqby16cmRhS2lSNUFfUTdlQ3hJVWN0bEZXZ0tFU2s3YzZIUjRwQ2REamZjaXNPNi1XeS16X0wtaFpwa0Q1TDZkQzFrR1Y4clRVQmhsSmpDWW5VdFU5NXZZakw3VjFoRG9nVlVlb0VMMEV1enNnTUV3bENTbmhnam15YUFaYlI1bllJOWs",
+      "source_name": "BigMint",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-04T18:15:35+00:00",
+      "is_official": false,
+      "quality": 3
     }
   ],
-  "article_count": 1,
+  "article_count": 2,
   "source_count": 1,
   "primary_source": "SteelOrbis",
   "cluster_key": "MSTCLTD|EXPORT_RESTRICTION|europe-europe-export-recycling-scrap-warns",
-  "is_international": false,
+  "is_international": true,
   "tags": [],
   "first_seen": "2026-11-18T16:01:01.836076+00:00",
-  "last_updated": "2026-11-18T16:01:01.836163+00:00",
+  "last_updated": "2026-12-05T16:03:32.397540+00:00",
   "event_history": [
     {
       "timestamp": "2026-11-18T16:01:01.836152+00:00",
       "change": "created",
       "detail": "1 source(s) from 1 domain(s)"
+    },
+    {
+      "timestamp": "2026-12-05T16:03:32.397519+00:00",
+      "change": "sources added",
+      "detail": "BigMint"
+    },
+    {
+      "timestamp": "2026-12-05T16:03:32.397535+00:00",
+      "change": "impact raised",
+      "detail": "MSTCLTD 2 -> 4"
     }
   ],
   "price_reaction": {}

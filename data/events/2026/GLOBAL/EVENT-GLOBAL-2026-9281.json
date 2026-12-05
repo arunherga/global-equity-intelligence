@@ -1,0 +1,251 @@
+{
+  "event_id": "EVENT-GLOBAL-2026-9281",
+  "title": "Indian Railways freight loading rises 3.6% to 140.63 million tonnes in November",
+  "summary": "The cumulative loading grew 4.54% to 1,119.41 million tonnes during April-November, led by higher shipments of steel plant raw materials, domestic coal and containers.",
+  "event_date": "2026-12-05",
+  "event_types": [
+    "RAW_MATERIAL",
+    "INDUSTRY_DEMAND"
+  ],
+  "stocks": {
+    "MSTCLTD": {
+      "ticker": "MSTCLTD",
+      "relationship": "INDIRECT",
+      "impact_score": 9,
+      "impact_band": "HIGH",
+      "direction": "UNCERTAIN",
+      "confidence": 0.58,
+      "business_impacts": [
+        "INPUT_COST",
+        "MARGIN",
+        "DEMAND",
+        "CUSTOMERS"
+      ],
+      "time_horizon": "SHORT_TERM",
+      "exposures": [
+        {
+          "exposure_type": "CUSTOMER",
+          "term": "Indian Railways",
+          "relationship": "INDIRECT",
+          "weight": 2.5,
+          "detail": "in headline"
+        }
+      ],
+      "score_reasons": [
+        "+2 Indirect but real exposure",
+        "+2 Severe supply-chain or raw-material disruption",
+        "+3 Development at a known counterparty (Indian Railways)",
+        "+2 Major industry-level development"
+      ],
+      "direction_reasons": [
+        "No clear directional signal in the available text"
+      ],
+      "confidence_reasons": [
+        "best source quality 6/10",
+        "two independent sources",
+        "indirect relationship",
+        "financial implication is quantified"
+      ],
+      "watch_next": [
+        "order flow from Indian Railways"
+      ],
+      "why_it_matters": "This reaches the company indirectly via its customer exposure to Indian Railways. The parts of the business most likely touched are input cost, margin, demand. Classified as raw material.",
+      "ai_analysis": {
+        "provider": "gemini",
+        "model": "gemini-3.5-flash",
+        "revenue_effect": "Revenue could see a mild positive impact over time if higher freight activity increases operational wear and tear on rail assets, generating higher volumes of scrap metal and discarded equipment for Indian Railways to sell via MSTC's e-auction platform.",
+        "margin_effect": "Unclear, though potentially stable to slightly positive due to operating leverage inherent in MSTC's digital e-auction platform if auction transaction volumes increase.",
+        "cost_effect": "Negligible impact on operating costs, as facilitating higher auction volumes on an existing e-commerce platform incurs minimal incremental expense.",
+        "competitive_effect": "Neutral to slightly positive, reinforcing MSTC's position as the key e-auction service provider for major public sector clients such as Indian Railways.",
+        "regulatory_effect": "No direct regulatory or compliance consequences reported for MSTC from this freight loading update.",
+        "short_term": "Limited immediate impact over 0-3 months, as monthly freight volume increases do not instantly convert into major scrap auctions.",
+        "medium_long_term": "Sustained higher freight traffic accelerates the retirement and maintenance cycle of locomotives, wagons, and rails, expanding the medium-to-long-term pool of scrap available for e-auction on MSTC's portal.",
+        "second_order_effects": "An influx of railway scrap into the market could affect domestic secondary steel scrap prices, which in turn influences total auction Gross Merchandise Value (GMV) and MSTC's percentage-based fee realization.",
+        "key_uncertainty": "The timing lag and conversion rate between increased rail freight operations and the actual volume of scrapped assets put up for e-auction by Indian Railways.",
+        "monitor_next": [
+          "MSTC quarterly e-auction Gross Merchandise Value (GMV) and scrap business segment revenue",
+          "Indian Railways ongoing monthly freight loading and operational performance figures",
+          "Domestic steel scrap price benchmarks in India",
+          "Indian Railways scrap disposal targets and auction schedules"
+        ]
+      }
+    },
+    "COALINDIA": {
+      "ticker": "COALINDIA",
+      "relationship": "INDIRECT",
+      "impact_score": 9,
+      "impact_band": "HIGH",
+      "direction": "UNCERTAIN",
+      "confidence": 0.58,
+      "business_impacts": [
+        "INPUT_COST",
+        "MARGIN",
+        "DEMAND",
+        "SUPPLY"
+      ],
+      "time_horizon": "SHORT_TERM",
+      "exposures": [
+        {
+          "exposure_type": "SUPPLIER",
+          "term": "Indian Railways",
+          "relationship": "INDIRECT",
+          "weight": 2.5,
+          "detail": "in headline"
+        }
+      ],
+      "score_reasons": [
+        "+2 Indirect but real exposure",
+        "+2 Severe supply-chain or raw-material disruption",
+        "+3 Development at a known counterparty (Indian Railways)",
+        "+2 Major industry-level development"
+      ],
+      "direction_reasons": [
+        "No clear directional signal in the available text"
+      ],
+      "confidence_reasons": [
+        "best source quality 6/10",
+        "two independent sources",
+        "indirect relationship",
+        "financial implication is quantified"
+      ],
+      "watch_next": [
+        "supply terms from Indian Railways"
+      ],
+      "why_it_matters": "This reaches the company indirectly via its supplier exposure to Indian Railways. The parts of the business most likely touched are input cost, margin, demand. Classified as raw material.",
+      "ai_analysis": {
+        "provider": "gemini",
+        "model": "gemini-3.5-flash",
+        "revenue_effect": "Potentially positive. Coal accounts for a major portion of Indian Railways' total freight. Growth in overall freight loading suggests strong rail wagon availability and higher off-take/dispatches, which can boost Coal India's top-line revenue if coal dispatches grew alongside overall loading.",
+        "margin_effect": "Unclear. Margins will depend primarily on Coal India's blend of Fuel Supply Agreement (FSA) sales versus higher-margin e-auction realizations, as well as wage costs, rather than freight volume growth alone.",
+        "cost_effect": "Freight costs in coal transactions are typically borne directly by buyers. However, efficient rail evacuation reduces Coal India's pithead inventory holding costs and minimizes degradation or spontaneous combustion risks of stockpiled coal.",
+        "competitive_effect": "Neutral to slightly positive. Improved rail freight transport capacity enhances the reliability of domestic coal supply, helping domestic coal maintain its advantage over costlier imported coal for Indian thermal power generators.",
+        "regulatory_effect": "None directly, though railway rake allocation policy between the power sector and non-regulated sectors (like steel and cement) continues to govern prioritizing coal shipments.",
+        "short_term": "Over the next 0-3 months, adequate freight availability supports Coal India's winter dispatch targets, enabling smooth evacuation of coal to thermal power plants ahead of summer peak demand.",
+        "medium_long_term": "Sustained growth in Indian Railways' freight capacity aligns with Coal India's long-term production growth plans, reducing logistics bottlenecks as a major constraint to achieving higher sales volumes.",
+        "second_order_effects": "Faster coal evacuation via rail prevents thermal power plant stock depletion, stabilizing domestic power production and reducing spot power market price volatility.",
+        "key_uncertainty": "The specific proportion of the 3.6% freight growth attributable to coal dispatches versus other commodities like iron ore, cement, or containerized cargo.",
+        "monitor_next": [
+          "Monthly Coal India off-take (dispatch) figures for November and December",
+          "Commodity-wise freight loading breakdown published by Indian Railways",
+          "Average daily rake availability and allocation specifically for coal transport",
+          "Pithead coal stock levels across major Coal India subsidiaries"
+        ]
+      }
+    },
+    "ASHOKA": {
+      "ticker": "ASHOKA",
+      "relationship": "INDIRECT",
+      "impact_score": 9,
+      "impact_band": "HIGH",
+      "direction": "UNCERTAIN",
+      "confidence": 0.58,
+      "business_impacts": [
+        "INPUT_COST",
+        "MARGIN",
+        "DEMAND",
+        "CUSTOMERS"
+      ],
+      "time_horizon": "SHORT_TERM",
+      "exposures": [
+        {
+          "exposure_type": "CUSTOMER",
+          "term": "Indian Railways",
+          "relationship": "INDIRECT",
+          "weight": 2.5,
+          "detail": "in headline"
+        }
+      ],
+      "score_reasons": [
+        "+2 Indirect but real exposure",
+        "+2 Severe supply-chain or raw-material disruption",
+        "+3 Development at a known counterparty (Indian Railways)",
+        "+2 Major industry-level development"
+      ],
+      "direction_reasons": [
+        "No clear directional signal in the available text"
+      ],
+      "confidence_reasons": [
+        "best source quality 6/10",
+        "two independent sources",
+        "indirect relationship",
+        "financial implication is quantified"
+      ],
+      "watch_next": [
+        "order flow from Indian Railways"
+      ],
+      "why_it_matters": "This reaches the company indirectly via its customer exposure to Indian Railways. The parts of the business most likely touched are input cost, margin, demand. Classified as raw material.",
+      "ai_analysis": {
+        "provider": "gemini",
+        "model": "gemini-3.5-flash",
+        "revenue_effect": "Unclear in the near term. Higher freight revenues for Indian Railways may expand its capital expenditure budget for track doubling, electrification, and railway EPC projects over time, potentially expanding Ashoka Buildcon's railway order pipeline.",
+        "margin_effect": "Unclear. Freight loading growth itself has no direct operational margin impact, though fluctuations in rail logistics rates for raw material transport could modestly influence EPC project execution margins.",
+        "cost_effect": "Input logistics costs for raw materials such as steel, cement, and aggregates transported via rail could be impacted depending on freight tariff revisions or network congestion resulting from higher rail volume.",
+        "competitive_effect": "Neutral in the short term. In the medium term, an expanding pool of railway infrastructure tenders could intensify competition among civil construction and EPC contractors.",
+        "regulatory_effect": "No direct regulatory changes identified from operational freight volume growth.",
+        "short_term": "Minimal direct operational impact over the next 0-3 months, as existing EPC execution schedules remain driven by active contract milestones rather than monthly freight volumes.",
+        "medium_long_term": "Sustained growth in rail freight volume supports government investment in expanding rail infrastructure capacity, which could increase project tendering activity for Ashoka's railway EPC division over the next several years.",
+        "second_order_effects": "Increased efficiency and modal shift of heavy freight from roads to railways could marginally impact long-term commercial vehicular traffic and toll collection revenues on Ashoka's highway concessions.",
+        "key_uncertainty": "The extent to which Indian Railways' operational freight gains will translate into increased and timely capital expenditure allocations for new EPC tenders.",
+        "monitor_next": [
+          "Indian Railways capital expenditure allocation and tender releases for track and infrastructure development",
+          "Ashoka Buildcon's railway segment order inflow and bidding pipeline updates",
+          "Freight tariff rates for key construction inputs like cement and steel",
+          "Commercial vehicle traffic and toll revenue trends on Ashoka's operating highway assets"
+        ]
+      }
+    }
+  },
+  "sources": [
+    {
+      "title": "Indian Railways freight loading rises 3.6% to 140.63 million tonnes in November",
+      "url": "https://infra.economictimes.indiatimes.com/news/railways/indian-railways-freight-loading-rises-3-6-to-140-63-million-tonnes-in-november/136474807",
+      "source_name": "ETInfra",
+      "source_domain": "infra.economictimes.indiatimes.com",
+      "source_type": "specialized_trade_publication",
+      "published": "2026-12-05T08:16:51+00:00",
+      "is_official": false,
+      "quality": 6
+    },
+    {
+      "title": "Indian Railways Records 3.63% Growth in Freight Loading in November at 140.63 Million Tonnes",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxONGRXS1U2eVdHX1YtTk5ZcjhxT216R0tqd3dndU1ONEc0bnJaYVA5N0c3Tm5tSWw5TzFCNGJsLV9OUEhxMXNVLUlqQzZyX2VPWnRDOXpESjRVYkFsbFNLOWgyYWhiOEU0V0pEX0lmMmVMQlZXbHBtNkZtNE9UWU1DUVctSWlFUWFFTGc",
+      "source_name": "Hindusthan Samachar English",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-05T09:31:53+00:00",
+      "is_official": false,
+      "quality": 3
+    }
+  ],
+  "article_count": 2,
+  "source_count": 2,
+  "primary_source": "ETInfra",
+  "cluster_key": "ASHOKA+COALINDIA+MSTCLTD|INDUSTRY_DEMAND+RAW_MATERIAL|3.6%-freight-india-loading-railways-rise",
+  "is_international": false,
+  "tags": [],
+  "first_seen": "2026-12-05T15:53:48.050080+00:00",
+  "last_updated": "2026-12-05T16:02:05.204649+00:00",
+  "event_history": [
+    {
+      "timestamp": "2026-12-05T15:53:48.050165+00:00",
+      "change": "created",
+      "detail": "2 source(s) from 2 domain(s)"
+    },
+    {
+      "timestamp": "2026-12-05T16:01:44.787636+00:00",
+      "change": "ai analysis",
+      "detail": "MSTCLTD via gemini"
+    },
+    {
+      "timestamp": "2026-12-05T16:01:54.766569+00:00",
+      "change": "ai analysis",
+      "detail": "COALINDIA via gemini"
+    },
+    {
+      "timestamp": "2026-12-05T16:02:05.204633+00:00",
+      "change": "ai analysis",
+      "detail": "ASHOKA via gemini"
+    }
+  ],
+  "price_reaction": {}
+}
