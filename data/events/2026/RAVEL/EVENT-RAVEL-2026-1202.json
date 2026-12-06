@@ -9,41 +9,39 @@
   "stocks": {
     "RAVEL": {
       "ticker": "RAVEL",
-      "relationship": "INDIRECT",
-      "impact_score": 2,
+      "relationship": "SECTOR",
+      "impact_score": 0,
       "impact_band": "NOISE",
-      "direction": "NEGATIVE",
-      "confidence": 0.3,
-      "business_impacts": [
-        "INPUT_COST"
-      ],
+      "direction": "NEUTRAL",
+      "confidence": 0.28,
+      "business_impacts": [],
       "time_horizon": "UNKNOWN",
       "exposures": [
         {
-          "exposure_type": "COMMODITY",
-          "term": "fragrance",
-          "relationship": "INDIRECT",
-          "weight": 3.0,
-          "detail": "input commodity; in headline"
+          "exposure_type": "PRODUCT",
+          "term": "face wash",
+          "relationship": "SECTOR",
+          "weight": 1.7,
+          "detail": "in headline"
         }
       ],
       "score_reasons": [
-        "+2 Indirect but real exposure",
-        "+2 International market development",
+        "+1 Industry-level relevance",
+        "-3 Passing mention without a quantified development",
         "-2 Single unverified source"
       ],
       "direction_reasons": [
-        "fragrance is an input cost and is moving up"
+        "No company-specific directional signal"
       ],
       "confidence_reasons": [
         "best source quality 3/10",
-        "indirect relationship",
+        "sector relationship",
         "no quantified financial implication"
       ],
       "watch_next": [
-        "fragrance over the next few weeks"
+        "confirmation from an official or company source"
       ],
-      "why_it_matters": "This reaches the company indirectly via its commodity exposure to fragrance. The parts of the business most likely touched are input cost. Classified as other.",
+      "why_it_matters": "This is industry-level news rather than company news via its product exposure to face wash. Classified as other.",
       "ai_analysis": null
     }
   },
@@ -57,21 +55,41 @@
       "published": "2026-12-03T20:06:06+00:00",
       "is_official": false,
       "quality": 3
+    },
+    {
+      "title": "Foaming Face Wash Kit Market To 2035: Premiumization and Private Label Drive Growth - News and Statistics",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNZDFXUUl3SzNhLXlaZkcyVkgzVzBZM29YYWtOWFoxQUstYmtuSlQzSHBJa2V3VTUyRlZscnZyRzRlbzhRMTdrMHJYWEI0ZDBQemdiZHl0SHlkUVZELVQ4Uy1YLTlPX0NacWREcnF1Q09zWWtZcjJJeVlhMXpBTlRYRWdmTGVqay1RRVRqc2lMaGY2V0N0Wl85SkRPQWxfNGhVcWRtWE9waGZqM1ZqNlJIMDVJNFVaSi1ncWNmM2tzS01vQV82Ylgyb2lEWQ",
+      "source_name": "IndexBox",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-06T05:36:04+00:00",
+      "is_official": false,
+      "quality": 3
     }
   ],
-  "article_count": 1,
+  "article_count": 2,
   "source_count": 1,
   "primary_source": "IndexBox",
   "cluster_key": "RAVEL|OTHER|2035-dtc-fragrance-kit-market-sampler",
   "is_international": true,
   "tags": [],
   "first_seen": "2026-12-04T15:11:12.763167+00:00",
-  "last_updated": "2026-12-04T15:11:12.763257+00:00",
+  "last_updated": "2026-12-06T15:55:55.961952+00:00",
   "event_history": [
     {
       "timestamp": "2026-12-04T15:11:12.763245+00:00",
       "change": "created",
       "detail": "1 source(s) from 1 domain(s)"
+    },
+    {
+      "timestamp": "2026-12-06T15:55:55.961934+00:00",
+      "change": "sources added",
+      "detail": "IndexBox"
+    },
+    {
+      "timestamp": "2026-12-06T15:55:55.961949+00:00",
+      "change": "direction changed",
+      "detail": "RAVEL NEGATIVE -> NEUTRAL"
     }
   ],
   "price_reaction": {}

@@ -51,43 +51,48 @@
     },
     "HDFCBANK": {
       "ticker": "HDFCBANK",
-      "relationship": "INDIRECT",
+      "relationship": "SECTOR",
       "impact_score": 0,
       "impact_band": "NOISE",
-      "direction": "UNCERTAIN",
-      "confidence": 0.15,
+      "direction": "MIXED",
+      "confidence": 0.13,
       "business_impacts": [
-        "DEMAND"
+        "MARGIN",
+        "DEMAND",
+        "CUSTOMERS"
       ],
-      "time_horizon": "UNKNOWN",
+      "time_horizon": "SHORT_TERM",
       "exposures": [
         {
-          "exposure_type": "REGULATION",
-          "term": "RBI",
-          "relationship": "INDIRECT",
-          "weight": 2.3,
-          "detail": "in headline"
+          "exposure_type": "CUSTOMER",
+          "term": "retail borrowers",
+          "relationship": "SECTOR",
+          "weight": 1.0,
+          "detail": "generic role; in headline"
         }
       ],
       "score_reasons": [
-        "+2 Indirect but real exposure",
-        "-2 Weak indirect connection",
+        "+1 Industry-level relevance",
+        "-3 Passing mention without a quantified development",
         "-3 Speculative or unconfirmed report",
         "-2 Single unverified source"
       ],
       "direction_reasons": [
-        "No clear directional signal in the available text"
+        "rate moves hit margins and credit demand in opposite directions"
       ],
       "confidence_reasons": [
         "best source quality 3/10",
-        "indirect relationship",
+        "sector relationship",
         "no quantified financial implication",
         "speculative language"
       ],
       "watch_next": [
-        "confirmation from an official or company source"
+        "deposit repricing lag",
+        "loan book mix (fixed versus floating)",
+        "credit demand response",
+        "margin guidance"
       ],
-      "why_it_matters": "This reaches the company indirectly via its regulation exposure to RBI. The parts of the business most likely touched are demand. Classified as macro.",
+      "why_it_matters": "This is industry-level news rather than company news via its customer exposure to retail borrowers. The parts of the business most likely touched are margin, demand, customers. Classified as interest rate.",
       "ai_analysis": null
     }
   },
@@ -111,16 +116,26 @@
       "published": "2026-11-30T01:06:49+00:00",
       "is_official": false,
       "quality": 3
+    },
+    {
+      "title": "Front-loaded rate hike could hurt retail borrowers",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPeEFucWVUYUl5S2xudnpYVGZIYmxGdlV6cEJGekVzRnY0UkFTd2lPakc4ckhmal9Sb21FN2FuQjIyS19oc0VKamItOTJfWWVMa3ZpUVR3eHNyNDhfcDFEb1ZKX2hwbXJXenRfZFJCbHNtNGJncGl4X2xEcndEYUVrMXNsYUhhemR3RVpvTk9oanV1NS1KWHhQbVhKaGJyOTgyekg3eDlDZk5oVGZZNXBtdGZxN3h6d9IBvAFBVV95cUxPUV9pbEt0TlJnWjctQ2tFZTVWWGZRc2pUcWwzZU5zY0p4R2ZKaHV0OXl0dHE5b294RDhHU1Nmb1l5M3lwNXZmZmNWb0tONEdxV3BWZ21aSlRENHltUHFtUWVDaVlTNXZMbkpfM19wY29TNEFtRVUyQTJIWk5iSGpZdFJ2UTZ5WTdyTTFMNEQ5d1VZVUk1YVRpTG1HRDBNREpPSWpuTV9SOWRVWFE3VHpDQkdCTEtzNno2NGsyNw",
+      "source_name": "BusinessLine",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-06T15:06:10+00:00",
+      "is_official": false,
+      "quality": 3
     }
   ],
-  "article_count": 2,
+  "article_count": 3,
   "source_count": 1,
   "primary_source": "PUNE PULSE",
   "cluster_key": "HDFCBANK+TMB|INTEREST_RATE+MACRO|crosses-india-inflation-raise-rbi-retail",
   "is_international": false,
   "tags": [],
   "first_seen": "2026-11-19T16:06:27.640736+00:00",
-  "last_updated": "2026-11-30T19:45:39.364429+00:00",
+  "last_updated": "2026-12-06T15:56:15.751897+00:00",
   "event_history": [
     {
       "timestamp": "2026-11-19T16:06:27.640810+00:00",
@@ -141,6 +156,16 @@
       "timestamp": "2026-11-30T19:45:39.364426+00:00",
       "change": "direction changed",
       "detail": "HDFCBANK MIXED -> UNCERTAIN"
+    },
+    {
+      "timestamp": "2026-12-06T15:56:15.751883+00:00",
+      "change": "sources added",
+      "detail": "BusinessLine"
+    },
+    {
+      "timestamp": "2026-12-06T15:56:15.751894+00:00",
+      "change": "direction changed",
+      "detail": "HDFCBANK UNCERTAIN -> MIXED"
     }
   ],
   "price_reaction": {}
