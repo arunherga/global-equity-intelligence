@@ -10,12 +10,13 @@
     "WAAREEENER": {
       "ticker": "WAAREEENER",
       "relationship": "INDIRECT",
-      "impact_score": 2,
-      "impact_band": "NOISE",
-      "direction": "POSITIVE",
+      "impact_score": 4,
+      "impact_band": "LOW",
+      "direction": "UNCERTAIN",
       "confidence": 0.3,
       "business_impacts": [
-        "CUSTOMERS"
+        "CUSTOMERS",
+        "EXPORTS"
       ],
       "time_horizon": "UNKNOWN",
       "exposures": [
@@ -25,15 +26,23 @@
           "relationship": "INDIRECT",
           "weight": 2.5,
           "detail": "in headline"
+        },
+        {
+          "exposure_type": "GEOGRAPHY",
+          "term": "Africa",
+          "relationship": "WEAK",
+          "weight": 0.8,
+          "detail": "export market"
         }
       ],
       "score_reasons": [
         "+2 Indirect but real exposure",
         "+2 International market development",
+        "+2 Names a key geography for this company",
         "-2 Single unverified source"
       ],
       "direction_reasons": [
-        "a customer's business is strengthening"
+        "No clear directional signal in the available text"
       ],
       "confidence_reasons": [
         "best source quality 3/10",
@@ -43,7 +52,7 @@
       "watch_next": [
         "order flow from Adani"
       ],
-      "why_it_matters": "This reaches the company indirectly via its customer exposure to Adani. The parts of the business most likely touched are customers. Classified as other.",
+      "why_it_matters": "This reaches the company indirectly via its customer, geography exposure to Adani, and Africa. The parts of the business most likely touched are customers, exports. Classified as other.",
       "ai_analysis": null
     }
   },
@@ -67,16 +76,26 @@
       "published": "2026-12-05T11:00:17+00:00",
       "is_official": false,
       "quality": 3
+    },
+    {
+      "title": "Indian billionaire Gautam Adani to build Microsoft AI data centre in Gujarat",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOUmVadFJJZ0ozSU5DcnpMYzVtLUlwNDJJb3UyRXUzT25LUnBOVFNVNjJiMWRsRldGX2RJSGxJR3l1SHgxZ2wyWWxub2FEZ20yRXJrREZnMEo1ZnFXdTZsVXJKTjZkVGNzQWxsQm5wcU9ETVZ2SE1QRmZ1bUoyZ21wMUdNbG55ZU5KQUlESzBVbXllY0RwM05KN05VUzk4amxZbmMza0VqZDV0TDJKeTE4UG9DemQyX3ROam94cw",
+      "source_name": "Billionaires.Africa",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-06T17:15:13+00:00",
+      "is_official": false,
+      "quality": 3
     }
   ],
-  "article_count": 2,
+  "article_count": 3,
   "source_count": 1,
   "primary_source": "Financial Times",
   "cluster_key": "WAAREEENER|OTHER|adani-billionaire-heart-india-modi",
   "is_international": true,
   "tags": [],
   "first_seen": "2026-11-19T16:03:41.459744+00:00",
-  "last_updated": "2026-12-05T21:29:47.163158+00:00",
+  "last_updated": "2026-12-06T21:25:54.102822+00:00",
   "event_history": [
     {
       "timestamp": "2026-11-19T16:03:41.459802+00:00",
@@ -92,6 +111,16 @@
       "timestamp": "2026-12-05T21:29:47.163155+00:00",
       "change": "impact raised",
       "detail": "WAAREEENER 0 -> 2"
+    },
+    {
+      "timestamp": "2026-12-06T21:25:54.102801+00:00",
+      "change": "sources added",
+      "detail": "Billionaires.Africa"
+    },
+    {
+      "timestamp": "2026-12-06T21:25:54.102818+00:00",
+      "change": "impact raised",
+      "detail": "WAAREEENER 2 -> 4"
     }
   ],
   "price_reaction": {}

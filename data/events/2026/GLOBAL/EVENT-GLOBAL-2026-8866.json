@@ -5,19 +5,21 @@
   "event_date": "2026-12-02",
   "event_types": [
     "INTEREST_RATE",
-    "MACRO"
+    "MACRO",
+    "REGULATORY"
   ],
   "stocks": {
     "TMB": {
       "ticker": "TMB",
       "relationship": "INDIRECT",
-      "impact_score": 0,
+      "impact_score": 2,
       "impact_band": "NOISE",
       "direction": "MIXED",
       "confidence": 0.3,
       "business_impacts": [
         "MARGIN",
-        "DEMAND"
+        "DEMAND",
+        "REGULATION"
       ],
       "time_horizon": "SHORT_TERM",
       "exposures": [
@@ -30,21 +32,22 @@
         },
         {
           "exposure_type": "INDUSTRY",
-          "term": "RBI monetary policy",
+          "term": "repo rate",
           "relationship": "SECTOR",
           "weight": 2.0,
           "detail": "in headline"
         },
         {
-          "exposure_type": "INDUSTRY",
-          "term": "repo rate",
-          "relationship": "SECTOR",
-          "weight": 2.0,
-          "detail": "in headline"
+          "exposure_type": "GEOGRAPHY",
+          "term": "India",
+          "relationship": "WEAK",
+          "weight": 0.2,
+          "detail": ""
         }
       ],
       "score_reasons": [
         "+2 Indirect but real exposure",
+        "+2 Regulatory or legal action",
         "-2 Single unverified source"
       ],
       "direction_reasons": [
@@ -61,19 +64,20 @@
         "credit demand response",
         "margin guidance"
       ],
-      "why_it_matters": "This reaches the company indirectly via its industry, regulation exposure to RBI, and RBI monetary policy. The parts of the business most likely touched are margin, demand. Classified as interest rate.",
+      "why_it_matters": "This reaches the company indirectly via its industry, regulation exposure to RBI, and repo rate. The parts of the business most likely touched are margin, demand, regulation. Classified as interest rate.",
       "ai_analysis": null
     },
     "HDFCBANK": {
       "ticker": "HDFCBANK",
       "relationship": "INDIRECT",
-      "impact_score": 0,
+      "impact_score": 2,
       "impact_band": "NOISE",
       "direction": "MIXED",
       "confidence": 0.3,
       "business_impacts": [
         "MARGIN",
-        "DEMAND"
+        "DEMAND",
+        "REGULATION"
       ],
       "time_horizon": "SHORT_TERM",
       "exposures": [
@@ -86,21 +90,22 @@
         },
         {
           "exposure_type": "INDUSTRY",
-          "term": "RBI monetary policy",
+          "term": "repo rate",
           "relationship": "SECTOR",
           "weight": 2.0,
           "detail": "in headline"
         },
         {
-          "exposure_type": "INDUSTRY",
-          "term": "repo rate",
-          "relationship": "SECTOR",
-          "weight": 2.0,
-          "detail": "in headline"
+          "exposure_type": "GEOGRAPHY",
+          "term": "India",
+          "relationship": "WEAK",
+          "weight": 0.2,
+          "detail": ""
         }
       ],
       "score_reasons": [
         "+2 Indirect but real exposure",
+        "+2 Regulatory or legal action",
         "-2 Single unverified source"
       ],
       "direction_reasons": [
@@ -117,7 +122,7 @@
         "credit demand response",
         "margin guidance"
       ],
-      "why_it_matters": "This reaches the company indirectly via its industry, regulation exposure to RBI, and RBI monetary policy. The parts of the business most likely touched are margin, demand. Classified as interest rate.",
+      "why_it_matters": "This reaches the company indirectly via its industry, regulation exposure to RBI, and repo rate. The parts of the business most likely touched are margin, demand, regulation. Classified as interest rate.",
       "ai_analysis": null
     }
   },
@@ -201,16 +206,26 @@
       "published": "2026-12-02T12:26:54+00:00",
       "is_official": false,
       "quality": 3
+    },
+    {
+      "title": "AEPC seeks policy support as RBI raises repo rate",
+      "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxNS1d1ZTRFTlZFRDNod1EzbW9iVEl3SHFNdlpKd0FUWDBlLXBDQmdRZnpERkoxOXNHX1M1RkxMeXlkVHdmb2ZOUlFnQ3RIcE1Xc0hzdDhkRVZsdHg4ZzcwLWM0a0Y0QnNSd0lSYmRKUnFtSUZ4U2l6OTdEeEl6QXNsZGVUN1FQX3Vta2t2bVBGUk9ydEtmQ2ZMYlFtLXdPMk1aTHU4bmdWaHgxXzZ1Y2htdUhyNnBvMUdPXzUtcnJsR0U4elJYQXFQSzN4R3lKSFhwcXNaemI3dUJoRFVXVnUweldGa3hvWi0zZmVGWkNRTzk5aWVZZnpSYldEMUNXNGllc29sOHM5LUloWnpqdklHM0pR0gHHAUFVX3lxTE4tQ1NFMkFtSmdzcXZwR09LSXo0d0dJN3dHMUFUdzZkdDcycG5LUG1Cd1U2VXNDLV84RGs5UlJiZE5mczRfRDZnRWx3UzFtR25USjlOLW55RVViTHprdGhDNW1YcksxTmIwZTFyNWd5Umo4cEVmRzR5bnYwSXBtM0x0NmJrOGl1Zm9LTWZPaVM4SHhlSkpfQnIzN2cwTzQ3NExoSzRfNHZmeUtUcGRBS241TlIweUdCNmtOZGJKdVNiS29Ha0w5c1k",
+      "source_name": "The Times of India",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-06T17:00:00+00:00",
+      "is_official": false,
+      "quality": 3
     }
   ],
-  "article_count": 8,
+  "article_count": 9,
   "source_count": 1,
   "primary_source": "News On AIR",
   "cluster_key": "HDFCBANK+TMB|INTEREST_RATE|begins-meeting-monetary-policy-rbi-today",
   "is_international": false,
   "tags": [],
   "first_seen": "2026-12-03T07:48:19.234386+00:00",
-  "last_updated": "2026-12-03T08:05:09.993629+00:00",
+  "last_updated": "2026-12-06T21:25:52.902108+00:00",
   "event_history": [
     {
       "timestamp": "2026-12-03T07:48:19.234485+00:00",
@@ -226,6 +241,26 @@
       "timestamp": "2026-12-03T08:05:09.993621+00:00",
       "change": "categories added",
       "detail": "MACRO"
+    },
+    {
+      "timestamp": "2026-12-06T21:25:52.902075+00:00",
+      "change": "sources added",
+      "detail": "The Times of India"
+    },
+    {
+      "timestamp": "2026-12-06T21:25:52.902090+00:00",
+      "change": "categories added",
+      "detail": "REGULATORY"
+    },
+    {
+      "timestamp": "2026-12-06T21:25:52.902098+00:00",
+      "change": "impact raised",
+      "detail": "TMB 0 -> 2"
+    },
+    {
+      "timestamp": "2026-12-06T21:25:52.902104+00:00",
+      "change": "impact raised",
+      "detail": "HDFCBANK 0 -> 2"
     }
   ],
   "price_reaction": {}

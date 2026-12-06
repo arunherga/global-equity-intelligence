@@ -11,13 +11,12 @@
     "RAVEL": {
       "ticker": "RAVEL",
       "relationship": "INDIRECT",
-      "impact_score": 4,
-      "impact_band": "LOW",
+      "impact_score": 5,
+      "impact_band": "RELEVANT",
       "direction": "POSITIVE",
-      "confidence": 0.32,
+      "confidence": 0.3,
       "business_impacts": [
         "REGULATION",
-        "BALANCE_SHEET",
         "CUSTOMERS"
       ],
       "time_horizon": "MEDIUM_TERM",
@@ -28,30 +27,21 @@
           "relationship": "INDIRECT",
           "weight": 2.5,
           "detail": "in headline"
-        },
-        {
-          "exposure_type": "GEOGRAPHY",
-          "term": "India",
-          "relationship": "WEAK",
-          "weight": 0.2,
-          "detail": ""
         }
       ],
       "score_reasons": [
         "+2 Indirect but real exposure",
         "+2 Regulatory or legal action",
         "+3 Development at a known counterparty (Flipkart)",
-        "-3 Speculative or unconfirmed report"
+        "-2 Single unverified source"
       ],
       "direction_reasons": [
         "a customer's business is strengthening"
       ],
       "confidence_reasons": [
-        "best source quality 6/10",
-        "two independent sources",
+        "best source quality 3/10",
         "indirect relationship",
-        "no quantified financial implication",
-        "speculative language"
+        "no quantified financial implication"
       ],
       "watch_next": [
         "formal order or circular text",
@@ -59,7 +49,7 @@
         "company response or clarification",
         "precedent for peers"
       ],
-      "why_it_matters": "This reaches the company indirectly via its customer, geography exposure to Flipkart, and India. The parts of the business most likely touched are regulation, balance sheet, customers. Classified as regulatory.",
+      "why_it_matters": "This reaches the company indirectly via its customer exposure to Flipkart. The parts of the business most likely touched are regulation, customers. Classified as regulatory.",
       "ai_analysis": null
     },
     "TMB": {
@@ -231,21 +221,41 @@
       "published": "2026-12-05T03:00:00+00:00",
       "is_official": false,
       "quality": 3
+    },
+    {
+      "title": "Flipkart Seeks RBI Approval To Transfer Lending Arm To PhonePe",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQRXhHZnVfVjNTOE9UWmREZGkxVzlCcnJTMFJ4QUQwVExaUTJHR1R3T2cxVWduSmFxVE5nd3VPWGJlek9QYzNWdTlUUXNrS0pQcThIdWhCX0hTRFJwc3pIbXh3NHdIWFJDQzM2YUZ2SDVFcEtJel9PYnpuR3EzbVdSZHFzQklWM2FCemFyX0hRQ000cWs1",
+      "source_name": "Retail News Asia",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-06T18:32:20+00:00",
+      "is_official": false,
+      "quality": 3
     }
   ],
-  "article_count": 5,
+  "article_count": 6,
   "source_count": 2,
   "primary_source": "ETRetail",
   "cluster_key": "HDFCBANK+RAVEL+TMB|FUNDRAISING+REGULATORY|flipkart-nod-rbi-seeks-transfer-walmart-backed",
   "is_international": false,
   "tags": [],
   "first_seen": "2026-12-05T15:53:43.724560+00:00",
-  "last_updated": "2026-12-05T15:53:43.724674+00:00",
+  "last_updated": "2026-12-06T21:25:58.516340+00:00",
   "event_history": [
     {
       "timestamp": "2026-12-05T15:53:43.724664+00:00",
       "change": "created",
       "detail": "5 source(s) from 2 domain(s)"
+    },
+    {
+      "timestamp": "2026-12-06T21:25:58.516315+00:00",
+      "change": "sources added",
+      "detail": "Retail News Asia"
+    },
+    {
+      "timestamp": "2026-12-06T21:25:58.516333+00:00",
+      "change": "impact raised",
+      "detail": "RAVEL 4 -> 5"
     }
   ],
   "price_reaction": {}
