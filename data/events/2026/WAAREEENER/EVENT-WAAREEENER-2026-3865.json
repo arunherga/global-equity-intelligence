@@ -10,10 +10,10 @@
     "WAAREEENER": {
       "ticker": "WAAREEENER",
       "relationship": "INDIRECT",
-      "impact_score": 0,
+      "impact_score": 2,
       "impact_band": "NOISE",
-      "direction": "NEGATIVE",
-      "confidence": 0.41,
+      "direction": "UNCERTAIN",
+      "confidence": 0.3,
       "business_impacts": [
         "INPUT_COST"
       ],
@@ -25,24 +25,32 @@
           "relationship": "INDIRECT",
           "weight": 3.0,
           "detail": "input commodity; in headline"
+        },
+        {
+          "exposure_type": "GEOGRAPHY",
+          "term": "China",
+          "relationship": "WEAK",
+          "weight": 0.9,
+          "detail": "in headline"
         }
       ],
       "score_reasons": [
         "+2 Indirect but real exposure",
+        "+2 International market development",
         "-2 Single unverified source"
       ],
       "direction_reasons": [
-        "copper is an input cost and is moving up"
+        "No clear directional signal in the available text"
       ],
       "confidence_reasons": [
         "best source quality 3/10",
         "indirect relationship",
-        "financial implication is quantified"
+        "no quantified financial implication"
       ],
       "watch_next": [
         "copper over the next few weeks"
       ],
-      "why_it_matters": "This reaches the company indirectly via its commodity exposure to copper. The parts of the business most likely touched are input cost. Classified as other.",
+      "why_it_matters": "This reaches the company indirectly via its commodity, geography exposure to copper, and China. The parts of the business most likely touched are input cost. Classified as other.",
       "ai_analysis": null
     }
   },
@@ -56,21 +64,41 @@
       "published": "2026-12-04T03:59:00+00:00",
       "is_official": false,
       "quality": 3
+    },
+    {
+      "title": "Price spread between futures contracts continues to widen; spot copper in North China shifts to discount [SMM North China spot copper]",
+      "url": "https://news.google.com/rss/articles/CBMirwJBVV95cUxOM1REUzdSNjVKeHl0U0lXdkp2OGIwSE1sZ2pHbzJYMDUxeGRrRzJkMUF3Zll0OXI2RkxzYlE4YS1WTXo2WHBxMVZTNWRKMXVlaTZVcGJzeGtaMlBZRGRvbVItUjQtVnpIMmF2OUxXQ3UwVWdjU2JhajlSenpiUnRwT2VOVDBEWVBISVFSbDcxT1JJUTFDMGdhUndhTTVGaF9xazVfV2Z2U19zWTdjN09zcllLWGhFZXVlZ0ZCX1hPdkZEYVNzSlNZN05JTHF4eEt1c0RqTVk3TjdFNWtvNVZwQWtpYkNYNDVIWlFLU25NZjM2QlpqUUFjRXZMOHEwd0pPQkE0YWh6Y3p1a0FjYzUtSld5dW1KYUtnaWRTdW9RVHJ0M1haV0NreHBNbGZOQmM",
+      "source_name": "Shanghai Metals Market",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-07T03:40:00+00:00",
+      "is_official": false,
+      "quality": 3
     }
   ],
-  "article_count": 1,
+  "article_count": 2,
   "source_count": 1,
   "primary_source": "Shanghai Metals Market",
   "cluster_key": "WAAREEENER|OTHER|between-copper-futures-price-shfe-spread",
-  "is_international": false,
+  "is_international": true,
   "tags": [],
   "first_seen": "2026-12-04T15:13:11.894540+00:00",
-  "last_updated": "2026-12-04T15:13:11.894629+00:00",
+  "last_updated": "2026-12-07T20:16:14.605040+00:00",
   "event_history": [
     {
       "timestamp": "2026-12-04T15:13:11.894617+00:00",
       "change": "created",
       "detail": "1 source(s) from 1 domain(s)"
+    },
+    {
+      "timestamp": "2026-12-07T20:16:14.605016+00:00",
+      "change": "sources added",
+      "detail": "Shanghai Metals Market"
+    },
+    {
+      "timestamp": "2026-12-07T20:16:14.605035+00:00",
+      "change": "impact raised",
+      "detail": "WAAREEENER 0 -> 2"
     }
   ],
   "price_reaction": {}

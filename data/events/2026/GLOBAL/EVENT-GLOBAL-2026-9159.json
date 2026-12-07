@@ -4,7 +4,8 @@
   "summary": "Pre-Market 04 December 2026: GIFT Nifty Hints at Cautious Opening Ahead of RBI Policy Today Kotak Neo",
   "event_date": "2026-12-04",
   "event_types": [
-    "OTHER"
+    "OTHER",
+    "INTEREST_RATE"
   ],
   "stocks": {
     "TMB": {
@@ -12,10 +13,13 @@
       "relationship": "INDIRECT",
       "impact_score": 0,
       "impact_band": "NOISE",
-      "direction": "UNCERTAIN",
+      "direction": "MIXED",
       "confidence": 0.3,
-      "business_impacts": [],
-      "time_horizon": "UNKNOWN",
+      "business_impacts": [
+        "MARGIN",
+        "DEMAND"
+      ],
+      "time_horizon": "SHORT_TERM",
       "exposures": [
         {
           "exposure_type": "REGULATION",
@@ -27,13 +31,12 @@
       ],
       "score_reasons": [
         "+2 Indirect but real exposure",
-        "+2 International market development",
         "-2 Weak indirect connection",
         "-5 Market commentary rather than a company development",
         "-2 Single unverified source"
       ],
       "direction_reasons": [
-        "No clear directional signal in the available text"
+        "rate moves hit margins and credit demand in opposite directions"
       ],
       "confidence_reasons": [
         "best source quality 3/10",
@@ -41,9 +44,12 @@
         "no quantified financial implication"
       ],
       "watch_next": [
-        "confirmation from an official or company source"
+        "deposit repricing lag",
+        "loan book mix (fixed versus floating)",
+        "credit demand response",
+        "margin guidance"
       ],
-      "why_it_matters": "This reaches the company indirectly via its regulation exposure to RBI. Classified as other.",
+      "why_it_matters": "This reaches the company indirectly via its regulation exposure to RBI. The parts of the business most likely touched are margin, demand. Classified as interest rate.",
       "ai_analysis": null
     },
     "HDFCBANK": {
@@ -51,10 +57,13 @@
       "relationship": "INDIRECT",
       "impact_score": 0,
       "impact_band": "NOISE",
-      "direction": "UNCERTAIN",
+      "direction": "MIXED",
       "confidence": 0.3,
-      "business_impacts": [],
-      "time_horizon": "UNKNOWN",
+      "business_impacts": [
+        "MARGIN",
+        "DEMAND"
+      ],
+      "time_horizon": "SHORT_TERM",
       "exposures": [
         {
           "exposure_type": "REGULATION",
@@ -66,13 +75,12 @@
       ],
       "score_reasons": [
         "+2 Indirect but real exposure",
-        "+2 International market development",
         "-2 Weak indirect connection",
         "-5 Market commentary rather than a company development",
         "-2 Single unverified source"
       ],
       "direction_reasons": [
-        "No clear directional signal in the available text"
+        "rate moves hit margins and credit demand in opposite directions"
       ],
       "confidence_reasons": [
         "best source quality 3/10",
@@ -80,9 +88,12 @@
         "no quantified financial implication"
       ],
       "watch_next": [
-        "confirmation from an official or company source"
+        "deposit repricing lag",
+        "loan book mix (fixed versus floating)",
+        "credit demand response",
+        "margin guidance"
       ],
-      "why_it_matters": "This reaches the company indirectly via its regulation exposure to RBI. Classified as other.",
+      "why_it_matters": "This reaches the company indirectly via its regulation exposure to RBI. The parts of the business most likely touched are margin, demand. Classified as interest rate.",
       "ai_analysis": null
     }
   },
@@ -96,21 +107,51 @@
       "published": "2026-12-04T02:37:54+00:00",
       "is_official": false,
       "quality": 3
+    },
+    {
+      "title": "Pre-Market 07 December 2026: GIFT Nifty Hints at a Positive Start After RBI Rate Hike As Investors Track Fed Policy",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPemFJY2xiSUgtMFlEWTBEcTViWU5SaWhjcTJ5X1NYVmJsYzFlTlJUanNlb1hSeTNYT1lSU3VreDllN0dwdFpqeTBfbmhVYjZIYW90MXh5SmJwRjVDTDJPbFlwRGtwMHNQZ0F4WFdUOHNpT1huZUVMVW9ubzk2c0JMTzBWMjJUbkdKTzJvVW1CbHRDZ0VqZVdKbGR5NTZuWmlraUpLdG80ckU4c0k",
+      "source_name": "Kotak Neo",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-07T02:53:47+00:00",
+      "is_official": false,
+      "quality": 3
     }
   ],
-  "article_count": 1,
+  "article_count": 2,
   "source_count": 1,
   "primary_source": "Kotak Neo",
   "cluster_key": "HDFCBANK+TMB|OTHER|2026-december-gift-hints-nifty-pre-market",
   "is_international": true,
   "tags": [],
   "first_seen": "2026-12-04T15:12:36.167994+00:00",
-  "last_updated": "2026-12-04T15:12:36.168073+00:00",
+  "last_updated": "2026-12-07T20:16:10.325667+00:00",
   "event_history": [
     {
       "timestamp": "2026-12-04T15:12:36.168063+00:00",
       "change": "created",
       "detail": "1 source(s) from 1 domain(s)"
+    },
+    {
+      "timestamp": "2026-12-07T20:16:10.325629+00:00",
+      "change": "sources added",
+      "detail": "Kotak Neo"
+    },
+    {
+      "timestamp": "2026-12-07T20:16:10.325648+00:00",
+      "change": "categories added",
+      "detail": "INTEREST_RATE"
+    },
+    {
+      "timestamp": "2026-12-07T20:16:10.325656+00:00",
+      "change": "direction changed",
+      "detail": "TMB UNCERTAIN -> MIXED"
+    },
+    {
+      "timestamp": "2026-12-07T20:16:10.325663+00:00",
+      "change": "direction changed",
+      "detail": "HDFCBANK UNCERTAIN -> MIXED"
     }
   ],
   "price_reaction": {}

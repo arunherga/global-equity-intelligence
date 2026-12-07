@@ -11,41 +11,57 @@
     "TMB": {
       "ticker": "TMB",
       "relationship": "INDIRECT",
-      "impact_score": 2,
-      "impact_band": "NOISE",
-      "direction": "NEGATIVE",
-      "confidence": 0.3,
+      "impact_score": 7,
+      "impact_band": "RELEVANT",
+      "direction": "UNCERTAIN",
+      "confidence": 0.67,
       "business_impacts": [
         "REGULATION",
-        "CUSTOMERS"
+        "REVENUE",
+        "MARGIN"
       ],
-      "time_horizon": "MEDIUM_TERM",
+      "time_horizon": "SHORT_TERM",
       "exposures": [
         {
           "exposure_type": "REGULATION",
-          "term": "RBI",
+          "term": "Reserve Bank of India",
           "relationship": "INDIRECT",
           "weight": 2.3,
           "detail": "in headline"
         },
         {
-          "exposure_type": "CUSTOMER",
-          "term": "traders",
-          "relationship": "SECTOR",
-          "weight": 1.0,
-          "detail": "generic role"
+          "exposure_type": "REGULATION",
+          "term": "NABARD",
+          "relationship": "INDIRECT",
+          "weight": 1.8,
+          "detail": ""
+        },
+        {
+          "exposure_type": "REGULATION",
+          "term": "RBI",
+          "relationship": "INDIRECT",
+          "weight": 1.8,
+          "detail": ""
+        },
+        {
+          "exposure_type": "GEOGRAPHY",
+          "term": "India",
+          "relationship": "WEAK",
+          "weight": 0.7,
+          "detail": "in headline"
         }
       ],
       "score_reasons": [
         "+2 Indirect but real exposure",
         "+2 Regulatory or legal action",
-        "-2 Single unverified source"
+        "+3 Original regulator announcement"
       ],
       "direction_reasons": [
-        "a customer is under pressure"
+        "No clear directional signal in the available text"
       ],
       "confidence_reasons": [
-        "best source quality 3/10",
+        "best source quality 10/10",
+        "official confirmation available",
         "indirect relationship",
         "no quantified financial implication"
       ],
@@ -55,8 +71,26 @@
         "company response or clarification",
         "precedent for peers"
       ],
-      "why_it_matters": "This reaches the company indirectly via its customer, regulation exposure to RBI, and traders. The parts of the business most likely touched are regulation, customers. Classified as regulatory.",
-      "ai_analysis": null
+      "why_it_matters": "This reaches the company indirectly via its regulation exposure to Reserve Bank of India, and NABARD. The parts of the business most likely touched are regulation, revenue, margin. Classified as regulatory.",
+      "ai_analysis": {
+        "provider": "gemini",
+        "model": "gemini-3.5-flash",
+        "revenue_effect": "Unclear to immaterial. The monetary penalty is imposed specifically on a regional co-operative bank in Karnataka, having no direct impact on TMB's revenue streams or loan portfolio.",
+        "margin_effect": "Unclear. The event has no direct bearing on TMB's lending rates, deposit costs, or net interest margins.",
+        "cost_effect": "No direct cost impact on TMB, though ongoing industry-wide RBI regulatory enforcement maintains upward pressure on compliance and governance expenditures across Indian banks.",
+        "competitive_effect": "Neutral to slightly positive. Stronger regulatory sanctions against co-operative banks may gradually drive risk-averse retail depositors toward well-capitalized scheduled commercial banks such as TMB.",
+        "regulatory_effect": "No direct compliance or regulatory consequence for TMB, but the action underscores the Reserve Bank of India's stringent enforcement posture across all banking sub-sectors.",
+        "short_term": "Immaterial operational or financial implications for TMB over the next 0-3 months.",
+        "medium_long_term": "Sustained regulatory vigilance across the Indian banking ecosystem reinforces the necessity for TMB to maintain high internal compliance, audit, and reporting standards.",
+        "second_order_effects": "Potential incremental shifts in micro and small enterprise (MSE) or retail deposits from local co-operative lenders toward private scheduled commercial banks in overlapping regional geographies.",
+        "key_uncertainty": "Whether the penalty reflects isolated compliance deficiencies at the specific co-operative bank or signals broader systemic issues within regional rural and co-operative banking networks.",
+        "monitor_next": [
+          "RBI enforcement orders or notices specific to scheduled commercial banks or TMB",
+          "TMB's quarterly deposit growth metrics and retail deposit market share in regional markets",
+          "Changes in TMB's compliance, legal, and audit cost line items in upcoming financial results",
+          "RBI regulatory circulars concerning compliance standards and governance frameworks for commercial banks"
+        ]
+      }
     },
     "HDFCBANK": {
       "ticker": "HDFCBANK",
@@ -159,16 +193,46 @@
       "published": "2026-11-20T12:19:34+00:00",
       "is_official": false,
       "quality": 3
+    },
+    {
+      "title": "RBI imposes monetary penalty on Hardoi District Co-operative Bank Ltd., Hardoi, Uttar Pradesh",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64140",
+      "source_name": "RBI Press Releases",
+      "source_domain": "rbi.org.in",
+      "source_type": "regulator",
+      "published": "2026-12-07T17:30:00+00:00",
+      "is_official": true,
+      "quality": 10
+    },
+    {
+      "title": "RBI imposes monetary penalty on The Karnatak Central Co-operative Bank Ltd., Dharwad, Karnataka",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64142",
+      "source_name": "RBI Press Releases",
+      "source_domain": "rbi.org.in",
+      "source_type": "regulator",
+      "published": "2026-12-07T17:35:00+00:00",
+      "is_official": true,
+      "quality": 10
+    },
+    {
+      "title": "Reserve Bank of India imposes monetary penalty on Himachal Pradesh Grameen Bank, Mandi",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64143",
+      "source_name": "RBI Press Releases",
+      "source_domain": "rbi.org.in",
+      "source_type": "regulator",
+      "published": "2026-12-07T17:25:00+00:00",
+      "is_official": true,
+      "quality": 10
     }
   ],
-  "article_count": 4,
+  "article_count": 7,
   "source_count": 2,
   "primary_source": "Reserve Bank of India",
   "cluster_key": "HDFCBANK+TMB|CURRENCY+REGULATORY|finance-fusion-imposes-monetary-penalty-rbi",
   "is_international": false,
   "tags": [],
   "first_seen": "2026-11-20T15:41:39.879565+00:00",
-  "last_updated": "2026-11-20T21:14:57.938973+00:00",
+  "last_updated": "2026-12-07T20:15:21.133791+00:00",
   "event_history": [
     {
       "timestamp": "2026-11-20T15:41:39.879631+00:00",
@@ -189,6 +253,16 @@
       "timestamp": "2026-11-20T21:14:57.938967+00:00",
       "change": "direction changed",
       "detail": "TMB UNCERTAIN -> NEGATIVE"
+    },
+    {
+      "timestamp": "2026-12-07T20:15:21.133756+00:00",
+      "change": "sources added",
+      "detail": "RBI Press Releases"
+    },
+    {
+      "timestamp": "2026-12-07T20:15:21.133778+00:00",
+      "change": "impact raised",
+      "detail": "TMB 2 -> 7"
     }
   ],
   "price_reaction": {}

@@ -6,7 +6,8 @@
   "event_types": [
     "INTEREST_RATE",
     "DEBT",
-    "MACRO"
+    "MACRO",
+    "OTHER"
   ],
   "stocks": {
     "TMB": {
@@ -14,45 +15,28 @@
       "relationship": "INDIRECT",
       "impact_score": 0,
       "impact_band": "NOISE",
-      "direction": "MIXED",
+      "direction": "UNCERTAIN",
       "confidence": 0.41,
-      "business_impacts": [
-        "MARGIN",
-        "DEMAND",
-        "DEBT",
-        "BALANCE_SHEET"
-      ],
-      "time_horizon": "SHORT_TERM",
+      "business_impacts": [],
+      "time_horizon": "UNKNOWN",
       "exposures": [
         {
           "exposure_type": "REGULATION",
-          "term": "Reserve Bank of India",
+          "term": "RBI",
           "relationship": "INDIRECT",
           "weight": 2.3,
-          "detail": "in headline"
-        },
-        {
-          "exposure_type": "INDUSTRY",
-          "term": "repo rate",
-          "relationship": "SECTOR",
-          "weight": 2.0,
-          "detail": "in headline"
-        },
-        {
-          "exposure_type": "GEOGRAPHY",
-          "term": "India",
-          "relationship": "WEAK",
-          "weight": 0.7,
           "detail": "in headline"
         }
       ],
       "score_reasons": [
         "+2 Indirect but real exposure",
+        "+2 International market development",
+        "-2 Weak indirect connection",
         "-5 Market commentary rather than a company development",
         "-2 Single unverified source"
       ],
       "direction_reasons": [
-        "rate moves hit margins and credit demand in opposite directions"
+        "No clear directional signal in the available text"
       ],
       "confidence_reasons": [
         "best source quality 3/10",
@@ -60,12 +44,9 @@
         "financial implication is quantified"
       ],
       "watch_next": [
-        "deposit repricing lag",
-        "loan book mix (fixed versus floating)",
-        "credit demand response",
-        "margin guidance"
+        "confirmation from an official or company source"
       ],
-      "why_it_matters": "This reaches the company indirectly via its industry, regulation exposure to Reserve Bank of India, and repo rate. The parts of the business most likely touched are margin, demand, debt. Classified as interest rate.",
+      "why_it_matters": "This reaches the company indirectly via its regulation exposure to RBI. Classified as other.",
       "ai_analysis": null
     },
     "HDFCBANK": {
@@ -73,45 +54,28 @@
       "relationship": "INDIRECT",
       "impact_score": 0,
       "impact_band": "NOISE",
-      "direction": "MIXED",
+      "direction": "UNCERTAIN",
       "confidence": 0.41,
-      "business_impacts": [
-        "MARGIN",
-        "DEMAND",
-        "DEBT",
-        "BALANCE_SHEET"
-      ],
-      "time_horizon": "SHORT_TERM",
+      "business_impacts": [],
+      "time_horizon": "UNKNOWN",
       "exposures": [
         {
           "exposure_type": "REGULATION",
-          "term": "Reserve Bank of India",
+          "term": "RBI",
           "relationship": "INDIRECT",
           "weight": 2.3,
-          "detail": "in headline"
-        },
-        {
-          "exposure_type": "INDUSTRY",
-          "term": "repo rate",
-          "relationship": "SECTOR",
-          "weight": 2.0,
-          "detail": "in headline"
-        },
-        {
-          "exposure_type": "GEOGRAPHY",
-          "term": "India",
-          "relationship": "WEAK",
-          "weight": 0.7,
           "detail": "in headline"
         }
       ],
       "score_reasons": [
         "+2 Indirect but real exposure",
+        "+2 International market development",
+        "-2 Weak indirect connection",
         "-5 Market commentary rather than a company development",
         "-2 Single unverified source"
       ],
       "direction_reasons": [
-        "rate moves hit margins and credit demand in opposite directions"
+        "No clear directional signal in the available text"
       ],
       "confidence_reasons": [
         "best source quality 3/10",
@@ -119,12 +83,9 @@
         "financial implication is quantified"
       ],
       "watch_next": [
-        "deposit repricing lag",
-        "loan book mix (fixed versus floating)",
-        "credit demand response",
-        "margin guidance"
+        "confirmation from an official or company source"
       ],
-      "why_it_matters": "This reaches the company indirectly via its industry, regulation exposure to Reserve Bank of India, and repo rate. The parts of the business most likely touched are margin, demand, debt. Classified as interest rate.",
+      "why_it_matters": "This reaches the company indirectly via its regulation exposure to RBI. Classified as other.",
       "ai_analysis": null
     }
   },
@@ -198,21 +159,51 @@
       "published": "2026-12-05T03:00:40+00:00",
       "is_official": false,
       "quality": 3
+    },
+    {
+      "title": "Sensex rises 0.52% as RBI hike lifts banks, Nifty gains",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPX3gxY1BCNWk2aWtkZlp0Uk1BdmNkTUNDd25iOFBLYkQxczJYU3FIRHdIV1M2SjJRSzdpOUV3RUoycFVBOUM1cjUyQkU2UlJiSmlKbEVHQVlFRXRnbTdvYjhtZENTblZiSGFhNWxjby1IRFVIdlBWeXpOSW93ajllbFlIeXJ4RFl2emJqSkE5M3hwT2ZXNTEwSXdFZC1SU3Rm",
+      "source_name": "Multibagg AI",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-07T11:00:32+00:00",
+      "is_official": false,
+      "quality": 3
     }
   ],
-  "article_count": 7,
+  "article_count": 8,
   "source_count": 1,
   "primary_source": "bfsi.economictimes.indiatimes.com",
   "cluster_key": "HDFCBANK+TMB|DEBT+INTEREST_RATE|bank-bfsi-nifty-rise-share-week",
-  "is_international": false,
+  "is_international": true,
   "tags": [],
   "first_seen": "2026-12-05T15:54:53.779608+00:00",
-  "last_updated": "2026-12-05T15:54:53.779730+00:00",
+  "last_updated": "2026-12-07T20:17:28.388183+00:00",
   "event_history": [
     {
       "timestamp": "2026-12-05T15:54:53.779720+00:00",
       "change": "created",
       "detail": "7 source(s) from 1 domain(s)"
+    },
+    {
+      "timestamp": "2026-12-07T20:17:28.388146+00:00",
+      "change": "sources added",
+      "detail": "Multibagg AI"
+    },
+    {
+      "timestamp": "2026-12-07T20:17:28.388163+00:00",
+      "change": "categories added",
+      "detail": "OTHER"
+    },
+    {
+      "timestamp": "2026-12-07T20:17:28.388171+00:00",
+      "change": "direction changed",
+      "detail": "TMB MIXED -> UNCERTAIN"
+    },
+    {
+      "timestamp": "2026-12-07T20:17:28.388178+00:00",
+      "change": "direction changed",
+      "detail": "HDFCBANK MIXED -> UNCERTAIN"
     }
   ],
   "price_reaction": {}

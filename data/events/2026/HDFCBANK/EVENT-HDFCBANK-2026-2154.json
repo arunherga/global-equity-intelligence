@@ -9,11 +9,11 @@
   "stocks": {
     "TMB": {
       "ticker": "TMB",
-      "relationship": "INDIRECT_STRONG",
-      "impact_score": 1,
+      "relationship": "INDIRECT",
+      "impact_score": 0,
       "impact_band": "NOISE",
-      "direction": "MIXED",
-      "confidence": 0.35,
+      "direction": "UNCERTAIN",
+      "confidence": 0.3,
       "business_impacts": [
         "MARGIN",
         "DEMAND",
@@ -29,37 +29,30 @@
           "detail": "in headline"
         },
         {
-          "exposure_type": "INDUSTRY",
-          "term": "repo rate",
-          "relationship": "SECTOR",
-          "weight": 2.0,
+          "exposure_type": "COMPETITOR",
+          "term": "ICICI Bank",
+          "relationship": "INDIRECT",
+          "weight": 2.5,
           "detail": "in headline"
         },
         {
-          "exposure_type": "MACRO",
-          "term": "interest rates",
-          "relationship": "MACRO",
-          "weight": 1.5,
-          "detail": "in headline"
-        },
-        {
-          "exposure_type": "PRODUCT",
-          "term": "deposits",
-          "relationship": "SECTOR",
-          "weight": 0.9,
+          "exposure_type": "GEOGRAPHY",
+          "term": "India",
+          "relationship": "WEAK",
+          "weight": 0.7,
           "detail": "in headline"
         }
       ],
       "score_reasons": [
-        "+3 Close, specific exposure to this company",
+        "+2 Indirect but real exposure",
         "-2 Single unverified source"
       ],
       "direction_reasons": [
-        "rate moves hit margins and credit demand in opposite directions"
+        "No clear directional signal in the available text"
       ],
       "confidence_reasons": [
         "best source quality 3/10",
-        "indirect strong relationship",
+        "indirect relationship",
         "no quantified financial implication"
       ],
       "watch_next": [
@@ -68,7 +61,7 @@
         "credit demand response",
         "margin guidance"
       ],
-      "why_it_matters": "This reaches the company through a close, specific exposure via its competitor, industry exposure to HDFC Bank, and repo rate. The parts of the business most likely touched are margin, demand, competition. Classified as interest rate.",
+      "why_it_matters": "This reaches the company indirectly via its competitor exposure to HDFC Bank, and ICICI Bank. The parts of the business most likely touched are margin, demand, competition. Classified as interest rate.",
       "ai_analysis": null
     },
     "HDFCBANK": {
@@ -76,33 +69,27 @@
       "relationship": "DIRECT",
       "impact_score": 5,
       "impact_band": "RELEVANT",
-      "direction": "MIXED",
+      "direction": "UNCERTAIN",
       "confidence": 0.4,
       "business_impacts": [
         "MARGIN",
-        "DEMAND"
+        "DEMAND",
+        "COMPETITION"
       ],
       "time_horizon": "SHORT_TERM",
       "exposures": [
         {
-          "exposure_type": "INDUSTRY",
-          "term": "repo rate",
-          "relationship": "SECTOR",
-          "weight": 2.0,
+          "exposure_type": "COMPETITOR",
+          "term": "ICICI Bank",
+          "relationship": "INDIRECT",
+          "weight": 2.5,
           "detail": "in headline"
         },
         {
-          "exposure_type": "MACRO",
-          "term": "interest rates",
-          "relationship": "MACRO",
-          "weight": 1.5,
-          "detail": "in headline"
-        },
-        {
-          "exposure_type": "PRODUCT",
-          "term": "deposits",
-          "relationship": "SECTOR",
-          "weight": 0.9,
+          "exposure_type": "GEOGRAPHY",
+          "term": "India",
+          "relationship": "WEAK",
+          "weight": 0.7,
           "detail": "in headline"
         }
       ],
@@ -112,7 +99,7 @@
         "-2 Single unverified source"
       ],
       "direction_reasons": [
-        "rate moves hit margins and credit demand in opposite directions"
+        "No clear directional signal in the available text"
       ],
       "confidence_reasons": [
         "best source quality 3/10",
@@ -125,7 +112,7 @@
         "credit demand response",
         "margin guidance"
       ],
-      "why_it_matters": "This is news about the company itself. The parts of the business most likely touched are margin, demand. Classified as interest rate.",
+      "why_it_matters": "This is news about the company itself. The parts of the business most likely touched are margin, demand, competition. Classified as interest rate.",
       "ai_analysis": null
     }
   },
@@ -139,21 +126,56 @@
       "published": "2026-12-04T01:58:41+00:00",
       "is_official": false,
       "quality": 3
+    },
+    {
+      "title": "HDFC Bank, ICICI Bank and SBI: How India’s Top 3 Banks Compare",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNY19oN2p1MnoyeGdZZlZBejFsclpyTldIcHdGS19TZ25IQmI5NmhvV0k0YnV6MjFXOUVITlpsS0NWLWV0Y09ucFRtaDA2eUppUzJXX1BYM2xuV3ZNZWhmYVUySkJrZG1lcEN0bDJwR1hRd3RPeHVmeXUyQXV4RmtNM2NQMW9xMDh2UFg2MDJPOE90bVhQcXdBV3dDSTNLVW8zRW9ERV9UTXAtNmhJ",
+      "source_name": "Dalal Street Investment Journal",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-07T08:45:53+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "Lowest credit card interest rates in India 2026: SBI, HDFC, Axis and other major banks compared",
+      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQRjQ3cDgxd2FvUThIenRCcFlIRWpWMlV6UHhVZV9CSjA3TlcxVVRwVURfaU1hckR6b3ZRYkRBUTRVVkU4SENTckhXcXlsQ1pNc3cwTE5FZEE1RTFUb083alkxRGp5RmhDb3lVVTRIamxlVEJ0VHZodlFETFhnNnBiLWt4blRZQ0JCZ0dYT0FGalcwbnZSdEt5Q245TmExYmgxZ01fLTF0QzVOcmNLZ3hCRGR4elNtQ1dfWGZaY1BsWDdPRGdSMEtObDFHTUJLb0pidzBEeG1VdEpBZUZvT2dIZVFOZWNKdFRMNzgtX3RISXBmVEZaTkVteHh3",
+      "source_name": "Upstox",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-07T14:31:33+00:00",
+      "is_official": false,
+      "quality": 3
     }
   ],
-  "article_count": 1,
+  "article_count": 3,
   "source_count": 1,
   "primary_source": "Upstox",
   "cluster_key": "HDFCBANK+TMB|INTEREST_RATE|december-deposit-fixed-highest-interest-rate",
   "is_international": false,
   "tags": [],
   "first_seen": "2026-12-04T15:12:21.497991+00:00",
-  "last_updated": "2026-12-04T15:12:21.498079+00:00",
+  "last_updated": "2026-12-07T20:16:59.685452+00:00",
   "event_history": [
     {
       "timestamp": "2026-12-04T15:12:21.498069+00:00",
       "change": "created",
       "detail": "1 source(s) from 1 domain(s)"
+    },
+    {
+      "timestamp": "2026-12-07T20:16:59.685420+00:00",
+      "change": "sources added",
+      "detail": "Dalal Street Investment Journal, Upstox"
+    },
+    {
+      "timestamp": "2026-12-07T20:16:59.685440+00:00",
+      "change": "direction changed",
+      "detail": "TMB MIXED -> UNCERTAIN"
+    },
+    {
+      "timestamp": "2026-12-07T20:16:59.685448+00:00",
+      "change": "direction changed",
+      "detail": "HDFCBANK MIXED -> UNCERTAIN"
     }
   ],
   "price_reaction": {}

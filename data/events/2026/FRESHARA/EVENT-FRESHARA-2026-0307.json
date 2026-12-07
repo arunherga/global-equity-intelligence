@@ -10,10 +10,10 @@
     "FRESHARA": {
       "ticker": "FRESHARA",
       "relationship": "INDIRECT_STRONG",
-      "impact_score": 3,
-      "impact_band": "LOW",
+      "impact_score": 5,
+      "impact_band": "RELEVANT",
       "direction": "NEGATIVE",
-      "confidence": 0.35,
+      "confidence": 0.46,
       "business_impacts": [
         "PRICING",
         "INPUT_COST"
@@ -30,7 +30,8 @@
       ],
       "score_reasons": [
         "+3 Close, specific exposure to this company",
-        "+2 Movement in a relevant commodity",
+        "+3 Price shock in a commodity this company is exposed to",
+        "+1 The commodity (cucumber prices) is the subject of the headline",
         "-2 Single unverified source"
       ],
       "direction_reasons": [
@@ -39,7 +40,7 @@
       "confidence_reasons": [
         "best source quality 3/10",
         "indirect strong relationship",
-        "no quantified financial implication"
+        "financial implication is quantified"
       ],
       "watch_next": [
         "whether the price move persists",
@@ -61,21 +62,51 @@
       "published": "2026-11-16T08:47:15+00:00",
       "is_official": false,
       "quality": 3
+    },
+    {
+      "title": "Cucumber Prices Surge by Nearly 46%, Tomatoes by 38% in Uzbekistan in November",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPS19LQXQyaWV3ZkwzYld0LVdmQUVjRmR1WHM4MXl5QkhTWTgwd3dhcmVDaHFQWFJUeFpxTzhoQ21FdFE4dEd0bVR6Sy1WY0JaOGtqNFpuVkhia3VKX1pIUnhiX2Y1V244UXNoTV92VG9yM0pnc200RGhWcnpEUExMSGxJeGJZWDR3aXJfZlZpVjJDTTJPOHc3c1hNQ3ZRVDhoVFYwUmw2cUduVVk",
+      "source_name": "EastFruit",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-07T07:00:14+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "Tomatoes Become More Expensive in Ukraine, While Cucumber Prices Rise in Uzbekistan – EastFruit Weekly Market Review",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNTXJrYXdLRWlMYmxQZmFxd1YySWUwVl9EdDJDMVlDV1ZMdGtld2hPTTl0WjRuZDVVZmg2bW1MdEZTakNXNjV5VFVTUzMyYnhoclVoUVhvWXRDT0hzMjBzZU5ENjh3OWRMVDBVSU91aVFQVUE0NExseDFSZjQ1Ql9uLWxQTjluSl9KblZ5NERXWWhtblNQOWI5YVZIU01tQlZmaWE5Zkk4ODFrSW1DaDZiRkh6T2hFcFhKdTFLcC1Ia0Rza2ZhRXItVnZTQl9lSjdKdS03OGpiV3g0TTE5MHc",
+      "source_name": "EastFruit",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-07T08:52:52+00:00",
+      "is_official": false,
+      "quality": 3
     }
   ],
-  "article_count": 1,
+  "article_count": 3,
   "source_count": 1,
   "primary_source": "EastFruit",
   "cluster_key": "FRESHARA|COMMODITY|apple-cucumber-pear-rise-supplies-while",
   "is_international": false,
   "tags": [],
   "first_seen": "2026-11-16T16:08:16.031563+00:00",
-  "last_updated": "2026-11-16T16:08:16.031649+00:00",
+  "last_updated": "2026-12-07T20:16:46.223730+00:00",
   "event_history": [
     {
       "timestamp": "2026-11-16T16:08:16.031637+00:00",
       "change": "created",
       "detail": "1 source(s) from 1 domain(s)"
+    },
+    {
+      "timestamp": "2026-12-07T20:16:46.223705+00:00",
+      "change": "sources added",
+      "detail": "EastFruit"
+    },
+    {
+      "timestamp": "2026-12-07T20:16:46.223724+00:00",
+      "change": "impact raised",
+      "detail": "FRESHARA 3 -> 5"
     }
   ],
   "price_reaction": {}

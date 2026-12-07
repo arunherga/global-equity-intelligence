@@ -15,46 +15,56 @@
       "relationship": "INDIRECT",
       "impact_score": 0,
       "impact_band": "NOISE",
-      "direction": "UNCERTAIN",
-      "confidence": 0.41,
+      "direction": "MIXED",
+      "confidence": 0.84,
       "business_impacts": [
-        "CUSTOMERS"
+        "REVENUE",
+        "DEBT",
+        "BALANCE_SHEET",
+        "MARGIN",
+        "DEMAND"
       ],
-      "time_horizon": "UNKNOWN",
+      "time_horizon": "SHORT_TERM",
       "exposures": [
         {
           "exposure_type": "REGULATION",
           "term": "RBI",
           "relationship": "INDIRECT",
-          "weight": 2.3,
-          "detail": "in headline"
+          "weight": 1.8,
+          "detail": ""
         },
         {
-          "exposure_type": "CUSTOMER",
-          "term": "traders",
+          "exposure_type": "PRODUCT",
+          "term": "deposits",
           "relationship": "SECTOR",
-          "weight": 1.0,
-          "detail": "generic role"
+          "weight": 0.9,
+          "detail": ""
         }
       ],
       "score_reasons": [
         "+2 Indirect but real exposure",
+        "+3 Government policy or tender development",
+        "+3 Original regulator announcement",
         "-6 Scheduled statistical release, not a development",
-        "-7 Share-price listing or roundup page, not a development",
-        "-2 Single unverified source"
+        "-7 Share-price listing or roundup page, not a development"
       ],
       "direction_reasons": [
-        "No clear directional signal in the available text"
+        "rate moves hit margins and credit demand in opposite directions"
       ],
       "confidence_reasons": [
-        "best source quality 3/10",
+        "best source quality 10/10",
+        "two independent sources",
+        "official confirmation available",
         "indirect relationship",
         "financial implication is quantified"
       ],
       "watch_next": [
-        "order flow from traders"
+        "bid outcome",
+        "order value",
+        "competing bidders",
+        "deposit repricing lag"
       ],
-      "why_it_matters": "This reaches the company indirectly via its customer, regulation exposure to RBI, and traders. The parts of the business most likely touched are customers. Classified as other.",
+      "why_it_matters": "This reaches the company indirectly via its product, regulation exposure to RBI, and deposits. The parts of the business most likely touched are revenue, debt, balance sheet. Classified as tender.",
       "ai_analysis": null
     },
     "HDFCBANK": {
@@ -62,38 +72,56 @@
       "relationship": "INDIRECT",
       "impact_score": 0,
       "impact_band": "NOISE",
-      "direction": "UNCERTAIN",
-      "confidence": 0.41,
-      "business_impacts": [],
-      "time_horizon": "UNKNOWN",
+      "direction": "MIXED",
+      "confidence": 0.84,
+      "business_impacts": [
+        "REVENUE",
+        "DEBT",
+        "BALANCE_SHEET",
+        "MARGIN",
+        "DEMAND"
+      ],
+      "time_horizon": "SHORT_TERM",
       "exposures": [
         {
           "exposure_type": "REGULATION",
           "term": "RBI",
           "relationship": "INDIRECT",
-          "weight": 2.3,
-          "detail": "in headline"
+          "weight": 1.8,
+          "detail": ""
+        },
+        {
+          "exposure_type": "PRODUCT",
+          "term": "deposits",
+          "relationship": "SECTOR",
+          "weight": 0.9,
+          "detail": ""
         }
       ],
       "score_reasons": [
         "+2 Indirect but real exposure",
-        "-2 Weak indirect connection",
+        "+3 Government policy or tender development",
+        "+3 Original regulator announcement",
         "-6 Scheduled statistical release, not a development",
-        "-7 Share-price listing or roundup page, not a development",
-        "-2 Single unverified source"
+        "-7 Share-price listing or roundup page, not a development"
       ],
       "direction_reasons": [
-        "No clear directional signal in the available text"
+        "rate moves hit margins and credit demand in opposite directions"
       ],
       "confidence_reasons": [
-        "best source quality 3/10",
+        "best source quality 10/10",
+        "two independent sources",
+        "official confirmation available",
         "indirect relationship",
         "financial implication is quantified"
       ],
       "watch_next": [
-        "confirmation from an official or company source"
+        "bid outcome",
+        "order value",
+        "competing bidders",
+        "deposit repricing lag"
       ],
-      "why_it_matters": "This reaches the company indirectly via its regulation exposure to RBI. Classified as other.",
+      "why_it_matters": "This reaches the company indirectly via its product, regulation exposure to RBI, and deposits. The parts of the business most likely touched are revenue, debt, balance sheet. Classified as tender.",
       "ai_analysis": null
     }
   },
@@ -217,16 +245,46 @@
       "published": "2026-12-04T04:19:40+00:00",
       "is_official": false,
       "quality": 3
+    },
+    {
+      "title": "Money Market Operations as on December 06, 2026",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64136",
+      "source_name": "RBI Press Releases",
+      "source_domain": "rbi.org.in",
+      "source_type": "regulator",
+      "published": "2026-12-07T11:05:00+00:00",
+      "is_official": true,
+      "quality": 10
+    },
+    {
+      "title": "RBI money market operations report shows net liquidity absorption of ₹93,136 crore on December 6",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOWGlHMnFxcndSeHFuaGZtcHR4T3FwSFluaUhNWkZ6ZHFLcFFvTkNHMDJZMjZZMjluWjRMX19rR292bktYSXdzVXVEM2NtUmk0NlYzWFFmTVN2ckNyMEFPYzhSTEVKVmxxbHZxcV9qYy1JbTgwc181amxSaERMZU5qQ1Fxd09DSWRDOXV5dG5PVFhPX0dRREdyYjJpMA",
+      "source_name": "Traders Union",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-07T06:18:58+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "RBI records net absorption in money market and liquidity operations on December 5",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPZHZQdFczcE10RG1OWFJpVFpXRzJadVZEZ3NmV0U3ZUdQMzBmV3ZVLWdSdThNNDR6eEJOV29ZNzkwa2E3RWlNR1RmT3NhTUF2a2l4dFc5MXczUWRiNWd1XzB1anNybVNnaG1TVGJMdVhJZ2x1TXRDX1Q4bmFSaHJiTnk0cEljOUtZMXAtd0RxbHNxX2Y3",
+      "source_name": "Traders Union",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-07T06:19:38+00:00",
+      "is_official": false,
+      "quality": 3
     }
   ],
-  "article_count": 12,
+  "article_count": 15,
   "source_count": 2,
   "primary_source": "Reserve Bank of India",
   "cluster_key": "HDFCBANK+TMB|DEBT+TENDER|2026-market-money-november-operations",
   "is_international": false,
   "tags": [],
   "first_seen": "2026-11-25T17:28:46.874745+00:00",
-  "last_updated": "2026-12-04T15:26:53.289010+00:00",
+  "last_updated": "2026-12-07T20:15:19.188081+00:00",
   "event_history": [
     {
       "timestamp": "2026-11-25T17:28:46.874809+00:00",
@@ -302,6 +360,21 @@
       "timestamp": "2026-12-04T15:26:53.289006+00:00",
       "change": "direction changed",
       "detail": "HDFCBANK MIXED -> UNCERTAIN"
+    },
+    {
+      "timestamp": "2026-12-07T20:15:19.188044+00:00",
+      "change": "sources added",
+      "detail": "RBI Press Releases, Traders Union"
+    },
+    {
+      "timestamp": "2026-12-07T20:15:19.188067+00:00",
+      "change": "direction changed",
+      "detail": "TMB UNCERTAIN -> MIXED"
+    },
+    {
+      "timestamp": "2026-12-07T20:15:19.188075+00:00",
+      "change": "direction changed",
+      "detail": "HDFCBANK UNCERTAIN -> MIXED"
     }
   ],
   "price_reaction": {}

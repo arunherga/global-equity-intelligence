@@ -5,17 +5,19 @@
   "event_date": "2026-12-05",
   "event_types": [
     "CURRENCY",
-    "OTHER"
+    "OTHER",
+    "PARTNERSHIP"
   ],
   "stocks": {
     "MSTCLTD": {
       "ticker": "MSTCLTD",
       "relationship": "INDIRECT",
-      "impact_score": 0,
-      "impact_band": "NOISE",
-      "direction": "POSITIVE",
+      "impact_score": 3,
+      "impact_band": "LOW",
+      "direction": "UNCERTAIN",
       "confidence": 0.41,
       "business_impacts": [
+        "PRODUCT",
         "CUSTOMERS"
       ],
       "time_horizon": "UNKNOWN",
@@ -37,10 +39,11 @@
       ],
       "score_reasons": [
         "+2 Indirect but real exposure",
+        "+3 Development at a known counterparty (Coal India)",
         "-2 Single unverified source"
       ],
       "direction_reasons": [
-        "a customer's business is strengthening"
+        "No clear directional signal in the available text"
       ],
       "confidence_reasons": [
         "best source quality 3/10",
@@ -50,7 +53,7 @@
       "watch_next": [
         "order flow from Coal India"
       ],
-      "why_it_matters": "This reaches the company indirectly via its customer, geography exposure to Coal India, and India. The parts of the business most likely touched are customers. Classified as other.",
+      "why_it_matters": "This reaches the company indirectly via its customer, geography exposure to Coal India, and India. The parts of the business most likely touched are product, customers. Classified as partnership.",
       "ai_analysis": null
     },
     "COALINDIA": {
@@ -158,16 +161,56 @@
       "published": "2026-12-06T05:15:21+00:00",
       "is_official": false,
       "quality": 3
+    },
+    {
+      "title": "Coal India Approves ₹6,254 Crore Equity Support for BHEL Joint Venture's ₹19,000 Crore Coal Gasification Project",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQMFlZZW1UMloyOUpNOE1wRUY0Ml9JNGxJYXgzN0hHMURsQ1dfMDFCX0o3WUlqZW9BdGFzcm1yVk1Nc2czQVRyUFQ5VVY1XzNpeVR0Yy1taHpoU1FMMWNpaGJXdEQxWFp3SVA3cjRCNUJHSkJvZDV3WGVMUUh6MVVZQlhVQ1hvaHVDNU1xc3Z6akhJWEY4a1NhYmpXUFZNTjhRZ0JTY2hPR2o1V0M1b01MYm0wMA",
+      "source_name": "Indian Masterminds",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-07T09:07:29+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "Coal India Infuses ₹6,254 Crore Equity for Coal Gasification Project",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQcEV0NjZ6d3hlMnlucEY2Z0puQmFtbklGdEZkVjZXblBkSDQwa3ZqSGx4S0dYQzV2U0pISEdDZWFZZmRVQjA0TTEtN1E5ang0S0dSNnUwTjRGZ3JTaVpkSHhPV3JYTHdMY0lxNzY2UDFYcXJxeFhsNEotNHZVTDdMS0E5TTU2ZkpqOHZBMy0wOXNoZC1tNE1hU2E2dVp2Nk93elUzSkRodUhFV1lNcnJrVjZHbnFINHdfQWwzUjlPb05FNG8",
+      "source_name": "scanx.trade",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-07T10:11:33+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "Coal India Pledges ₹6,254 Crore Equity For ₹19,000 Crore Coal Gasification Project",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQcnJCdGw3b1ZRbDRUN1Fwb0liUmkzT042TnJKa1VXS2RKd3VBWTR3TlNuek5qQVN4UlBmOTFtTUR3cDlyM2drQlZXbTFnOU1OaFFfYlpzSGtSVUhDRkcyM290UjdIT1NCSTlnb3k2N0xwRFRNWVFqV184d0VpR2R2M1RmdUxHc1NWU0N3ZlhwTW1GV0pKYk1RUlRiLUd1T3Y3STdtYXpqcmRjQQ",
+      "source_name": "Sahi",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-07T04:51:04+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "Coal India approves financial support for ₹25,016 cr gasification project",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQdWYwVmo3dGt0WnhfZnlIVGd4VkFvQXhEZHA4MkFGckl5SmJ2eFBPa3BfdVNXVnVRNmdaTXZpYnljbDFnYjgzQ3JxMGpqejY4aUt5ekRlVS1HSDAyQUw2SVd4X2trSnpTQVlMYi16UlVCRVU5MUhsbVBvZWVRYk5WS0IxODRNMHEzMVN5Mko1ZTRQdVJBLUtHMDZIdkJXYUFJU2hxaEtoSkxGTm1SeUtlZmhRQ0x4UUhaSElXNHJqdTZ2R2NZdnNzUTZQQnF0LWtqTFVpZS1TMW5FUDE0M1HSAd4BQVVfeXFMUHVmMFZqN3RrdFp4X2Z5SFRneFZBb0F4RGRwODJBRnJJeUpidnhQT2twX3VTV1Z1UTZnWk12aWJ5Y2wxZ2I4M0NycTBqano2OGlLeXpEZVUtR0gwMkFMNklXeF9ra0p6U0FZTGItelJVQkVVOTFIbG1Qb2VlUWJOVktCMTg0TTBxMzFTeTJKNWU0UHVSQS1LRzA2SHZCV2FBSVNocWhLaEpMRk5tUnlLZWZoUUNMeFFIWkhJVzRyanU2dkdjWXZzc1E2UEJxdC1rakxVaWUtUzFuRVAxNDNR",
+      "source_name": "Business Standard",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-07T14:28:52+00:00",
+      "is_official": false,
+      "quality": 3
     }
   ],
-  "article_count": 5,
+  "article_count": 9,
   "source_count": 1,
   "primary_source": "TradingView",
   "cluster_key": "COALINDIA+MSTCLTD|CURRENCY|254-approve-board-bringing-coal-india",
   "is_international": false,
   "tags": [],
   "first_seen": "2026-12-05T15:59:07.672509+00:00",
-  "last_updated": "2026-12-06T15:55:54.889937+00:00",
+  "last_updated": "2026-12-07T20:16:26.233183+00:00",
   "event_history": [
     {
       "timestamp": "2026-12-05T15:59:07.672606+00:00",
@@ -188,6 +231,21 @@
       "timestamp": "2026-12-06T15:55:54.889932+00:00",
       "change": "direction changed",
       "detail": "MSTCLTD UNCERTAIN -> POSITIVE"
+    },
+    {
+      "timestamp": "2026-12-07T20:16:26.233152+00:00",
+      "change": "sources added",
+      "detail": "Business Standard, Indian Masterminds, Sahi, scanx.trade"
+    },
+    {
+      "timestamp": "2026-12-07T20:16:26.233168+00:00",
+      "change": "categories added",
+      "detail": "PARTNERSHIP"
+    },
+    {
+      "timestamp": "2026-12-07T20:16:26.233176+00:00",
+      "change": "impact raised",
+      "detail": "MSTCLTD 0 -> 3"
     }
   ],
   "price_reaction": {}

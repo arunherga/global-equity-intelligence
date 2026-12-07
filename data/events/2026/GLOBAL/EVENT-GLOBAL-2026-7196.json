@@ -5,7 +5,9 @@
   "event_date": "2026-11-19",
   "event_types": [
     "INTEREST_RATE",
-    "MACRO"
+    "MACRO",
+    "COMMODITY",
+    "ANALYST_ACTION"
   ],
   "stocks": {
     "TMB": {
@@ -13,12 +15,16 @@
       "relationship": "INDIRECT",
       "impact_score": 0,
       "impact_band": "NOISE",
-      "direction": "UNCERTAIN",
-      "confidence": 0.15,
+      "direction": "MIXED",
+      "confidence": 0.41,
       "business_impacts": [
-        "DEMAND"
+        "MARGIN",
+        "DEMAND",
+        "PRICING",
+        "INPUT_COST",
+        "REPUTATION"
       ],
-      "time_horizon": "UNKNOWN",
+      "time_horizon": "IMMEDIATE",
       "exposures": [
         {
           "exposure_type": "REGULATION",
@@ -26,27 +32,41 @@
           "relationship": "INDIRECT",
           "weight": 2.3,
           "detail": "in headline"
+        },
+        {
+          "exposure_type": "INDUSTRY",
+          "term": "repo rate",
+          "relationship": "SECTOR",
+          "weight": 2.0,
+          "detail": "in headline"
+        },
+        {
+          "exposure_type": "GEOGRAPHY",
+          "term": "India",
+          "relationship": "WEAK",
+          "weight": 0.7,
+          "detail": "in headline"
         }
       ],
       "score_reasons": [
         "+2 Indirect but real exposure",
-        "-2 Weak indirect connection",
-        "-3 Speculative or unconfirmed report",
         "-2 Single unverified source"
       ],
       "direction_reasons": [
-        "No clear directional signal in the available text"
+        "rate moves hit margins and credit demand in opposite directions"
       ],
       "confidence_reasons": [
         "best source quality 3/10",
         "indirect relationship",
-        "no quantified financial implication",
-        "speculative language"
+        "financial implication is quantified"
       ],
       "watch_next": [
-        "confirmation from an official or company source"
+        "deposit repricing lag",
+        "loan book mix (fixed versus floating)",
+        "credit demand response",
+        "margin guidance"
       ],
-      "why_it_matters": "This reaches the company indirectly via its regulation exposure to RBI. The parts of the business most likely touched are demand. Classified as macro.",
+      "why_it_matters": "This reaches the company indirectly via its industry, regulation exposure to RBI, and repo rate. The parts of the business most likely touched are margin, demand, pricing. Classified as interest rate.",
       "ai_analysis": null
     },
     "HDFCBANK": {
@@ -126,16 +146,76 @@
       "published": "2026-12-06T15:06:10+00:00",
       "is_official": false,
       "quality": 3
+    },
+    {
+      "title": "Global brokerages see further RBI repo rate hikes to contain inflation",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOcjNuVVNFa000c3lxemxZa19xSGdxTUlWU3FCUGJPenhXMnBUWGYzVEF6SU5nQXBUcFFnTWJHaGZuZFpLMzRUU3FJM3R5S0VSWC1PMHVhcERTRlZPNVd4TTcta1BHelpZMjZCQjlRX3Q3OG9JZUFBSUcwZm50XzRlb3ZGWUtPbjJzLXJ2UjN0ZDIwbG1zSlkwbmcxM0JvSTVsSFktcVJVbWZiQQ",
+      "source_name": "Cityairnews",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-07T17:22:48+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "India raises interest rates by 50 basis points as inflation exceeds 6%",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5xVk9jUU1HeGtuS1VScWpUUnR4M1VFbmtUdDBfdU1fc0dpd0g2QVNyd3hxdTRrOUZVMUFCLVhTS2JLblMyMEhScmF2QmZ4T3I0MEJiV1ZGSEZ1WmxVSDRfZl95cjd4c0t3UDlJNS1tOVNyUTg",
+      "source_name": "CEO Magazyn",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-07T18:42:02+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "RBI Hikes Repo Rate by 50 Basis Points to 6% in Second Consecutive Rise",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQdTktbVM3S2l4Z1VEbUw4TC1RR0Z0ZGU4QzQ2QWpVeFFMVjlFZzJxRHRseDBwS0hMX2Uzcm00Qno4VjZvYTVqZWloLWh1akNmS3hpcUd1MmJuZ0lDZ05jWGNHLXJoLTdTVUxkUGdEcHduQkRtSzBkSlA1cWlSRnFHZTBGdGlUMWJERUhFM0Nad3F3Y1FaNlpIQ3JsZUFTQWpEdHNJQkVKX0lnUQ",
+      "source_name": "India News Network",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-07T06:43:15+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "RBI Hikes Repo Rate by 50 Bps to 6% as Inflation Risks Mount",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQN0JQUEdDTHZYWXNnWmJtSGpQWGwyTlZXLUYtbmV2a2xwcWlCTWliLTl1X1RuLXg0Nkowc1hQeDJ4QVBwMUpFdUJvamJTYVktV1JZUjc3VE9nRTA1TGNmR3NTaXJsTFNhQmdJR2tJcDJmLTllTi1aUnU0c0E1c3NoNkNGV016STdWN0ZwZHh3",
+      "source_name": "Sahi",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-07T03:56:03+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "RBI Hikes Repo Rate to 6.00% as India Battles Broad-Based Inflation Pressures",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNNHVHdmpwWWx6TkZ2VDZYZ0FEZHk2UENQckJydXFINVdsa0haWDlOMjlya3J2RGpSYVdEeDBiQmlCX1Q0VHVUYXdCUWRIbkQ5eGtockNKUUVWLURBNzVSdm1WT2xGMC1qdGp3Tm1NbjBmSTAyYnB0RWRwY0g5U1JXZ3BtVUdOZ29SQ3pRYTdWd0ttT2ZlVEVsQW5XZDU3ZlJ0",
+      "source_name": "FF News",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-07T03:44:43+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "RBI raises repo rate by 50 basis points to 6% to contain rising inflation",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxORmF3alpGNEhKYjNQV3RzNjlsOWNFanBDdE5lQnF0OFA3MVNDak0zczQ5bHJQaDNGbzctRkJhMDhsWTFZcEFlVndkVXZJY25mT2hlbmhOV0dMaEhiOG1RS2VXNnhMV3Z0ODBCU1M4eU5RTWFYY3pxckh4Mk81MXBDQVBqbFgwa3ItbUF2SWhn",
+      "source_name": "News On AIR",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-07T12:13:19+00:00",
+      "is_official": false,
+      "quality": 3
     }
   ],
-  "article_count": 3,
+  "article_count": 9,
   "source_count": 1,
   "primary_source": "PUNE PULSE",
   "cluster_key": "HDFCBANK+TMB|INTEREST_RATE+MACRO|crosses-india-inflation-raise-rbi-retail",
   "is_international": false,
   "tags": [],
   "first_seen": "2026-11-19T16:06:27.640736+00:00",
-  "last_updated": "2026-12-06T15:56:15.751897+00:00",
+  "last_updated": "2026-12-07T20:16:15.241351+00:00",
   "event_history": [
     {
       "timestamp": "2026-11-19T16:06:27.640810+00:00",
@@ -166,6 +246,21 @@
       "timestamp": "2026-12-06T15:56:15.751894+00:00",
       "change": "direction changed",
       "detail": "HDFCBANK UNCERTAIN -> MIXED"
+    },
+    {
+      "timestamp": "2026-12-07T20:16:15.241319+00:00",
+      "change": "sources added",
+      "detail": "CEO Magazyn, Cityairnews, FF News, India News Network"
+    },
+    {
+      "timestamp": "2026-12-07T20:16:15.241336+00:00",
+      "change": "categories added",
+      "detail": "COMMODITY, ANALYST_ACTION"
+    },
+    {
+      "timestamp": "2026-12-07T20:16:15.241344+00:00",
+      "change": "direction changed",
+      "detail": "TMB UNCERTAIN -> MIXED"
     }
   ],
   "price_reaction": {}

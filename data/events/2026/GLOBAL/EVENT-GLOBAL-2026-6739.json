@@ -12,8 +12,8 @@
       "relationship": "INDIRECT",
       "impact_score": 0,
       "impact_band": "NOISE",
-      "direction": "POSITIVE",
-      "confidence": 0.41,
+      "direction": "NEGATIVE",
+      "confidence": 0.3,
       "business_impacts": [
         "INPUT_COST"
       ],
@@ -25,6 +25,13 @@
           "relationship": "INDIRECT",
           "weight": 3.0,
           "detail": "input commodity; in headline"
+        },
+        {
+          "exposure_type": "GEOGRAPHY",
+          "term": "India",
+          "relationship": "WEAK",
+          "weight": 0.2,
+          "detail": ""
         }
       ],
       "score_reasons": [
@@ -32,17 +39,17 @@
         "-2 Single unverified source"
       ],
       "direction_reasons": [
-        "silver is an input cost and is moving down"
+        "silver is an input cost and is moving up"
       ],
       "confidence_reasons": [
         "best source quality 3/10",
         "indirect relationship",
-        "financial implication is quantified"
+        "no quantified financial implication"
       ],
       "watch_next": [
         "silver over the next few weeks"
       ],
-      "why_it_matters": "This reaches the company indirectly via its commodity exposure to silver. The parts of the business most likely touched are input cost. Classified as other.",
+      "why_it_matters": "This reaches the company indirectly via its commodity, geography exposure to silver, and India. The parts of the business most likely touched are input cost. Classified as other.",
       "ai_analysis": null
     },
     "TMB": {
@@ -104,16 +111,26 @@
       "published": "2026-11-22T07:10:59+00:00",
       "is_official": false,
       "quality": 3
+    },
+    {
+      "title": "Gold and Silver Price Today: Gold Trades Higher on MCX, Silver Declines; Check City-Wise Prices",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOMDRmQzctbl9QQ0RPOUJJYXlrTnJKLWRlakFoaXg5TjBURlhoamM2YXpjZTJQVEh3TkxOMy1pTFFZRlAyMnVHY2wxVmx5VXBDcHM0RzBfZnRXWWJqcmNwZEtxMkFnQjJ2SmNkR0RBc2dpUnE3TjhPQUV2RW9HNk5SNV9fRmpxejNaM185MjhYNjFvOE93R0NGeFJHOEpoZ3NWcHVja1FFMzZkbGhBTEJUeURuQUFGU3Zocmg1U3VPaE5POWJXNTRNVVVMbXE",
+      "source_name": "India Infoline",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-07T05:05:18+00:00",
+      "is_official": false,
+      "quality": 3
     }
   ],
-  "article_count": 2,
+  "article_count": 3,
   "source_count": 1,
   "primary_source": "Upstox",
   "cluster_key": "TMB+WAAREEENER|OTHER|gold-gold-mcx-nov-price-today",
   "is_international": false,
   "tags": [],
   "first_seen": "2026-11-16T16:07:43.291134+00:00",
-  "last_updated": "2026-11-22T14:54:11.511471+00:00",
+  "last_updated": "2026-12-07T20:16:30.583658+00:00",
   "event_history": [
     {
       "timestamp": "2026-11-16T16:07:43.291205+00:00",
@@ -124,6 +141,16 @@
       "timestamp": "2026-11-22T14:54:11.511455+00:00",
       "change": "sources added",
       "detail": "Ratopati"
+    },
+    {
+      "timestamp": "2026-12-07T20:16:30.583633+00:00",
+      "change": "sources added",
+      "detail": "India Infoline"
+    },
+    {
+      "timestamp": "2026-12-07T20:16:30.583652+00:00",
+      "change": "direction changed",
+      "detail": "WAAREEENER POSITIVE -> NEGATIVE"
     }
   ],
   "price_reaction": {}

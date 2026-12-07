@@ -6,20 +6,23 @@
   "event_types": [
     "INTEREST_RATE",
     "MACRO",
-    "REGULATORY"
+    "REGULATORY",
+    "DEBT"
   ],
   "stocks": {
     "TMB": {
       "ticker": "TMB",
       "relationship": "INDIRECT",
-      "impact_score": 2,
-      "impact_band": "NOISE",
+      "impact_score": 4,
+      "impact_band": "LOW",
       "direction": "MIXED",
-      "confidence": 0.3,
+      "confidence": 0.47,
       "business_impacts": [
         "MARGIN",
         "DEMAND",
-        "REGULATION"
+        "REGULATION",
+        "DEBT",
+        "BALANCE_SHEET"
       ],
       "time_horizon": "SHORT_TERM",
       "exposures": [
@@ -47,14 +50,14 @@
       ],
       "score_reasons": [
         "+2 Indirect but real exposure",
-        "+2 Regulatory or legal action",
-        "-2 Single unverified source"
+        "+2 Regulatory or legal action"
       ],
       "direction_reasons": [
         "rate moves hit margins and credit demand in opposite directions"
       ],
       "confidence_reasons": [
-        "best source quality 3/10",
+        "best source quality 6/10",
+        "two independent sources",
         "indirect relationship",
         "no quantified financial implication"
       ],
@@ -70,14 +73,16 @@
     "HDFCBANK": {
       "ticker": "HDFCBANK",
       "relationship": "INDIRECT",
-      "impact_score": 2,
-      "impact_band": "NOISE",
+      "impact_score": 4,
+      "impact_band": "LOW",
       "direction": "MIXED",
-      "confidence": 0.3,
+      "confidence": 0.47,
       "business_impacts": [
         "MARGIN",
         "DEMAND",
-        "REGULATION"
+        "REGULATION",
+        "DEBT",
+        "BALANCE_SHEET"
       ],
       "time_horizon": "SHORT_TERM",
       "exposures": [
@@ -105,14 +110,14 @@
       ],
       "score_reasons": [
         "+2 Indirect but real exposure",
-        "+2 Regulatory or legal action",
-        "-2 Single unverified source"
+        "+2 Regulatory or legal action"
       ],
       "direction_reasons": [
         "rate moves hit margins and credit demand in opposite directions"
       ],
       "confidence_reasons": [
-        "best source quality 3/10",
+        "best source quality 6/10",
+        "two independent sources",
         "indirect relationship",
         "no quantified financial implication"
       ],
@@ -216,16 +221,36 @@
       "published": "2026-12-06T17:00:00+00:00",
       "is_official": false,
       "quality": 3
+    },
+    {
+      "title": "AEPC seeks policy support as RBI raises repo rate",
+      "url": "https://retail.economictimes.indiatimes.com/news/apparel-fashion/apparel/aepc-seeks-policy-support-as-rbi-raises-repo-rate/136514147",
+      "source_name": "ETRetail",
+      "source_domain": "retail.economictimes.indiatimes.com",
+      "source_type": "specialized_trade_publication",
+      "published": "2026-12-07T03:52:11+00:00",
+      "is_official": false,
+      "quality": 6
+    },
+    {
+      "title": "RBI Repo Rate Hike: Inflation, Oil Shocks and the 50-bps Policy Decision",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBDUkZqSHo3cXVfeEVkODV2enNULXRkQXplMWoxakNBc1l4TGhpNkJKVkk4VHRpQ2lnelRNSEpoSzlQdjV2bHVXX1owX1J3b0Z0UTJvNVQzYmc4el9ETUZGcnQ4TEVuNlZ0ZE1KaVBjaw",
+      "source_name": "Vajiram & Ravi",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-07T06:07:16+00:00",
+      "is_official": false,
+      "quality": 3
     }
   ],
-  "article_count": 9,
-  "source_count": 1,
+  "article_count": 11,
+  "source_count": 2,
   "primary_source": "News On AIR",
   "cluster_key": "HDFCBANK+TMB|INTEREST_RATE|begins-meeting-monetary-policy-rbi-today",
   "is_international": false,
   "tags": [],
   "first_seen": "2026-12-03T07:48:19.234386+00:00",
-  "last_updated": "2026-12-06T21:25:52.902108+00:00",
+  "last_updated": "2026-12-07T20:15:45.084681+00:00",
   "event_history": [
     {
       "timestamp": "2026-12-03T07:48:19.234485+00:00",
@@ -261,6 +286,26 @@
       "timestamp": "2026-12-06T21:25:52.902104+00:00",
       "change": "impact raised",
       "detail": "HDFCBANK 0 -> 2"
+    },
+    {
+      "timestamp": "2026-12-07T20:15:45.084646+00:00",
+      "change": "sources added",
+      "detail": "ETRetail, Vajiram & Ravi"
+    },
+    {
+      "timestamp": "2026-12-07T20:15:45.084663+00:00",
+      "change": "categories added",
+      "detail": "DEBT"
+    },
+    {
+      "timestamp": "2026-12-07T20:15:45.084671+00:00",
+      "change": "impact raised",
+      "detail": "TMB 2 -> 4"
+    },
+    {
+      "timestamp": "2026-12-07T20:15:45.084677+00:00",
+      "change": "impact raised",
+      "detail": "HDFCBANK 2 -> 4"
     }
   ],
   "price_reaction": {}

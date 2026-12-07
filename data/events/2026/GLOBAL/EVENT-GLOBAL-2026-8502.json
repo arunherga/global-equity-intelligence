@@ -8,21 +8,26 @@
     "REGULATORY",
     "INDUSTRY_DEMAND",
     "DEBT",
-    "INTEREST_RATE"
+    "INTEREST_RATE",
+    "EARNINGS"
   ],
   "stocks": {
     "TMB": {
       "ticker": "TMB",
-      "relationship": "INDIRECT",
-      "impact_score": 4,
-      "impact_band": "LOW",
-      "direction": "UNCERTAIN",
-      "confidence": 0.78,
+      "relationship": "INDIRECT_STRONG",
+      "impact_score": 11,
+      "impact_band": "VERY_HIGH",
+      "direction": "MIXED",
+      "confidence": 0.94,
       "business_impacts": [
         "REVENUE",
-        "REGULATION"
+        "REGULATION",
+        "MARGIN",
+        "DEMAND",
+        "DEBT",
+        "BALANCE_SHEET"
       ],
-      "time_horizon": "MEDIUM_TERM",
+      "time_horizon": "IMMEDIATE",
       "exposures": [
         {
           "exposure_type": "REGULATION",
@@ -30,23 +35,53 @@
           "relationship": "INDIRECT",
           "weight": 2.3,
           "detail": "in headline"
+        },
+        {
+          "exposure_type": "COMPETITOR",
+          "term": "ICICI Bank",
+          "relationship": "INDIRECT",
+          "weight": 2.0,
+          "detail": ""
+        },
+        {
+          "exposure_type": "REGULATION",
+          "term": "Reserve Bank of India",
+          "relationship": "INDIRECT",
+          "weight": 1.8,
+          "detail": ""
+        },
+        {
+          "exposure_type": "INDUSTRY",
+          "term": "repo rate",
+          "relationship": "SECTOR",
+          "weight": 1.5,
+          "detail": ""
+        },
+        {
+          "exposure_type": "GEOGRAPHY",
+          "term": "India",
+          "relationship": "WEAK",
+          "weight": 0.2,
+          "detail": ""
         }
       ],
       "score_reasons": [
-        "+2 Indirect but real exposure",
+        "+3 Close, specific exposure to this company",
+        "+2 Earnings or guidance at a related company",
         "+4 Regulatory or legal action",
         "+3 Government policy or tender development",
         "+3 Original regulator announcement",
-        "-2 Weak indirect connection",
+        "+2 3 independent sources",
         "-6 Scheduled statistical release, not a development"
       ],
       "direction_reasons": [
-        "No clear directional signal in the available text"
+        "rate moves hit margins and credit demand in opposite directions"
       ],
       "confidence_reasons": [
         "best source quality 10/10",
+        "3 independent sources",
         "official confirmation available",
-        "indirect relationship",
+        "indirect strong relationship",
         "financial implication is quantified"
       ],
       "watch_next": [
@@ -55,21 +90,43 @@
         "competing bidders",
         "formal order or circular text"
       ],
-      "why_it_matters": "This reaches the company indirectly via its regulation exposure to RBI. The parts of the business most likely touched are revenue, regulation. Classified as tender.",
-      "ai_analysis": null
+      "why_it_matters": "This reaches the company through a close, specific exposure via its competitor, regulation exposure to RBI, and ICICI Bank. The parts of the business most likely touched are revenue, regulation, margin. Classified as tender.",
+      "ai_analysis": {
+        "provider": "gemini",
+        "model": "gemini-3.5-flash",
+        "revenue_effect": "Neutral to slightly positive. Easing short-term liquidity constraints allows TMB to support lending activities without halting credit disbursement, though the overnight tenure limits direct impact on overall interest revenue.",
+        "margin_effect": "Slightly positive or stabilizing. Access to RBI liquidity at repo-linked rates relieves short-term margin pressure by reducing reliance on costlier interbank overnight borrowings or high-cost bulk deposits.",
+        "cost_effect": "Lowers marginal short-term borrowing costs for TMB by providing cheaper liquidity access through the RBI repo facility compared to tighter interbank call money markets or the Marginal Standing Facility (MSF).",
+        "competitive_effect": "Neutral. Liquidity injections benefit the banking system broadly, helping regional and mid-sized private banks like TMB manage daily reserve requirements without having to aggressively compete on short-term deposit rates against larger peers like ICICI Bank.",
+        "regulatory_effect": "Operation under standard Reserve Bank of India (RBI) Liquidity Adjustment Facility (LAF) regulations, requiring adequate sovereign securities (SLR bounds) as collateral.",
+        "short_term": "Provides immediate liquidity relief over the next 0-3 months, helping TMB manage daily cash reserve ratio (CRR) compliance and short-term liquidity coverage ratios (LCR) smoothly.",
+        "medium_long_term": "Minimal impact over 3+ months from a single overnight operation; long-term financial health will depend on broader RBI monetary policy, repo rate adjustments, and deposit growth trends.",
+        "second_order_effects": "Reduced pressure on overnight money markets could curb the immediate rise in short-term Certificate of Deposit (CD) yields, slowing the rise in broader wholesale borrowing costs for private banks.",
+        "key_uncertainty": "TMB's specific liquidity position and the degree of its active participation in this specific RBI VRR auction.",
+        "monitor_next": [
+          "RBI Weighted Average Call Rate (WACR) and VRR auction cut-off yields",
+          "Overall banking system liquidity deficit/surplus levels published by RBI",
+          "TMB's quarterly Cost of Funds and Net Interest Margin (NIM) trends",
+          "TMB's Liquidity Coverage Ratio (LCR) disclosures"
+        ]
+      }
     },
     "HDFCBANK": {
       "ticker": "HDFCBANK",
-      "relationship": "INDIRECT",
-      "impact_score": 4,
-      "impact_band": "LOW",
-      "direction": "UNCERTAIN",
-      "confidence": 0.78,
+      "relationship": "DIRECT",
+      "impact_score": 15,
+      "impact_band": "CRITICAL",
+      "direction": "MIXED",
+      "confidence": 0.89,
       "business_impacts": [
         "REVENUE",
-        "REGULATION"
+        "REGULATION",
+        "MARGIN",
+        "DEMAND",
+        "DEBT",
+        "BALANCE_SHEET"
       ],
-      "time_horizon": "MEDIUM_TERM",
+      "time_horizon": "IMMEDIATE",
       "exposures": [
         {
           "exposure_type": "REGULATION",
@@ -77,24 +134,34 @@
           "relationship": "INDIRECT",
           "weight": 2.3,
           "detail": "in headline"
+        },
+        {
+          "exposure_type": "INDUSTRY",
+          "term": "repo rate",
+          "relationship": "SECTOR",
+          "weight": 2.0,
+          "detail": "in headline"
         }
       ],
       "score_reasons": [
-        "+2 Indirect but real exposure",
+        "+5 Direct company event",
+        "+3 Earnings or guidance",
         "+4 Regulatory or legal action",
         "+3 Government policy or tender development",
         "+3 Original regulator announcement",
-        "-2 Weak indirect connection",
+        "+2 3 independent sources",
+        "+2 Company appears in the headline",
         "-6 Scheduled statistical release, not a development"
       ],
       "direction_reasons": [
-        "No clear directional signal in the available text"
+        "rate moves hit margins and credit demand in opposite directions"
       ],
       "confidence_reasons": [
         "best source quality 10/10",
+        "3 independent sources",
         "official confirmation available",
-        "indirect relationship",
-        "financial implication is quantified"
+        "direct relationship",
+        "no quantified financial implication"
       ],
       "watch_next": [
         "bid outcome",
@@ -102,8 +169,27 @@
         "competing bidders",
         "formal order or circular text"
       ],
-      "why_it_matters": "This reaches the company indirectly via its regulation exposure to RBI. The parts of the business most likely touched are revenue, regulation. Classified as tender.",
-      "ai_analysis": null
+      "why_it_matters": "This is news about the company itself. The parts of the business most likely touched are revenue, regulation, margin. Classified as tender.",
+      "ai_analysis": {
+        "provider": "gemini",
+        "model": "gemini-3.5-flash",
+        "revenue_effect": "Unclear in the immediate term, though short-term liquidity support enables HDFC Bank to maintain uninterrupted credit delivery and manage daily balance sheet requirements.",
+        "margin_effect": "Net Interest Margins (NIM) may experience minor temporary pressure or stabilization depending on the auction's cut-off yield compared to HDFC Bank's marginal cost of funds and interbank call rates.",
+        "cost_effect": "Directly impacts short-term borrowing costs, as the VRR window provides access to central bank funds, helping cap reliance on potentially higher-cost interbank call money markets.",
+        "competitive_effect": "Neutral to slightly advantageous, as HDFC Bank's strong low-cost deposit base reduces reliance on central bank liquidity relative to smaller peer banks during tight liquidity periods.",
+        "regulatory_effect": "Standard compliance under RBI's Liquidity Adjustment Facility (LAF) framework, requiring collateralization using eligible government securities.",
+        "short_term": "Provides immediate liquidity management for the next 0-3 months, helping smooth out temporary liquidity tightness and manage short-term cash mismatches.",
+        "medium_long_term": "Minimal direct long-term impact from a single overnight auction, though repeated VRR interventions reflect broader RBI liquidity management that influences systemic credit growth and interest rate cycles.",
+        "second_order_effects": "Stabilization of overnight interbank call money rates and potential easing of short-term money market instrument yields, such as Certificates of Deposit (CDs).",
+        "key_uncertainty": "The final cut-off yield of the VRR auction and the overall persistent scale of systemic liquidity deficit in the Indian banking system.",
+        "monitor_next": [
+          "Cut-off yield and total bid-to-cover ratio in the RBI VRR auction",
+          "Daily systemic liquidity deficit/surplus levels published by the RBI",
+          "Overnight call money market rates and short-term Certificate of Deposit (CD) yields",
+          "HDFC Bank's Net Interest Margin (NIM) trend in upcoming quarterly reporting",
+          "Revisions to HDFC Bank's fixed deposit and repo-linked lending rates"
+        ]
+      }
     }
   },
   "sources": [
@@ -986,16 +1072,256 @@
       "published": "2026-12-04T19:05:00+00:00",
       "is_official": true,
       "quality": 10
+    },
+    {
+      "title": "RBI to conduct 14-day Variable Rate Repo (VRR) auction under LAF on December 08, 2026",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64145",
+      "source_name": "RBI Press Releases",
+      "source_domain": "rbi.org.in",
+      "source_type": "regulator",
+      "published": "2026-12-07T19:05:00+00:00",
+      "is_official": true,
+      "quality": 10
+    },
+    {
+      "title": "RBI to conduct Second Overnight Variable Rate Repo (VRR) auction under LAF on December 07, 2026",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64137",
+      "source_name": "RBI Press Releases",
+      "source_domain": "rbi.org.in",
+      "source_type": "regulator",
+      "published": "2026-12-07T11:40:00+00:00",
+      "is_official": true,
+      "quality": 10
+    },
+    {
+      "title": "Banks raise fixed deposit rates after RBI repo hike; highest return at 7.75%",
+      "url": "https://bfsi.economictimes.indiatimes.com/articles/banks-raise-fixed-deposit-rates-after-rbi-repo-hike-highest-return-at-7-75/136531936",
+      "source_name": "ETBFSI",
+      "source_domain": "bfsi.economictimes.indiatimes.com",
+      "source_type": "specialized_trade_publication",
+      "published": "2026-12-07T13:53:49+00:00",
+      "is_official": false,
+      "quality": 6
+    },
+    {
+      "title": "Banks raise repo linked lending rates by 50 bps after RBI's December rate hike",
+      "url": "https://bfsi.economictimes.indiatimes.com/articles/banks-raise-repo-linked-lending-rates-by-50-bps-after-rbis-december-rate-hike/136512923",
+      "source_name": "ETBFSI",
+      "source_domain": "bfsi.economictimes.indiatimes.com",
+      "source_type": "specialized_trade_publication",
+      "published": "2026-12-07T02:38:52+00:00",
+      "is_official": false,
+      "quality": 6
+    },
+    {
+      "title": "Banks raise fixed deposit rates after RBI repo hike; highest return at 7.75%",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNSXFUcFZLSDZKLVR5eHRrVHUwLVFGb0drN0lqZHk3ZXdWdy0wZ1VKV0dVSzFRVVpzOUJXaElHcnowLWtFalN1cUFsaU91OWRVMmpfZ25pZmJNU25IU2w1N0luVDNRSHRLd0RZTVktS3k2QXJKUXFHS1JnU2hIM3pXTTVvbzZTTHFxT1NMcEwxaGFXWlVrUmloY2dQYXFleUo5YmYtcXlNNnh3bDA3WW5JZlRBTS1yMkZqWV9qalEzWnczeUpFMXdmbzE3bWpFc2ZY0gHWAUFVX3lxTE9QOHo4bkM1VC1lTGpkOWVKSEFKZEhVa0V0aE1EVUxkc2pkaUh3bXdESHAxcUVGc05qZjN6VEViUndoVG85dWxxZExvS3BETVQ3ekJoalJNc1lWdm03Mm13SlBCZTF6TEtxNnVuS0J5Uzd2RXNhX2dlRUE0b0dnVS1MV0pwRkRNQ1BoVFBZaWlnTEIzcXlmZDBlVWRmaGE5UG1WZ09QVWl3V0RPUkFfZ1puYm5hZmZ4NDJGMzhpM1NuR19XcVdnUW56a1k0RWlyaS10MnZFSHc",
+      "source_name": "bfsi.economictimes.indiatimes.com",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-07T14:14:01+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "Banks raise repo linked lending rates by 50 bps after RBI's December rate hike",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNOUxwQmxzTDhKbzRfV2ZKZFZTdVRzbWRIMnltWVl0QndSMjZnWURpQ0tPd2RlSTNXTzVyRTBYekczWmNZbXpkVmZoVUlsLVZCQkZmSS1ob2p1djI3RW1KeDVUbmk0bTg4RlR3QW9OWE1WTEVsZ2NFZi1seG84azNMUVhONkNpTXFLSmY1VjNLMjBHQnZlYnJOOHB3djVEY0MxX1Z5SUtzSlRTcHdFU0FQMlBjcWNab054cnVpNDBHRmY5RTJPX3lES01DNWUtNjhqZTB4NdIB2gFBVV95cUxQdEZfQVJ3UmtWZUFqMFg3bTZISWcyX0RqLWN4aXRfMEhDSmpqQVRpRHFMekJvMEdlQUNUMkloUlpZVlprVjA3TG9PRnd4Zzh6bERmUno1LTNJUVNLWUstcHg5NjJyQjhURGFCUks0R01CRnpIZFYwNFVsTnlMR1FlUkNsVjBtcTBMR3ZKemRmWXBGdGZZb3Z1WkJuaDkyd241MGVvZ05jOHF3LW5seTBrVVNmMUlURVFzWEJOQXRUbmRCX2tsU0s5Z3hXZmZmSzJuV3FQbGU0czZSUQ",
+      "source_name": "bfsi.economictimes.indiatimes.com",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-07T03:02:44+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "HDFC Bank, Bank of Maharashtra & CSB Bank revise FD rates; check latest returns after RBI repo rate hike",
+      "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPY1VBWHB3NDVtTW1lbkRjMTA2MXk3d2tKSGtEZkhEdTlHQldOZVVFeHhtS3doVTBFNWFKeUpmY2RHTGctWnIwWGZEQjlKZUE1d3BuaG16N1pweF96SUhGSkpKanZvSGhGRWRKeFFacHRBVmZBX05wMTVUcUZGVzA2ckc1Q25wb25tWlRwbnFFdHYwTEV5VVFKZ2pia3laa0JWMmNneklaMWpyNnI0dEFGTGw2TFE2VV85RHRhUnNneGFIaFhFLTJabllQSFFpdWlEUHc4aTZGYUFPdThWR2JnYnAwZElUQmU1Qm50X2FkMG44Uno5eExkdHFWX0M5VjI0VFdkemVMQ0YtVm5F",
+      "source_name": "Moneycontrol.com",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-07T08:12:34+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "Home loan rates after RBI hike: Which banks are offering the cheapest loans now",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQMnJWV0c1VGN3dzBKQVM0Z2FkenQzeENBSEZXS1FXTW9sVEVyR3VzeXdWNXhibnNOcVU3M1dQWXVZclNKcVc5d1NzUmotMTcyckFoQ21TSHhFaC1hTWx0X0s0R2cya3lSOS1YWm03UjVpMzJaQ2x4aFVlNExtdUxMakRaaGN2RzdkNGdXZ0pEdWctWjhJcXM0QzEzVnJtRHFPTWpkVFY2cjhoYmFSakZia2pEVnc5M2JrdlI2Y1dn0gHDAUFVX3lxTE5ocTFzOTZyaFgzaUtxR1U4a3FFRi1keU9xRUplT25TWlFydElvYXF5cFgxaEtaaWtfMUlkS1dhVWdaS0ZnVERyY09ZYzRSd2hzbXlacXlCR1VRbVVOZGxpN3ROdHFhM0gzdU1TWjZVUE9NX2tvTWtuTXppUm91ajlRT1ktamVOMkJXUjc0TEV1V1FTTGxZYXhrVVd6d2VSdXdXNWd4blZZb3h4SVp1UXBUbmk0dERQSmQtUWdkbVItSEdMSQ",
+      "source_name": "CNBC TV18",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-07T08:12:55+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "RBI Rate Hike Impact: 9 Banks Increase Lending Rates by Up to 50 Bps; Check Details",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQOFhIb25iSkFsZVFHWXpUZU1fdzNjM2cwYks2NGNyVmtzX0libG9FV1NDWFc2a3pFb1NiSElPUnE4X1EwMlc3NTZQSTNKZmdCdEQ5Q1lLT2RnWEdHb0F4LVp6bU5JcWlLcThhOEdpaWluVkZXTjdYdXpGODJsRG1SdzgyV2JGdDVWS2V4TzZDbEk0dHRYQjBJN2VWU0Q2cUFyYlVQelEtWjJvbEZheXNBbERUY3lmS3NzRTJr0gHAAUFVX3lxTE9yWlBlWkVMdXJhUjRRVWc5SUpFYy1VajVfc2dqYk9ZbHJOTTV4NF9HWGo2Qk5abFJjcEdEWExQMVNSUmVSWGlVUFpGMHFzcmFqQUhuZW9TckdXaFVENHFHb3FYN0VCbF83NGktSUdrZ1NJdEZxbWVEMm5XbjdaRTJTSmFBTjdCd1FnWExmVG1qWWZXejAyLW41MWNHZ3lfQThtRWJwV2g4NnVuX25zb09NM0c1UTVRa0pCODZxeGp0Rw",
+      "source_name": "BizzBuzz",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-07T10:46:43+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "RBI Repo Rate Hike: Bank of Baroda, PNB and other banks raise lending rates",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOYzY4bDV6X1o4UFJaYkUtdGF2djdtc3JKT0I3d0YwQXlTRnlFVnN6R3VGLWh1U3ktWnU4NmllRUh0VUR6SUctdnkwMGpwUWZ5X0NMdm1lV193LWlTamgxZ1hDNm4zSUVuY0ltM1hablA3cGtxQXZXc3Rwdkhpd182S1YxWXliVFNwTVdtSGtXS2FrMWlUQ0RTVC1rSGdDSG84RUR5R2hDMnoySy15OUUwa1FmcWExX0ljQnc5eEtFOHBzYkU",
+      "source_name": "Rediff.com",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-07T07:37:16+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "RBI VRR Auction: Why December 8–22 Could Be Crucial for Banking Liquidity",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQN0pEQkVxVU8wdW1zQms5ek5mYzJQdFlwakloYlBFamtobkpIQTE5bzJ4SDd1bi1QMFJmMEtlRGdmQjJMZWs0TEVnZC1MWFpzX1lLeTIxa2VUbW5wNmhRNUh4TnJiR1E2OUdpWUJGRE9jVlpvR3RGVFJGWnFVMmlUX2Nn",
+      "source_name": "NiftyTrader",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-07T16:40:50+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "RBI announces Rs 1 lakh crore 14-day VRR auction as liquidity deficit looms in Q4",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOUGxqaUlmbE11Q3pPUDA1cDBVdENqWDlDek5EenpTOW5nUDRQQWlod1NrNU8xTGJHeTMxc01tWTJ0ZUN4V0RYbTF3XzlMRVB6RW10Z1hBSUtBVnZfQk52M3k2MG5PdzUwZTd3U3dLLTZWSHkwc3pmajVfd0w4YUFfTTl6c2hjSms4dDhmenNacXo4ZzJJemswVTE1SEpQTlEtNFA5N3hmY1VITXdoNkNBbUdWN0VrbWJ4eDg2OXlFam40VGhtU1NlU0lWLW5iQTBfWnRWcXpXakIyZjdS",
+      "source_name": "Moneycontrol.com",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-07T14:58:21+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "RBI announces ₹1 lakh crore 14-day VRR auction on December 8 amid liquidity concerns",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNU2VrOW1CU0NTTVdPNm9XN0RlV2Z5WVhDOFQwOFMwc2VYRTNqZEdOLTFzUGVZeTZXYTU5S0ZKSUJHS2VvZmx5OGUySjlTa09NZDFQdXEzQldQVk5DZFpZLWpPSS1lY0hyVWxFeFVUTUh3cDI4MFNjcVdrMU1Ec1NiY3l1X1psUXZXT3RFeDFyamFJVEdDWWNkNFcxRFNOblYzNEVuaXBvbktSb3l1RE9WZGdBWFl6S1UwUExFa2hWOHROM0haejY4eS1FTVlZeU9hN0VpY9IB2gFBVV95cUxOZ19aeV82SlpNRV9NWENraENLb0wtOGlUdGpSdVZTSjBaREFVdGVULUNVek9vcVkwaWpnTE9SeFlUcTVjOVhHbkVMNkdkQ2xHOEg0aG5BZnBFZW01NWViWlFmZHZlallpekhaenFLWGFpcVBlQm1JLVRQUmJ2MkVPbFVUUVNYTnZoSDh5OU1fenRkMjdqMGZKbVlkM1J0VG92M09VQ0xzY2xWSy04VmR4dG15ZWtaTm5heEdkREJFUjJWVWZmUTZVdW90NUV6dHZFODZDWGhLdHU4Zw",
+      "source_name": "CNBC TV18",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-07T17:44:15+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "RBI rate hike: These banks have increased lending rates by up to 50 bps; home loan EMIs set to rise",
+      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPWmlMdlRpWlREdXd1SXZScDdrWFhFV3BkSGdYNjJ5QkFFblpNLWUwQWl0NUZYbTc3VUNISE4tS2FuSTZXR1RBdDRQajc1YlVUYkFkY1FYZHZKMkNaaGZVMDNhVE1nOHZtaVE5ekFONEdHWlN3RGRmalFWdy13b3UyU0h3Qk55RVJIWm5NYmlUREZYbXlwTGVxUG81YjA4VlBiaGt3NzBydXdMamFSR1dnSUhkYkczVmd2ZmVzWVVtWGpTekpWeU9waFRiOU1IallQd215N2RuOGhnVjFmZmkwYXJjYjdaY3lyc0pUTGotSTBzY1Z4M3p2a29GSEw",
+      "source_name": "Moneycontrol.com",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-07T10:12:18+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "RBI repo rate hike impact: Bank of Maharashtra hikes FD rates up to 1.25%; 9 banks make loans costlier",
+      "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxORG11dTRwcVFlMVdrbWtJWk5VNmdGNktyUWtYVzRqMmFCdVQzZGJ0MDhGZTdSOE5NR2h6TGJfNXJGTmZFQVVwdUZWS3VKOW1Ub1kyOEZSRFdaT3lpRGJFVzU3dmRkTGNJM3h5NHV5VGJSeUIxMlJnRGtxRmFHTWQzM3hHNUthdUpDa0hCaVQ0azUtMFA5T3hOZWc4WDhwSjFNb3hSQWNnYXNqX19tVXdOYmJabE04WXVmTDlHTW1EOUNzdmdmTEhaRVAyb25ocXQ5bExiQjBPcGl1NXNoOVp0SVpvUkJrSzdpTXZOM21QSnFZTWkxRVkwUnpweXUxU0pEYldn",
+      "source_name": "Upstox",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-07T08:03:08+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "RBI repo rate hike: Which banks are offering the highest FD rates now - CNBC TV18",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQQktPajFheFhpTmtSVXFLLWQ2X0F4UWxLVnVDYVFjWl96Q2RBMUJKb0V5eTJ5SzFjR2g4VjRxRGs5aEVUY19MVlVMVnp3Vkc5QmZmaUNod1FrNWFYMU5sZnlZWE1TSjM1dTJPOHJxWndYeHV6MHBJREduTW9KTmUtSlEwZVVJOV9Rd3BvR0t0TC15d1VjSlJXQkNVNW1LTVdfZWt5MWJTVHZrV3R6R0xyUXdvRHd0d2xKZEE",
+      "source_name": "LinkedIn",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-07T07:52:15+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "RBI to conduct ₹1 trillion 14-day VRR auction on Tuesday to boost liquidity",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOSUtVdkhaaktoNWZRdnI3VHEzYVd1VnN5YWZZNDRERFI0WE5fQ0VMT3J0TXc1Y2tNY1ZXN0o1aVFkRTFhcHZQeGFNcnNqVE9RNnNZaFozWXNRS2VCN1Fya2dtbjFoMjYwZHJnUXFSdnBwcUhEMzFFZnJ2VXV5Z0E4cXlwWjhWc2dWcVg4NVJLb0g0dWR3bng3SlFaNElCUW1QUVc2NENYMlk1WDFOZERhVkVBeFFMbTVKR2dsVjRvR3U1SGNrZVRfZk9fbTRRVWoyMUFULWdzSXLSAd4BQVVfeXFMTXJxajRuNFlWYmkzeUZrbFUzOXZXZGxIdllqdEo3aHNSaVRTU0ZtNVVXNzduanc2alRyNDJfZFpxOG8wMkVBWjZrcUhqa2E3SDNGX1J5ODhCRHpTX3g1RG9JOE9ZU3R4YUlYdVIwa1FzLXVUZklVZnNSNl9UQnpJZmlXenpzUmd6SVJScE5tRmlOa2YyeWJ5MmFTN01UdHZlSUVSWVRkTmJnUUU5c0VRUzR5OFBtV3ZrZkZLZmxzNDBqVmxKNF9FanJNR0t0U1J4cjdCMjJrWk1rUlZQb0lB",
+      "source_name": "Business Standard",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-07T14:54:52+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "RBI to hold ₹1 trillion 14-day VRR auction on Tuesday to ease liquidity",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQQURxYVNzQ1hJUTVER1Y1VDVSdjVNZUtRajZYdFZibzFxWlBkZHczZFYyUDZ5djZnYXpiSWNwQXVqN3pxRG0zSjFhenJtUHhuZDRIcHhfa2x1QVozQkwwYmRhODVvVDlFT1ZzN0xmZWJmQm9MMDhpQUdmUlgwc3ZzYWJFWlVVckRMYTBfV3pQV2pPQm56V3o2UU52ZDZobXc3",
+      "source_name": "FlipItMoney",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-07T15:58:01+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "RBI's 50 Bps Repo Rate Hike Raises Borrowing Costs, Puts Bank Margins and Business Investment in Focus",
+      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPcWx2TUxjQXY3Yi1LSS1GZHRJUnRkTzNramlYazNBN1NOdkU1RWN1M0w5U3hja0g3cHNXLWNEY3FxWF9JcEYzeVhQVlVOLVF3ZDN0bXZMcGhQTm9HbEZ6ZXdSS0lVb0RCdEZJVkYxR0dubzgtWkM0d3NXZ1ZTTjdZREZ6UHp4Y0dENzlxQ2xLRTNxeWk5eFYwZTliRFZZSkFDRUFJRmFxQmJ6SnZ2dGExQXpfQWVNdlFRdk4wNVdSRmhQOFpycUdKMkRFdXl1ODhCR2sxWmE3aXg1d0pia1M4VWYzVXNhYW9XZlVGblVvaWFkMDI5THhB",
+      "source_name": "Siliconindia",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-07T07:16:51+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "RBI’s jumbo rate hike to boost bank earnings? Jefferies remains bullish, expects another 25 bps hike ahead",
+      "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNR0dMSVFQeDJBYUt0c0pzeFZHaVcxUk40Q1lVMC1wNjBCX1psdmF1YVNNZGNPVU92VGZFY0ZFNlhDOVdnYXUybUh4c1lSWnlscVJicVdjMGNxY2c2UnRmbWRqTVdyNUcwdTJfOUtfVjNnS1VPUnlEVkhQNk1DTlhIcm42OVpPYjhnYklxUTRKbWQxbFpBdlR5VDhVTkhOQlpZWVRNRlozVFpyZEkxTVdzUjdibXhteVRibmVhNzd2RUZwMEt4YlJuUWdULVJKbHd5OEF4NUVybXRvMzBkUWRhVXNLTmR1N18ta2pPdGFPdVVITUpQcWY0dGNybXMxZEpXVGM0TVUzbFPSAY4CQVVfeXFMTXJMRW8weG9Ja3dBbURMVXkyYmgtcGMxbERJYzl3dTR4T0k1YzdoNmt1SzFqWVYtcTRYczJXb2cwS3RNZDVtaUtqZ1BORWpxLWlTc2VNNFBmTlRMNEgxRDRjdDJXQ1NyWUZST3V5aUZza090MXp3eUxmZU5IbU1Ib1FfcVBERjBoMkRFMEFzT3JNWFlYMEdNZm0wZ3JmTkp1eXpJM3RYSEpxc0lqOFJlSUVkLWJ2eWZYT0VwRFEtZmVNUU5HQkpkck5BT2dhdFNnR2tEc3BVVTRCSXpFRXp2U0FLZndhNDlWRl9OLVJhRnlaTWRyOTM4RHZRTF9BMWZreXkyNGdPdzhNQlRSeXFR",
+      "source_name": "The Economic Times",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-07T07:00:26+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "Reserve Bank of India Rate Hike Lifts Bank Loan Rates 50 Bps",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQRjNEVDVVNGNzdXdCQVVtYkJ3YnhuN0pGRFlscUVqc3FPeXpublFlZlFoOEdEYVRkNWhxTTlCaDZxZlppNUpXVnpOMjAyM0RSMFlDdWdrOTlBS0JFcmVDR3FhWDlRZGw3OUpzMjhZWWZTaHI0STBxSUhMNncxOVIweFJzRXJKMFZzekxpZkY4SDhLQjJXc1Yta0FZdDk0MDNiY2lOQQ",
+      "source_name": "Multibagg AI",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-07T06:01:17+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "Reserve Bank of India raises repo rate by 50 bps to 6%",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPMm9JWjd5VkhDXzU2OHZBSGZIY1lSOG5IaExQcXlkb1BMNVZ4ZE5uN05FdG5pSjBIQk91NGJHaE5RdWVqT2JLX3AtNmtDNjlPazNzUEdHT0VpN0trbDBCbjNkXzhHcWxraERNM1BrSnlvekxlOVVHcEVzdEZTOEdrZ2JnbVY5bzJIckM2aFVXbXlCbHVkTkE",
+      "source_name": "Multibagg AI",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-07T06:00:39+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "Sensex, Nifty open flat after RBI's 50 bps repo rate hike; Fed decision in focus | Business News",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQQXBOMlhpclc4M040OEo1a0VfM0pqaTVDdjlIRHU0SGdjSDVJSUJIX0ZZMVAxRzBILWV3Z3ZJUTF4SUJzZzBQNHQtbGRZQ2RzNnVWeExWZVhVTzBrMFkybEhkM1c2d25QTHR4d1VQajRNem9tS0Jxc296VERXOTlBZDUxUVdCODZqaUxGUDdJVkdiVWJBREJZTEROa2ExeVdmdW9iQ1pSdmtyWURIakN5YW96cm51dzNlN3ZNalVZNE9aUDJiZDNReWVJTUxVUi1uLWFN0gHYAUFVX3lxTE5MUWdoV2hFbGRuMHYwTEdCV3lQcG0yTmpfRFBuS2wtU2tMUHZpcDNpY0s3cHAyLWREQ1RUcXlPUDA1bjcxZ3F1ZFNrQ3BPTXZBQjR2X3YxaDVvUFNlWFNNYWd2bXE2OVpubjhZT0xod2lJaFp2cDRwd3JvMzUzWjVvVnVpaVU2V1BmbDQwX2NZZVdKMURwN1Bxb1JwZThOTTRLcjExYU1WS1QwUGFhUGN2QkRuaXlMRVVfeWVuRUwwdUg1YUp3T1NaRTNNTUhoVFpDQ0lfU0JxOA",
+      "source_name": "Hindustan Times",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-07T03:48:40+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "What does a 50 bps rate hike mean for your home loan?",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQNjN5NTZoRlljYS1feFNBdFgyZkZVQmhHdi1YNmpzVTBib1JsV2tuY1hVTEZPdVJaekttdWVoMU8yVHJoeTAzN3NfRG9VVTJBLWFUcVBvX3hjcVhnM0R5NzhKX2ZBLW1qSXZ4ajZ6eGt4bENvaHNJb0RDdE1aYktHY21DcHN2LS01aGZDMEV5YkNsZ0R2VDlLY0FTX0tscjN0VzM1aFNYNUs5Ukt1bFI3ZHRTMjYyblFRTXB2dml30gHDAUFVX3lxTE9yelFxZ3pvQU04MERzcE01YmJVYWNJRV9DXzBYbVJKY0ZPQWVINXJZcFJLaFQ1anVfU0ZzaDdPcXZzcG1iUUxNSVpjNjd2QXlOYjNqYmpWREtyc0YtTUEtLWF2UjVsaVphcmRoQlhOLVllcHdEYmxONXFBVFRHV1FGN3g3YXA2MWg3YUNDSW9aVE53ZDVoMmtNaTBqSGJnV0tISlZjNk1zOW5GOGR4S2QzRTdFV2xoWEdrRWt4YVU2YU5wUQ",
+      "source_name": "Livemint",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-07T10:34:35+00:00",
+      "is_official": false,
+      "quality": 3
     }
   ],
-  "article_count": 88,
-  "source_count": 3,
+  "article_count": 112,
+  "source_count": 4,
   "primary_source": "Reserve Bank of India",
   "cluster_key": "HDFCBANK+TMB|REGULATORY+TENDER|conduct-overnight-rate-rbi-repo-variable",
   "is_international": false,
   "tags": [],
   "first_seen": "2026-11-30T19:33:33.954986+00:00",
-  "last_updated": "2026-12-04T15:25:24.668171+00:00",
+  "last_updated": "2026-12-07T20:15:19.904708+00:00",
   "event_history": [
     {
       "timestamp": "2026-11-30T19:33:33.955074+00:00",
@@ -1051,6 +1377,26 @@
       "timestamp": "2026-12-04T15:25:24.668147+00:00",
       "change": "sources added",
       "detail": "Reserve Bank of India"
+    },
+    {
+      "timestamp": "2026-12-07T20:15:19.904668+00:00",
+      "change": "sources added",
+      "detail": "BizzBuzz, Business Standard, CNBC TV18, ETBFSI"
+    },
+    {
+      "timestamp": "2026-12-07T20:15:19.904687+00:00",
+      "change": "categories added",
+      "detail": "EARNINGS"
+    },
+    {
+      "timestamp": "2026-12-07T20:15:19.904696+00:00",
+      "change": "impact raised",
+      "detail": "TMB 4 -> 11"
+    },
+    {
+      "timestamp": "2026-12-07T20:15:19.904702+00:00",
+      "change": "impact raised",
+      "detail": "HDFCBANK 4 -> 15"
     }
   ],
   "price_reaction": {}

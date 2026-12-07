@@ -5,21 +5,25 @@
   "event_date": "2026-12-06",
   "event_types": [
     "CAPEX",
-    "ACQUISITION"
+    "ACQUISITION",
+    "LITIGATION",
+    "CAPACITY_EXPANSION"
   ],
   "stocks": {
     "WAAREEENER": {
       "ticker": "WAAREEENER",
       "relationship": "INDIRECT_STRONG",
-      "impact_score": 8,
-      "impact_band": "HIGH",
+      "impact_score": 11,
+      "impact_band": "VERY_HIGH",
       "direction": "UNCERTAIN",
-      "confidence": 0.65,
+      "confidence": 0.56,
       "business_impacts": [
         "CASH_FLOW",
         "BALANCE_SHEET",
         "REVENUE",
-        "CUSTOMERS"
+        "REGULATION",
+        "REPUTATION",
+        "CAPACITY"
       ],
       "time_horizon": "LONG_TERM",
       "exposures": [
@@ -33,23 +37,45 @@
       ],
       "score_reasons": [
         "+3 Close, specific exposure to this company",
+        "+4 Regulatory or legal action",
         "+2 Acquisition, merger or divestiture",
-        "+3 Development at a known counterparty (Adani)"
+        "+3 Development at a known counterparty (Adani)",
+        "-1 Single source, unconfirmed"
       ],
       "direction_reasons": [
         "ACQUISITION cuts both ways — growth against capital, cost or execution risk"
       ],
       "confidence_reasons": [
-        "best source quality 7/10",
-        "two independent sources",
+        "best source quality 6/10",
         "indirect strong relationship",
         "financial implication is quantified"
       ],
       "watch_next": [
-        "order flow from Adani"
+        "funding mix for the expansion",
+        "commissioning timeline",
+        "demand visibility for the new capacity",
+        "effect on return ratios"
       ],
       "why_it_matters": "This reaches the company through a close, specific exposure via its customer exposure to Adani. The parts of the business most likely touched are cash flow, balance sheet, revenue. Classified as capex.",
-      "ai_analysis": null
+      "ai_analysis": {
+        "provider": "gemini",
+        "model": "gemini-3.5-flash",
+        "revenue_effect": "Unclear. The acquisition of a port terminal by Adani Ports is a logistics infrastructure event and does not directly drive module procurement or revenue for Waaree Energies, despite Adani being a major customer/group entity.",
+        "margin_effect": "Unclear. Any potential margin impact would be indirect and contingent on whether improved port infrastructure reduces freight or handling costs for imported raw materials or exported finished modules.",
+        "cost_effect": "Logistics and shipping costs could potentially benefit over the long term if the expanded terminal enhances port efficiency and competition in coastal shipping, but immediate cost impacts on Waaree are negligible.",
+        "competitive_effect": "Neutral. The event does not alter the competitive landscape of the solar PV manufacturing industry.",
+        "regulatory_effect": "None for Waaree Energies. NCLT approval pertains strictly to Adani Ports and Karanja Terminal.",
+        "short_term": "No immediate operational or financial impact expected over the next 0-3 months.",
+        "medium_long_term": "Over 3 months to several years, expanded port capacity in Western India could enhance overall supply chain resilience and export/import throughput for domestic manufacturers, including solar PV makers.",
+        "second_order_effects": "Broad infrastructure expansion by major conglomerates may reduce port turnaround times and export bottlenecks for Indian manufacturers shipping solar modules to overseas markets.",
+        "key_uncertainty": "Whether Waaree Energies has or will have any direct operational or logistics reliance on Karanja Terminal for its raw material imports or module exports.",
+        "monitor_next": [
+          "Waaree Energies' announcements regarding export logistics and port utilization in Western India",
+          "Adani Group's capital allocation updates between infrastructure (ports) and renewable energy capex",
+          "Trends in ocean freight rates and port congestion levels at major Indian terminals",
+          "Waaree's upcoming quarterly order book commentary involving Adani Group entities"
+        ]
+      }
     }
   },
   "sources": [
@@ -102,16 +128,26 @@
       "published": "2026-12-06T17:20:18+00:00",
       "is_official": false,
       "quality": 3
+    },
+    {
+      "title": "Adani Ports gets NCLT nod to acquire Karanja Terminal for ₹682 crore, plans ₹2,000 crore investment",
+      "url": "https://infra.economictimes.indiatimes.com/news/ports-shipping/adani-ports-gets-nclt-nod-to-acquire-karanja-terminal-for-682-crore-plans-2000-crore-investment/136496011",
+      "source_name": "ETInfra",
+      "source_domain": "infra.economictimes.indiatimes.com",
+      "source_type": "specialized_trade_publication",
+      "published": "2026-12-06T08:25:56+00:00",
+      "is_official": false,
+      "quality": 6
     }
   ],
-  "article_count": 5,
-  "source_count": 2,
+  "article_count": 6,
+  "source_count": 3,
   "primary_source": "Livemint Companies",
   "cluster_key": "WAAREEENER|ACQUISITION+CAPEX|682-acquire-adani-karanja-ports-terminal",
   "is_international": false,
   "tags": [],
   "first_seen": "2026-12-06T15:53:32.084509+00:00",
-  "last_updated": "2026-12-06T21:25:54.343917+00:00",
+  "last_updated": "2026-12-07T20:15:42.462994+00:00",
   "event_history": [
     {
       "timestamp": "2026-12-06T15:53:32.084613+00:00",
@@ -122,6 +158,21 @@
       "timestamp": "2026-12-06T21:25:54.343895+00:00",
       "change": "sources added",
       "detail": "Multibagg AI"
+    },
+    {
+      "timestamp": "2026-12-07T20:15:42.462961+00:00",
+      "change": "sources added",
+      "detail": "ETInfra"
+    },
+    {
+      "timestamp": "2026-12-07T20:15:42.462982+00:00",
+      "change": "categories added",
+      "detail": "LITIGATION, CAPACITY_EXPANSION"
+    },
+    {
+      "timestamp": "2026-12-07T20:15:42.462990+00:00",
+      "change": "impact raised",
+      "detail": "WAAREEENER 8 -> 11"
     }
   ],
   "price_reaction": {}
