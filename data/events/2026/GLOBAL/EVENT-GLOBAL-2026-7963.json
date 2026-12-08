@@ -95,6 +95,50 @@
       ],
       "why_it_matters": "This is an economy-wide development the company shares with others via its macro exposure to Federal Reserve. The parts of the business most likely touched are margin, demand. Classified as interest rate.",
       "ai_analysis": null
+    },
+    "KSOLVES": {
+      "ticker": "KSOLVES",
+      "relationship": "MACRO",
+      "impact_score": 0,
+      "impact_band": "NOISE",
+      "direction": "NEUTRAL",
+      "confidence": 0.26,
+      "business_impacts": [
+        "MARGIN",
+        "DEMAND"
+      ],
+      "time_horizon": "SHORT_TERM",
+      "exposures": [
+        {
+          "exposure_type": "MACRO",
+          "term": "US Federal Reserve rates",
+          "relationship": "MACRO",
+          "weight": 1.5,
+          "detail": "in headline"
+        }
+      ],
+      "score_reasons": [
+        "+1 Economy-wide relevance",
+        "+2 International market development",
+        "-3 Passing mention without a quantified development",
+        "-2 Single unverified source"
+      ],
+      "direction_reasons": [
+        "No company-specific directional signal"
+      ],
+      "confidence_reasons": [
+        "best source quality 3/10",
+        "macro relationship",
+        "no quantified financial implication"
+      ],
+      "watch_next": [
+        "deposit repricing lag",
+        "loan book mix (fixed versus floating)",
+        "credit demand response",
+        "margin guidance"
+      ],
+      "why_it_matters": "This is an economy-wide development the company shares with others via its macro exposure to US Federal Reserve rates. The parts of the business most likely touched are margin, demand. Classified as interest rate.",
+      "ai_analysis": null
     }
   },
   "sources": [
@@ -127,21 +171,41 @@
       "published": "2026-11-25T10:04:56+00:00",
       "is_official": false,
       "quality": 3
+    },
+    {
+      "title": "Dollar eases ahead of expected US Federal Reserve rate hike",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNLWJ6LU5EbHFVQjZTazZYWmNpUVhhcXB3UDBvTTJJM01ZaWVEMHFzYjRGQXVlWXJIbG1xT0wzT2cta1B0M1hYdVpmdnh4ai1fTzBZOXptczhiMUU5dFM4MXdXcUFkV1FncmR3OHJxNU0wbXkxN0dXbEhURmNsZm1QMm40TUNzdkEzZHhnOFJSSlBOTmc",
+      "source_name": "Realnews Magazine",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-07T20:38:12+00:00",
+      "is_official": false,
+      "quality": 3
     }
   ],
-  "article_count": 3,
+  "article_count": 4,
   "source_count": 1,
   "primary_source": "www.tmgm.com",
   "cluster_key": "HDFCBANK+TMB|INTEREST_RATE+MACRO|accelerate-core-inflation-pce-poised-usa",
   "is_international": true,
   "tags": [],
   "first_seen": "2026-11-25T17:32:25.947556+00:00",
-  "last_updated": "2026-11-25T17:32:25.947631+00:00",
+  "last_updated": "2026-12-08T03:11:40.704449+00:00",
   "event_history": [
     {
       "timestamp": "2026-11-25T17:32:25.947623+00:00",
       "change": "created",
       "detail": "3 source(s) from 1 domain(s)"
+    },
+    {
+      "timestamp": "2026-12-08T03:11:40.704424+00:00",
+      "change": "sources added",
+      "detail": "Realnews Magazine"
+    },
+    {
+      "timestamp": "2026-12-08T03:11:40.704442+00:00",
+      "change": "stock added",
+      "detail": "KSOLVES (MACRO)"
     }
   ],
   "price_reaction": {}

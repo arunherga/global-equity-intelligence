@@ -49,6 +49,51 @@
       ],
       "why_it_matters": "This is industry-level news rather than company news via its geography, product exposure to coking coal, and India. Classified as other.",
       "ai_analysis": null
+    },
+    "TMB": {
+      "ticker": "TMB",
+      "relationship": "SECTOR",
+      "impact_score": 0,
+      "impact_band": "NOISE",
+      "direction": "NEUTRAL",
+      "confidence": 0.39,
+      "business_impacts": [
+        "CUSTOMERS"
+      ],
+      "time_horizon": "UNKNOWN",
+      "exposures": [
+        {
+          "exposure_type": "CUSTOMER",
+          "term": "traders",
+          "relationship": "SECTOR",
+          "weight": 1.0,
+          "detail": "generic role"
+        },
+        {
+          "exposure_type": "GEOGRAPHY",
+          "term": "India",
+          "relationship": "WEAK",
+          "weight": 0.7,
+          "detail": "in headline"
+        }
+      ],
+      "score_reasons": [
+        "+1 Industry-level relevance",
+        "-2 Single unverified source"
+      ],
+      "direction_reasons": [
+        "No company-specific directional signal"
+      ],
+      "confidence_reasons": [
+        "best source quality 3/10",
+        "sector relationship",
+        "financial implication is quantified"
+      ],
+      "watch_next": [
+        "order flow from traders"
+      ],
+      "why_it_matters": "This is industry-level news rather than company news via its customer, geography exposure to traders, and India. The parts of the business most likely touched are customers. Classified as other.",
+      "ai_analysis": null
     }
   },
   "sources": [
@@ -61,21 +106,41 @@
       "published": "2026-11-30T09:54:20+00:00",
       "is_official": false,
       "quality": 3
+    },
+    {
+      "title": "India’s major ports see coking coal imports up 9% in April-November",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQanhILU51aEZicU9ZaDYwd08tdnF3X3pwOWhDQ3V5aWx2VEdUWXdYa19iYVRIM2ZmVzRiQVFmNThEOG5YSnR3MzhnOGJWSFpLcXlTcG1UTmNxOEYxWi03QW4wMFlWVk0wSWZmZTlXSVJtWmc1UEc0blYzQVhVMGNndHMxSFM0YjdCM0NjXzVRTnNvQzdnekFN",
+      "source_name": "The Coal Trader",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-07T21:34:46+00:00",
+      "is_official": false,
+      "quality": 3
     }
   ],
-  "article_count": 1,
+  "article_count": 2,
   "source_count": 1,
   "primary_source": "NDTV Profit",
   "cluster_key": "COALINDIA|OTHER|92%-almost-india-industry-steel-stop",
   "is_international": false,
   "tags": [],
   "first_seen": "2026-11-30T19:37:14.323605+00:00",
-  "last_updated": "2026-11-30T19:37:14.323672+00:00",
+  "last_updated": "2026-12-08T03:11:43.421481+00:00",
   "event_history": [
     {
       "timestamp": "2026-11-30T19:37:14.323664+00:00",
       "change": "created",
       "detail": "1 source(s) from 1 domain(s)"
+    },
+    {
+      "timestamp": "2026-12-08T03:11:43.421458+00:00",
+      "change": "sources added",
+      "detail": "The Coal Trader"
+    },
+    {
+      "timestamp": "2026-12-08T03:11:43.421476+00:00",
+      "change": "stock added",
+      "detail": "TMB (SECTOR)"
     }
   ],
   "price_reaction": {}
