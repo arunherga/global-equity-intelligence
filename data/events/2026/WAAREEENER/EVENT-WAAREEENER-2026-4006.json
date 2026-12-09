@@ -10,10 +10,10 @@
     "WAAREEENER": {
       "ticker": "WAAREEENER",
       "relationship": "INDIRECT",
-      "impact_score": 0,
+      "impact_score": 1,
       "impact_band": "NOISE",
       "direction": "UNCERTAIN",
-      "confidence": 0.41,
+      "confidence": 0.52,
       "business_impacts": [
         "COMPETITION"
       ],
@@ -25,24 +25,31 @@
           "relationship": "INDIRECT",
           "weight": 2.5,
           "detail": "in headline"
+        },
+        {
+          "exposure_type": "TECHNOLOGY",
+          "term": "HJT",
+          "relationship": "SECTOR",
+          "weight": 0.9,
+          "detail": ""
         }
       ],
       "score_reasons": [
         "+2 Indirect but real exposure",
-        "-2 Single unverified source"
+        "-1 Single source, unconfirmed"
       ],
       "direction_reasons": [
         "No clear directional signal in the available text"
       ],
       "confidence_reasons": [
-        "best source quality 3/10",
+        "best source quality 6/10",
         "indirect relationship",
         "financial implication is quantified"
       ],
       "watch_next": [
         "Canadian Solar's follow-up announcements"
       ],
-      "why_it_matters": "This reaches the company indirectly via its competitor exposure to Canadian Solar. The parts of the business most likely touched are competition. Classified as other.",
+      "why_it_matters": "This reaches the company indirectly via its competitor, technology exposure to Canadian Solar, and HJT. The parts of the business most likely touched are competition. Classified as other.",
       "ai_analysis": null
     }
   },
@@ -56,21 +63,41 @@
       "published": "2026-12-07T15:12:04+00:00",
       "is_official": false,
       "quality": 3
+    },
+    {
+      "title": "Canadian Solar posts $321 million Q3 net loss as Recurrent Energy troubles weigh on results",
+      "url": "https://www.pv-magazine-india.com/2026/12/09/canadian-solar-posts-321-million-q3-net-loss-as-recurrent-energy-troubles-weigh-on-results",
+      "source_name": "PV Magazine India",
+      "source_domain": "pv-magazine-india.com",
+      "source_type": "specialized_trade_publication",
+      "published": "2026-12-09T08:04:57+00:00",
+      "is_official": false,
+      "quality": 6
     }
   ],
-  "article_count": 1,
-  "source_count": 1,
+  "article_count": 2,
+  "source_count": 2,
   "primary_source": "pv magazine USA",
   "cluster_key": "WAAREEENER|OTHER|321-canadian-lose-net-recurrent-solar",
   "is_international": false,
   "tags": [],
   "first_seen": "2026-12-08T03:09:13.083187+00:00",
-  "last_updated": "2026-12-08T03:09:13.083282+00:00",
+  "last_updated": "2026-12-09T21:31:37.997552+00:00",
   "event_history": [
     {
       "timestamp": "2026-12-08T03:09:13.083269+00:00",
       "change": "created",
       "detail": "1 source(s) from 1 domain(s)"
+    },
+    {
+      "timestamp": "2026-12-09T21:31:37.997530+00:00",
+      "change": "sources added",
+      "detail": "PV Magazine India"
+    },
+    {
+      "timestamp": "2026-12-09T21:31:37.997548+00:00",
+      "change": "impact raised",
+      "detail": "WAAREEENER 0 -> 1"
     }
   ],
   "price_reaction": {}

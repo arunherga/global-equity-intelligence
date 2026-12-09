@@ -9,45 +9,45 @@
   "stocks": {
     "TMB": {
       "ticker": "TMB",
-      "relationship": "INDIRECT",
-      "impact_score": 2,
+      "relationship": "SECTOR",
+      "impact_score": 0,
       "impact_band": "NOISE",
-      "direction": "UNCERTAIN",
-      "confidence": 0.58,
+      "direction": "NEUTRAL",
+      "confidence": 0.39,
       "business_impacts": [],
       "time_horizon": "UNKNOWN",
       "exposures": [
         {
-          "exposure_type": "REGULATION",
-          "term": "RBI",
-          "relationship": "INDIRECT",
-          "weight": 2.3,
+          "exposure_type": "INDUSTRY",
+          "term": "credit growth",
+          "relationship": "SECTOR",
+          "weight": 2.0,
           "detail": "in headline"
         },
         {
-          "exposure_type": "PRODUCT",
-          "term": "retail loans",
-          "relationship": "SECTOR",
-          "weight": 1.2,
-          "detail": ""
+          "exposure_type": "GEOGRAPHY",
+          "term": "India",
+          "relationship": "WEAK",
+          "weight": 0.7,
+          "detail": "in headline"
         }
       ],
       "score_reasons": [
-        "+2 Indirect but real exposure"
+        "+1 Industry-level relevance",
+        "-2 Single unverified source"
       ],
       "direction_reasons": [
-        "No clear directional signal in the available text"
+        "No company-specific directional signal"
       ],
       "confidence_reasons": [
-        "best source quality 6/10",
-        "two independent sources",
-        "indirect relationship",
+        "best source quality 3/10",
+        "sector relationship",
         "financial implication is quantified"
       ],
       "watch_next": [
         "confirmation from an official or company source"
       ],
-      "why_it_matters": "This reaches the company indirectly via its product, regulation exposure to RBI, and retail loans. Classified as other.",
+      "why_it_matters": "This is industry-level news rather than company news via its geography, industry exposure to credit growth, and India. Classified as other.",
       "ai_analysis": null
     },
     "HDFCBANK": {
@@ -134,16 +134,26 @@
       "published": "2026-11-30T12:55:29+00:00",
       "is_official": false,
       "quality": 3
+    },
+    {
+      "title": "India's bank credit growth remains robust at 18.6% in June 2026; NBFC, retail lending drive momentum: Report",
+      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNbTRoN3RfSDM0YzhYbUhiU3RTUFNWNzBLR3ViT0QtTTN4UllPRzdaeWowUTdTY1BxMk4wSjdkLUNjY1B3QUNqQUhJYzhEOENWUVptTXZVTC11cllwVV9FTlFScXE2MW82X0pDNXE0bHJaazhCZ3F3QmpFYlV1UVdMd0k4dW5LRlo1NjFrMXpVZVZGX2RVc2dFVDJHVHhVUnJZV19EZVpFSXRGNlgzb192YUF0QzQ4VmRZeHd4VUlyaGJJcE1rb1V6UmRFMXBaT3hEMGNseWotbTNKYmVpMGhPQ19pY3F1SWpkdklEZW1QVFFIUdIB8gFBVV95cUxNbTRoN3RfSDM0YzhYbUhiU3RTUFNWNzBLR3ViT0QtTTN4UllPRzdaeWowUTdTY1BxMk4wSjdkLUNjY1B3QUNqQUhJYzhEOENWUVptTXZVTC11cllwVV9FTlFScXE2MW82X0pDNXE0bHJaazhCZ3F3QmpFYlV1UVdMd0k4dW5LRlo1NjFrMXpVZVZGX2RVc2dFVDJHVHhVUnJZV19EZVpFSXRGNlgzb192YUF0QzQ4VmRZeHd4VUlyaGJJcE1rb1V6UmRFMXBaT3hEMGNseWotbTNKYmVpMGhPQ19pY3F1SWpkdklEZW1QVFFIUQ",
+      "source_name": "ANI News",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-09T12:35:10+00:00",
+      "is_official": false,
+      "quality": 3
     }
   ],
-  "article_count": 4,
+  "article_count": 5,
   "source_count": 2,
   "primary_source": "The Economic Times",
   "cluster_key": "TMB|OTHER|credit-nbfc-retail-rise-tilts-towards",
   "is_international": false,
   "tags": [],
   "first_seen": "2026-11-26T22:33:18.399610+00:00",
-  "last_updated": "2026-11-30T19:45:29.393966+00:00",
+  "last_updated": "2026-12-09T21:32:52.292920+00:00",
   "event_history": [
     {
       "timestamp": "2026-11-26T22:33:18.399665+00:00",
@@ -164,6 +174,16 @@
       "timestamp": "2026-11-30T19:45:29.393962+00:00",
       "change": "stock added",
       "detail": "HDFCBANK (INDIRECT)"
+    },
+    {
+      "timestamp": "2026-12-09T21:32:52.292897+00:00",
+      "change": "sources added",
+      "detail": "ANI News"
+    },
+    {
+      "timestamp": "2026-12-09T21:32:52.292916+00:00",
+      "change": "direction changed",
+      "detail": "TMB UNCERTAIN -> NEUTRAL"
     }
   ],
   "price_reaction": {}

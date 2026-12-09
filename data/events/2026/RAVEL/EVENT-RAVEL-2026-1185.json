@@ -9,39 +9,47 @@
   "stocks": {
     "RAVEL": {
       "ticker": "RAVEL",
-      "relationship": "SECTOR",
+      "relationship": "INDIRECT",
       "impact_score": 0,
       "impact_band": "NOISE",
-      "direction": "NEUTRAL",
-      "confidence": 0.28,
-      "business_impacts": [],
+      "direction": "UNCERTAIN",
+      "confidence": 0.41,
+      "business_impacts": [
+        "INPUT_COST"
+      ],
       "time_horizon": "UNKNOWN",
       "exposures": [
         {
-          "exposure_type": "INDUSTRY",
-          "term": "premium beauty",
-          "relationship": "SECTOR",
-          "weight": 1.5,
-          "detail": ""
+          "exposure_type": "COMMODITY",
+          "term": "fragrance",
+          "relationship": "INDIRECT",
+          "weight": 3.0,
+          "detail": "input commodity; in headline"
+        },
+        {
+          "exposure_type": "GEOGRAPHY",
+          "term": "India",
+          "relationship": "WEAK",
+          "weight": 0.7,
+          "detail": "in headline"
         }
       ],
       "score_reasons": [
-        "+1 Industry-level relevance",
-        "-3 Passing mention without a quantified development",
+        "+2 Indirect but real exposure",
         "-2 Single unverified source"
       ],
       "direction_reasons": [
-        "No company-specific directional signal"
+        "No clear directional signal in the available text"
       ],
       "confidence_reasons": [
         "best source quality 3/10",
-        "sector relationship",
-        "no quantified financial implication"
+        "indirect relationship",
+        "financial implication is quantified"
       ],
       "watch_next": [
-        "confirmation from an official or company source"
+        "fragrance over the next few weeks"
       ],
-      "why_it_matters": "This is industry-level news rather than company news via its industry exposure to premium beauty. Classified as other.",
+      "why_it_matters": "This reaches the company indirectly via its commodity, geography exposure to fragrance, and India. The parts of the business most likely touched are input cost. Classified as other.",
       "ai_analysis": null
     }
   },
@@ -75,16 +83,26 @@
       "published": "2026-12-03T17:44:01+00:00",
       "is_official": false,
       "quality": 3
+    },
+    {
+      "title": "IFF to Invest $9.3 Million in New Fragrance Center in India",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQLU9tMVN3bUtfTVh5T0RyeGpINUplLU4zenNoSmpVRDFVMFktWEQ0eWtESGRrWHMwdV8wa3ZvOEIxUkxCOTFUdmotUXRnTWJ0YlQ1ek5uLVNyWlRldUJLcjd4Snl1Ml9vOGVVWEN3ZXRkTmpRQzBya3lIV2daQ2lVMmtoS1FrRmVNblJkWU5YSzJVcEVWcDBGOGhxc0p3SDZ3amlDdlRn",
+      "source_name": "Modaes",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-09T01:53:20+00:00",
+      "is_official": false,
+      "quality": 3
     }
   ],
-  "article_count": 3,
+  "article_count": 4,
   "source_count": 1,
   "primary_source": "Business Wire",
   "cluster_key": "RAVEL|OTHER|center-creative-iff-mumbai-opens-scent",
   "is_international": false,
   "tags": [],
   "first_seen": "2026-12-03T07:57:19.549958+00:00",
-  "last_updated": "2026-12-04T15:26:02.017393+00:00",
+  "last_updated": "2026-12-09T21:31:54.195104+00:00",
   "event_history": [
     {
       "timestamp": "2026-12-03T07:57:19.550040+00:00",
@@ -110,6 +128,16 @@
       "timestamp": "2026-12-04T15:26:02.017388+00:00",
       "change": "direction changed",
       "detail": "RAVEL NEGATIVE -> NEUTRAL"
+    },
+    {
+      "timestamp": "2026-12-09T21:31:54.195080+00:00",
+      "change": "sources added",
+      "detail": "Modaes"
+    },
+    {
+      "timestamp": "2026-12-09T21:31:54.195100+00:00",
+      "change": "direction changed",
+      "detail": "RAVEL NEUTRAL -> UNCERTAIN"
     }
   ],
   "price_reaction": {}

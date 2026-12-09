@@ -54,23 +54,14 @@
     },
     "HDFCBANK": {
       "ticker": "HDFCBANK",
-      "relationship": "INDIRECT",
-      "impact_score": 0,
+      "relationship": "DIRECT",
+      "impact_score": 1,
       "impact_band": "NOISE",
-      "direction": "NEGATIVE",
+      "direction": "UNCERTAIN",
       "confidence": 0.3,
-      "business_impacts": [
-        "COMPETITION"
-      ],
+      "business_impacts": [],
       "time_horizon": "UNKNOWN",
       "exposures": [
-        {
-          "exposure_type": "COMPETITOR",
-          "term": "Axis Bank",
-          "relationship": "INDIRECT",
-          "weight": 2.5,
-          "detail": "in headline"
-        },
         {
           "exposure_type": "GEOGRAPHY",
           "term": "India",
@@ -80,21 +71,24 @@
         }
       ],
       "score_reasons": [
-        "+2 Indirect but real exposure",
+        "+5 Direct company event",
+        "+2 Company appears in the headline",
+        "-4 Opinion, preview or stock-tip piece",
         "-2 Single unverified source"
       ],
       "direction_reasons": [
-        "a competitor (Axis Bank) is doing well"
+        "No clear directional signal in the available text"
       ],
       "confidence_reasons": [
         "best source quality 3/10",
-        "indirect relationship",
-        "no quantified financial implication"
+        "direct relationship",
+        "no quantified financial implication",
+        "opinion piece"
       ],
       "watch_next": [
-        "Axis Bank's follow-up announcements"
+        "confirmation from an official or company source"
       ],
-      "why_it_matters": "This reaches the company indirectly via its competitor, geography exposure to Axis Bank, and India. The parts of the business most likely touched are competition. Classified as other.",
+      "why_it_matters": "This is news about the company itself. Classified as other.",
       "ai_analysis": null
     }
   },
@@ -118,16 +112,26 @@
       "published": "2026-11-19T13:01:00+00:00",
       "is_official": false,
       "quality": 3
+    },
+    {
+      "title": "HDFC Bank Postal Ballot 2026: Key Resolutions Explained",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNODBFMmw0NmdZbXNCcHh4MV9xNUxQV1pOMnBaaHlQbml1YURFSDlfM0xOMEdsUGNGX09DLXJ3dERxYW5QbjY5SEctaXRxWEt5S2RQemdQRE50UkZNbjZwVmRHbTJEWGR0T1RrYkJoYlE0RmMwemRCeWFfMnh5dm1teXdKelYtekloTjBVYjExdF81ZEVxdlVMTWNzeDA5TWhobmFhb2NkaTN6VEFPT0VteHhLZFlTZmFuSGFLaW9Cd1RaLTlzWXc",
+      "source_name": "Kalkine India",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-09T10:38:00+00:00",
+      "is_official": false,
+      "quality": 3
     }
   ],
-  "article_count": 2,
+  "article_count": 3,
   "source_count": 1,
   "primary_source": "Kalkine India",
   "cluster_key": "HDFCBANK+TMB|OTHER|2026-axis-ballot-bank-director-postal",
   "is_international": false,
   "tags": [],
   "first_seen": "2026-11-18T16:01:35.224440+00:00",
-  "last_updated": "2026-11-19T16:22:38.538071+00:00",
+  "last_updated": "2026-12-09T21:32:40.127353+00:00",
   "event_history": [
     {
       "timestamp": "2026-11-18T16:01:35.224508+00:00",
@@ -143,6 +147,16 @@
       "timestamp": "2026-11-19T16:22:38.538067+00:00",
       "change": "direction changed",
       "detail": "TMB NEGATIVE -> UNCERTAIN"
+    },
+    {
+      "timestamp": "2026-12-09T21:32:40.127329+00:00",
+      "change": "sources added",
+      "detail": "Kalkine India"
+    },
+    {
+      "timestamp": "2026-12-09T21:32:40.127349+00:00",
+      "change": "impact raised",
+      "detail": "HDFCBANK 0 -> 1"
     }
   ],
   "price_reaction": {}

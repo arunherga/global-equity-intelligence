@@ -53,15 +53,13 @@
     },
     "HDFCBANK": {
       "ticker": "HDFCBANK",
-      "relationship": "DIRECT",
-      "impact_score": 9,
-      "impact_band": "HIGH",
-      "direction": "UNCERTAIN",
-      "confidence": 0.4,
-      "business_impacts": [
-        "REGULATION"
-      ],
-      "time_horizon": "MEDIUM_TERM",
+      "relationship": "SECTOR",
+      "impact_score": 0,
+      "impact_band": "NOISE",
+      "direction": "NEUTRAL",
+      "confidence": 0.28,
+      "business_impacts": [],
+      "time_horizon": "UNKNOWN",
       "exposures": [
         {
           "exposure_type": "INDUSTRY",
@@ -72,26 +70,22 @@
         }
       ],
       "score_reasons": [
-        "+5 Direct company event",
-        "+4 Regulatory or legal action",
-        "+2 Company appears in the headline",
+        "+1 Industry-level relevance",
+        "-3 Passing mention without a quantified development",
         "-2 Single unverified source"
       ],
       "direction_reasons": [
-        "No clear directional signal in the available text"
+        "No company-specific directional signal"
       ],
       "confidence_reasons": [
         "best source quality 3/10",
-        "direct relationship",
+        "sector relationship",
         "no quantified financial implication"
       ],
       "watch_next": [
-        "formal order or circular text",
-        "compliance deadline",
-        "company response or clarification",
-        "precedent for peers"
+        "confirmation from an official or company source"
       ],
-      "why_it_matters": "This is news about the company itself. The parts of the business most likely touched are regulation. Classified as regulatory.",
+      "why_it_matters": "This is industry-level news rather than company news via its industry exposure to UPI transactions. Classified as other.",
       "ai_analysis": null
     }
   },
@@ -295,16 +289,26 @@
       "published": "2026-12-07T11:47:29+00:00",
       "is_official": false,
       "quality": 3
+    },
+    {
+      "title": "No more SMS alerts for UPI transactions below Rs 500",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOM2dkVkgzbVQ5WGVIZ0M3czV1eE9KU1lzMldiSzAxM2FrTW11SDlDYXRCVC1ncVpPTVpHcU5YQTNZcTZDaC1xUWFSOWpGa0ZSYW9TWkZJcTJzeTZrTXNQNWFaZl8xd0hQMGQ1cEtBcVpYZDlmdDVQSXhobkN3dE9vRjk2OG5nOWpqdUMxMXQ1VGF1eEFMOGw5dnlMbEZiMlE",
+      "source_name": "Udayavani",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-09T08:50:46+00:00",
+      "is_official": false,
+      "quality": 3
     }
   ],
-  "article_count": 20,
+  "article_count": 21,
   "source_count": 2,
   "primary_source": "Livemint Companies",
   "cluster_key": "HDFCBANK+TMB|OTHER|alerts-bank-hdfc-payments-sms-upi",
   "is_international": false,
   "tags": [],
   "first_seen": "2026-11-27T16:56:30.637320+00:00",
-  "last_updated": "2026-12-07T20:17:35.752775+00:00",
+  "last_updated": "2026-12-09T21:32:24.917900+00:00",
   "event_history": [
     {
       "timestamp": "2026-11-27T16:56:30.637398+00:00",
@@ -375,6 +379,16 @@
       "timestamp": "2026-12-07T20:17:35.752755+00:00",
       "change": "sources added",
       "detail": "Livemint, The Financial Express, The Pioneer"
+    },
+    {
+      "timestamp": "2026-12-09T21:32:24.917878+00:00",
+      "change": "sources added",
+      "detail": "Udayavani"
+    },
+    {
+      "timestamp": "2026-12-09T21:32:24.917896+00:00",
+      "change": "direction changed",
+      "detail": "HDFCBANK UNCERTAIN -> NEUTRAL"
     }
   ],
   "price_reaction": {}

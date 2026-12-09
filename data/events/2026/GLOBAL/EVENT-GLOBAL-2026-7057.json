@@ -10,10 +10,10 @@
     "JKIPL": {
       "ticker": "JKIPL",
       "relationship": "INDIRECT_STRONG",
-      "impact_score": 3,
-      "impact_band": "LOW",
-      "direction": "NEGATIVE",
-      "confidence": 0.35,
+      "impact_score": 0,
+      "impact_band": "NOISE",
+      "direction": "POSITIVE",
+      "confidence": 0.2,
       "business_impacts": [
         "PRICING",
         "INPUT_COST"
@@ -31,15 +31,17 @@
       "score_reasons": [
         "+3 Close, specific exposure to this company",
         "+2 Movement in a relevant commodity",
+        "-3 Speculative or unconfirmed report",
         "-2 Single unverified source"
       ],
       "direction_reasons": [
-        "diesel prices is an input cost and is moving up"
+        "diesel prices is an input cost and is moving down"
       ],
       "confidence_reasons": [
         "best source quality 3/10",
         "indirect strong relationship",
-        "no quantified financial implication"
+        "no quantified financial implication",
+        "speculative language"
       ],
       "watch_next": [
         "whether the price move persists",
@@ -53,10 +55,10 @@
     "COALINDIA": {
       "ticker": "COALINDIA",
       "relationship": "INDIRECT_STRONG",
-      "impact_score": 3,
-      "impact_band": "LOW",
-      "direction": "NEGATIVE",
-      "confidence": 0.35,
+      "impact_score": 0,
+      "impact_band": "NOISE",
+      "direction": "POSITIVE",
+      "confidence": 0.2,
       "business_impacts": [
         "PRICING",
         "INPUT_COST"
@@ -74,15 +76,17 @@
       "score_reasons": [
         "+3 Close, specific exposure to this company",
         "+2 Movement in a relevant commodity",
+        "-3 Speculative or unconfirmed report",
         "-2 Single unverified source"
       ],
       "direction_reasons": [
-        "diesel prices is an input cost and is moving up"
+        "diesel prices is an input cost and is moving down"
       ],
       "confidence_reasons": [
         "best source quality 3/10",
         "indirect strong relationship",
-        "no quantified financial implication"
+        "no quantified financial implication",
+        "speculative language"
       ],
       "watch_next": [
         "whether the price move persists",
@@ -96,10 +100,10 @@
     "ASHOKA": {
       "ticker": "ASHOKA",
       "relationship": "INDIRECT_STRONG",
-      "impact_score": 3,
-      "impact_band": "LOW",
-      "direction": "NEGATIVE",
-      "confidence": 0.35,
+      "impact_score": 0,
+      "impact_band": "NOISE",
+      "direction": "POSITIVE",
+      "confidence": 0.2,
       "business_impacts": [
         "PRICING",
         "INPUT_COST"
@@ -117,15 +121,17 @@
       "score_reasons": [
         "+3 Close, specific exposure to this company",
         "+2 Movement in a relevant commodity",
+        "-3 Speculative or unconfirmed report",
         "-2 Single unverified source"
       ],
       "direction_reasons": [
-        "diesel prices is an input cost and is moving up"
+        "diesel prices is an input cost and is moving down"
       ],
       "confidence_reasons": [
         "best source quality 3/10",
         "indirect strong relationship",
-        "no quantified financial implication"
+        "no quantified financial implication",
+        "speculative language"
       ],
       "watch_next": [
         "whether the price move persists",
@@ -167,16 +173,26 @@
       "published": "2026-11-30T12:26:58+00:00",
       "is_official": false,
       "quality": 3
+    },
+    {
+      "title": "Petrol and diesel prices could drop again in January",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOSFdsQkkwX2xrcm5tMDJXb0ZiV0VWSXI1aGZTTmRpTDFhbjQzLTBzVk5iNWhudWxzT1ZWZ1c5TlctTWlRRmxiVkNpa2Z1ci1JRFNKWkRmalRYTGE1d1lRdXJsdXl1Q2hXQ0NFb0xEYzdqVEFzUWQ3aU9YNlRWWDd6bA",
+      "source_name": "EWN",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-08T22:48:13+00:00",
+      "is_official": false,
+      "quality": 3
     }
   ],
-  "article_count": 3,
+  "article_count": 4,
   "source_count": 1,
   "primary_source": "Trans.INFO",
   "cluster_key": "ASHOKA+COALINDIA+JKIPL|COMMODITY|diesel-fall-half-petrol-price-speed",
   "is_international": false,
   "tags": [],
   "first_seen": "2026-11-18T16:03:14.514354+00:00",
-  "last_updated": "2026-11-30T19:46:52.082862+00:00",
+  "last_updated": "2026-12-09T21:31:44.047533+00:00",
   "event_history": [
     {
       "timestamp": "2026-11-18T16:03:14.514445+00:00",
@@ -207,6 +223,26 @@
       "timestamp": "2026-11-30T19:46:52.082858+00:00",
       "change": "direction changed",
       "detail": "ASHOKA POSITIVE -> NEGATIVE"
+    },
+    {
+      "timestamp": "2026-12-09T21:31:44.047500+00:00",
+      "change": "sources added",
+      "detail": "EWN"
+    },
+    {
+      "timestamp": "2026-12-09T21:31:44.047521+00:00",
+      "change": "direction changed",
+      "detail": "JKIPL NEGATIVE -> POSITIVE"
+    },
+    {
+      "timestamp": "2026-12-09T21:31:44.047526+00:00",
+      "change": "direction changed",
+      "detail": "COALINDIA NEGATIVE -> POSITIVE"
+    },
+    {
+      "timestamp": "2026-12-09T21:31:44.047530+00:00",
+      "change": "direction changed",
+      "detail": "ASHOKA NEGATIVE -> POSITIVE"
     }
   ],
   "price_reaction": {}

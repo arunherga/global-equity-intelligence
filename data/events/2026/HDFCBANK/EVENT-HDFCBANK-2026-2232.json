@@ -11,15 +11,14 @@
     "TMB": {
       "ticker": "TMB",
       "relationship": "INDIRECT",
-      "impact_score": 0,
+      "impact_score": 1,
       "impact_band": "NOISE",
       "direction": "UNCERTAIN",
-      "confidence": 0.3,
+      "confidence": 0.44,
       "business_impacts": [
-        "MANAGEMENT",
         "COMPETITION"
       ],
-      "time_horizon": "LONG_TERM",
+      "time_horizon": "UNKNOWN",
       "exposures": [
         {
           "exposure_type": "COMPETITOR",
@@ -31,23 +30,20 @@
       ],
       "score_reasons": [
         "+2 Indirect but real exposure",
-        "-2 Single unverified source"
+        "-1 Single source, unconfirmed"
       ],
       "direction_reasons": [
-        "MANAGEMENT_CHANGE cuts both ways — growth against capital, cost or execution risk"
+        "No clear directional signal in the available text"
       ],
       "confidence_reasons": [
-        "best source quality 3/10",
+        "best source quality 7/10",
         "indirect relationship",
         "no quantified financial implication"
       ],
       "watch_next": [
-        "reason for the change",
-        "successor's background",
-        "further exits",
         "HDFC Bank's follow-up announcements"
       ],
-      "why_it_matters": "This reaches the company indirectly via its competitor exposure to HDFC Bank. The parts of the business most likely touched are management, competition. Classified as management change.",
+      "why_it_matters": "This reaches the company indirectly via its competitor exposure to HDFC Bank. The parts of the business most likely touched are competition. Classified as other.",
       "ai_analysis": null
     },
     "HDFCBANK": {
@@ -123,16 +119,46 @@
       "published": "2026-12-07T17:53:00+00:00",
       "is_official": false,
       "quality": 3
+    },
+    {
+      "title": "Who is Rakesh Singh? Meet top executive who has quit HDFC Bank in first major senior management exit under Anup Bagchi",
+      "url": "https://www.livemint.com/companies/people/who-is-rakesh-singh-meet-top-executive-who-has-quit-hdfc-bank-in-first-major-senior-management-exit-under-anup-bagchi-11796745468874.html",
+      "source_name": "Livemint Companies",
+      "source_domain": "livemint.com",
+      "source_type": "established_newspaper",
+      "published": "2026-12-08T16:38:37+00:00",
+      "is_official": false,
+      "quality": 7
+    },
+    {
+      "title": "HDFC Bank Stock Price Slips as Senior Executive Rakesh Singh Resigns After 15 Years Amid Leadership Changes",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNdlN6Nkp2Z2lkdzBRSE55VFlEQVRIRy1EckpJbEtxNE5kSmpTWEl3WjZTenZpbm1GZlBJTXk0Y01JVTJPTWo0SEVrTnNhTVJqQXdSOXo1cGxYOGp3ZGZ1WS1VUDJBNVNoeUpjRGtFZnRiNzcyNkN2MWRlMDRZQ2xiV3BDc0ppR0Z0alpMajNCT0g3WDZsb3FocWhkZHJ5QmluQnNySnVBNVdRdzF1Sl9iRWtzcjNtdUh5aEd0SVRDeURtRHdJemJydmNDZU9OZXVBY2FYVHlTcm94Nndp",
+      "source_name": "Kotak Neo",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-09T05:12:35+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "HDFC Bank’s Rakesh Singh resigns, to leave in Feb",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOMFowaWVoXzFTUVpGTXAyVGhzZWhOODlVV3J2dktwdDBSNDFTZ01XR0hWREpQQkRkRjhqVW9ra255SnBnTTNyejc5aTJyaF8tcUZ6VmZjMkIxendlNkI2djVobTU2QkhXc3d0dG5lcUNpQThVeXI0ckV3Z3lLN09XVTZfNTAwMWhmUmI1Q0R5U211UQ",
+      "source_name": "The Shillong Times",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-09T01:26:28+00:00",
+      "is_official": false,
+      "quality": 3
     }
   ],
-  "article_count": 2,
-  "source_count": 1,
+  "article_count": 5,
+  "source_count": 2,
   "primary_source": "scanx.trade",
   "cluster_key": "HDFCBANK+TMB|MANAGEMENT_CHANGE|bank-hdfc-management-personnel-rakesh-senior",
   "is_international": false,
   "tags": [],
   "first_seen": "2026-12-07T20:07:45.264968+00:00",
-  "last_updated": "2026-12-08T03:11:38.543558+00:00",
+  "last_updated": "2026-12-09T21:31:52.044091+00:00",
   "event_history": [
     {
       "timestamp": "2026-12-07T20:07:45.265045+00:00",
@@ -153,6 +179,21 @@
       "timestamp": "2026-12-08T03:11:38.543550+00:00",
       "change": "categories added",
       "detail": "OTHER"
+    },
+    {
+      "timestamp": "2026-12-09T21:31:28.033840+00:00",
+      "change": "sources added",
+      "detail": "Livemint Companies"
+    },
+    {
+      "timestamp": "2026-12-09T21:31:28.033861+00:00",
+      "change": "impact raised",
+      "detail": "TMB 0 -> 1"
+    },
+    {
+      "timestamp": "2026-12-09T21:31:52.044071+00:00",
+      "change": "sources added",
+      "detail": "Kotak Neo, The Shillong Times"
     }
   ],
   "price_reaction": {}

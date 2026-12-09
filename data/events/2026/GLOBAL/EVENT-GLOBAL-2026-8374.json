@@ -279,29 +279,29 @@
     },
     "TMB": {
       "ticker": "TMB",
-      "relationship": "INDIRECT",
-      "impact_score": 0,
+      "relationship": "INDIRECT_STRONG",
+      "impact_score": 1,
       "impact_band": "NOISE",
       "direction": "UNCERTAIN",
-      "confidence": 0.41,
+      "confidence": 0.46,
       "business_impacts": [
         "REVENUE",
-        "MARGIN"
+        "MARGIN",
+        "COMPETITION"
       ],
       "time_horizon": "IMMEDIATE",
       "exposures": [
         {
-          "exposure_type": "REGULATION",
-          "term": "NSE",
+          "exposure_type": "COMPETITOR",
+          "term": "Axis Bank",
           "relationship": "INDIRECT",
-          "weight": 2.3,
+          "weight": 2.5,
           "detail": "in headline"
         }
       ],
       "score_reasons": [
-        "+2 Indirect but real exposure",
+        "+3 Close, specific exposure to this company",
         "+2 Earnings or guidance at a related company",
-        "-2 Weak indirect connection",
         "-2 Scheduled disclosure with no surprise",
         "-2 Single unverified source"
       ],
@@ -310,7 +310,7 @@
       ],
       "confidence_reasons": [
         "best source quality 3/10",
-        "indirect relationship",
+        "indirect strong relationship",
         "financial implication is quantified"
       ],
       "watch_next": [
@@ -319,7 +319,7 @@
         "order book or loan book disclosure",
         "any guidance change"
       ],
-      "why_it_matters": "This reaches the company indirectly via its regulation exposure to NSE. The parts of the business most likely touched are revenue, margin. Classified as earnings.",
+      "why_it_matters": "This reaches the company through a close, specific exposure via its competitor exposure to Axis Bank. The parts of the business most likely touched are revenue, margin, competition. Classified as earnings.",
       "ai_analysis": null
     },
     "SUPRIYA": {
@@ -369,29 +369,29 @@
     },
     "HDFCBANK": {
       "ticker": "HDFCBANK",
-      "relationship": "INDIRECT",
-      "impact_score": 0,
+      "relationship": "INDIRECT_STRONG",
+      "impact_score": 1,
       "impact_band": "NOISE",
       "direction": "UNCERTAIN",
-      "confidence": 0.41,
+      "confidence": 0.46,
       "business_impacts": [
         "REVENUE",
-        "MARGIN"
+        "MARGIN",
+        "COMPETITION"
       ],
       "time_horizon": "IMMEDIATE",
       "exposures": [
         {
-          "exposure_type": "REGULATION",
-          "term": "NSE",
+          "exposure_type": "COMPETITOR",
+          "term": "Axis Bank",
           "relationship": "INDIRECT",
-          "weight": 2.3,
+          "weight": 2.5,
           "detail": "in headline"
         }
       ],
       "score_reasons": [
-        "+2 Indirect but real exposure",
+        "+3 Close, specific exposure to this company",
         "+2 Earnings or guidance at a related company",
-        "-2 Weak indirect connection",
         "-2 Scheduled disclosure with no surprise",
         "-2 Single unverified source"
       ],
@@ -400,7 +400,7 @@
       ],
       "confidence_reasons": [
         "best source quality 3/10",
-        "indirect relationship",
+        "indirect strong relationship",
         "financial implication is quantified"
       ],
       "watch_next": [
@@ -409,7 +409,7 @@
         "order book or loan book disclosure",
         "any guidance change"
       ],
-      "why_it_matters": "This reaches the company indirectly via its regulation exposure to NSE. The parts of the business most likely touched are revenue, margin. Classified as earnings.",
+      "why_it_matters": "This reaches the company through a close, specific exposure via its competitor exposure to Axis Bank. The parts of the business most likely touched are revenue, margin, competition. Classified as earnings.",
       "ai_analysis": null
     },
     "ASHOKA": {
@@ -478,16 +478,26 @@
       "published": "2026-12-04T20:37:51+00:00",
       "is_official": false,
       "quality": 3
+    },
+    {
+      "title": "Axis Bank Q2FY27 Results: Net profit up 37.7% YoY to ₹7,665.90 crore",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQUWxnZlpyTmFNWDhKTmIzSjBYMWFySXczQl90TFE3QXdDTnNPS21tM3hjWGw0T09Kd3JXT2hzQ184MzVIYU00Tlprcy1VQzhIb2RFY3dCSVZrZnphMmhWZ0RwMTRCZElObk9FS2d3d1l3RTVkRkYyMi0wQzU0UXVvSGtvSTV1MWR6VnpORnNLOHp2ZTBqZ212RFNxTzJaQnFXTmV5NEFwVGExZEVLUm9NcFl4RTlfYVlHbk5n",
+      "source_name": "scanx.trade",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-09T11:50:47+00:00",
+      "is_official": false,
+      "quality": 3
     }
   ],
-  "article_count": 2,
+  "article_count": 3,
   "source_count": 1,
   "primary_source": "scanx.trade",
   "cluster_key": "ASHOKA+COALINDIA+FRESHARA+HDFCBANK+JKIPL+KSOLVES+MSTCLTD+SUPRIYA+TMB+WAAREEENER|EARNINGS|net-nse-profit-q2fy27-results-rise",
   "is_international": false,
   "tags": [],
   "first_seen": "2026-11-28T15:51:01.131163+00:00",
-  "last_updated": "2026-12-05T16:03:46.316529+00:00",
+  "last_updated": "2026-12-09T21:32:47.407416+00:00",
   "event_history": [
     {
       "timestamp": "2026-11-28T15:51:01.131245+00:00",
@@ -503,6 +513,21 @@
       "timestamp": "2026-12-05T16:03:46.316524+00:00",
       "change": "impact raised",
       "detail": "WAAREEENER 0 -> 1"
+    },
+    {
+      "timestamp": "2026-12-09T21:32:47.407379+00:00",
+      "change": "sources added",
+      "detail": "scanx.trade"
+    },
+    {
+      "timestamp": "2026-12-09T21:32:47.407408+00:00",
+      "change": "impact raised",
+      "detail": "TMB 0 -> 1"
+    },
+    {
+      "timestamp": "2026-12-09T21:32:47.407413+00:00",
+      "change": "impact raised",
+      "detail": "HDFCBANK 0 -> 1"
     }
   ],
   "price_reaction": {}
