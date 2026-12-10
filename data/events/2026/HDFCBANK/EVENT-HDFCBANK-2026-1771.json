@@ -47,11 +47,11 @@
     },
     "HDFCBANK": {
       "ticker": "HDFCBANK",
-      "relationship": "DIRECT",
-      "impact_score": 5,
-      "impact_band": "RELEVANT",
-      "direction": "UNCERTAIN",
-      "confidence": 0.4,
+      "relationship": "SECTOR",
+      "impact_score": 0,
+      "impact_band": "NOISE",
+      "direction": "NEUTRAL",
+      "confidence": 0.28,
       "business_impacts": [],
       "time_horizon": "UNKNOWN",
       "exposures": [
@@ -64,22 +64,22 @@
         }
       ],
       "score_reasons": [
-        "+5 Direct company event",
-        "+2 Company appears in the headline",
+        "+1 Industry-level relevance",
+        "-3 Passing mention without a quantified development",
         "-2 Single unverified source"
       ],
       "direction_reasons": [
-        "No clear directional signal in the available text"
+        "No company-specific directional signal"
       ],
       "confidence_reasons": [
         "best source quality 3/10",
-        "direct relationship",
+        "sector relationship",
         "no quantified financial implication"
       ],
       "watch_next": [
         "confirmation from an official or company source"
       ],
-      "why_it_matters": "This is news about the company itself. Classified as other.",
+      "why_it_matters": "This is industry-level news rather than company news via its product exposure to credit cards. Classified as other.",
       "ai_analysis": null
     }
   },
@@ -93,21 +93,41 @@
       "published": "2026-11-19T04:51:40+00:00",
       "is_official": false,
       "quality": 3
+    },
+    {
+      "title": "Can You Pay For A Car With A Credit Card?",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNNXNTYVF6RXdpa2RmUkxPQTgxYnd2aW9KeWc0UjU2NlNRWkd1YWcxeVRYdGZoWUZVRlZ1Nm1UNGk4Z1NtVkFzckkzcmxqY0xZbXBTV25fVnZzcU8ySXBmamJvbVhTWmdXNGVyTDVmRGlOcENRd2NpNXBQcm9LazFuT0p0dFlvUQ",
+      "source_name": "Forbes",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-09T19:09:00+00:00",
+      "is_official": false,
+      "quality": 3
     }
   ],
-  "article_count": 1,
+  "article_count": 2,
   "source_count": 1,
   "primary_source": "Livemint",
   "cluster_key": "HDFCBANK+TMB|OTHER|bank-card-credit-hdfc-icici-rise",
   "is_international": false,
   "tags": [],
   "first_seen": "2026-11-19T16:03:37.060294+00:00",
-  "last_updated": "2026-11-19T16:03:37.060372+00:00",
+  "last_updated": "2026-12-10T04:20:35.116810+00:00",
   "event_history": [
     {
       "timestamp": "2026-11-19T16:03:37.060363+00:00",
       "change": "created",
       "detail": "1 source(s) from 1 domain(s)"
+    },
+    {
+      "timestamp": "2026-12-10T04:20:35.116783+00:00",
+      "change": "sources added",
+      "detail": "Forbes"
+    },
+    {
+      "timestamp": "2026-12-10T04:20:35.116804+00:00",
+      "change": "direction changed",
+      "detail": "HDFCBANK UNCERTAIN -> NEUTRAL"
     }
   ],
   "price_reaction": {}

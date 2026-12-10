@@ -6,7 +6,8 @@
   "event_types": [
     "INTEREST_RATE",
     "CURRENCY",
-    "MACRO"
+    "MACRO",
+    "OTHER"
   ],
   "stocks": {
     "TMB": {
@@ -14,14 +15,10 @@
       "relationship": "INDIRECT",
       "impact_score": 0,
       "impact_band": "NOISE",
-      "direction": "MIXED",
+      "direction": "UNCERTAIN",
       "confidence": 0.3,
-      "business_impacts": [
-        "MARGIN",
-        "DEMAND",
-        "REVENUE"
-      ],
-      "time_horizon": "SHORT_TERM",
+      "business_impacts": [],
+      "time_horizon": "UNKNOWN",
       "exposures": [
         {
           "exposure_type": "REGULATION",
@@ -29,28 +26,15 @@
           "relationship": "INDIRECT",
           "weight": 2.3,
           "detail": "in headline"
-        },
-        {
-          "exposure_type": "INDUSTRY",
-          "term": "RBI monetary policy",
-          "relationship": "SECTOR",
-          "weight": 2.0,
-          "detail": "in headline"
-        },
-        {
-          "exposure_type": "INDUSTRY",
-          "term": "repo rate",
-          "relationship": "SECTOR",
-          "weight": 2.0,
-          "detail": "in headline"
         }
       ],
       "score_reasons": [
         "+2 Indirect but real exposure",
+        "-2 Weak indirect connection",
         "-2 Single unverified source"
       ],
       "direction_reasons": [
-        "rate moves hit margins and credit demand in opposite directions"
+        "No clear directional signal in the available text"
       ],
       "confidence_reasons": [
         "best source quality 3/10",
@@ -58,12 +42,9 @@
         "no quantified financial implication"
       ],
       "watch_next": [
-        "deposit repricing lag",
-        "loan book mix (fixed versus floating)",
-        "credit demand response",
-        "margin guidance"
+        "confirmation from an official or company source"
       ],
-      "why_it_matters": "This reaches the company indirectly via its industry, regulation exposure to RBI, and RBI monetary policy. The parts of the business most likely touched are margin, demand, revenue. Classified as interest rate.",
+      "why_it_matters": "This reaches the company indirectly via its regulation exposure to RBI. Classified as other.",
       "ai_analysis": null
     },
     "HDFCBANK": {
@@ -71,14 +52,10 @@
       "relationship": "INDIRECT",
       "impact_score": 0,
       "impact_band": "NOISE",
-      "direction": "MIXED",
+      "direction": "UNCERTAIN",
       "confidence": 0.3,
-      "business_impacts": [
-        "MARGIN",
-        "DEMAND",
-        "REVENUE"
-      ],
-      "time_horizon": "SHORT_TERM",
+      "business_impacts": [],
+      "time_horizon": "UNKNOWN",
       "exposures": [
         {
           "exposure_type": "REGULATION",
@@ -86,28 +63,15 @@
           "relationship": "INDIRECT",
           "weight": 2.3,
           "detail": "in headline"
-        },
-        {
-          "exposure_type": "INDUSTRY",
-          "term": "RBI monetary policy",
-          "relationship": "SECTOR",
-          "weight": 2.0,
-          "detail": "in headline"
-        },
-        {
-          "exposure_type": "INDUSTRY",
-          "term": "repo rate",
-          "relationship": "SECTOR",
-          "weight": 2.0,
-          "detail": "in headline"
         }
       ],
       "score_reasons": [
         "+2 Indirect but real exposure",
+        "-2 Weak indirect connection",
         "-2 Single unverified source"
       ],
       "direction_reasons": [
-        "rate moves hit margins and credit demand in opposite directions"
+        "No clear directional signal in the available text"
       ],
       "confidence_reasons": [
         "best source quality 3/10",
@@ -115,12 +79,9 @@
         "no quantified financial implication"
       ],
       "watch_next": [
-        "deposit repricing lag",
-        "loan book mix (fixed versus floating)",
-        "credit demand response",
-        "margin guidance"
+        "confirmation from an official or company source"
       ],
-      "why_it_matters": "This reaches the company indirectly via its industry, regulation exposure to RBI, and RBI monetary policy. The parts of the business most likely touched are margin, demand, revenue. Classified as interest rate.",
+      "why_it_matters": "This reaches the company indirectly via its regulation exposure to RBI. Classified as other.",
       "ai_analysis": null
     }
   },
@@ -204,16 +165,26 @@
       "published": "2026-12-05T18:53:07+00:00",
       "is_official": false,
       "quality": 3
+    },
+    {
+      "title": "These banks have raised FD rates after RBI's repo hike",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQU1JHa1JwdjlQV0tpTXpoUXQ1V3J1d1kwQXRaSEE1YlNmVEctcVB6UFZpc1I0cmNYbXI3RnEtUnd4NUlwYmwtWVlDUHBiRDJZaXFKdUVaUmxLYzduTnItX3hzQXg5LWhyOVdqRy11UEJVMlpTUTR4VkhkWkd2RkZhTy1hdldkRXNOZFdrc01yUENqd3U2VF9wYm80bDJwXzd1NWgzYnR3",
+      "source_name": "NewsBytes",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-09T10:27:51+00:00",
+      "is_official": false,
+      "quality": 3
     }
   ],
-  "article_count": 8,
+  "article_count": 9,
   "source_count": 1,
   "primary_source": "Equitypandit",
   "cluster_key": "HDFCBANK+TMB|CURRENCY+INTEREST_RATE|2026-december-monetary-policy-rbi-repo",
   "is_international": false,
   "tags": [],
   "first_seen": "2026-12-03T07:49:06.869872+00:00",
-  "last_updated": "2026-12-05T21:29:52.612690+00:00",
+  "last_updated": "2026-12-10T04:20:23.599428+00:00",
   "event_history": [
     {
       "timestamp": "2026-12-03T07:49:06.869953+00:00",
@@ -234,6 +205,26 @@
       "timestamp": "2026-12-05T21:29:52.612670+00:00",
       "change": "sources added",
       "detail": "Investment Guru India, TaxGuru"
+    },
+    {
+      "timestamp": "2026-12-10T04:20:23.599387+00:00",
+      "change": "sources added",
+      "detail": "NewsBytes"
+    },
+    {
+      "timestamp": "2026-12-10T04:20:23.599407+00:00",
+      "change": "categories added",
+      "detail": "OTHER"
+    },
+    {
+      "timestamp": "2026-12-10T04:20:23.599416+00:00",
+      "change": "direction changed",
+      "detail": "TMB MIXED -> UNCERTAIN"
+    },
+    {
+      "timestamp": "2026-12-10T04:20:23.599423+00:00",
+      "change": "direction changed",
+      "detail": "HDFCBANK MIXED -> UNCERTAIN"
     }
   ],
   "price_reaction": {}

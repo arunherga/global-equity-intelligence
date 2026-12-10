@@ -5,7 +5,8 @@
   "event_date": "2026-12-09",
   "event_types": [
     "INTEREST_RATE",
-    "COMMODITY"
+    "COMMODITY",
+    "MACRO"
   ],
   "stocks": {
     "KSOLVES": {
@@ -56,48 +57,63 @@
     },
     "TMB": {
       "ticker": "TMB",
-      "relationship": "MACRO",
-      "impact_score": 0,
-      "impact_band": "NOISE",
+      "relationship": "INDIRECT",
+      "impact_score": 4,
+      "impact_band": "LOW",
       "direction": "MIXED",
-      "confidence": 0.26,
+      "confidence": 0.3,
       "business_impacts": [
-        "MARGIN",
-        "DEMAND",
         "PRICING",
-        "INPUT_COST"
+        "INPUT_COST",
+        "MARGIN",
+        "DEMAND"
       ],
       "time_horizon": "SHORT_TERM",
       "exposures": [
+        {
+          "exposure_type": "COMMODITY",
+          "term": "gold prices",
+          "relationship": "INDIRECT",
+          "weight": 2.5,
+          "detail": "throughput commodity; in headline"
+        },
         {
           "exposure_type": "MACRO",
           "term": "Federal Reserve",
           "relationship": "MACRO",
           "weight": 1.5,
           "detail": "in headline"
+        },
+        {
+          "exposure_type": "MACRO",
+          "term": "interest rates",
+          "relationship": "MACRO",
+          "weight": 1.5,
+          "detail": "in headline"
         }
       ],
       "score_reasons": [
-        "+1 Economy-wide relevance",
+        "+2 Indirect but real exposure",
+        "+2 Movement in a relevant commodity",
         "+2 International market development",
-        "-3 Passing mention without a quantified development",
         "-2 Single unverified source"
       ],
       "direction_reasons": [
-        "rate moves hit margins and credit demand in opposite directions"
+        "rate moves hit margins and credit demand in opposite directions",
+        "gold prices is handled rather than bought or sold; volume matters more than price"
       ],
       "confidence_reasons": [
         "best source quality 3/10",
-        "macro relationship",
+        "indirect relationship",
         "no quantified financial implication"
       ],
       "watch_next": [
-        "deposit repricing lag",
-        "loan book mix (fixed versus floating)",
-        "credit demand response",
-        "margin guidance"
+        "whether the price move persists",
+        "contract repricing lag",
+        "inventory position",
+        "hedging disclosure"
       ],
-      "why_it_matters": "This is an economy-wide development the company shares with others via its macro exposure to Federal Reserve. The parts of the business most likely touched are margin, demand, pricing. Classified as interest rate.",
+      "why_it_matters": "This reaches the company indirectly via its commodity, macro exposure to gold prices, and Federal Reserve. The parts of the business most likely touched are pricing, input cost, margin. Classified as commodity.",
       "ai_analysis": null
     },
     "HDFCBANK": {
@@ -177,21 +193,86 @@
       "published": "2026-12-09T08:40:45+00:00",
       "is_official": false,
       "quality": 3
+    },
+    {
+      "title": "Federal Reserve Raises US Interest Rates, Signals More Hikes Ahead",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1zT003RVotb1NWR2ZkVkhYN0pnTWEzMXk0WGlJS2sxbHpmTVlOSmZqdnFKTUJFVzIwOXBqbGJxZGxSRmVjdkwzemtCUFZkM1N4MnpmTjdxOTV4SkJPYlNEZTZocW9qZDNWUlJ6TjJuN2lpZUV2M2tlajBqUjlYUQ",
+      "source_name": "Global Banking & Finance Review",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-09T22:14:51+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "Federal Reserve hikes US interest rate and signals further rises likely in 2027",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1ILVprakZaeHRrLUd5UkljRWNJUjBIdl9HV1YzcUdoVVlTVVNhLXBRTmZVa0VXbFBDUVlIX0o2Wmp5eURNUjRUeXVVcUxJbm9JaGNmdlZpSEhIQVE",
+      "source_name": "BBC",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-09T21:02:37+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "Hong Kong Follows Federal Reserve and Raises Interest Rate",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQczJRTndFWXlBN1pZZ01aSE95M0tieXVRUzd6M2s4QjRQMGJXNzl4Y0ZMYml5b3NYNFp0MENIVHM2cVZMZDFMNC1MV2RZQzRjVTBnbVhNRm5rZXgtTkhPNGdWLTJGUjh4MWtybFVZZkxhcUtoeVhYQXJlaFZFbEx4UndQelQtY2EzN2c0OWdXeGNQNllfRlh6RVh0RlFuRWlqOWdyQXdzTWFnVGwta1E",
+      "source_name": "Bloomberg.com",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-09T23:48:38+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "U.S. Federal Reserve raises interest rates, citing persistent inflation",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQLTlhMHZjcFdPbS1ZMldpcFRYWkl5RElnYXpLcUpkR3R2TnI2cG1CRnNPRW92U1REN1c1UmlEYklCVTlPVVI3bVpZU1RJWXNhdV9xTUtXampIMDdQMzBKMS1pSUx1aEhIMHFmN3dzM0EyTm03UzhfY1djZHZLeUVIV0ZOcTRicmdTeWFydlZJY1BaOW9xcUgzeUw5dVVNamNHelEzWdIBpAFBVV95cUxNM0lwOXBPRjFjTmxtTnRNQjg3TndERzhCQnoxd3FMb3ktSGcwN3IxT2hRSWFMZ0RsYkIxY1Q4b2NTaFhaMDNOck0zUmc3OWNETjZCRkdkSlhsUUZMd3l4MG1YazMzNnMyX1lqazFEV0o0OXdVOUxEZlV1OFZ4VG1CRmJ4TnN0VVVSWjVyRms5OHNuMEdvRTZHYXdVUHBUazV2SkNKUg",
+      "source_name": "Qazinform",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-10T03:15:18+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "Will Gold Prices Rise or Fall? US Federal Reserve's Interest Rate Decision Puts Gold Buyers on Alert",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE96QzBqUlctd2NSdTBuaFBjSVpEZkktTjF2T2labDI4dTdIWXR4VVRmUDR5VHpZV2NWUlIzUERjRUZvVDdEeklGVEtjaEl0NUJMMGE5MWxZQk9RZkRYRURLNkVPZDlxcFZhT2tOTlR4WldmQQ",
+      "source_name": "LiveChennai",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-09T05:08:34+00:00",
+      "is_official": false,
+      "quality": 3
     }
   ],
-  "article_count": 3,
+  "article_count": 8,
   "source_count": 1,
   "primary_source": "Investify",
   "cluster_key": "HDFCBANK+KSOLVES+TMB|COMMODITY+INTEREST_RATE|banking-defence-europe-rise-share-share",
   "is_international": true,
   "tags": [],
   "first_seen": "2026-12-09T21:23:59.555245+00:00",
-  "last_updated": "2026-12-09T21:23:59.555323+00:00",
+  "last_updated": "2026-12-10T04:20:20.349174+00:00",
   "event_history": [
     {
       "timestamp": "2026-12-09T21:23:59.555314+00:00",
       "change": "created",
       "detail": "3 source(s) from 1 domain(s)"
+    },
+    {
+      "timestamp": "2026-12-10T04:20:20.349138+00:00",
+      "change": "sources added",
+      "detail": "BBC, Bloomberg.com, Global Banking & Finance Review, LiveChennai"
+    },
+    {
+      "timestamp": "2026-12-10T04:20:20.349159+00:00",
+      "change": "categories added",
+      "detail": "MACRO"
+    },
+    {
+      "timestamp": "2026-12-10T04:20:20.349167+00:00",
+      "change": "impact raised",
+      "detail": "TMB 0 -> 4"
     }
   ],
   "price_reaction": {}
