@@ -10,10 +10,10 @@
     "MSTCLTD": {
       "ticker": "MSTCLTD",
       "relationship": "INDIRECT_STRONG",
-      "impact_score": 6,
-      "impact_band": "RELEVANT",
+      "impact_score": 10,
+      "impact_band": "HIGH",
       "direction": "POSITIVE",
-      "confidence": 0.35,
+      "confidence": 0.68,
       "business_impacts": [
         "REVENUE",
         "CAPACITY",
@@ -40,15 +40,16 @@
         "+3 Close, specific exposure to this company",
         "+2 Order activity at a related company",
         "+3 Development at a known counterparty (Coal India)",
-        "-2 Single unverified source"
+        "+2 3 independent sources"
       ],
       "direction_reasons": [
         "a customer's business is strengthening"
       ],
       "confidence_reasons": [
-        "best source quality 3/10",
+        "best source quality 6/10",
+        "3 independent sources",
         "indirect strong relationship",
-        "no quantified financial implication"
+        "financial implication is quantified"
       ],
       "watch_next": [
         "order execution schedule",
@@ -57,15 +58,32 @@
         "whether extra capacity is needed"
       ],
       "why_it_matters": "This reaches the company through a close, specific exposure via its customer, geography exposure to Coal India, and India. The parts of the business most likely touched are revenue, capacity, customers. Classified as order win.",
-      "ai_analysis": null
+      "ai_analysis": {
+        "provider": "gemini",
+        "model": "gemini-3.5-flash",
+        "revenue_effect": "Potential positive impact on service fee and commission revenue if Coal India utilizes MSTC's e-procurement platform to tender for EPC contracts, solar modules, battery energy storage systems (BESS), and related equipment for this ₹8,000 crore project.",
+        "margin_effect": "Potentially positive. Incremental revenue from platform fees for high-value tenders generally carries high operating margins due to the low marginal cost of conducting digital auctions and procurement processes.",
+        "cost_effect": "Negligible effect on operating costs, as managing additional online procurement tenders or auctions on existing platform infrastructure requires minimal incremental expenditure.",
+        "competitive_effect": "Strengthens MSTC's positioning as the primary e-auction and e-procurement partner for major Indian public sector undertakings (PSUs) as they diversify into green energy and large-scale infrastructure projects.",
+        "regulatory_effect": "Neutral to slightly supportive, benefiting from Indian government mandates encouraging PSUs to conduct transparent, competitive e-procurement and e-auctions.",
+        "short_term": "Over the next 0-3 months, revenue impact will depend on whether Coal India releases the initial EPC and equipment supply procurement tenders via MSTC's platform.",
+        "medium_long_term": "Over 3 months to several years, CIL's multi-billion-rupee capital expenditure in renewables could provide a repeatable source of e-procurement service fees and eventual scrap disposal auction volume upon project execution.",
+        "second_order_effects": "Demonstrated execution in handling complex solar-plus-storage tenders for Coal India could help MSTC capture more green energy procurement business from other state-owned energy companies.",
+        "key_uncertainty": "Whether Coal India mandates MSTC's platform for this specific project's procurement rather than utilizing alternative channels like the Government e-Marketplace (GeM) or internal portals.",
+        "monitor_next": [
+          "Official tender notices issued by Coal India for the 975 MW solar and 2,540 MWh BESS project specifying the procurement platform",
+          "MSTC's quarterly transactional volume and revenue growth from the e-procurement segment",
+          "Coal India's total capital expenditure outlays allocated for renewable energy projects over the upcoming fiscal years"
+        ]
+      }
     },
     "COALINDIA": {
       "ticker": "COALINDIA",
       "relationship": "DIRECT",
-      "impact_score": 8,
-      "impact_band": "HIGH",
-      "direction": "UNCERTAIN",
-      "confidence": 0.4,
+      "impact_score": 13,
+      "impact_band": "CRITICAL",
+      "direction": "POSITIVE",
+      "confidence": 0.74,
       "business_impacts": [
         "REVENUE",
         "CAPACITY"
@@ -82,17 +100,18 @@
       ],
       "score_reasons": [
         "+5 Direct company event",
-        "+3 Order or contract",
-        "+2 Company appears in the headline",
-        "-2 Single unverified source"
+        "+4 Major order or contract",
+        "+2 3 independent sources",
+        "+2 Company appears in the headline"
       ],
       "direction_reasons": [
-        "No clear directional signal in the available text"
+        "ORDER_WIN is favourable for the company"
       ],
       "confidence_reasons": [
-        "best source quality 3/10",
+        "best source quality 6/10",
+        "3 independent sources",
         "direct relationship",
-        "no quantified financial implication"
+        "financial implication is quantified"
       ],
       "watch_next": [
         "order execution schedule",
@@ -101,15 +120,33 @@
         "whether extra capacity is needed"
       ],
       "why_it_matters": "This is news about the company itself. The parts of the business most likely touched are revenue, capacity. Classified as order win.",
-      "ai_analysis": null
+      "ai_analysis": {
+        "provider": "gemini",
+        "model": "gemini-3.5-flash",
+        "revenue_effect": "No immediate revenue impact during the development phase. Long-term power generation and storage service revenue will increase once the 975 MW solar plant and 2,540 MWh battery storage system are commissioned and selling power under a Power Purchase Agreement (PPA).",
+        "margin_effect": "Unclear in the short term. In the medium to long term, operating margins will depend on the contracted solar-plus-storage tariff relative to the project's capital expenditure amortization, battery replacement costs, and ongoing operations and maintenance expenses.",
+        "cost_effect": "Requires significant capital expenditure (reported around ₹8,000 crore) for EPC procurement, solar panels, and battery energy storage systems, leading to higher short-to-medium term cash outflows, debt servicing obligations, and subsequent depreciation expense.",
+        "competitive_effect": "Enhances Coal India's transition toward becoming an integrated energy player beyond traditional thermal coal mining. Strengthens its renewable energy portfolio and ESG profile, though it places the company in direct competition with established renewable IPPs.",
+        "regulatory_effect": "Aligns with India's national decarbonization goals and renewable purchase obligations (RPO). Final project implementation will require adherence to grid connectivity and storage mandate standards set by the Central Electricity Regulatory Commission (CERC) and local authorities.",
+        "short_term": "Over the next 0-3 months, management will focus on issuing EPC tenders, securing land, finalizing equity/debt financing structures, and executing formal agreements for the Rajasthan project without material earnings impact.",
+        "medium_long_term": "Over 12-36 months, successful commissioning will generate stable, regulated non-coal operational cash flows, help hedge internal electricity costs across mining units if bundled for captive use, and diversify the revenue base.",
+        "second_order_effects": "Demonstrating large-scale renewable capability could improve ESG scores, potentially broadening institutional investor interest and lowering overall long-term cost of capital. However, it exposes the firm to supply chain risks for battery storage materials.",
+        "key_uncertainty": "The exact tariff rate secured under the LoA, the timeline for execution, and the long-term performance/degradation costs of the 2,540 MWh battery storage system.",
+        "monitor_next": [
+          "Execution of the formal Power Purchase Agreement (PPA) and tariff details",
+          "Awarding of EPC and battery storage supply contracts",
+          "Financial closure details and capital expenditure financing breakdown",
+          "Land acquisition and grid evacuation infrastructure setup progress in Rajasthan"
+        ]
+      }
     },
     "WAAREEENER": {
       "ticker": "WAAREEENER",
-      "relationship": "INDIRECT",
-      "impact_score": 2,
-      "impact_band": "NOISE",
-      "direction": "UNCERTAIN",
-      "confidence": 0.41,
+      "relationship": "SECTOR",
+      "impact_score": 3,
+      "impact_band": "LOW",
+      "direction": "NEUTRAL",
+      "confidence": 0.61,
       "business_impacts": [
         "REVENUE",
         "CAPACITY"
@@ -117,11 +154,18 @@
       "time_horizon": "MEDIUM_TERM",
       "exposures": [
         {
-          "exposure_type": "REGULATION",
-          "term": "NSE",
-          "relationship": "INDIRECT",
-          "weight": 2.3,
-          "detail": "in headline"
+          "exposure_type": "PRODUCT",
+          "term": "battery energy storage",
+          "relationship": "SECTOR",
+          "weight": 1.2,
+          "detail": ""
+        },
+        {
+          "exposure_type": "TECHNOLOGY",
+          "term": "battery energy storage system",
+          "relationship": "SECTOR",
+          "weight": 1.0,
+          "detail": ""
         },
         {
           "exposure_type": "GEOGRAPHY",
@@ -132,16 +176,16 @@
         }
       ],
       "score_reasons": [
-        "+2 Indirect but real exposure",
-        "+2 Order activity at a related company",
-        "-2 Single unverified source"
+        "+1 Industry-level relevance",
+        "+2 3 independent sources"
       ],
       "direction_reasons": [
-        "No clear directional signal in the available text"
+        "No company-specific directional signal"
       ],
       "confidence_reasons": [
-        "best source quality 3/10",
-        "indirect relationship",
+        "best source quality 6/10",
+        "3 independent sources",
+        "sector relationship",
         "financial implication is quantified"
       ],
       "watch_next": [
@@ -150,7 +194,7 @@
         "realised margin on the order",
         "whether extra capacity is needed"
       ],
-      "why_it_matters": "This reaches the company indirectly via its geography, regulation exposure to NSE, and India. The parts of the business most likely touched are revenue, capacity. Classified as order win.",
+      "why_it_matters": "This is industry-level news rather than company news via its product, technology exposure to battery energy storage, and battery energy storage system. The parts of the business most likely touched are revenue, capacity. Classified as order win.",
       "ai_analysis": null
     },
     "FRESHARA": {
@@ -624,21 +668,141 @@
       "published": "2026-12-09T15:41:14+00:00",
       "is_official": false,
       "quality": 3
+    },
+    {
+      "title": "Coal India receives LoA for 975 MW solar project with 2,540 MWh battery storage in Rajasthan",
+      "url": "https://www.pv-magazine-india.com/2026/12/10/coal-india-receives-loa-for-975-mw-solar-project-with-2540-mwh-battery-storage-in-rajasthan",
+      "source_name": "PV Magazine India",
+      "source_domain": "pv-magazine-india.com",
+      "source_type": "specialized_trade_publication",
+      "published": "2026-12-10T10:19:51+00:00",
+      "is_official": false,
+      "quality": 6
+    },
+    {
+      "title": "Coal India wins ₹8,000 crore solar-plus-storage project in Rajasthan",
+      "url": "https://energy.economictimes.indiatimes.com/news/coal/coal-india-wins-8000-crore-solar-plus-storage-project-in-rajasthan/136616775",
+      "source_name": "ETEnergyWorld",
+      "source_domain": "energy.economictimes.indiatimes.com",
+      "source_type": "specialized_trade_publication",
+      "published": "2026-12-10T09:00:46+00:00",
+      "is_official": false,
+      "quality": 6
+    },
+    {
+      "title": "Coal India Bags 975-MW Solar Project with 2,540-MWh Battery Storage in Rajasthan",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQUmVwUE84clZSOF90R0FUSlczR2Rrc0ZJRzdVSzRtdWlmN1R0N0dtV1RSeVd2cEVrTjNYajN3ZXU0TlcxVEZpTWZNTjZUQzQyck53dTJLYXljNHl2Y0pxZm1QY0FvZEVDSVoyTnJzcGkwTVliWllFR3dXRTJBcVlxMjBZNWZ5SDBDV3lxcG94cDJtVmdqWVFuVmlMY29ZUUotcF9BZ2M0RHdHYmgtMWdBQlQyRS03Y00",
+      "source_name": "APAC Media",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-10T17:19:13+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "Coal India Secures 975 MW Solar Project With 2,540 MWh Battery Storage In Rajasthan",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQYzNmVWN5Ty1URmR4SU5FN1Q0b2U3TWdEQmpzb3RkaDVfRU1KZ01nemoxYXNZQ25WOHQ0YnRxdVJ6TVI2TmwtbEFhZnJkMDZyTEh5SGlKVnJnbVNwSVJNM3ZyRml5U1JWcGx4NmtSMzFianhzcDRUUzRVQV9hSFZtQ2xrS0ZFeWFrMjZ2ZFU5VlFHU1RDY0xDOE1KS2ZSWXBMaXRwdWhvTWtWVnhFbkVZTjVxb3QtazVZT0Jj",
+      "source_name": "SolarQuarter",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-10T04:49:21+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "Coal India Secures 975-MW Solar Power Project in Rajasthan",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOUG5Ud2xndTNXdml6RlF0eWE3M2RZSUpSZDZXeVZYRmIxci1aeENkeWhNT2szUGJUV28zdTM4SHFXV09tZTcwdk5TRGQydUE2a1otaXJDcHptcGxqWXpSYnhVelhpamNWd2x4ZG9rMy02T2dDT2VsYWR4bW95ZTNyRF9NeWl2ME85Sl9URGln",
+      "source_name": "FlipItMoney",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-10T06:48:51+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "Coal India Secures ₹8,000-Crore Order for 975 MW Solar Project in Rajasthan",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB2TVhOVjhvNFBrOTFDS2V5SUc4WTRxS0lYbW1JZXExZVFNaGVUV2o5aUZhOTloU3drcl9TcXNiOGtUQUdma05NSFp2QnRlckx0a1R2MDNTUGE4X1ljYnVybUNzUTJRcGNwbnl4T2l0UWg3MFdVVTE4",
+      "source_name": "Indian PSU",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-10T12:05:07+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "Coal India Share Price Gains Over 1% Intraday After PSU Bags ₹8,000 Crore Solar Power Project in Rajasthan",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxObk4zUzZxT0NHdjlFQU4wOXU2N0V2Z3ZtNXAzcnFybHRNdkNDS3pvNGxncGxPWEJ4V1VjRUx6Sk90ZTlMR0tDYXlnRGpSdVFSWjg5NHFVV3BKQ2hXYXRUQnBQQWVTaThsdXBKQkRkR2FpaDZlNGx3aWk1UVFPVUt0cTRmUWNpWktMdjBVSkxGMkthRFRTQnVDX1VyRXFaOE5tVV8wMHV4TEF3RnphQUNmX0tmeUFtZER5b3B1TUZPOWg5eldOcC1NaEhTYU1LbUpnSHI2aXBYLUdiNndLM2VCSlNxUQ",
+      "source_name": "Kotak Neo",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-10T06:28:42+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "Coal India Wins 975 MW Solar Project With 2,540 MWh BESS in Rajasthan",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQLW1fbnpKNFpBVlNoVVN3TUU4dlhmd1JNTGl0cXMwWm12cWh2RTF3Ui0wbnppZ2RDakdBVGd2U2lEVzI2MEZhOW03WnBSZjQzR3BpUUo3ZjBoUDFoSUMzM2lFZVl1bzRVQVBoRUgtV0w2YnY3ZVM2MlB6cTBCMFY4YW93YmFESk1KR0YwZmFNZzZ2OUJ3YU5uQmtBam5jYldTUXRjYl8xc2RGaU02MkhZdUI5ejRfRUR0a3UwU3M2QQ",
+      "source_name": "Saur Energy",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-10T10:20:56+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "Coal India Wins ₹8,000-Crore Solar Project",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPRGU4U0NIVUd0N3BiWEFWclhHUEJHTTNxQnJTUVNZTEJCcnp1UWYxcjF0RUQzSTUzWEFEcWlPR2lKNjNjNGdyZ1ZaSjRoV3ZuVkJLS2p1MUpUcHk4TnQ3b3cyb0tEZVBqSVpxMVNTWHV6YWZkWDgzYnc3Y1ZnMTd1amQxYUprWkR5cUtIR3IxZnN1d0M1TjJsMW1QUDRZX2M",
+      "source_name": "ESG News.earth",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-10T05:46:59+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "Coal India receives LoA for 975 MW solar project with 2,540 MWh battery storage in Rajasthan",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQMGM1UHF2NHVXYkM0Q0RxbTdCRWpjc29pbFdYVmxmSGl4Y1JMOFlVNHJBNzZpMnhnSUhyTkNqc2ZGdXZfMExNLTRmaDRjcVFXanpwVTVNZW1aRjBNNHBleGV2OXo2a3VHTFJsX25zZWVkS1F4MzZhZ3FXcWlPT3VsNm1PS25hREtXb045T1hhOVl3V2pmTU5RNkU1a0JCdmhHeVZvWUlWUkREcDR6VW5raW44U2FwWjBuWk9RcXFjWWdIUERmS0RLSTlaUnBYZHBZWVRr",
+      "source_name": "pv magazine India",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-10T12:45:30+00:00",
+      "is_official": false,
+      "quality": 3
     }
   ],
-  "article_count": 12,
-  "source_count": 1,
+  "article_count": 22,
+  "source_count": 3,
   "primary_source": "Kalkine India",
   "cluster_key": "ASHOKA+COALINDIA+FRESHARA+HDFCBANK+JKIPL+KSOLVES+MSTCLTD+SUPRIYA+TMB+WAAREEENER|ORDER_WIN|975-coal-india-letter-win-win",
   "is_international": false,
   "tags": [],
   "first_seen": "2026-12-09T21:25:40.442254+00:00",
-  "last_updated": "2026-12-09T21:25:40.442375+00:00",
+  "last_updated": "2026-12-10T23:22:17.842314+00:00",
   "event_history": [
     {
       "timestamp": "2026-12-09T21:25:40.442365+00:00",
       "change": "created",
       "detail": "12 source(s) from 1 domain(s)"
+    },
+    {
+      "timestamp": "2026-12-10T23:22:17.842279+00:00",
+      "change": "sources added",
+      "detail": "APAC Media, ESG News.earth, ETEnergyWorld, FlipItMoney"
+    },
+    {
+      "timestamp": "2026-12-10T23:22:17.842298+00:00",
+      "change": "impact raised",
+      "detail": "MSTCLTD 6 -> 10"
+    },
+    {
+      "timestamp": "2026-12-10T23:22:17.842305+00:00",
+      "change": "impact raised",
+      "detail": "COALINDIA 8 -> 13"
+    },
+    {
+      "timestamp": "2026-12-10T23:22:17.842310+00:00",
+      "change": "impact raised",
+      "detail": "WAAREEENER 2 -> 3"
     }
   ],
   "price_reaction": {}

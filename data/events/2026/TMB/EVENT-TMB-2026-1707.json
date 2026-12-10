@@ -5,23 +5,23 @@
   "event_date": "2026-11-27",
   "event_types": [
     "GUIDANCE",
-    "INTEREST_RATE"
+    "INTEREST_RATE",
+    "MACRO"
   ],
   "stocks": {
     "TMB": {
       "ticker": "TMB",
       "relationship": "INDIRECT",
-      "impact_score": 0,
+      "impact_score": 2,
       "impact_band": "NOISE",
-      "direction": "MIXED",
-      "confidence": 0.15,
+      "direction": "UNCERTAIN",
+      "confidence": 0.3,
       "business_impacts": [
         "REVENUE",
         "DEMAND",
-        "MARGIN",
         "PRICING"
       ],
-      "time_horizon": "SHORT_TERM",
+      "time_horizon": "MEDIUM_TERM",
       "exposures": [
         {
           "exposure_type": "COMMODITY",
@@ -34,26 +34,22 @@
       "score_reasons": [
         "+2 Indirect but real exposure",
         "+2 Earnings or guidance at a related company",
-        "-3 Speculative or unconfirmed report",
         "-2 Single unverified source"
       ],
       "direction_reasons": [
-        "rate moves hit margins and credit demand in opposite directions",
         "gold prices is handled rather than bought or sold; volume matters more than price"
       ],
       "confidence_reasons": [
         "best source quality 3/10",
         "indirect relationship",
-        "no quantified financial implication",
-        "speculative language"
+        "no quantified financial implication"
       ],
       "watch_next": [
         "assumptions behind the guidance",
         "execution track record",
-        "deposit repricing lag",
-        "loan book mix (fixed versus floating)"
+        "gold prices over the next few weeks"
       ],
-      "why_it_matters": "This reaches the company indirectly via its commodity exposure to gold prices. The parts of the business most likely touched are revenue, demand, margin. Classified as guidance.",
+      "why_it_matters": "This reaches the company indirectly via its commodity exposure to gold prices. The parts of the business most likely touched are revenue, demand, pricing. Classified as guidance.",
       "ai_analysis": null
     }
   },
@@ -77,21 +73,46 @@
       "published": "2026-11-27T08:13:47+00:00",
       "is_official": false,
       "quality": 3
+    },
+    {
+      "title": "Gold Price Forecast: Fed Hike Risks Slow Recovery Ahead of CPI",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPTUc4VXp4SDl1LXFXXzBkSEdqdTdVZ0hZMXpHTW5LSjBMem1sZENPeXJhNGJDRlRsS0hieEhZSWlzam1LUHYwcFp6MVZ0RXFyRFN5M0FvT2o0X3RNT1A0eTdQb3BMYlhkVjZNWlNxTGpJOW5ubkVhQkJTNEFSbnhVRjcxZFlHYWQ5TWNYNXVBUjJYblhQYVVIZ3BtbDE0RkNOSDVWb3lrRW1FODUzUkNjTGtR",
+      "source_name": "FXEmpire",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-10T12:23:20+00:00",
+      "is_official": false,
+      "quality": 3
     }
   ],
-  "article_count": 2,
+  "article_count": 3,
   "source_count": 1,
   "primary_source": "FXEmpire",
   "cluster_key": "TMB|GUIDANCE+INTEREST_RATE|fed-forecast-gold-price-raise-rate",
   "is_international": false,
   "tags": [],
   "first_seen": "2026-11-27T16:59:38.738495+00:00",
-  "last_updated": "2026-11-27T16:59:38.738587+00:00",
+  "last_updated": "2026-12-10T23:24:10.466431+00:00",
   "event_history": [
     {
       "timestamp": "2026-11-27T16:59:38.738576+00:00",
       "change": "created",
       "detail": "2 source(s) from 1 domain(s)"
+    },
+    {
+      "timestamp": "2026-12-10T23:24:10.466402+00:00",
+      "change": "sources added",
+      "detail": "FXEmpire"
+    },
+    {
+      "timestamp": "2026-12-10T23:24:10.466419+00:00",
+      "change": "categories added",
+      "detail": "MACRO"
+    },
+    {
+      "timestamp": "2026-12-10T23:24:10.466426+00:00",
+      "change": "impact raised",
+      "detail": "TMB 0 -> 2"
     }
   ],
   "price_reaction": {}

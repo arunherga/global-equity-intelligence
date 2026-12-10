@@ -4,62 +4,110 @@
   "summary": "Gold loan crisis affects 5.6 crore families, CTI urges RBI to halt auctions, grant six-month relief bfsi.economictimes.indiatimes.com",
   "event_date": "2026-12-09",
   "event_types": [
-    "TENDER"
+    "TENDER",
+    "COMMODITY"
   ],
   "stocks": {
     "TMB": {
       "ticker": "TMB",
-      "relationship": "INDIRECT",
-      "impact_score": 1,
-      "impact_band": "NOISE",
+      "relationship": "INDIRECT_STRONG",
+      "impact_score": 7,
+      "impact_band": "RELEVANT",
       "direction": "UNCERTAIN",
-      "confidence": 0.3,
+      "confidence": 0.46,
       "business_impacts": [
-        "REVENUE"
+        "REVENUE",
+        "PRICING",
+        "INPUT_COST"
       ],
-      "time_horizon": "UNKNOWN",
+      "time_horizon": "SHORT_TERM",
       "exposures": [
+        {
+          "exposure_type": "COMMODITY",
+          "term": "gold prices",
+          "relationship": "INDIRECT",
+          "weight": 2.5,
+          "detail": "throughput commodity; in headline"
+        },
         {
           "exposure_type": "REGULATION",
           "term": "RBI",
           "relationship": "INDIRECT",
           "weight": 2.3,
           "detail": "in headline"
+        },
+        {
+          "exposure_type": "PRODUCT",
+          "term": "gold loans",
+          "relationship": "SECTOR",
+          "weight": 1.7,
+          "detail": "in headline"
+        },
+        {
+          "exposure_type": "GEOGRAPHY",
+          "term": "India",
+          "relationship": "WEAK",
+          "weight": 0.2,
+          "detail": ""
         }
       ],
       "score_reasons": [
-        "+2 Indirect but real exposure",
+        "+3 Close, specific exposure to this company",
+        "+3 Price shock in a commodity this company is exposed to",
         "+3 Government policy or tender development",
-        "-2 Weak indirect connection",
         "-2 Single unverified source"
       ],
       "direction_reasons": [
-        "No clear directional signal in the available text"
+        "gold prices is handled rather than bought or sold; volume matters more than price"
       ],
       "confidence_reasons": [
         "best source quality 3/10",
-        "indirect relationship",
-        "no quantified financial implication"
+        "indirect strong relationship",
+        "financial implication is quantified"
       ],
       "watch_next": [
         "bid outcome",
         "order value",
-        "competing bidders"
+        "competing bidders",
+        "whether the price move persists"
       ],
-      "why_it_matters": "This reaches the company indirectly via its regulation exposure to RBI. The parts of the business most likely touched are revenue. Classified as tender.",
-      "ai_analysis": null
+      "why_it_matters": "This reaches the company through a close, specific exposure via its commodity, regulation exposure to gold prices, and RBI. The parts of the business most likely touched are revenue, pricing, input cost. Classified as tender.",
+      "ai_analysis": {
+        "provider": "gemini",
+        "model": "gemini-3.5-flash",
+        "revenue_effect": "Revenue could be negatively impacted in the near term as a potential halt on auctions delays the recovery of principal and accrued interest on defaulted gold loans, reducing interest income recognition.",
+        "margin_effect": "Net interest margins (NIM) may compress due to non-accrual of interest on non-performing gold loans alongside potential increases in provisioning requirements against defaulted exposures.",
+        "cost_effect": "Operating and custodial costs could increase due to extended [redacted], and legal administrative expenses associated with storing pledged gold collateral for longer durations.",
+        "competitive_effect": "TMB, which maintains a significant portfolio in regional retail and agricultural gold loans, may face higher asset-quality headwinds relative to larger, more diversified national banks with lower gold loan concentrations.",
+        "regulatory_effect": "The bank faces heightened regulatory risk if the RBI issues formal mandates restricting collateral auctions, enforcing loan restructuring, or tightening loan-to-value (LTV) norms for gold lending.",
+        "short_term": "Over the next 0-3 months, a freeze on jewellery auctions would prevent immediate debt recovery, likely driving up reported Gross NPAs in TMB's gold loan segment and necessitating higher credit provisions.",
+        "medium_long_term": "Over 3 months to several years, asset quality could normalize if gold prices rebound or borrowers utilize the relief period to cure defaults; however, stricter regulatory rules could permanently slow overall growth in the gold loan segment.",
+        "second_order_effects": "Liquidity distress among retail and MSME gold borrowers could lead to broader secondary defaults in TMB's micro-enterprise and unsecured personal loan portfolios within its core South Indian markets.",
+        "key_uncertainty": "Whether the RBI will officially implement a binding halt or six-month moratorium on gold auctions, and the precise proportion of TMB's gold loan book currently operating at or above breach levels for LTV ratios.",
+        "monitor_next": [
+          "RBI official policy announcements regarding gold loan auction moratoria or relief measures.",
+          "TMB's quarterly asset quality disclosures, specifically Gross NPA and slippage rates in the gold loan portfolio.",
+          "Domestic spot gold price movement and volatility in the Indian market.",
+          "Management commentary during earnings calls regarding gold loan recovery rates and auction volumes."
+        ],
+        "redactions": [
+          "cost_effect: recommendation language redacted"
+        ]
+      }
     },
     "HDFCBANK": {
       "ticker": "HDFCBANK",
       "relationship": "INDIRECT",
-      "impact_score": 1,
-      "impact_band": "NOISE",
+      "impact_score": 3,
+      "impact_band": "LOW",
       "direction": "UNCERTAIN",
-      "confidence": 0.3,
+      "confidence": 0.41,
       "business_impacts": [
-        "REVENUE"
+        "REVENUE",
+        "PRICING",
+        "INPUT_COST"
       ],
-      "time_horizon": "UNKNOWN",
+      "time_horizon": "SHORT_TERM",
       "exposures": [
         {
           "exposure_type": "REGULATION",
@@ -67,12 +115,18 @@
           "relationship": "INDIRECT",
           "weight": 2.3,
           "detail": "in headline"
+        },
+        {
+          "exposure_type": "GEOGRAPHY",
+          "term": "India",
+          "relationship": "WEAK",
+          "weight": 0.2,
+          "detail": ""
         }
       ],
       "score_reasons": [
         "+2 Indirect but real exposure",
         "+3 Government policy or tender development",
-        "-2 Weak indirect connection",
         "-2 Single unverified source"
       ],
       "direction_reasons": [
@@ -81,14 +135,15 @@
       "confidence_reasons": [
         "best source quality 3/10",
         "indirect relationship",
-        "no quantified financial implication"
+        "financial implication is quantified"
       ],
       "watch_next": [
         "bid outcome",
         "order value",
-        "competing bidders"
+        "competing bidders",
+        "whether the price move persists"
       ],
-      "why_it_matters": "This reaches the company indirectly via its regulation exposure to RBI. The parts of the business most likely touched are revenue. Classified as tender.",
+      "why_it_matters": "This reaches the company indirectly via its geography, regulation exposure to RBI, and India. The parts of the business most likely touched are revenue, pricing, input cost. Classified as tender.",
       "ai_analysis": null
     }
   },
@@ -112,21 +167,71 @@
       "published": "2026-12-09T06:01:15+00:00",
       "is_official": false,
       "quality": 3
+    },
+    {
+      "title": "Gold Loan Crisis: 5.6 Crore Families Could Face Jewellery Auction Risk as CTI Seeks Six-Month Relief From RBI",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQUVljMEdzOF9VRGRlNnI4Q0R2N3F1LURhUkdtQWhEZy1DenJzT1pvZWYtcm5zMldvZGRGRnFLNWF3RUxGeW5WdjhBdlg4c2M1aVRsZ2NFWTl0bU9ORlVPZXZzSm9Bbjh5Y3M5Q1B4V1ZPVTc3Q0dpcXF3aTgydjAtRzVKdkY",
+      "source_name": "theopenpress.in",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-10T16:45:00+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "Gold loan crisis: Traders' body urges RBI to halt jewellery auctions, seeks 6-month relief as 5.6 cr families face risk",
+      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQbXJMbFJCVUxxRWEwUW5hZUszRzF5bi0zWHZjRWZpMmVTN1lRZ1dGUHNkRkNqaXVuOV9wR3Bwd0p6SHdxU0pGeUtYWURROVUzX2hfaksyZUpIWjlDVmZhTDNYQ0ZFcEpscldxNVdaa1NuX1h2bnRhUTNmSmtnUjVpZFIwV1ViZERRaWt6b1UxTFpJb0pDckJHcG83SzNQOUdZV3BQWTdyZktwTEhQMENYa1FEUk8xYk1BT3BKS1gxc3EtNEtqR3lSejFCTUxKOXAxMDFhRGx1ZlBYNVBRMEs4WnNYcUstdjFIWDVoTHcxMzNOWVVJVHY0bng3Z9IBgAJBVV95cUxPSFU4cjl1V29qNWFhNFVjZmF1MWNpX082N3hab3BxT1FjUDZPOE1YZ2I1U1ZaYU8ydG5ZNmxDbTR5cWtIakFSU0VZZWRPT014eUJyTklDbjRvZC1Ca0dpbFpCclI5cmplMmQ2Vk9FSTdwdHh4SDc5eDJhY2RMZEtGa0hGaUdVVVZiZWY4cVlrN3F6R2RlR3JHLXVnNElLX1gxUFZyR0FDTzRvV0k1Q2tYNC1iUU40OU55ZTN1SEUzc2txSVByZEtybEF5NlZwY1hURWphdmp0U3pnTTJZMmZ5R2NlWF9UREdlTDk1TXVtelhMYjBjY3ZZR1lIcm1QUUty",
+      "source_name": "Livemint",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-10T15:18:07+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "Gold price crash puts 5.6 crore families with gold loans at risk; CTI asks RBI to halt auctions of pledge",
+      "url": "https://news.google.com/rss/articles/CBMiuANBVV95cUxOY1RpbHJ1YndwWEE3ZHhldzBqa0hQckstWFNaaWNVRFJnZ3NrMi1DM19mc2ZBMXZXMW12bGl6VEs3VXpWN1djZmdKZUpvQUxJbndGRWZxa3YweUFyTjlZTHloRjdQZkVBZ1QxN050dVdqTkhnUTdFSGtWVjBDa3RoNUtpN2VlX2JyeGZINmRqRTRrdkhoWk14SkhfUVhnUWE3UjB2b2xQQzNlT2licG5tVlF5c1BabG9zVGdLSjRuaTQ2Z0xTeHlJS3cxdjZlTHBobTduZGZ2cEpYcUFNYUVLaWw5a1ZfVjRTamZ6SjgzYTVuUV9tTXdWeWRMc3Jrb0NfUEJQUll1dkh3YUFoeDlpVzBYczg2X18zMzRiQ0xvWER4LTlQYjV1WHFmQWZXMFgyOFBkMXV4U2RJZjVFelFPRktoVmwyelJnX1hTX05Ja2syM1poS0R4YmtBOGxpUFJXWUxlRlE4UXEzTjU4MTB3SlIzTkk1NFA5Sm1jaUd6N0xkYlJwdTBHUjd4SlR5VlZPSjByZVhEOFJ5VklmSkZ5WlhfWThpVnR2dXl4am95WE54SUZWYVNUeNIBvgNBVV95cUxOQzQxYmk1c2Y5NnlndnlzZFFaRzJCV1hNTG1pNEdFTkIwRG5CMnNJTzY3V0tmMjVPZ0g5LXRIcEJXUE1EUVZhWnBja1BzN3U0eTRRN0k0cUpuWFJRNGg5MkFBWjNSVWwtejBIMUF3RjZfOHF6Q2pOaUM1OE5NUXI3dC16TkxtRzI5Z0s5cUtaaTFZampGZllpYnF3YWVOMzVwdlZvZUcxRW1KLWlSUlBNSFBEd3BVVEQzTThpRDZnLWhBRUdfYWRFTUxBMDZtTk1lV1h5ZjlBWTR2eUNlM2p5bTgwMkI3VkczRUhabnJXbEpoN1luelBFNEVEQmRLS2FVRWl2MlE4dUxNWm82bHVva3AyWXB2OUJMNzI5bXlaU2lhUU9Vb1hYWXRFSzU2YlczbjVMT3RLNXJ1c0hsTHdYY1hOaDVxS0lTRFVQVkZsSHJhS21lMXNEaDR0MTBvVC1YSm5hX1R3b0Q5dzRlU1Y0NGpOdERfNEg2TUwtSTdXM0FmVnZlQ3l5V0RNWGFHUnEwTkFBV1lHMW5ISnhPTjBRYS1QcldNNTdCMWNjczE1ejVKdFdBcWl3WU8wRXVtdw",
+      "source_name": "The Times of India",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-10T01:31:00+00:00",
+      "is_official": false,
+      "quality": 3
     }
   ],
-  "article_count": 2,
+  "article_count": 5,
   "source_count": 1,
   "primary_source": "Telangana Today",
   "cluster_key": "HDFCBANK+TMB|TENDER|5.6-affects-crisis-families-gold-loan",
   "is_international": false,
   "tags": [],
   "first_seen": "2026-12-09T21:24:15.747073+00:00",
-  "last_updated": "2026-12-09T21:24:15.747150+00:00",
+  "last_updated": "2026-12-10T23:22:27.984872+00:00",
   "event_history": [
     {
       "timestamp": "2026-12-09T21:24:15.747140+00:00",
       "change": "created",
       "detail": "2 source(s) from 1 domain(s)"
+    },
+    {
+      "timestamp": "2026-12-10T23:22:27.984840+00:00",
+      "change": "sources added",
+      "detail": "Livemint, The Times of India, theopenpress.in"
+    },
+    {
+      "timestamp": "2026-12-10T23:22:27.984855+00:00",
+      "change": "categories added",
+      "detail": "COMMODITY"
+    },
+    {
+      "timestamp": "2026-12-10T23:22:27.984862+00:00",
+      "change": "impact raised",
+      "detail": "TMB 1 -> 7"
+    },
+    {
+      "timestamp": "2026-12-10T23:22:27.984868+00:00",
+      "change": "impact raised",
+      "detail": "HDFCBANK 1 -> 3"
     }
   ],
   "price_reaction": {}

@@ -10,10 +10,10 @@
     "MSTCLTD": {
       "ticker": "MSTCLTD",
       "relationship": "INDIRECT_STRONG",
-      "impact_score": 6,
+      "impact_score": 7,
       "impact_band": "RELEVANT",
       "direction": "POSITIVE",
-      "confidence": 0.46,
+      "confidence": 0.56,
       "business_impacts": [
         "REVENUE",
         "CUSTOMERS"
@@ -32,13 +32,13 @@
         "+3 Close, specific exposure to this company",
         "+2 Order activity at a related company",
         "+3 Development at a known counterparty (NTPC)",
-        "-2 Single unverified source"
+        "-1 Single source, unconfirmed"
       ],
       "direction_reasons": [
         "a customer's business is strengthening"
       ],
       "confidence_reasons": [
-        "best source quality 3/10",
+        "best source quality 6/10",
         "indirect strong relationship",
         "financial implication is quantified"
       ],
@@ -51,10 +51,10 @@
     "WAAREEENER": {
       "ticker": "WAAREEENER",
       "relationship": "INDIRECT_STRONG",
-      "impact_score": 6,
+      "impact_score": 7,
       "impact_band": "RELEVANT",
       "direction": "POSITIVE",
-      "confidence": 0.46,
+      "confidence": 0.56,
       "business_impacts": [
         "REVENUE",
         "CUSTOMERS"
@@ -73,13 +73,13 @@
         "+3 Close, specific exposure to this company",
         "+2 Order activity at a related company",
         "+3 Development at a known counterparty (NTPC)",
-        "-2 Single unverified source"
+        "-1 Single source, unconfirmed"
       ],
       "direction_reasons": [
         "a customer's business is strengthening"
       ],
       "confidence_reasons": [
-        "best source quality 3/10",
+        "best source quality 6/10",
         "indirect strong relationship",
         "financial implication is quantified"
       ],
@@ -92,10 +92,10 @@
     "COALINDIA": {
       "ticker": "COALINDIA",
       "relationship": "INDIRECT_STRONG",
-      "impact_score": 6,
+      "impact_score": 7,
       "impact_band": "RELEVANT",
       "direction": "POSITIVE",
-      "confidence": 0.46,
+      "confidence": 0.56,
       "business_impacts": [
         "REVENUE",
         "CUSTOMERS"
@@ -114,13 +114,13 @@
         "+3 Close, specific exposure to this company",
         "+2 Order activity at a related company",
         "+3 Development at a known counterparty (NTPC)",
-        "-2 Single unverified source"
+        "-1 Single source, unconfirmed"
       ],
       "direction_reasons": [
         "a customer's business is strengthening"
       ],
       "confidence_reasons": [
-        "best source quality 3/10",
+        "best source quality 6/10",
         "indirect strong relationship",
         "financial implication is quantified"
       ],
@@ -141,21 +141,51 @@
       "published": "2026-12-09T15:31:02+00:00",
       "is_official": false,
       "quality": 3
+    },
+    {
+      "title": "NTPC Green Energy signs MoU with Telangana to develop up to 9 GW renewable projects",
+      "url": "https://energy.economictimes.indiatimes.com/news/renewable/ntpc-green-energy-signs-mou-with-telangana-to-develop-up-to-9-gw-renewable-projects/136612790",
+      "source_name": "ETEnergyWorld",
+      "source_domain": "energy.economictimes.indiatimes.com",
+      "source_type": "specialized_trade_publication",
+      "published": "2026-12-10T06:04:37+00:00",
+      "is_official": false,
+      "quality": 6
     }
   ],
-  "article_count": 1,
-  "source_count": 1,
+  "article_count": 2,
+  "source_count": 2,
   "primary_source": "scanx.trade",
   "cluster_key": "COALINDIA+MSTCLTD+WAAREEENER|CONTRACT_WIN|energy-green-mou-ntpc-sign-tgredco",
   "is_international": false,
   "tags": [],
   "first_seen": "2026-12-09T21:27:32.692468+00:00",
-  "last_updated": "2026-12-09T21:27:32.692542+00:00",
+  "last_updated": "2026-12-10T23:22:15.592905+00:00",
   "event_history": [
     {
       "timestamp": "2026-12-09T21:27:32.692529+00:00",
       "change": "created",
       "detail": "1 source(s) from 1 domain(s)"
+    },
+    {
+      "timestamp": "2026-12-10T23:22:15.592867+00:00",
+      "change": "sources added",
+      "detail": "ETEnergyWorld"
+    },
+    {
+      "timestamp": "2026-12-10T23:22:15.592888+00:00",
+      "change": "impact raised",
+      "detail": "MSTCLTD 6 -> 7"
+    },
+    {
+      "timestamp": "2026-12-10T23:22:15.592895+00:00",
+      "change": "impact raised",
+      "detail": "WAAREEENER 6 -> 7"
+    },
+    {
+      "timestamp": "2026-12-10T23:22:15.592900+00:00",
+      "change": "impact raised",
+      "detail": "COALINDIA 6 -> 7"
     }
   ],
   "price_reaction": {}

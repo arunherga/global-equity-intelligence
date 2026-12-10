@@ -44,6 +44,118 @@
       ],
       "why_it_matters": "This reaches the company indirectly via its customer exposure to Adani. The parts of the business most likely touched are customers. Classified as other.",
       "ai_analysis": null
+    },
+    "MSTCLTD": {
+      "ticker": "MSTCLTD",
+      "relationship": "INDIRECT",
+      "impact_score": 0,
+      "impact_band": "NOISE",
+      "direction": "UNCERTAIN",
+      "confidence": 0.2,
+      "business_impacts": [
+        "CUSTOMERS"
+      ],
+      "time_horizon": "UNKNOWN",
+      "exposures": [
+        {
+          "exposure_type": "CUSTOMER",
+          "term": "Coal India",
+          "relationship": "INDIRECT",
+          "weight": 2.5,
+          "detail": "in headline"
+        },
+        {
+          "exposure_type": "CUSTOMER",
+          "term": "NTPC",
+          "relationship": "INDIRECT",
+          "weight": 2.5,
+          "detail": "in headline"
+        },
+        {
+          "exposure_type": "CUSTOMER",
+          "term": "SAIL",
+          "relationship": "INDIRECT",
+          "weight": 2.5,
+          "detail": "in headline"
+        },
+        {
+          "exposure_type": "GEOGRAPHY",
+          "term": "India",
+          "relationship": "WEAK",
+          "weight": 0.7,
+          "detail": "in headline"
+        }
+      ],
+      "score_reasons": [
+        "+2 Indirect but real exposure",
+        "-4 Opinion, preview or stock-tip piece",
+        "-5 Market commentary rather than a company development",
+        "-2 Single unverified source"
+      ],
+      "direction_reasons": [
+        "No clear directional signal in the available text"
+      ],
+      "confidence_reasons": [
+        "best source quality 3/10",
+        "indirect relationship",
+        "no quantified financial implication",
+        "opinion piece"
+      ],
+      "watch_next": [
+        "order flow from Coal India",
+        "order flow from NTPC"
+      ],
+      "why_it_matters": "This reaches the company indirectly via its customer exposure to Coal India, and NTPC. The parts of the business most likely touched are customers. Classified as other.",
+      "ai_analysis": null
+    },
+    "COALINDIA": {
+      "ticker": "COALINDIA",
+      "relationship": "DIRECT",
+      "impact_score": 0,
+      "impact_band": "NOISE",
+      "direction": "UNCERTAIN",
+      "confidence": 0.3,
+      "business_impacts": [
+        "CUSTOMERS"
+      ],
+      "time_horizon": "UNKNOWN",
+      "exposures": [
+        {
+          "exposure_type": "CUSTOMER",
+          "term": "NTPC",
+          "relationship": "INDIRECT",
+          "weight": 2.5,
+          "detail": "in headline"
+        },
+        {
+          "exposure_type": "GEOGRAPHY",
+          "term": "India",
+          "relationship": "WEAK",
+          "weight": 0.7,
+          "detail": "in headline"
+        }
+      ],
+      "score_reasons": [
+        "+5 Direct company event",
+        "+2 Company appears in the headline",
+        "-4 Opinion, preview or stock-tip piece",
+        "-5 Market commentary rather than a company development",
+        "-2 Single unverified source"
+      ],
+      "direction_reasons": [
+        "No clear directional signal in the available text"
+      ],
+      "confidence_reasons": [
+        "best source quality 3/10",
+        "direct relationship",
+        "no quantified financial implication",
+        "opinion piece"
+      ],
+      "watch_next": [
+        "order flow from NTPC"
+      ],
+      "why_it_matters": "This is news about the company itself. The parts of the business most likely touched are customers. Classified as other.",
+      "ai_analysis": null
     }
   },
   "sources": [
@@ -56,21 +168,61 @@
       "published": "2026-12-09T06:50:57+00:00",
       "is_official": false,
       "quality": 3
+    },
+    {
+      "title": "Stocks to Watch Today, Thursday, December 10, 2026: Coal India, SAIL, HFCL, NTPC Green Energy, JSW Infrastructure",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOZWxIOUI2TS1xejBTM19rTTFTekJ0Y2lhUVNMLWc0MUlSbEdYWkZhWjZzREZmN1phSlY2NVYyUDAwYXVPRU1EVm1nOTVzRVluV19FdlpiM296cVZPLWFDQ3VITHd2c082LUNkeTFleEN6U0NPWTlUam80WTlyUlU2b0RkcVJBZTUxRkVGUUwwU2FkRVpYemdjU251Y1dkSFZtblhqSDB2U2kyWXlfU1NFVGxObDlJQlF5SFlVaWlZY2JLSHJ4TlNBOU5n",
+      "source_name": "HDFC Sky",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-10T03:52:34+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "Stocks to Watch for December 11: Adani Green Energy, Aditya Birla Capital, SAIL and more - CNBC TV18",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOSXR5Vmc5VURWSzFVZEVlQXQ5Z09zN0RjNnJuamZWdFJzenBDM2dQNEJFcEVTbnA0M0xjNWM1VUV2bXJldGJqUUprSWI3S3hOWjN0U3pCSFUyNEl5V3NjYThMaFBLV2Y0Tm1CcGQwWmpCTmdVMnhLYlFCcXlodkN3blBKZGxhMFlwSTFuRTcydms0OWdZaG52MlZrcEhhcHNDdFBreDBLLUVzWS1PNUduY2RUeWJlelJrNEE",
+      "source_name": "LinkedIn",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-10T13:02:52+00:00",
+      "is_official": false,
+      "quality": 3
     }
   ],
-  "article_count": 1,
+  "article_count": 3,
   "source_count": 1,
   "primary_source": "Samco",
   "cluster_key": "WAAREEENER|OTHER|2026-adani-december-list-share-watch",
   "is_international": false,
   "tags": [],
   "first_seen": "2026-12-10T04:16:20.068338+00:00",
-  "last_updated": "2026-12-10T04:16:20.068422+00:00",
+  "last_updated": "2026-12-10T23:24:19.884926+00:00",
   "event_history": [
     {
       "timestamp": "2026-12-10T04:16:20.068412+00:00",
       "change": "created",
       "detail": "1 source(s) from 1 domain(s)"
+    },
+    {
+      "timestamp": "2026-12-10T23:22:35.482330+00:00",
+      "change": "sources added",
+      "detail": "HDFC Sky"
+    },
+    {
+      "timestamp": "2026-12-10T23:22:35.482348+00:00",
+      "change": "stock added",
+      "detail": "MSTCLTD (INDIRECT)"
+    },
+    {
+      "timestamp": "2026-12-10T23:22:35.482354+00:00",
+      "change": "stock added",
+      "detail": "COALINDIA (DIRECT)"
+    },
+    {
+      "timestamp": "2026-12-10T23:24:19.884906+00:00",
+      "change": "sources added",
+      "detail": "LinkedIn"
     }
   ],
   "price_reaction": {}

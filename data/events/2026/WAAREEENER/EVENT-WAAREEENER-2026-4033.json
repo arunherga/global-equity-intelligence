@@ -4,50 +4,51 @@
   "summary": "Inox Solar Americas, a subsidiary of Inox Clean Energy, has signed agreements to supply 987 MW of solar modules for three utility-scale solar projects in the U.S.",
   "event_date": "2026-12-09",
   "event_types": [
-    "OTHER"
+    "OTHER",
+    "ORDER_WIN"
   ],
   "stocks": {
     "WAAREEENER": {
       "ticker": "WAAREEENER",
       "relationship": "SECTOR",
-      "impact_score": 0,
+      "impact_score": 1,
       "impact_band": "NOISE",
       "direction": "NEUTRAL",
-      "confidence": 0.49,
-      "business_impacts": [],
-      "time_horizon": "UNKNOWN",
+      "confidence": 0.39,
+      "business_impacts": [
+        "REVENUE",
+        "CAPACITY"
+      ],
+      "time_horizon": "MEDIUM_TERM",
       "exposures": [
-        {
-          "exposure_type": "INDUSTRY",
-          "term": "utility scale solar",
-          "relationship": "SECTOR",
-          "weight": 1.5,
-          "detail": ""
-        },
         {
           "exposure_type": "PRODUCT",
           "term": "solar modules",
           "relationship": "SECTOR",
-          "weight": 1.2,
-          "detail": ""
+          "weight": 1.7,
+          "detail": "in headline"
         }
       ],
       "score_reasons": [
         "+1 Industry-level relevance",
-        "-1 Single source, unconfirmed"
+        "+2 International market development",
+        "-2 Single unverified source"
       ],
       "direction_reasons": [
         "No company-specific directional signal"
       ],
       "confidence_reasons": [
-        "best source quality 6/10",
+        "best source quality 3/10",
         "sector relationship",
         "financial implication is quantified"
       ],
       "watch_next": [
-        "confirmation from an official or company source"
+        "order execution schedule",
+        "customer identity and concentration",
+        "realised margin on the order",
+        "whether extra capacity is needed"
       ],
-      "why_it_matters": "This is industry-level news rather than company news via its industry, product exposure to utility scale solar, and solar modules. Classified as other.",
+      "why_it_matters": "This is industry-level news rather than company news via its product exposure to solar modules. The parts of the business most likely touched are revenue, capacity. Classified as order win.",
       "ai_analysis": null
     }
   },
@@ -61,21 +62,56 @@
       "published": "2026-12-09T19:04:52+00:00",
       "is_official": false,
       "quality": 6
+    },
+    {
+      "title": "Inox Solar Americas Secures 987 MW Of US Solar Module Orders",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNX21VZFV2WWpCZ1M0bDlrQU9kV2pfMS1lX3E1VGpEcGlBR0FmaFAwazNBM19vYXZYZ0E1R0R0ZTNKUlhXc2JFRXlTbzVoRGJDd3hHSWt1VzNzVkJuWmFrYUE4Zk9FekRIT2NjdEN6MTNTYjI3WlpYamcwWEg2SkYxTEdiZTBpMHhEVFl6SEJNN0E3b09fUDIxd1BB",
+      "source_name": "TaiyangNews",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-10T07:50:00+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "Inox Solar Americas announces 987 MW in module supply agreements",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNZFJtS1RyUE9QUGhGZVNybFBTVVpIeDNIQjJHVXlmSGEzaVE3Ql9XNlRSNUh1T1NLaE9wR1hXMlpMR0Y4VlQwUElrOWd0TlIzbE84SFBqTG53MEVSSFg3WS1od2E5ZWFQeFdOSlpPdS1tWl9scnNzekkyNU1USElWWlNDUjVzZWM5X1dDNzJSZ1RwQzVTaDhidC1UQ1o1a2lBcjVXSmpCcw",
+      "source_name": "pv magazine USA",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-10T13:08:47+00:00",
+      "is_official": false,
+      "quality": 3
     }
   ],
-  "article_count": 1,
-  "source_count": 1,
+  "article_count": 3,
+  "source_count": 2,
   "primary_source": "Mercom India",
   "cluster_key": "WAAREEENER|OTHER|987-americas-inox-module-solar-supply",
-  "is_international": false,
+  "is_international": true,
   "tags": [],
   "first_seen": "2026-12-09T21:22:37.232737+00:00",
-  "last_updated": "2026-12-09T21:22:37.232805+00:00",
+  "last_updated": "2026-12-10T23:23:19.378898+00:00",
   "event_history": [
     {
       "timestamp": "2026-12-09T21:22:37.232795+00:00",
       "change": "created",
       "detail": "1 source(s) from 1 domain(s)"
+    },
+    {
+      "timestamp": "2026-12-10T23:23:19.378870+00:00",
+      "change": "sources added",
+      "detail": "TaiyangNews, pv magazine USA"
+    },
+    {
+      "timestamp": "2026-12-10T23:23:19.378886+00:00",
+      "change": "categories added",
+      "detail": "ORDER_WIN"
+    },
+    {
+      "timestamp": "2026-12-10T23:23:19.378893+00:00",
+      "change": "impact raised",
+      "detail": "WAAREEENER 0 -> 1"
     }
   ],
   "price_reaction": {}

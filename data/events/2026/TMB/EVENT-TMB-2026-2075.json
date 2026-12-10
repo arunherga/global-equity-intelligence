@@ -4,20 +4,26 @@
   "summary": "Gold prices hit with wave of selling as Fed raises rates signals two more hikes in 2027 Kitco",
   "event_date": "2026-12-09",
   "event_types": [
-    "INTEREST_RATE"
+    "INTEREST_RATE",
+    "CURRENCY",
+    "COMMODITY",
+    "REGULATORY"
   ],
   "stocks": {
     "TMB": {
       "ticker": "TMB",
       "relationship": "INDIRECT",
-      "impact_score": 0,
-      "impact_band": "NOISE",
+      "impact_score": 9,
+      "impact_band": "HIGH",
       "direction": "MIXED",
-      "confidence": 0.3,
+      "confidence": 0.41,
       "business_impacts": [
         "MARGIN",
         "DEMAND",
-        "PRICING"
+        "REVENUE",
+        "PRICING",
+        "INPUT_COST",
+        "REGULATION"
       ],
       "time_horizon": "SHORT_TERM",
       "exposures": [
@@ -27,14 +33,99 @@
           "relationship": "INDIRECT",
           "weight": 2.5,
           "detail": "throughput commodity; in headline"
+        },
+        {
+          "exposure_type": "MACRO",
+          "term": "Federal Reserve",
+          "relationship": "MACRO",
+          "weight": 1.5,
+          "detail": "in headline"
         }
       ],
       "score_reasons": [
         "+2 Indirect but real exposure",
+        "+4 Regulatory or legal action",
+        "+3 Price shock in a commodity this company is exposed to",
+        "+2 International market development",
         "-2 Single unverified source"
       ],
       "direction_reasons": [
-        "rate moves hit margins and credit demand in opposite directions"
+        "rate moves hit margins and credit demand in opposite directions",
+        "gold prices is handled rather than bought or sold; volume matters more than price"
+      ],
+      "confidence_reasons": [
+        "best source quality 3/10",
+        "indirect relationship",
+        "financial implication is quantified"
+      ],
+      "watch_next": [
+        "deposit repricing lag",
+        "loan book mix (fixed versus floating)",
+        "credit demand response",
+        "margin guidance"
+      ],
+      "why_it_matters": "This reaches the company indirectly via its commodity, macro exposure to gold prices, and Federal Reserve. The parts of the business most likely touched are margin, demand, revenue. Classified as interest rate.",
+      "ai_analysis": {
+        "provider": "gemini",
+        "model": "gemini-3.5-flash",
+        "revenue_effect": "Unclear to slightly negative. Falling gold prices can reduce average loan ticket sizes and demand for gold-backed loans, a key product segment for South Indian private banks like TMB, potentially slowing interest income growth.",
+        "margin_effect": "Unclear. Higher US interest rates may pressure the Reserve Bank of India to maintain tighter domestic liquidity or higher interest rates, which could keep TMB's deposit costs elevated and compress Net Interest Margins (NIM).",
+        "cost_effect": "Cost of funds may remain elevated if domestic liquidity tightens in response to capital outflows caused by higher US interest rates.",
+        "competitive_effect": "Neutral. A drop in gold prices affects all gold loan lenders (banks and NBFCs) equally, though banks with conservative Loan-to-Value (LTV) buffers like TMB may experience less asset quality stress compared to aggressive NBFC competitors.",
+        "regulatory_effect": "No direct regulatory change, but a sharp drop in gold collateral values could cause certain accounts to approach or breach RBI's 75% LTV ceiling for gold loans, requiring collateral top-ups or margin calls.",
+        "short_term": "Over 0-3 months, lower gold prices per gram will decrease the maximum sanctionable amount per gold loan, slightly curbing immediate disbursement growth in TMB's retail and agri-gold loan portfolios.",
+        "medium_long_term": "If high US rates keep gold prices subdued over 3+ months, growth in gold loan advances may decelerate, and TMB may face modest uptick in credit costs if borrowers default on lower-valued collateral.",
+        "second_order_effects": "A stronger US dollar and elevated US rates could cause Indian Rupee depreciation, driving imported inflation in India and prompting RBI to keep domestic interest rates higher for longer, which could stress MSME borrower repayment capabilities.",
+        "key_uncertainty": "The duration of gold price weakness and whether RBI will align its interest rate decisions with the US Federal Reserve's hawkish stance.",
+        "monitor_next": [
+          "Domestic gold price trends (INR per gram)",
+          "TMB's quarterly gold loan growth rate and asset quality (NPAs)",
+          "RBI Monetary Policy Committee interest rate decisions and liquidity stance",
+          "TMB's Net Interest Margin (NIM) and cost of deposits in upcoming quarterly earnings"
+        ]
+      }
+    },
+    "WAAREEENER": {
+      "ticker": "WAAREEENER",
+      "relationship": "INDIRECT",
+      "impact_score": 6,
+      "impact_band": "RELEVANT",
+      "direction": "UNCERTAIN",
+      "confidence": 0.3,
+      "business_impacts": [
+        "MARGIN",
+        "DEMAND",
+        "REVENUE",
+        "PRICING",
+        "INPUT_COST",
+        "REGULATION"
+      ],
+      "time_horizon": "SHORT_TERM",
+      "exposures": [
+        {
+          "exposure_type": "COMMODITY",
+          "term": "silver",
+          "relationship": "INDIRECT",
+          "weight": 3.0,
+          "detail": "input commodity; in headline"
+        },
+        {
+          "exposure_type": "GEOGRAPHY",
+          "term": "India",
+          "relationship": "WEAK",
+          "weight": 0.7,
+          "detail": "in headline"
+        }
+      ],
+      "score_reasons": [
+        "+2 Indirect but real exposure",
+        "+2 Regulatory or legal action",
+        "+2 Movement in a relevant commodity",
+        "+2 International market development",
+        "-2 Single unverified source"
+      ],
+      "direction_reasons": [
+        "No clear directional signal in the available text"
       ],
       "confidence_reasons": [
         "best source quality 3/10",
@@ -47,7 +138,62 @@
         "credit demand response",
         "margin guidance"
       ],
-      "why_it_matters": "This reaches the company indirectly via its commodity exposure to gold prices. The parts of the business most likely touched are margin, demand, pricing. Classified as interest rate.",
+      "why_it_matters": "This reaches the company indirectly via its commodity, geography exposure to silver, and India. The parts of the business most likely touched are margin, demand, revenue. Classified as interest rate.",
+      "ai_analysis": null
+    },
+    "HDFCBANK": {
+      "ticker": "HDFCBANK",
+      "relationship": "MACRO",
+      "impact_score": 0,
+      "impact_band": "NOISE",
+      "direction": "MIXED",
+      "confidence": 0.26,
+      "business_impacts": [
+        "MARGIN",
+        "DEMAND",
+        "REVENUE",
+        "PRICING",
+        "INPUT_COST",
+        "REGULATION"
+      ],
+      "time_horizon": "SHORT_TERM",
+      "exposures": [
+        {
+          "exposure_type": "MACRO",
+          "term": "interest rates",
+          "relationship": "MACRO",
+          "weight": 1.5,
+          "detail": "in headline"
+        },
+        {
+          "exposure_type": "GEOGRAPHY",
+          "term": "India",
+          "relationship": "WEAK",
+          "weight": 0.7,
+          "detail": "in headline"
+        }
+      ],
+      "score_reasons": [
+        "+1 Economy-wide relevance",
+        "+2 International market development",
+        "-3 Passing mention without a quantified development",
+        "-2 Single unverified source"
+      ],
+      "direction_reasons": [
+        "rate moves hit margins and credit demand in opposite directions"
+      ],
+      "confidence_reasons": [
+        "best source quality 3/10",
+        "macro relationship",
+        "no quantified financial implication"
+      ],
+      "watch_next": [
+        "deposit repricing lag",
+        "loan book mix (fixed versus floating)",
+        "credit demand response",
+        "margin guidance"
+      ],
+      "why_it_matters": "This is an economy-wide development the company shares with others via its geography, macro exposure to interest rates, and India. The parts of the business most likely touched are margin, demand, revenue. Classified as interest rate.",
       "ai_analysis": null
     }
   },
@@ -61,21 +207,116 @@
       "published": "2026-12-09T19:11:23+00:00",
       "is_official": false,
       "quality": 3
+    },
+    {
+      "title": "Fed Rate Hike Dec 2026: US Fed Interest Rate Now 4.00%-4.25%",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1mOWJxM0RxZy10Qms3Q3lQOXgzQ3RESEhYNGxvVi1EX2dpcmI4MXZ3YUlhRndsdHB3a0FuWkpyOS1xV25VTllmNXgxMS1YaTFNd2xXbHdjN1A1dVNnWGR6T3doTXJSNmFhZFE5bUplU2RIbnRLcy1Jb1VHMXpDUQ",
+      "source_name": "Univest",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-10T07:27:00+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "Gold, silver extend losses as Fed raises rates, signals further hikes",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQazNGQ09YU1A5d3RfUGFyVjVPa18tWG5qajIxZDF5ZXl6TG93WDg4eFRrTzBUNDR3UDBrR1hpb0w1SzRSMkVTYm82RWdIRW9MMS01aEhRNDVKSzJYTnNRWmppUGU4V1duZFZJS3lkV2E5WFF4R0pzTkVfWk95R2lxOE50ZVk2SHRKV0R4aFF1b0JFX0JTSTN5dnFxUnBUd1dJWjdTQlBxVXhjNVlFVS1HRnZneUpnSW1SX2ZpV1pOS0pXUHJnTzd4QllKNHdCU3PSAdQBQVVfeXFMUE1UX2MzSTRMMjVLRVl1emZjUjZHVmlWT1J4YzNvOFRuNzliOVB4NUZOeTNIY2UyX280TDNtc1hrQ2NjN0FuOGE2R2NjQmRWRkk5QVp6d1Z2VXB3UVp1UDk4Y2xYLVR6azZNTk5lOE44T0gzbmp0RmpXNUthVGRDTjBzQy01WURMaWVoSUc2WGFjMzE2TTlJQmE1aFlkWHZaRllkamdBWElyZjJtU1dmOGJrMzdWMUNvVldVSE5CSmdSMHRvV0h0SlpHVVlzX19laV9mWkk",
+      "source_name": "Business Standard",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-10T17:19:54+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "How Do Federal Reserve Interest Rates Affect Gold and Silver Prices?",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1tLWt5QjN6RXQtM3M2ZDlDRVRPaDNHelFkbDRpeEkwM3JWcUxHU01xSlhDMDJHU1ZJQW02eDN5WWxIOGVFMXhRYzhSQkxHNHhCcnREeHVucW1XVHZEQlBmSmlzMmNleVJHWUIzMUJ0NnZwYjR5Znc",
+      "source_name": "Groww",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-10T08:01:58+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "US Fed Rate Hike Impact on Gold: Prices Fall Nearly 2% as Federal Reserve Signals Two More Rate Hikes in 2027",
+      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPOTRMMmtxd01fVnhwamMyRTE0cFFyU0xxd0t6R3ExQXlUSzdjRDF6X0xpYTFrZnRYQlRqdXphZERBRnNBZ3RhUGF4YXZ2c3hxS3NiMko4bzBrMzRWV0VScVF3cVNSdFY4dFZnV1o4RnpTcXVRM0VJS2JTQXZqbUY5VzIwTjRkcUdkMmc2U1R5YU1WRHItRGFqR0UzNXE1aW5XYjFqOTBiNURZdTljRHhrYVlYUml3eTJFUjVTcUYwaUVzU0t4Mzd6ZmJJQnVrY1RHT2J4MzFJYWxHejlFMjcyelJ0S3p4bGJwc0ZVS1RQV1l3bTA",
+      "source_name": "Kotak Neo",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-10T03:56:13+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "US Fed hikes interest rates: What it means for India, rupee, gold and silver prices",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQOTRMQV9NTE1ESjEyRG5FQ2RRdW9Vd0Z3d1pvYVN2N3hYcTZJQXBKbGFfOEd4Z0lXN1I0dFZiV0VMdTlIS3NDTGtoT2oyallLWTlQa20zV2dXdi01WXZ5cUhmcUcwWl9Rb19nNVh0bUJqcldJQzllZTdYTFBKRnRMalgwaVJJYmZZTGtaZ1NtWE9IRU9YUlNHRGZ0Tkg1N1pFelptNk54NDBaZUQ1VUlEU19Qd2FDc2FuU2FaZkJNUXJlLXlCQzl3dEJJRzlIZ3JWQnfSAdIBQVVfeXFMUDk0TEFfTUxNREoxMkRuRUNkUXVvVXdGd3dab2FTdjd4WHE2SUFwSmxhXzhHeGdJVzdSNHRWYldFTHU5SEtzQ0xraE9qMmpZS1k5UGttM1dnV3YtNVl2eXFIZnFHMFpfUW9fZzVYdG1CanJXSUM5ZWU3WExQSkZ0TGpYMGlSSWJmWUxrWmdTbVhPSEVPWFJTR0RmdE5INTdaRXpabTZOeDQwWmVENVVJRFNfUHdhQ3NhblNhWmZCTVFyZS15QkM5d3RCSUc5SGdyVkJ3",
+      "source_name": "Mathrubhumi English",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-10T00:58:44+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "US Federal Reserve Raises Interest Rates to 4.25%, Signals Further Tightening in 2027",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPMzN0cTFSclVxUWhGU0NFNlN6Nm9NMkRURzlaSXdPbHFRSmtKUUs0QU9MeDFqMDhZZGZaM0FaazVCRmx1ZjBkOFVRNG1qTGVqbWVwempqVGhXWGFGTjFnVXhVcUg3S1VFcGlSVU43U05GVjZwOVFZWEZXX0QzX0xTejJXbjdGMzdYcEVPbVhPZXgwdnM2X0NnR2QwN2g1dGxMeDZidmo0U3llRS1JWmNJS0Jsd0xVSDRvR1czSXhn0gHDAUFVX3lxTE1GcXMxd2gweXd0ZndlblBQSy1wZVNMeFUxVjFYOVRlM0ZJZXF0N29mM0l6SGZjSzNfdkZLSGg4UGtzTmZyQUpCTWp4VFBUOVVtX1QwS094N1JZNmpoYm9BckRGRkwySV9BN0RISU1wVkRCb0ZDUFNQMHJMTzQyVUs1NGJicUJXcUxrVUE0bWVCVWlPWmZCdFY4WUdwUlY3QUtLZS00cGtDZGJUOGo2b0syeHJYQzhKQnZOUjAwNXlORUxpUQ",
+      "source_name": "Investors King",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-10T08:07:49+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "US Federal Reserve raises rates, signals tighter 2027 path",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQcFdaWmMtYndKeHpzTl9nWnN6UWlQbXctZkRWMjAwNXJhZ0h2Vkc0S3NBNVB5MGVsdy01TUVVdE5SUTFwUmxoQkhUeHlnTWRVN0YzcllzRXFFb3R0MjBpTlUxQ1YweUVCbGN2M2Z6RUVCYXZnSjNKaFhhbG5iVmdTWGFVcno5SDdFS3hSeFZ6TndnQXdvaHBkRzNmQTVIbVk0cnc",
+      "source_name": "Multibagg AI",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-10T04:00:43+00:00",
+      "is_official": false,
+      "quality": 3
     }
   ],
-  "article_count": 1,
+  "article_count": 8,
   "source_count": 1,
   "primary_source": "Kitco",
   "cluster_key": "TMB|INTEREST_RATE|fed-gold-hit-price-selling-wave",
-  "is_international": false,
+  "is_international": true,
   "tags": [],
   "first_seen": "2026-12-09T21:28:21.331869+00:00",
-  "last_updated": "2026-12-09T21:28:21.331943+00:00",
+  "last_updated": "2026-12-10T23:22:26.446540+00:00",
   "event_history": [
     {
       "timestamp": "2026-12-09T21:28:21.331932+00:00",
       "change": "created",
       "detail": "1 source(s) from 1 domain(s)"
+    },
+    {
+      "timestamp": "2026-12-10T23:22:26.446501+00:00",
+      "change": "sources added",
+      "detail": "Business Standard, Groww, Investors King, Kotak Neo"
+    },
+    {
+      "timestamp": "2026-12-10T23:22:26.446518+00:00",
+      "change": "categories added",
+      "detail": "CURRENCY, COMMODITY, REGULATORY"
+    },
+    {
+      "timestamp": "2026-12-10T23:22:26.446525+00:00",
+      "change": "stock added",
+      "detail": "WAAREEENER (INDIRECT)"
+    },
+    {
+      "timestamp": "2026-12-10T23:22:26.446531+00:00",
+      "change": "impact raised",
+      "detail": "TMB 0 -> 9"
+    },
+    {
+      "timestamp": "2026-12-10T23:22:26.446536+00:00",
+      "change": "stock added",
+      "detail": "HDFCBANK (MACRO)"
     }
   ],
   "price_reaction": {}

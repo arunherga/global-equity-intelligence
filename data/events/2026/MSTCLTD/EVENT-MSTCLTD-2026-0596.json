@@ -57,6 +57,106 @@
       ],
       "why_it_matters": "This reaches the company indirectly via its commodity, geography exposure to ferrous scrap, and India. The parts of the business most likely touched are pricing, input cost. Classified as commodity.",
       "ai_analysis": null
+    },
+    "JKIPL": {
+      "ticker": "JKIPL",
+      "relationship": "INDIRECT_STRONG",
+      "impact_score": 3,
+      "impact_band": "LOW",
+      "direction": "NEGATIVE",
+      "confidence": 0.35,
+      "business_impacts": [
+        "PRICING",
+        "INPUT_COST"
+      ],
+      "time_horizon": "SHORT_TERM",
+      "exposures": [
+        {
+          "exposure_type": "COMMODITY",
+          "term": "steel prices",
+          "relationship": "INDIRECT",
+          "weight": 3.0,
+          "detail": "input commodity; in headline"
+        },
+        {
+          "exposure_type": "GEOGRAPHY",
+          "term": "India",
+          "relationship": "WEAK",
+          "weight": 0.7,
+          "detail": "in headline"
+        }
+      ],
+      "score_reasons": [
+        "+3 Close, specific exposure to this company",
+        "+2 Movement in a relevant commodity",
+        "-2 Single unverified source"
+      ],
+      "direction_reasons": [
+        "steel prices is an input cost and is moving up"
+      ],
+      "confidence_reasons": [
+        "best source quality 3/10",
+        "indirect strong relationship",
+        "no quantified financial implication"
+      ],
+      "watch_next": [
+        "whether the price move persists",
+        "contract repricing lag",
+        "inventory position",
+        "hedging disclosure"
+      ],
+      "why_it_matters": "This reaches the company through a close, specific exposure via its commodity, geography exposure to steel prices, and India. The parts of the business most likely touched are pricing, input cost. Classified as commodity.",
+      "ai_analysis": null
+    },
+    "ASHOKA": {
+      "ticker": "ASHOKA",
+      "relationship": "INDIRECT_STRONG",
+      "impact_score": 3,
+      "impact_band": "LOW",
+      "direction": "NEGATIVE",
+      "confidence": 0.35,
+      "business_impacts": [
+        "PRICING",
+        "INPUT_COST"
+      ],
+      "time_horizon": "SHORT_TERM",
+      "exposures": [
+        {
+          "exposure_type": "COMMODITY",
+          "term": "steel prices",
+          "relationship": "INDIRECT",
+          "weight": 3.0,
+          "detail": "input commodity; in headline"
+        },
+        {
+          "exposure_type": "GEOGRAPHY",
+          "term": "India",
+          "relationship": "WEAK",
+          "weight": 0.7,
+          "detail": "in headline"
+        }
+      ],
+      "score_reasons": [
+        "+3 Close, specific exposure to this company",
+        "+2 Movement in a relevant commodity",
+        "-2 Single unverified source"
+      ],
+      "direction_reasons": [
+        "steel prices is an input cost and is moving up"
+      ],
+      "confidence_reasons": [
+        "best source quality 3/10",
+        "indirect strong relationship",
+        "no quantified financial implication"
+      ],
+      "watch_next": [
+        "whether the price move persists",
+        "contract repricing lag",
+        "inventory position",
+        "hedging disclosure"
+      ],
+      "why_it_matters": "This reaches the company through a close, specific exposure via its commodity, geography exposure to steel prices, and India. The parts of the business most likely touched are pricing, input cost. Classified as commodity.",
+      "ai_analysis": null
     }
   },
   "sources": [
@@ -89,16 +189,26 @@
       "published": "2026-11-28T09:18:47+00:00",
       "is_official": false,
       "quality": 3
+    },
+    {
+      "title": "India: Chennai ferrous scrap prices rise by INR 200/t w-o-w, on improved steel prices - 10 Dec",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPaF9hLUMzQTZlSmJBQWMzcVZXTXJxSV9CVWF0SVg0TERzSWZodXNjQ2tpdUFqODZEeFdybE9vRHJ1VkkyTmFGbWstdmFTaEFka2RvZEdXMThOYm9DaFFINUtSaV9vMVpNWmJCT21qaUlmdlZlcGxqMWJRSjFMWm5McmlWZlZoV3RFOTRPVnY3VzY3U2VNN1E0RjhycklEV2tvSzhWbEtSNXRhcFJnTWxPaDBuamVycFNJVUZpX1FwSUg2aXV1Smt6Z21TRWppRGVKNHc",
+      "source_name": "BigMint",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-10T13:11:49+00:00",
+      "is_official": false,
+      "quality": 3
     }
   ],
-  "article_count": 3,
+  "article_count": 4,
   "source_count": 1,
   "primary_source": "BigMint",
   "cluster_key": "MSTCLTD|COMMODITY|fall-ferrous-india-inr-price-scrap",
   "is_international": false,
   "tags": [],
   "first_seen": "2026-11-19T21:38:00.204449+00:00",
-  "last_updated": "2026-11-28T15:57:31.826894+00:00",
+  "last_updated": "2026-12-10T23:24:21.683953+00:00",
   "event_history": [
     {
       "timestamp": "2026-11-19T21:38:00.204505+00:00",
@@ -119,6 +229,21 @@
       "timestamp": "2026-11-28T15:57:31.826886+00:00",
       "change": "categories added",
       "detail": "INDUSTRY_DEMAND"
+    },
+    {
+      "timestamp": "2026-12-10T23:24:21.683926+00:00",
+      "change": "sources added",
+      "detail": "BigMint"
+    },
+    {
+      "timestamp": "2026-12-10T23:24:21.683944+00:00",
+      "change": "stock added",
+      "detail": "JKIPL (INDIRECT_STRONG)"
+    },
+    {
+      "timestamp": "2026-12-10T23:24:21.683949+00:00",
+      "change": "stock added",
+      "detail": "ASHOKA (INDIRECT_STRONG)"
     }
   ],
   "price_reaction": {}
