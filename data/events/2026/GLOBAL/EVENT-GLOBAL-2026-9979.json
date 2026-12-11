@@ -459,11 +459,11 @@
     },
     "ASHOKA": {
       "ticker": "ASHOKA",
-      "relationship": "INDIRECT",
-      "impact_score": 2,
+      "relationship": "SECTOR",
+      "impact_score": 0,
       "impact_band": "NOISE",
-      "direction": "UNCERTAIN",
-      "confidence": 0.41,
+      "direction": "NEUTRAL",
+      "confidence": 0.39,
       "business_impacts": [
         "REVENUE",
         "CAPACITY"
@@ -471,31 +471,23 @@
       "time_horizon": "MEDIUM_TERM",
       "exposures": [
         {
-          "exposure_type": "REGULATION",
-          "term": "NSE",
-          "relationship": "INDIRECT",
-          "weight": 2.3,
+          "exposure_type": "PRODUCT",
+          "term": "toll collection",
+          "relationship": "SECTOR",
+          "weight": 1.7,
           "detail": "in headline"
-        },
-        {
-          "exposure_type": "GEOGRAPHY",
-          "term": "India",
-          "relationship": "WEAK",
-          "weight": 0.2,
-          "detail": ""
         }
       ],
       "score_reasons": [
-        "+2 Indirect but real exposure",
-        "+2 Order activity at a related company",
+        "+1 Industry-level relevance",
         "-2 Single unverified source"
       ],
       "direction_reasons": [
-        "No clear directional signal in the available text"
+        "No company-specific directional signal"
       ],
       "confidence_reasons": [
         "best source quality 3/10",
-        "indirect relationship",
+        "sector relationship",
         "financial implication is quantified"
       ],
       "watch_next": [
@@ -504,7 +496,7 @@
         "realised margin on the order",
         "whether extra capacity is needed"
       ],
-      "why_it_matters": "This reaches the company indirectly via its geography, regulation exposure to NSE, and India. The parts of the business most likely touched are revenue, capacity. Classified as order win.",
+      "why_it_matters": "This is industry-level news rather than company news via its product exposure to toll collection. The parts of the business most likely touched are revenue, capacity. Classified as order win.",
       "ai_analysis": null
     }
   },
@@ -518,21 +510,41 @@
       "published": "2026-12-10T13:02:00+00:00",
       "is_official": false,
       "quality": 3
+    },
+    {
+      "title": "Highway Infrastructure bags ₹108 crore toll collection contract for Ahmedabad toll plazas",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQSmdpWDFzYVY2M1J4bkNDMGJkYk92SmFLVklmb2RUTTdOSjVRTU5wNzhLVVk3YlliNWtQNVZCcDJ6RF9kQTc4eXZoNVZrenY5bXRXOHI1eS1uaGpmWnpMdTN0SFhscnBZTlFDbG5yUDR5ZDdwcC1MZDkxdURJcDljMGV6SFhBbnpWZ2s3ZkZQbG50M1N5dDl5bWc2NVFUVllkLXRIbjJIR0N1bmVUTXJFeG02QnlrQnJKYVlRSkRjdDFnVl9IODhmZTlSQnpnaVRsck9XSWtuQk5nRXRCYWpmczFJTGpMZlF3dDlZ0gHwAUFVX3lxTFBvSUJsWG92X1I0RGozTGgtLUtHLVJDZGdZSjZaZlBRQ09kdW93ZWFxTUkxVm9kMDdZd1lZUHJ1c1Q3cUg0c3VlZXpGVWcyTEJ2Y0dLbE9tX2tWdG0zQ1VXTjExSDJtSzFKdk1FZFdERml6aC1uSDI0WTFuY3BTeXFuV0N5VUtsdUN5eGx5VW1GdEM1UW5PUzlRSmhpU256SlBSellLak9zWGZDWUZlV25FRGEzOXM4eG5ZOVRlNEstVnI0SS0xaDBoQU02aGsxNjFOQTBWbVlSMlVOSWZ4aVNMUWtKdjlMZVJEUmVQUk9jTQ",
+      "source_name": "CNBC TV18",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-10T17:20:53+00:00",
+      "is_official": false,
+      "quality": 3
     }
   ],
-  "article_count": 1,
+  "article_count": 2,
   "source_count": 1,
   "primary_source": "Kalkine India",
   "cluster_key": "ASHOKA+COALINDIA+FRESHARA+HDFCBANK+JKIPL+KSOLVES+MSTCLTD+SUPRIYA+TMB+WAAREEENER|ORDER_WIN|did-highway-hilinfra-infrastructure-nse-win",
   "is_international": false,
   "tags": [],
   "first_seen": "2026-12-10T23:13:40.515099+00:00",
-  "last_updated": "2026-12-10T23:13:40.515205+00:00",
+  "last_updated": "2026-12-11T06:49:56.702600+00:00",
   "event_history": [
     {
       "timestamp": "2026-12-10T23:13:40.515194+00:00",
       "change": "created",
       "detail": "1 source(s) from 1 domain(s)"
+    },
+    {
+      "timestamp": "2026-12-11T06:49:56.702575+00:00",
+      "change": "sources added",
+      "detail": "CNBC TV18"
+    },
+    {
+      "timestamp": "2026-12-11T06:49:56.702594+00:00",
+      "change": "direction changed",
+      "detail": "ASHOKA UNCERTAIN -> NEUTRAL"
     }
   ],
   "price_reaction": {}

@@ -7,7 +7,8 @@
     "OTHER",
     "COMMODITY",
     "GUIDANCE",
-    "INTEREST_RATE"
+    "INTEREST_RATE",
+    "ANALYST_ACTION"
   ],
   "stocks": {
     "TMB": {
@@ -102,6 +103,51 @@
         "margin guidance"
       ],
       "why_it_matters": "This is an economy-wide development the company shares with others via its macro exposure to interest rates. The parts of the business most likely touched are margin, demand. Classified as interest rate.",
+      "ai_analysis": null
+    },
+    "WAAREEENER": {
+      "ticker": "WAAREEENER",
+      "relationship": "INDIRECT",
+      "impact_score": 0,
+      "impact_band": "NOISE",
+      "direction": "UNCERTAIN",
+      "confidence": 0.3,
+      "business_impacts": [
+        "INPUT_COST"
+      ],
+      "time_horizon": "UNKNOWN",
+      "exposures": [
+        {
+          "exposure_type": "COMMODITY",
+          "term": "silver",
+          "relationship": "INDIRECT",
+          "weight": 3.0,
+          "detail": "input commodity; in headline"
+        },
+        {
+          "exposure_type": "GEOGRAPHY",
+          "term": "India",
+          "relationship": "WEAK",
+          "weight": 0.7,
+          "detail": "in headline"
+        }
+      ],
+      "score_reasons": [
+        "+2 Indirect but real exposure",
+        "-2 Single unverified source"
+      ],
+      "direction_reasons": [
+        "No clear directional signal in the available text"
+      ],
+      "confidence_reasons": [
+        "best source quality 3/10",
+        "indirect relationship",
+        "no quantified financial implication"
+      ],
+      "watch_next": [
+        "silver over the next few weeks"
+      ],
+      "why_it_matters": "This reaches the company indirectly via its commodity, geography exposure to silver, and India. The parts of the business most likely touched are input cost. Classified as other.",
       "ai_analysis": null
     }
   },
@@ -475,16 +521,86 @@
       "published": "2026-12-10T07:17:46+00:00",
       "is_official": false,
       "quality": 3
+    },
+    {
+      "title": "Chennai gold price fall by Rs 2,920 on December 11, 2026; check today's gold, silver rate",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQOUxtRGZxdkdwaW9TZXFnOEtIVHJIaDdab2p2SnlzRjZQVkM1X2d6cHo4bXB6V2xTR1BlSmFtb3pwUXRvYjVsVXgyZ3kzdUNhRF9rMERQbm5CVmdvYUdNNXdEUUJ1b19JNzNnYWlPcjM1VVFaZkpPNTA5WFNHS2ZEM0l5dVNiRnNQQWxYbU40VXZ3ZjVTWWRTSnM3a3NfNGxINGdnNGJDdDlhWWx1SDNUaDBsdGZnbkx2cUNN0gHIAUFVX3lxTE9xM0lIa2xHWV9PVEQ0Y3ZNRjZBb3dITWdVVlNBVzJaXzlkTEVmWDg1Y1dyNlI0MGtNZjNTYmVId0liZjhBNlUyNUJCT1hIcmlmS09uNzFBeUhna3lEYmsxM3JzaWpYQjh0M09oNURWN3ViMXpQTzd2ekRoa0JxY0paTUFYNmc3cUV1VmlQNC1aUlFCLVY5WWR4clc4LWpHRE1mWXNEWDhJMUNJVmdhLW14UFM1MDNHdlRNS0EwUVJGSXYzWk04eEN6",
+      "source_name": "DT Next",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-11T04:38:45+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "Gold Rate Today, December 11: Check 18, 22 and 24 carat gold prices in Chennai, Mumbai, Delhi, Kolkata and other cities",
+      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQLTh6b1lKZ2tUb2dzeTQxNmw4aDFFcG1SUmQ2RXctU0VNMVM1Q2c4ZGJtWmdMZzFzN1JPTnVRVUdEOVhzZ3ZMemVNX1ZFemh6czJReFEyMWVGSG9UTDFRZVBMcXhDTlZ2eEZoMmN3M05ieUtoN1ZHMXF6REU1S2RlVnhoMmFvSVpweFJJV3ZfLTJDLXpBSkV4c1prOThCYXA0cWpUMk1QMWhMZy1aYlJ0ZVhkX2hrcVNMVm5QamFfOTB5S1J5aG94N2ZqclU1ZTVZWGdkN2E1VHJvTlNma1h5anNUbXFDeEZRUF9tamk2M1FLLXh1ZUHSAfwBQVVfeXFMUFpOSW1BTXdrRUJkcG5zNlNCQXhSLXpaN0lDN180bE5NTk9PSVNhS1lkSU0yelZDdENfOTM3bW1xdWJUWk41eEQ3WjEteUdlYW5GX3ZVOEdBcVEySTJOZTNSelUxTzd4dmlEcndmZlk2ek9MSEpnOGxDM0JzWnE0OWZuZG4waURaU1VTa2dod0VSTzVaVlBwYTB5UnM3SkE5RnNXOUxuS2o0alFpZjFnS3ZlS3FJNWN1MWozUjZMb0VLVTlXLU5PUWNKdHVmWXpzc1RraWZxNWtlODZGTWFiSjJvUG9TdW5nNVZuVXNOdkZDZU9XWXA5YVJxRFlp",
+      "source_name": "The Indian Express",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-11T04:48:46+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "Gold Rate Today: Check 24K, 22K Gold Prices In Mumbai, Delhi, Chennai, Kolkata, Bengaluru, Hyderabad On December 11",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQOExYNTFRdUJxeWdFZVlRYk1PYUZIRS1vLU5vR2hKR2VGbFA2b0RqU1lDdkxJbjBzLXBWbGlWVTMzRE9TMXltaXpnSXc3RDRCMWpDMU1UTXpnMjNaOENiTW1hT0xrUFhXMWxrZDJBM091Z2RBR3ZuM2xMNjJmQTg4U0IxVmpveDRjYVZPM09EM0pOSUVaVXJSTDlaekFjYmlORngwTDNGUnI2Y3AtY1cyNHZ0c0xNd1Z4bThISDVVUXZnWGFNdVhwZXJKRXFIeVZtSE9zdXc0Sl96UdIB4gFBVV95cUxOSWZlUlB3VE9GS3FKUjVQanlxamwzenhnZUppYkR0YVItWTMwX0lmYV9idlU5dkUtMzRfZDNVaU9obFBSU1I0akJpVWlLaUM2WG5KZHA2aTJCUU9XX2prRW10aHh6VmtVTlN2XzFBakhkLVpwbnl3NFRLdnViVnNrVUlMTDNMQUN1ZFlqT0F5QTYtZmdELVFUcG5SZktYdUhtTkFjVVlQQzFRMnVRMkN5N0dpOTRyWVJTbnJyNTcwOVdrM3ZFQmNxWE1Oa3ZnLVZHQ09mU2dJbmFXa09HMVZBNDNn",
+      "source_name": "NDTV Profit",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-11T01:55:10+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "Gold and silver rate today (December 11, 2026): Check 24k, 22k, 20k and 18k gold jewellery prices from IBJ",
+      "url": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxQTW9XQ3lsVng3M1VwamZsLUJ5eVVOSzZZR0NISlk4Y0hyYnFkWjNQRzlPT2pIM0VWa2FuM29FSXZSS1E3eFZ5WmFGbVg2aTNhSVAwYlV6eTF6bHVKZXJVbmo4RmV4a3lRZmRzVkpCYl9OUGFFcGJNQ1JLT2lwXzN4NU1TanFVcTZuR0RGbTdDQmUtRkVLemx3OXpLS1dRc3BKOWNfZ251akYwV3MybU9jWkstY09KZ21fZDJwallVdlZqMmNiNVlnMTZkeHVxYlZaY0VlRnhzeXNQOFJ2RFNZd0o5X2pBSEYxQm9lbjg2TGotbkV6bzZzQ0YtbVA5YnRaZHFBUFJDWTNpbjR4aFkzUUtDcndxLUZQMHBORTIwRUswX0VPZmx0Nl9reHlfSHBvLXQza3E4X2xUY2syS1hWYVlnMHJaejh3YWY5TmtBc0vSAdYCQVVfeXFMTjJyTG1EeHN3YUtMbmZndU9qMlJiYkg1VUluRUpDaGY3Wkdib2JZWmdMaEJWVkdFa2hHTl9MdDhpdG1hdHphcWZyVURuMjJDcXBkY2V6RG5uZlFjUHJCeGUxV2o1UGhGV2xmdUJLdmFHYjJfbWRWMWZzTE94QWZGRW5IQVlJSzNTci1wX3I2UEpraUVCbnRLakZqWE5KTzRsTzVXd1FBN29OTmc4VG13RUs3eHVvQ3E3TTR6SFRtMnkxamRZVjFaaGwwRUtMUWhLYTg2RWItaUQ1eW94QjlZUFRPOFF5ZjRUbThMekdISkNWYndvTnk2TFVfOFUwM0otSmNVblFDTFNnSnhTNUtuUmdCOVozQnBTUk5OYzJpS1I0MkRvamlOUVBlWmhCMl9ZNUprNU84M0J4azB3NFZER2J1blhHYkNFa2ZMTTVyTkFTZVNaY1dB",
+      "source_name": "The Economic Times",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-11T04:47:19+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "Gold price in India: Rates on December 11",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOTnNic0lNaE8tbkJKT3dhTGdnNzFFR29WRUNDZ20yS2N6WllyWkxDTHlLRkEzS3dBZXp5MXV4Tm5DVUFucWY0QmN0Zi1TY0xBcXFUb3pORDdKejZUcVlCd3pCd0lyVnV3cGNNeVkwcUp2bkNMVHVScV9NOVVvOUpTd2lOQ01BRDBEVzdCb2ltVUxEQW9CcWY4dGdUMnhEc2xKTllhclZR",
+      "source_name": "FXStreet",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-11T04:37:50+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "Gold, silver prices today, 11 Dec 2026: MCX Gold rate down to ₹1.25 lakh, silver falls 3.5%: Should you buy the dip?",
+      "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQVEtKTFBtMUl5Y2s4LS1scTR6TWFDY0NjVmh0Unk5Q3pmUmdXWFlKNV9XbWVvb280a3dnWWxOaXVmVGlVQXU0ZFNuRk9oYUJ6OG5UcGtUQ0NOb1RuWUZYTGVOLU1RUHBiVkk5Y2RaZHlBNW82ZVFqcXc2Q2Fmd2xsRDVjSW5YOHJvdHFCUXBSQVVNcmJyTWNsSGtweTdyd3VXSTVSOXQzSjNHeklWWXNPZGswbUVxUm9WVHVzdGtLY2V3TDVmU0p6eVl5dkcwVFM4UlplNXJOWkJpQUdOcUdNYWJobGpLTWhkQUNCbE1XeW44UTZieUo5ckJVdERiR1NPYkdQakVn0gGLAkFVX3lxTE9CLVBVeUt1ZEM1ZVZWTGo4SVlWaVpiTExhc0taY29icWtvZlBVZjF5STJERTlzZk9DV1RCazhod2FUeVlIdm5lZmJvMlFDWEJWT1BOOHNIZl9JbkN1TXJ2SFV4dWxSTjJmSHVZbUlYaEFMUC1tdFZiOUktdVlSRDR6akFJRmlObGJkdGZxZXZ4XzEwZ2d1YkktcXVIX21Mb1FzdlJ1YzJYSXVMSkNxVi1TRlp6VWc0anBjTGNDMGdFdlVDS3hYVlNhYmozYVRJbERKa1QyWmYwX0V4STlNeFNkWmhhZE40cTI4SnZ0UVY4TFR0RXlXUzRFbkpoRlZnMk5rSWdHc3JGeEswNA",
+      "source_name": "Livemint",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-11T05:43:55+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "Gold, Silver Rates Today, Dec. 11, In South India: Check 24K, 22K, 18K Prices In Chennai, Hyderabad, Madurai, Thrissur, And More",
+      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOZEpRNzNDWVRGQkJHT1FBMEpMNkpHY0NTX2xRdlItejlLWGlubTNrRGNCdjZTaVRJMzFyV3hvREtFMFFHSk8tdUV4MjJ4T1NwaVVBVGl4WkNlWTNvcEI4V19oWElYRzdWZm10Y0tfazNqNi15N1FvdGtQeGpNS0dZb1dZbDIyVWtnNG12NnRXeTlQQ0JoQjQ1OVpEc1hISXRxZUtQZ2hrdklnNUZ3eHFrU1VBREprV1FtbWdnUl90cDhKZFN5SkpyYlliMlc0ZUJGazlnWjlEY1lFYjhFWTMtVFBWb0JIdm1EOEFCbVFtVV82UU3SAfsBQVVfeXFMTkJYNy1wUG5ZSFZXelB5WHA5TEhfX05yZ0VUM2tEMzFwbFJ5RkdkbHA2dm5mdXdzWV9sckUxV04yZnRjUFFYTXdqV3ZrRmtueUJiS0hEWGEwV0xJX2lGa2g2WkpPR00wR1o1OUdCYjJkZ0pWN0VLaEU2MXBTRFlPWDdkLVVMeFdTakF3RS13cXdMY2N5Rm9GMGJielJYRmhmMWwtYm1NTEp4cXZuMUFtM1JRM2Y2cUswSUd1bXBPZzZxVWpUYVhWY1RtczFmZzlhQ0VzUG5hQmVIaGlic1Zwek1oOWlEMVZKbVBuRjVybXJWaV9oakV1SUdEQUk",
+      "source_name": "NDTV Profit",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-11T04:05:44+00:00",
+      "is_official": false,
+      "quality": 3
     }
   ],
-  "article_count": 37,
+  "article_count": 44,
   "source_count": 2,
   "primary_source": "The Hindu BusinessLine Markets",
   "cluster_key": "TMB|OTHER|check-gold-gold-november-rate-today",
   "is_international": true,
   "tags": [],
   "first_seen": "2026-11-28T15:47:59.712444+00:00",
-  "last_updated": "2026-12-10T23:22:02.175167+00:00",
+  "last_updated": "2026-12-11T06:50:26.130734+00:00",
   "event_history": [
     {
       "timestamp": "2026-11-28T15:47:59.712553+00:00",
@@ -575,6 +691,31 @@
       "timestamp": "2026-12-10T23:22:02.175162+00:00",
       "change": "stock added",
       "detail": "HDFCBANK (MACRO)"
+    },
+    {
+      "timestamp": "2026-12-11T06:50:07.933650+00:00",
+      "change": "sources added",
+      "detail": "DT Next, FXStreet, Livemint, NDTV Profit"
+    },
+    {
+      "timestamp": "2026-12-11T06:50:07.933669+00:00",
+      "change": "categories added",
+      "detail": "ANALYST_ACTION"
+    },
+    {
+      "timestamp": "2026-12-11T06:50:07.933678+00:00",
+      "change": "stock added",
+      "detail": "WAAREEENER (INDIRECT_STRONG)"
+    },
+    {
+      "timestamp": "2026-12-11T06:50:26.130709+00:00",
+      "change": "sources added",
+      "detail": "NDTV Profit"
+    },
+    {
+      "timestamp": "2026-12-11T06:50:26.130729+00:00",
+      "change": "direction changed",
+      "detail": "WAAREEENER POSITIVE -> UNCERTAIN"
     }
   ],
   "price_reaction": {}

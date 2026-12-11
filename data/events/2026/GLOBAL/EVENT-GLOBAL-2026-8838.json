@@ -4,20 +4,26 @@
   "summary": "Government of India has announced the sale (re-issue) of Government Securities, as detailed below, through auction to be held on December 04, 2026 (Friday). As per the extant scheme of underwriting commitment notified on November 14, 2007, the amounts of Minimum Underwriting Commitment (MUC) and the minimum bidding commitment under Additional Competitive Underwriting (ACU) auction, applicable to each Primary Dealer (PD), are as under: (₹ crore) Security Notified Amount MUC amount per PD Minimum bidding commitment per PD under ACU auction 7.06% GS 2041 23,000 548 548 7.43% GS 2076 13,000 310 31",
   "event_date": "2026-12-03",
   "event_types": [
-    "TENDER"
+    "TENDER",
+    "DEBT",
+    "INTEREST_RATE"
   ],
   "stocks": {
     "TMB": {
       "ticker": "TMB",
       "relationship": "INDIRECT",
-      "impact_score": 8,
-      "impact_band": "HIGH",
-      "direction": "UNCERTAIN",
-      "confidence": 0.78,
+      "impact_score": 0,
+      "impact_band": "NOISE",
+      "direction": "MIXED",
+      "confidence": 0.84,
       "business_impacts": [
-        "REVENUE"
+        "REVENUE",
+        "DEBT",
+        "BALANCE_SHEET",
+        "MARGIN",
+        "DEMAND"
       ],
-      "time_horizon": "UNKNOWN",
+      "time_horizon": "SHORT_TERM",
       "exposures": [
         {
           "exposure_type": "REGULATION",
@@ -27,30 +33,26 @@
           "detail": ""
         },
         {
-          "exposure_type": "REGULATION",
-          "term": "Reserve Bank of India",
-          "relationship": "INDIRECT",
-          "weight": 1.8,
-          "detail": ""
-        },
-        {
-          "exposure_type": "GEOGRAPHY",
-          "term": "India",
-          "relationship": "WEAK",
-          "weight": 0.2,
+          "exposure_type": "PRODUCT",
+          "term": "deposits",
+          "relationship": "SECTOR",
+          "weight": 0.9,
           "detail": ""
         }
       ],
       "score_reasons": [
         "+2 Indirect but real exposure",
         "+3 Government policy or tender development",
-        "+3 Original regulator announcement"
+        "+3 Original regulator announcement",
+        "-6 Scheduled statistical release, not a development",
+        "-7 Share-price listing or roundup page, not a development"
       ],
       "direction_reasons": [
-        "No clear directional signal in the available text"
+        "rate moves hit margins and credit demand in opposite directions"
       ],
       "confidence_reasons": [
         "best source quality 10/10",
+        "two independent sources",
         "official confirmation available",
         "indirect relationship",
         "financial implication is quantified"
@@ -58,22 +60,27 @@
       "watch_next": [
         "bid outcome",
         "order value",
-        "competing bidders"
+        "competing bidders",
+        "deposit repricing lag"
       ],
-      "why_it_matters": "This reaches the company indirectly via its regulation exposure to RBI, and Reserve Bank of India. The parts of the business most likely touched are revenue. Classified as tender.",
+      "why_it_matters": "This reaches the company indirectly via its product, regulation exposure to RBI, and deposits. The parts of the business most likely touched are revenue, debt, balance sheet. Classified as tender.",
       "ai_analysis": null
     },
     "HDFCBANK": {
       "ticker": "HDFCBANK",
       "relationship": "INDIRECT",
-      "impact_score": 8,
-      "impact_band": "HIGH",
-      "direction": "UNCERTAIN",
-      "confidence": 0.78,
+      "impact_score": 0,
+      "impact_band": "NOISE",
+      "direction": "MIXED",
+      "confidence": 0.84,
       "business_impacts": [
-        "REVENUE"
+        "REVENUE",
+        "DEBT",
+        "BALANCE_SHEET",
+        "MARGIN",
+        "DEMAND"
       ],
-      "time_horizon": "UNKNOWN",
+      "time_horizon": "SHORT_TERM",
       "exposures": [
         {
           "exposure_type": "REGULATION",
@@ -83,30 +90,26 @@
           "detail": ""
         },
         {
-          "exposure_type": "REGULATION",
-          "term": "Reserve Bank of India",
-          "relationship": "INDIRECT",
-          "weight": 1.8,
-          "detail": ""
-        },
-        {
-          "exposure_type": "GEOGRAPHY",
-          "term": "India",
-          "relationship": "WEAK",
-          "weight": 0.2,
+          "exposure_type": "PRODUCT",
+          "term": "deposits",
+          "relationship": "SECTOR",
+          "weight": 0.9,
           "detail": ""
         }
       ],
       "score_reasons": [
         "+2 Indirect but real exposure",
         "+3 Government policy or tender development",
-        "+3 Original regulator announcement"
+        "+3 Original regulator announcement",
+        "-6 Scheduled statistical release, not a development",
+        "-7 Share-price listing or roundup page, not a development"
       ],
       "direction_reasons": [
-        "No clear directional signal in the available text"
+        "rate moves hit margins and credit demand in opposite directions"
       ],
       "confidence_reasons": [
         "best source quality 10/10",
+        "two independent sources",
         "official confirmation available",
         "indirect relationship",
         "financial implication is quantified"
@@ -114,28 +117,11 @@
       "watch_next": [
         "bid outcome",
         "order value",
-        "competing bidders"
+        "competing bidders",
+        "deposit repricing lag"
       ],
-      "why_it_matters": "This reaches the company indirectly via its regulation exposure to RBI, and Reserve Bank of India. The parts of the business most likely touched are revenue. Classified as tender.",
-      "ai_analysis": {
-        "provider": "gemini",
-        "model": "gemini-3.5-flash",
-        "revenue_effect": "Underwriting commission and treasury trading income could see minor gains if HDFC Bank (or its primary dealership business) successfully underwrites and distributes the issuance; however, marked-to-market fluctuations in yield could offset fee gains, making the net revenue effect modest and uncertain.",
-        "margin_effect": "Unclear; deploying capital into lower-yielding government securities relative to commercial lending could exert slight downward pressure on net interest margins (NIM), though this is balanced by the low risk weight and yield stability of sovereign assets.",
-        "cost_effect": "Potential temporary increase in cost of liquidity management or short-term funding deployment to support auction commitments and settlement requirements.",
-        "competitive_effect": "As one of India's largest private sector banks with a dominant treasury desk, HDFC Bank is well-positioned to handle sovereign issuances and leverage its balance sheet strength relative to smaller peer banks.",
-        "regulatory_effect": "Participation assists HDFC Bank in maintaining required Statutory Liquidity Ratio (SLR) reserves and Liquidity Coverage Ratio (LCR) standards enforced by the Reserve Bank of India.",
-        "short_term": "Immediate liquidity management adjustments around settlement, potential collection of underwriting commission, and minor short-term volatility in treasury trading books over the next 0-3 months.",
-        "medium_long_term": "Helps shape the bank's investment portfolio yield profile and SLR buffer management over several quarters in line with the broader RBI monetary policy and sovereign borrowing calendar.",
-        "second_order_effects": "Large sovereign debt absorption by major banks can tighten systemic banking liquidity in India, potentially placing upward pressure on short-term deposit rates or corporate lending yields.",
-        "key_uncertainty": "The exact underwriting commitment taken by HDFC Bank, the auction cut-off yields, and whether devolvement occurs due to muted market demand.",
-        "monitor_next": [
-          "RBI auction outcome details including cut-off underwriting commission rates and devolvement status",
-          "Movement in benchmark Indian 10-year Government Security yields following the auction",
-          "Net liquidity conditions in the Indian banking system via RBI liquidity adjustment facility (LAF) data",
-          "HDFC Bank's quarterly treasury income and SLR asset proportion disclosures"
-        ]
-      }
+      "why_it_matters": "This reaches the company indirectly via its product, regulation exposure to RBI, and deposits. The parts of the business most likely touched are revenue, debt, balance sheet. Classified as tender.",
+      "ai_analysis": null
     }
   },
   "sources": [
@@ -148,16 +134,46 @@
       "published": "2026-12-03T11:35:00+00:00",
       "is_official": true,
       "quality": 10
+    },
+    {
+      "title": "Money Market Operations as on December 10, 2026",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64175",
+      "source_name": "Reserve Bank of India",
+      "source_domain": "rbi.org.in",
+      "source_type": "regulator",
+      "published": "2026-12-11T09:00:00+00:00",
+      "is_official": true,
+      "quality": 10
+    },
+    {
+      "title": "Result of Underwriting Auction conducted on December 11, 2026",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64176",
+      "source_name": "Reserve Bank of India",
+      "source_domain": "rbi.org.in",
+      "source_type": "regulator",
+      "published": "2026-12-11T09:45:00+00:00",
+      "is_official": true,
+      "quality": 10
+    },
+    {
+      "title": "RBI money market operations report shows net liquidity absorption of ₹22,322.29 crore on December 10",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPcjZ6cTVqU0wyUU5IVUJReVpqWHQxY2hOQTU3Y1d0MGRFaXpNZl9OeVFDNDFCZ1FRQ3YwTnZMc3YwZm9OckxtVkVMSDJrSG0yLUxhdDJoQTdQSDIxWXAxMDJINk80VHYtN09kajYtRGwzS1BkR0NneGl6RVhiUVRRNkt3LWVzLXNlalppWlhkMVU2S1V0NHNjN09DTQ",
+      "source_name": "Traders Union",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-11T04:19:35+00:00",
+      "is_official": false,
+      "quality": 3
     }
   ],
-  "article_count": 1,
-  "source_count": 1,
+  "article_count": 4,
+  "source_count": 2,
   "primary_source": "Reserve Bank of India",
   "cluster_key": "HDFCBANK+TMB|TENDER|000-auction-government-sale-securities-underwriting",
   "is_international": false,
   "tags": [],
   "first_seen": "2026-12-03T07:46:56.372869+00:00",
-  "last_updated": "2026-12-03T08:00:48.175900+00:00",
+  "last_updated": "2026-12-11T06:49:34.594773+00:00",
   "event_history": [
     {
       "timestamp": "2026-12-03T07:46:56.372951+00:00",
@@ -168,6 +184,26 @@
       "timestamp": "2026-12-03T08:00:48.175885+00:00",
       "change": "ai analysis",
       "detail": "HDFCBANK via gemini"
+    },
+    {
+      "timestamp": "2026-12-11T06:49:34.594732+00:00",
+      "change": "sources added",
+      "detail": "Reserve Bank of India, Traders Union"
+    },
+    {
+      "timestamp": "2026-12-11T06:49:34.594750+00:00",
+      "change": "categories added",
+      "detail": "DEBT, INTEREST_RATE"
+    },
+    {
+      "timestamp": "2026-12-11T06:49:34.594760+00:00",
+      "change": "direction changed",
+      "detail": "TMB UNCERTAIN -> MIXED"
+    },
+    {
+      "timestamp": "2026-12-11T06:49:34.594767+00:00",
+      "change": "direction changed",
+      "detail": "HDFCBANK UNCERTAIN -> MIXED"
     }
   ],
   "price_reaction": {}

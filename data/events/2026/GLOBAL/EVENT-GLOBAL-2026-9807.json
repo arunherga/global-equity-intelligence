@@ -57,10 +57,10 @@
     "RAVEL": {
       "ticker": "RAVEL",
       "relationship": "INDIRECT_STRONG",
-      "impact_score": 3,
-      "impact_band": "LOW",
+      "impact_score": 6,
+      "impact_band": "RELEVANT",
       "direction": "POSITIVE",
-      "confidence": 0.35,
+      "confidence": 0.59,
       "business_impacts": [
         "PRICING",
         "INPUT_COST",
@@ -79,17 +79,18 @@
       ],
       "score_reasons": [
         "+3 Close, specific exposure to this company",
-        "+2 Movement in a relevant commodity",
-        "-2 Single unverified source"
+        "+3 Price shock in a commodity this company is exposed to",
+        "+1 The commodity (crude oil) is the subject of the headline",
+        "-1 Single source, unconfirmed"
       ],
       "direction_reasons": [
         "crude oil is an input cost and is moving down",
         "GEOPOLITICAL cuts both ways — growth against capital, cost or execution risk"
       ],
       "confidence_reasons": [
-        "best source quality 3/10",
+        "best source quality 7/10",
         "indirect strong relationship",
-        "no quantified financial implication"
+        "financial implication is quantified"
       ],
       "watch_next": [
         "whether the price move persists",
@@ -149,15 +150,16 @@
     "SUPRIYA": {
       "ticker": "SUPRIYA",
       "relationship": "INDIRECT_STRONG",
-      "impact_score": 3,
-      "impact_band": "LOW",
+      "impact_score": 8,
+      "impact_band": "HIGH",
       "direction": "POSITIVE",
-      "confidence": 0.35,
+      "confidence": 0.59,
       "business_impacts": [
         "PRICING",
         "INPUT_COST",
         "SUPPLY",
-        "GEOGRAPHY"
+        "GEOGRAPHY",
+        "EXPORTS"
       ],
       "time_horizon": "SHORT_TERM",
       "exposures": [
@@ -167,21 +169,30 @@
           "relationship": "INDIRECT",
           "weight": 3.0,
           "detail": "input commodity; in headline"
+        },
+        {
+          "exposure_type": "GEOGRAPHY",
+          "term": "Asia",
+          "relationship": "WEAK",
+          "weight": 0.2,
+          "detail": ""
         }
       ],
       "score_reasons": [
         "+3 Close, specific exposure to this company",
-        "+2 Movement in a relevant commodity",
-        "-2 Single unverified source"
+        "+3 Price shock in a commodity this company is exposed to",
+        "+1 The commodity (crude oil) is the subject of the headline",
+        "+2 Names a key geography for this company",
+        "-1 Single source, unconfirmed"
       ],
       "direction_reasons": [
         "crude oil is an input cost and is moving down",
         "GEOPOLITICAL cuts both ways — growth against capital, cost or execution risk"
       ],
       "confidence_reasons": [
-        "best source quality 3/10",
+        "best source quality 7/10",
         "indirect strong relationship",
-        "no quantified financial implication"
+        "financial implication is quantified"
       ],
       "watch_next": [
         "whether the price move persists",
@@ -189,7 +200,7 @@
         "inventory position",
         "hedging disclosure"
       ],
-      "why_it_matters": "This reaches the company through a close, specific exposure via its commodity exposure to crude oil. The parts of the business most likely touched are pricing, input cost, supply. Classified as commodity.",
+      "why_it_matters": "This reaches the company through a close, specific exposure via its commodity, geography exposure to crude oil, and Asia. The parts of the business most likely touched are pricing, input cost, supply. Classified as commodity.",
       "ai_analysis": null
     },
     "ASHOKA": {
@@ -249,21 +260,46 @@
       "published": "2026-12-09T13:34:44+00:00",
       "is_official": false,
       "quality": 3
+    },
+    {
+      "title": "Crude oil price today: Brent futures fall amid Iran war developments, Netanyahu’s departure",
+      "url": "https://www.thehindubusinessline.com/markets/commodities/crude-oil-price-today-brent-futures-fall-amid-iran-war-developments-netanyahus-departure/article71802712.ece",
+      "source_name": "The Hindu BusinessLine Markets",
+      "source_domain": "thehindubusinessline.com",
+      "source_type": "established_newspaper",
+      "published": "2026-12-11T04:42:15+00:00",
+      "is_official": false,
+      "quality": 7
     }
   ],
-  "article_count": 1,
-  "source_count": 1,
+  "article_count": 2,
+  "source_count": 2,
   "primary_source": "FleetOwner",
   "cluster_key": "ASHOKA+COALINDIA+JKIPL+RAVEL+SUPRIYA|COMMODITY+GEOPOLITICAL|again-crude-diesel-fall-oil-price",
   "is_international": false,
   "tags": [],
   "first_seen": "2026-12-09T21:26:57.527548+00:00",
-  "last_updated": "2026-12-09T21:26:57.527622+00:00",
+  "last_updated": "2026-12-11T06:49:36.534735+00:00",
   "event_history": [
     {
       "timestamp": "2026-12-09T21:26:57.527611+00:00",
       "change": "created",
       "detail": "1 source(s) from 1 domain(s)"
+    },
+    {
+      "timestamp": "2026-12-11T06:49:36.534705+00:00",
+      "change": "sources added",
+      "detail": "The Hindu BusinessLine Markets"
+    },
+    {
+      "timestamp": "2026-12-11T06:49:36.534725+00:00",
+      "change": "impact raised",
+      "detail": "RAVEL 3 -> 6"
+    },
+    {
+      "timestamp": "2026-12-11T06:49:36.534731+00:00",
+      "change": "impact raised",
+      "detail": "SUPRIYA 3 -> 8"
     }
   ],
   "price_reaction": {}
