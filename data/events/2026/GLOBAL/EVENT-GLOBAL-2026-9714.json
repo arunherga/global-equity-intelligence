@@ -52,24 +52,16 @@
     },
     "WAAREEENER": {
       "ticker": "WAAREEENER",
-      "relationship": "INDIRECT_STRONG",
-      "impact_score": 5,
-      "impact_band": "RELEVANT",
-      "direction": "UNCERTAIN",
-      "confidence": 0.56,
+      "relationship": "SECTOR",
+      "impact_score": 0,
+      "impact_band": "NOISE",
+      "direction": "NEUTRAL",
+      "confidence": 0.28,
       "business_impacts": [
-        "REVENUE",
-        "CUSTOMERS"
+        "REVENUE"
       ],
       "time_horizon": "UNKNOWN",
       "exposures": [
-        {
-          "exposure_type": "CUSTOMER",
-          "term": "NTPC",
-          "relationship": "INDIRECT",
-          "weight": 2.5,
-          "detail": "in headline"
-        },
         {
           "exposure_type": "PRODUCT",
           "term": "battery energy storage",
@@ -78,33 +70,33 @@
           "detail": "in headline"
         },
         {
-          "exposure_type": "TECHNOLOGY",
-          "term": "battery energy storage system",
-          "relationship": "SECTOR",
-          "weight": 1.5,
+          "exposure_type": "GEOGRAPHY",
+          "term": "India",
+          "relationship": "WEAK",
+          "weight": 0.7,
           "detail": "in headline"
         }
       ],
       "score_reasons": [
-        "+3 Close, specific exposure to this company",
+        "+1 Industry-level relevance",
         "+3 Government policy or tender development",
-        "-1 Single source, unconfirmed"
+        "-3 Passing mention without a quantified development",
+        "-2 Single unverified source"
       ],
       "direction_reasons": [
-        "No clear directional signal in the available text"
+        "No company-specific directional signal"
       ],
       "confidence_reasons": [
-        "best source quality 6/10",
-        "indirect strong relationship",
-        "financial implication is quantified"
+        "best source quality 3/10",
+        "sector relationship",
+        "no quantified financial implication"
       ],
       "watch_next": [
         "bid outcome",
         "order value",
-        "competing bidders",
-        "order flow from NTPC"
+        "competing bidders"
       ],
-      "why_it_matters": "This reaches the company through a close, specific exposure via its customer, product exposure to NTPC, and battery energy storage. The parts of the business most likely touched are revenue, customers. Classified as tender.",
+      "why_it_matters": "This is industry-level news rather than company news via its geography, product exposure to battery energy storage, and India. The parts of the business most likely touched are revenue. Classified as tender.",
       "ai_analysis": null
     },
     "COALINDIA": {
@@ -161,21 +153,41 @@
       "published": "2026-12-09T06:10:02+00:00",
       "is_official": false,
       "quality": 6
+    },
+    {
+      "title": "Battery Energy Storage Stocks in India: Tenders and Key Names",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPN0c4cHB3dl9USDZXQ1Vpb2lBeDVMc2xLNWUza1l6cmZIWDJQSC1KZWQ3clVEY2ppMUZtSFlNX0YzSkJ0RmdISWI2cF8wZlVLMXo4clZRdzRWcS1jb0NsS2w1VXBjclZRY1djdFNVRWFlUFVTOVJQYmJsUGx2eHktSEZkNHpuQ01YLXc",
+      "source_name": "Univest",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-11T11:39:00+00:00",
+      "is_official": false,
+      "quality": 3
     }
   ],
-  "article_count": 1,
-  "source_count": 1,
+  "article_count": 2,
+  "source_count": 2,
   "primary_source": "PV Magazine India",
   "cluster_key": "COALINDIA+MSTCLTD+WAAREEENER|TENDER|705-epc-green-ntpc-package-tender",
   "is_international": false,
   "tags": [],
   "first_seen": "2026-12-09T21:22:24.754774+00:00",
-  "last_updated": "2026-12-09T21:22:24.754848+00:00",
+  "last_updated": "2026-12-11T23:57:37.030774+00:00",
   "event_history": [
     {
       "timestamp": "2026-12-09T21:22:24.754837+00:00",
       "change": "created",
       "detail": "1 source(s) from 1 domain(s)"
+    },
+    {
+      "timestamp": "2026-12-11T23:57:37.030751+00:00",
+      "change": "sources added",
+      "detail": "Univest"
+    },
+    {
+      "timestamp": "2026-12-11T23:57:37.030769+00:00",
+      "change": "direction changed",
+      "detail": "WAAREEENER UNCERTAIN -> NEUTRAL"
     }
   ],
   "price_reaction": {}

@@ -4,20 +4,22 @@
   "summary": "India: Portside Indonesian thermal coal prices remain stable amid limited prompt availability despite muted demand BigMint",
   "event_date": "2026-11-27",
   "event_types": [
-    "OTHER"
+    "OTHER",
+    "COMMODITY"
   ],
   "stocks": {
     "COALINDIA": {
       "ticker": "COALINDIA",
-      "relationship": "INDIRECT",
-      "impact_score": 0,
-      "impact_band": "NOISE",
-      "direction": "UNCERTAIN",
-      "confidence": 0.3,
+      "relationship": "INDIRECT_STRONG",
+      "impact_score": 3,
+      "impact_band": "LOW",
+      "direction": "POSITIVE",
+      "confidence": 0.35,
       "business_impacts": [
-        "PRICING"
+        "PRICING",
+        "INPUT_COST"
       ],
-      "time_horizon": "UNKNOWN",
+      "time_horizon": "SHORT_TERM",
       "exposures": [
         {
           "exposure_type": "COMMODITY",
@@ -42,21 +44,25 @@
         }
       ],
       "score_reasons": [
-        "+2 Indirect but real exposure",
+        "+3 Close, specific exposure to this company",
+        "+2 Movement in a relevant commodity",
         "-2 Single unverified source"
       ],
       "direction_reasons": [
-        "No clear directional signal in the available text"
+        "thermal coal prices is a selling price and is moving up"
       ],
       "confidence_reasons": [
         "best source quality 3/10",
-        "indirect relationship",
+        "indirect strong relationship",
         "no quantified financial implication"
       ],
       "watch_next": [
-        "thermal coal prices over the next few weeks"
+        "whether the price move persists",
+        "contract repricing lag",
+        "inventory position",
+        "hedging disclosure"
       ],
-      "why_it_matters": "This reaches the company indirectly via its commodity, product exposure to thermal coal prices, and thermal coal. The parts of the business most likely touched are pricing. Classified as other.",
+      "why_it_matters": "This reaches the company through a close, specific exposure via its commodity, product exposure to thermal coal prices, and thermal coal. The parts of the business most likely touched are pricing, input cost. Classified as commodity.",
       "ai_analysis": null
     }
   },
@@ -70,21 +76,46 @@
       "published": "2026-11-27T13:02:05+00:00",
       "is_official": false,
       "quality": 3
+    },
+    {
+      "title": "India: Portside Indonesian thermal coal prices remain stable; power plant inventories rise",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxON1hsYWRBZnJKZC1zVHVMVmpSSDBNU0FzdG8tY2o3TlhuWEg0dG8yQWcyUGFpVnc2UVQxeFRtRl9SaG1XTWU5Nnp2cHM1Y3JUaWs2ZTdRN3F0NFZIeTR6ZzNaUDg0WGNRVFM1SHhTM3VCbHpPREZ4NjlYUTMxTld0b3VFN3ZRRkZKMXNKei1kT0VFTUVkUUVpdDNZSy1FOWhLOFFUOThCXzIyTGZqcFRhbW1Iei1FVVVxWFhuTTJkQjlWdW1sZ3BvMHRJVWtoM2c",
+      "source_name": "BigMint",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-11T14:02:21+00:00",
+      "is_official": false,
+      "quality": 3
     }
   ],
-  "article_count": 1,
+  "article_count": 2,
   "source_count": 1,
   "primary_source": "BigMint",
   "cluster_key": "COALINDIA|OTHER|coal-india-indonesian-portside-price-thermal",
   "is_international": false,
   "tags": [],
   "first_seen": "2026-11-27T17:01:28.182482+00:00",
-  "last_updated": "2026-11-27T17:01:28.182561+00:00",
+  "last_updated": "2026-12-11T23:57:59.428877+00:00",
   "event_history": [
     {
       "timestamp": "2026-11-27T17:01:28.182550+00:00",
       "change": "created",
       "detail": "1 source(s) from 1 domain(s)"
+    },
+    {
+      "timestamp": "2026-12-11T23:57:59.428851+00:00",
+      "change": "sources added",
+      "detail": "BigMint"
+    },
+    {
+      "timestamp": "2026-12-11T23:57:59.428867+00:00",
+      "change": "categories added",
+      "detail": "COMMODITY"
+    },
+    {
+      "timestamp": "2026-12-11T23:57:59.428873+00:00",
+      "change": "impact raised",
+      "detail": "COALINDIA 0 -> 3"
     }
   ],
   "price_reaction": {}

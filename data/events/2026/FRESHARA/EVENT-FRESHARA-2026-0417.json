@@ -10,10 +10,10 @@
     "FRESHARA": {
       "ticker": "FRESHARA",
       "relationship": "INDIRECT_STRONG",
-      "impact_score": 5,
-      "impact_band": "RELEVANT",
-      "direction": "NEGATIVE",
-      "confidence": 0.46,
+      "impact_score": 3,
+      "impact_band": "LOW",
+      "direction": "UNCERTAIN",
+      "confidence": 0.35,
       "business_impacts": [
         "PRICING",
         "INPUT_COST"
@@ -30,17 +30,16 @@
       ],
       "score_reasons": [
         "+3 Close, specific exposure to this company",
-        "+3 Price shock in a commodity this company is exposed to",
-        "+1 The commodity (vegetable prices) is the subject of the headline",
+        "+2 Movement in a relevant commodity",
         "-2 Single unverified source"
       ],
       "direction_reasons": [
-        "vegetable prices is an input cost and is moving up"
+        "No clear directional signal in the available text"
       ],
       "confidence_reasons": [
         "best source quality 3/10",
         "indirect strong relationship",
-        "financial implication is quantified"
+        "no quantified financial implication"
       ],
       "watch_next": [
         "whether the price move persists",
@@ -72,21 +71,41 @@
       "published": "2026-12-05T04:16:29+00:00",
       "is_official": false,
       "quality": 3
+    },
+    {
+      "title": "Vegetable prices stay sky-high despite winter",
+      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9pdktWQVRuWmtqUmhUcWcyYkxYM2J4bEs2eUZfbE9DTWdWRHR4aE0xLUdlWl9ON2pYc0hoV3U3SkVKVWZDTVYxOUdB",
+      "source_name": "Daily Observer",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-11T09:22:54+00:00",
+      "is_official": false,
+      "quality": 3
     }
   ],
-  "article_count": 2,
+  "article_count": 3,
   "source_count": 1,
   "primary_source": "Dhaka Tribune",
   "cluster_key": "FRESHARA|COMMODITY|despite-peak-price-rise-suddenly-vegetable",
   "is_international": false,
   "tags": [],
   "first_seen": "2026-12-05T15:58:08.868689+00:00",
-  "last_updated": "2026-12-05T15:58:08.868774+00:00",
+  "last_updated": "2026-12-11T23:57:11.828405+00:00",
   "event_history": [
     {
       "timestamp": "2026-12-05T15:58:08.868764+00:00",
       "change": "created",
       "detail": "2 source(s) from 1 domain(s)"
+    },
+    {
+      "timestamp": "2026-12-11T23:57:11.828384+00:00",
+      "change": "sources added",
+      "detail": "Daily Observer"
+    },
+    {
+      "timestamp": "2026-12-11T23:57:11.828401+00:00",
+      "change": "direction changed",
+      "detail": "FRESHARA NEGATIVE -> UNCERTAIN"
     }
   ],
   "price_reaction": {}

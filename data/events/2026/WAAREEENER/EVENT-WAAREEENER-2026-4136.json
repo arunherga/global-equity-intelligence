@@ -9,14 +9,23 @@
   "stocks": {
     "WAAREEENER": {
       "ticker": "WAAREEENER",
-      "relationship": "SECTOR",
-      "impact_score": 0,
+      "relationship": "INDIRECT",
+      "impact_score": 2,
       "impact_band": "NOISE",
-      "direction": "NEUTRAL",
-      "confidence": 0.28,
-      "business_impacts": [],
+      "direction": "UNCERTAIN",
+      "confidence": 0.3,
+      "business_impacts": [
+        "COMPETITION"
+      ],
       "time_horizon": "UNKNOWN",
       "exposures": [
+        {
+          "exposure_type": "COMPETITOR",
+          "term": "LONGi",
+          "relationship": "INDIRECT",
+          "weight": 2.5,
+          "detail": "in headline"
+        },
         {
           "exposure_type": "GEOGRAPHY",
           "term": "China",
@@ -33,23 +42,22 @@
         }
       ],
       "score_reasons": [
-        "+1 Industry-level relevance",
+        "+2 Indirect but real exposure",
         "+2 International market development",
-        "-3 Passing mention without a quantified development",
         "-2 Single unverified source"
       ],
       "direction_reasons": [
-        "No company-specific directional signal"
+        "No clear directional signal in the available text"
       ],
       "confidence_reasons": [
         "best source quality 3/10",
-        "sector relationship",
+        "indirect relationship",
         "no quantified financial implication"
       ],
       "watch_next": [
-        "confirmation from an official or company source"
+        "LONGi's follow-up announcements"
       ],
-      "why_it_matters": "This is industry-level news rather than company news via its geography, product exposure to China, and inverters. Classified as other.",
+      "why_it_matters": "This reaches the company indirectly via its competitor, geography exposure to LONGi, and China. The parts of the business most likely touched are competition. Classified as other.",
       "ai_analysis": null
     }
   },
@@ -63,21 +71,41 @@
       "published": "2026-12-10T11:41:43+00:00",
       "is_official": false,
       "quality": 3
+    },
+    {
+      "title": "China Solar PV News Snippets: LONGi At TaiyangNews Inverters & Battery Storage Conference & More",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOSkN4YzF4LUNDWlRTWXpDQkhIdWh0S1BLdGxsdU5jXzVlQTVtQjlINW9FYi1ON2EwMWo5T1RNbU5EMjFwTFJEa1Y0azVfMTBJWXZNS3FoRXh2dUZYVDNLNHoyeHVVMGdRNjd4N2ZEaTRhNVBQUENlc3dhRVdXRjZfUC1rSjI",
+      "source_name": "TaiyangNews",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-11T11:34:49+00:00",
+      "is_official": false,
+      "quality": 3
     }
   ],
-  "article_count": 1,
+  "article_count": 2,
   "source_count": 1,
   "primary_source": "TaiyangNews",
   "cluster_key": "WAAREEENER|OTHER|china-hoymiles-inverters-snippets-solar-taiyangnews",
   "is_international": true,
   "tags": [],
   "first_seen": "2026-12-10T23:12:49.205260+00:00",
-  "last_updated": "2026-12-10T23:12:49.205346+00:00",
+  "last_updated": "2026-12-11T23:57:33.889961+00:00",
   "event_history": [
     {
       "timestamp": "2026-12-10T23:12:49.205337+00:00",
       "change": "created",
       "detail": "1 source(s) from 1 domain(s)"
+    },
+    {
+      "timestamp": "2026-12-11T23:57:33.889938+00:00",
+      "change": "sources added",
+      "detail": "TaiyangNews"
+    },
+    {
+      "timestamp": "2026-12-11T23:57:33.889956+00:00",
+      "change": "impact raised",
+      "detail": "WAAREEENER 0 -> 2"
     }
   ],
   "price_reaction": {}

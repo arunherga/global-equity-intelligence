@@ -9,40 +9,46 @@
   "stocks": {
     "WAAREEENER": {
       "ticker": "WAAREEENER",
-      "relationship": "INDIRECT",
+      "relationship": "SECTOR",
       "impact_score": 0,
       "impact_band": "NOISE",
-      "direction": "UNCERTAIN",
-      "confidence": 0.41,
-      "business_impacts": [
-        "CUSTOMERS"
-      ],
+      "direction": "NEUTRAL",
+      "confidence": 0.38,
+      "business_impacts": [],
       "time_horizon": "UNKNOWN",
       "exposures": [
         {
-          "exposure_type": "CUSTOMER",
-          "term": "SECI",
-          "relationship": "INDIRECT",
-          "weight": 2.5,
+          "exposure_type": "PRODUCT",
+          "term": "battery energy storage",
+          "relationship": "SECTOR",
+          "weight": 1.7,
           "detail": "in headline"
+        },
+        {
+          "exposure_type": "TECHNOLOGY",
+          "term": "battery energy storage system",
+          "relationship": "SECTOR",
+          "weight": 1.0,
+          "detail": ""
         }
       ],
       "score_reasons": [
-        "+2 Indirect but real exposure",
-        "-2 Single unverified source"
+        "+1 Industry-level relevance",
+        "-3 Passing mention without a quantified development",
+        "-1 Single source, unconfirmed"
       ],
       "direction_reasons": [
-        "No clear directional signal in the available text"
+        "No company-specific directional signal"
       ],
       "confidence_reasons": [
-        "best source quality 3/10",
-        "indirect relationship",
-        "financial implication is quantified"
+        "best source quality 6/10",
+        "sector relationship",
+        "no quantified financial implication"
       ],
       "watch_next": [
-        "order flow from SECI"
+        "confirmation from an official or company source"
       ],
-      "why_it_matters": "This reaches the company indirectly via its customer exposure to SECI. The parts of the business most likely touched are customers. Classified as other.",
+      "why_it_matters": "This is industry-level news rather than company news via its product, technology exposure to battery energy storage, and battery energy storage system. Classified as other.",
       "ai_analysis": null
     }
   },
@@ -56,21 +62,41 @@
       "published": "2026-12-09T13:39:59+00:00",
       "is_official": false,
       "quality": 3
+    },
+    {
+      "title": "MSEDCL Invites Bids for Battery Energy Storage Projects",
+      "url": "https://www.mercomindia.com/msedcl-invites-bids-for-battery-energy-storage-projects",
+      "source_name": "Mercom India",
+      "source_domain": "mercomindia.com",
+      "source_type": "specialized_trade_publication",
+      "published": "2026-12-11T13:37:05+00:00",
+      "is_official": false,
+      "quality": 6
     }
   ],
-  "article_count": 1,
-  "source_count": 1,
+  "article_count": 2,
+  "source_count": 2,
   "primary_source": "Indian Masterminds",
   "cluster_key": "WAAREEENER|OTHER|000-bids-invites-projects-seci-solar",
   "is_international": false,
   "tags": [],
   "first_seen": "2026-12-09T21:26:59.183690+00:00",
-  "last_updated": "2026-12-09T21:26:59.183767+00:00",
+  "last_updated": "2026-12-11T23:56:34.778258+00:00",
   "event_history": [
     {
       "timestamp": "2026-12-09T21:26:59.183756+00:00",
       "change": "created",
       "detail": "1 source(s) from 1 domain(s)"
+    },
+    {
+      "timestamp": "2026-12-11T23:56:34.778235+00:00",
+      "change": "sources added",
+      "detail": "Mercom India"
+    },
+    {
+      "timestamp": "2026-12-11T23:56:34.778254+00:00",
+      "change": "direction changed",
+      "detail": "WAAREEENER UNCERTAIN -> NEUTRAL"
     }
   ],
   "price_reaction": {}

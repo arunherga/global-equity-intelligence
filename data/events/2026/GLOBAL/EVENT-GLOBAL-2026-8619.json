@@ -9,106 +9,76 @@
   "stocks": {
     "TMB": {
       "ticker": "TMB",
-      "relationship": "SECTOR",
+      "relationship": "INDIRECT",
       "impact_score": 0,
       "impact_band": "NOISE",
-      "direction": "NEUTRAL",
-      "confidence": 0.28,
-      "business_impacts": [
-        "CUSTOMERS"
-      ],
-      "time_horizon": "UNKNOWN",
-      "exposures": [
-        {
-          "exposure_type": "CUSTOMER",
-          "term": "traders",
-          "relationship": "SECTOR",
-          "weight": 1.0,
-          "detail": "generic role"
-        },
-        {
-          "exposure_type": "PRODUCT",
-          "term": "deposits",
-          "relationship": "SECTOR",
-          "weight": 0.9,
-          "detail": "in headline"
-        },
-        {
-          "exposure_type": "GEOGRAPHY",
-          "term": "India",
-          "relationship": "WEAK",
-          "weight": 0.7,
-          "detail": "in headline"
-        }
-      ],
-      "score_reasons": [
-        "+1 Industry-level relevance",
-        "-3 Passing mention without a quantified development",
-        "-2 Single unverified source"
-      ],
-      "direction_reasons": [
-        "No company-specific directional signal"
-      ],
-      "confidence_reasons": [
-        "best source quality 3/10",
-        "sector relationship",
-        "no quantified financial implication"
-      ],
-      "watch_next": [
-        "order flow from traders"
-      ],
-      "why_it_matters": "This is industry-level news rather than company news via its customer, product exposure to traders, and deposits. The parts of the business most likely touched are customers. Classified as other.",
-      "ai_analysis": null
-    },
-    "HDFCBANK": {
-      "ticker": "HDFCBANK",
-      "relationship": "SECTOR",
-      "impact_score": 0,
-      "impact_band": "NOISE",
-      "direction": "NEUTRAL",
-      "confidence": 0.28,
+      "direction": "UNCERTAIN",
+      "confidence": 0.41,
       "business_impacts": [],
       "time_horizon": "UNKNOWN",
       "exposures": [
         {
-          "exposure_type": "INDUSTRY",
-          "term": "deposit growth",
-          "relationship": "SECTOR",
-          "weight": 2.0,
-          "detail": "in headline"
-        },
-        {
-          "exposure_type": "PRODUCT",
-          "term": "deposits",
-          "relationship": "SECTOR",
-          "weight": 0.9,
-          "detail": "in headline"
-        },
-        {
-          "exposure_type": "GEOGRAPHY",
-          "term": "India",
-          "relationship": "WEAK",
-          "weight": 0.7,
+          "exposure_type": "REGULATION",
+          "term": "RBI",
+          "relationship": "INDIRECT",
+          "weight": 2.3,
           "detail": "in headline"
         }
       ],
       "score_reasons": [
-        "+1 Industry-level relevance",
-        "-3 Passing mention without a quantified development",
+        "+2 Indirect but real exposure",
+        "-2 Weak indirect connection",
         "-2 Single unverified source"
       ],
       "direction_reasons": [
-        "No company-specific directional signal"
+        "No clear directional signal in the available text"
       ],
       "confidence_reasons": [
         "best source quality 3/10",
-        "sector relationship",
-        "no quantified financial implication"
+        "indirect relationship",
+        "financial implication is quantified"
       ],
       "watch_next": [
         "confirmation from an official or company source"
       ],
-      "why_it_matters": "This is industry-level news rather than company news via its industry, product exposure to deposit growth, and deposits. Classified as other.",
+      "why_it_matters": "This reaches the company indirectly via its regulation exposure to RBI. Classified as other.",
+      "ai_analysis": null
+    },
+    "HDFCBANK": {
+      "ticker": "HDFCBANK",
+      "relationship": "INDIRECT",
+      "impact_score": 0,
+      "impact_band": "NOISE",
+      "direction": "UNCERTAIN",
+      "confidence": 0.41,
+      "business_impacts": [],
+      "time_horizon": "UNKNOWN",
+      "exposures": [
+        {
+          "exposure_type": "REGULATION",
+          "term": "RBI",
+          "relationship": "INDIRECT",
+          "weight": 2.3,
+          "detail": "in headline"
+        }
+      ],
+      "score_reasons": [
+        "+2 Indirect but real exposure",
+        "-2 Weak indirect connection",
+        "-2 Single unverified source"
+      ],
+      "direction_reasons": [
+        "No clear directional signal in the available text"
+      ],
+      "confidence_reasons": [
+        "best source quality 3/10",
+        "indirect relationship",
+        "financial implication is quantified"
+      ],
+      "watch_next": [
+        "confirmation from an official or company source"
+      ],
+      "why_it_matters": "This reaches the company indirectly via its regulation exposure to RBI. Classified as other.",
       "ai_analysis": null
     }
   },
@@ -142,16 +112,26 @@
       "published": "2026-11-30T13:00:43+00:00",
       "is_official": false,
       "quality": 3
+    },
+    {
+      "title": "Bank credit grows 20%, highest in 3 years: RBI data",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOcnR6RWVkN2FIVS04c3Awd3ZnSGpPNzdiT0Z2LWNQN2JRNzdBRmd3NlZQQVJ3V2hkUmJqSEpRTHNrLWRSQ0pweHJqUHhDWW9xTHNqcWdCNlYzTktvNDI4RFpnY3pQamJtejRnWDhXeGN6ZjJQei1UOGxGZEVDUnUxT25qZmtWZTJ0OWZHS3RMMTItbXZ4bHl6ZGhGSUJMY1JGaWJsZU5HNWxLbE5VTjA3bVQ4N1ZxQdIBvAFBVV95cUxPTlctQzVtaTVxVTBWT24tTTBlcFB3ZXFUVHJDbF9iRGFwQ0NVUDdzX1dpQ3ZUMDdRR3g4RU1WcElVeFRYV2hkdnB2c2w0ci1zZmZLV1V2UWZrTUdLYi16S3RVTU1ZZTZGSHFmbHAxVTVxbHlOOVpOYTVnVnotVzY2Y2Q2cjBCeW9rdld1SWJ0LW1RNDZMUF9zcnJ1RS1lYURjXy1wMF9OY3dnOGRnMWtBamwzajl3MTBmakwzeg",
+      "source_name": "The Financial Express",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-11T16:11:55+00:00",
+      "is_official": false,
+      "quality": 3
     }
   ],
-  "article_count": 3,
+  "article_count": 4,
   "source_count": 1,
   "primary_source": "Rediff Money",
   "cluster_key": "HDFCBANK+TMB|OTHER|2026-credit-data-loan-rbi-september",
   "is_international": false,
   "tags": [],
   "first_seen": "2026-11-30T19:38:44.254838+00:00",
-  "last_updated": "2026-11-30T19:46:56.241049+00:00",
+  "last_updated": "2026-12-11T23:58:13.626570+00:00",
   "event_history": [
     {
       "timestamp": "2026-11-30T19:38:44.254908+00:00",
@@ -172,6 +152,21 @@
       "timestamp": "2026-11-30T19:46:56.241045+00:00",
       "change": "direction changed",
       "detail": "HDFCBANK UNCERTAIN -> NEUTRAL"
+    },
+    {
+      "timestamp": "2026-12-11T23:58:13.626543+00:00",
+      "change": "sources added",
+      "detail": "The Financial Express"
+    },
+    {
+      "timestamp": "2026-12-11T23:58:13.626561+00:00",
+      "change": "direction changed",
+      "detail": "TMB NEUTRAL -> UNCERTAIN"
+    },
+    {
+      "timestamp": "2026-12-11T23:58:13.626567+00:00",
+      "change": "direction changed",
+      "detail": "HDFCBANK NEUTRAL -> UNCERTAIN"
     }
   ],
   "price_reaction": {}

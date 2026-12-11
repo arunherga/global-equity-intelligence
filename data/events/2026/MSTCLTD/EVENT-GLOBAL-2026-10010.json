@@ -4,14 +4,15 @@
   "summary": "European Commission Considers 15% Export Duty on Aluminium Scrap foundry-planet.com",
   "event_date": "2026-12-10",
   "event_types": [
-    "EXPORT_RESTRICTION"
+    "EXPORT_RESTRICTION",
+    "REGULATORY"
   ],
   "stocks": {
     "MSTCLTD": {
       "ticker": "MSTCLTD",
       "relationship": "INDIRECT",
-      "impact_score": 4,
-      "impact_band": "LOW",
+      "impact_score": 8,
+      "impact_band": "HIGH",
       "direction": "UNCERTAIN",
       "confidence": 0.41,
       "business_impacts": [
@@ -19,7 +20,7 @@
         "REGULATION",
         "PRICING"
       ],
-      "time_horizon": "UNKNOWN",
+      "time_horizon": "MEDIUM_TERM",
       "exposures": [
         {
           "exposure_type": "COMMODITY",
@@ -27,10 +28,18 @@
           "relationship": "INDIRECT",
           "weight": 2.5,
           "detail": "throughput commodity; in headline"
+        },
+        {
+          "exposure_type": "INDUSTRY",
+          "term": "circular economy",
+          "relationship": "SECTOR",
+          "weight": 2.0,
+          "detail": "in headline"
         }
       ],
       "score_reasons": [
         "+2 Indirect but real exposure",
+        "+4 Regulatory or legal action",
         "+4 Material international trade or tariff policy",
         "-2 Single unverified source"
       ],
@@ -43,16 +52,19 @@
         "financial implication is quantified"
       ],
       "watch_next": [
-        "aluminium scrap over the next few weeks"
+        "formal order or circular text",
+        "compliance deadline",
+        "company response or clarification",
+        "precedent for peers"
       ],
-      "why_it_matters": "This reaches the company indirectly via its commodity exposure to aluminium scrap. The parts of the business most likely touched are exports, regulation, pricing. Classified as export restriction.",
+      "why_it_matters": "This reaches the company indirectly via its commodity, industry exposure to aluminium scrap, and circular economy. The parts of the business most likely touched are exports, regulation, pricing. Classified as export restriction.",
       "ai_analysis": null
     },
     "WAAREEENER": {
       "ticker": "WAAREEENER",
       "relationship": "INDIRECT",
-      "impact_score": 4,
-      "impact_band": "LOW",
+      "impact_score": 8,
+      "impact_band": "HIGH",
       "direction": "UNCERTAIN",
       "confidence": 0.41,
       "business_impacts": [
@@ -60,7 +72,7 @@
         "REGULATION",
         "INPUT_COST"
       ],
-      "time_horizon": "UNKNOWN",
+      "time_horizon": "MEDIUM_TERM",
       "exposures": [
         {
           "exposure_type": "COMMODITY",
@@ -72,6 +84,7 @@
       ],
       "score_reasons": [
         "+2 Indirect but real exposure",
+        "+4 Regulatory or legal action",
         "+4 Material international trade or tariff policy",
         "-2 Single unverified source"
       ],
@@ -84,7 +97,10 @@
         "financial implication is quantified"
       ],
       "watch_next": [
-        "aluminium over the next few weeks"
+        "formal order or circular text",
+        "compliance deadline",
+        "company response or clarification",
+        "precedent for peers"
       ],
       "why_it_matters": "This reaches the company indirectly via its commodity exposure to aluminium. The parts of the business most likely touched are exports, regulation, input cost. Classified as export restriction.",
       "ai_analysis": null
@@ -100,21 +116,51 @@
       "published": "2026-12-10T20:16:24+00:00",
       "is_official": false,
       "quality": 3
+    },
+    {
+      "title": "EU’s 15% aluminium scrap export duty proposal returns to Commission’s consideration as circular economy act raises stakes",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxORmFUTFJoQTdTYTF6NGthcTNxSWtpaXZKam1ES3c1TFlkNFdDb1pjZVNHb2MtdFpZODdLbUEtNE1TUkJSdVhDaGVIUThDVk1YTkFSRWZJaFFLUGxIeHIwRGxROThETHBaUmlpaHVsQ014UGxOR0R2aWVBWEczTVJIVmZLVmIwQmRDWFNOQ2ROOC00MUtBMUdON1VBckdKWW9ZNEw2aHBLYm1JSm5Cb1ZJQnBXQl9YM2wyT09MRVlBSXd6Y3p1VnZsNS1HUFhTeFlpQ3AtWi1CdDNicjFIaEM0bmR2R082LWlBako4",
+      "source_name": "AL Circle",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-11T09:52:49+00:00",
+      "is_official": false,
+      "quality": 3
     }
   ],
-  "article_count": 1,
+  "article_count": 2,
   "source_count": 1,
   "primary_source": "foundry-planet.com",
   "cluster_key": "MSTCLTD+WAAREEENER|EXPORT_RESTRICTION|15%-commission-considers-duty-europe-export",
   "is_international": false,
   "tags": [],
   "first_seen": "2026-12-10T23:16:25.953864+00:00",
-  "last_updated": "2026-12-10T23:16:25.953949+00:00",
+  "last_updated": "2026-12-11T23:57:17.881268+00:00",
   "event_history": [
     {
       "timestamp": "2026-12-10T23:16:25.953939+00:00",
       "change": "created",
       "detail": "1 source(s) from 1 domain(s)"
+    },
+    {
+      "timestamp": "2026-12-11T23:57:17.881238+00:00",
+      "change": "sources added",
+      "detail": "AL Circle"
+    },
+    {
+      "timestamp": "2026-12-11T23:57:17.881254+00:00",
+      "change": "categories added",
+      "detail": "REGULATORY"
+    },
+    {
+      "timestamp": "2026-12-11T23:57:17.881260+00:00",
+      "change": "impact raised",
+      "detail": "MSTCLTD 4 -> 8"
+    },
+    {
+      "timestamp": "2026-12-11T23:57:17.881265+00:00",
+      "change": "impact raised",
+      "detail": "WAAREEENER 4 -> 8"
     }
   ],
   "price_reaction": {}
