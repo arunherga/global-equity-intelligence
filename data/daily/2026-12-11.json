@@ -1,0 +1,4648 @@
+{
+  "run_date": "2026-12-11",
+  "started_at": "2026-12-11T00:13:11.977819+00:00",
+  "finished_at": "2026-12-11T00:23:41.363001+00:00",
+  "dry_run": false,
+  "tickers": [
+    "MSTCLTD",
+    "WAAREEENER",
+    "FRESHARA",
+    "JKIPL",
+    "RAVEL",
+    "COALINDIA",
+    "KSOLVES",
+    "TMB",
+    "SUPRIYA",
+    "HDFCBANK",
+    "ASHOKA"
+  ],
+  "stats": {
+    "articles_scanned": 3353,
+    "unique_articles": 2272,
+    "events_detected": 29,
+    "relevant_events": 0,
+    "high_impact_events": 0,
+    "critical_events": 0,
+    "international_events": 7,
+    "official_announcements": 0
+  },
+  "diagnostics": [
+    {
+      "source": "nse",
+      "ok": false,
+      "attempted": 0,
+      "succeeded": 0,
+      "articles": 0,
+      "duration_s": 61.98,
+      "errors": [
+        "session warm-up: HTTP request failed for https://www.nseindia.com: HTTPSConnectionPool(host='www.nseindia.com', port=443): Read timed out. (read timeout=20)"
+      ],
+      "note": "",
+      "skipped": false
+    },
+    {
+      "source": "bse",
+      "ok": false,
+      "attempted": 5,
+      "succeeded": 0,
+      "articles": 0,
+      "duration_s": 11.03,
+      "errors": [
+        "MSTCLTD announcements: HTTP request failed for https://api.bseindia.com/BseIndiaAPI/api/AnnSubCategoryGetData/w?pageno=1&strCat=-1&strPrevDate=20261210&strScrip=542597&strSearch=P&strToDate=20261211&strType=C&subcategory=-1: 403 Client Error: Forbidden for url: https://api.bseindia.com/BseIndiaAPI/api/AnnSubCategoryGetData/w?pageno=1&strCat=-1&strPrevDate=20261210&strScrip=542597&strSearch=P&strToDate=20261211&strType=C&subcategory=-1",
+        "WAAREEENER announcements: HTTP request failed for https://api.bseindia.com/BseIndiaAPI/api/AnnSubCategoryGetData/w?pageno=1&strCat=-1&strPrevDate=20261210&strScrip=544277&strSearch=P&strToDate=20261211&strType=C&subcategory=-1: 403 Client Error: Forbidden for url: https://api.bseindia.com/BseIndiaAPI/api/AnnSubCategoryGetData/w?pageno=1&strCat=-1&strPrevDate=20261210&strScrip=544277&strSearch=P&strToDate=20261211&strType=C&subcategory=-1",
+        "JKIPL announcements: HTTP request failed for https://api.bseindia.com/BseIndiaAPI/api/AnnSubCategoryGetData/w?pageno=1&strCat=-1&strPrevDate=20261210&strScrip=544547&strSearch=P&strToDate=20261211&strType=C&subcategory=-1: 403 Client Error: Forbidden for url: https://api.bseindia.com/BseIndiaAPI/api/AnnSubCategoryGetData/w?pageno=1&strCat=-1&strPrevDate=20261210&strScrip=544547&strSearch=P&strToDate=20261211&strType=C&subcategory=-1",
+        "RAVEL announcements: HTTP request failed for https://api.bseindia.com/BseIndiaAPI/api/AnnSubCategoryGetData/w?pageno=1&strCat=-1&strPrevDate=20261210&strScrip=544629&strSearch=P&strToDate=20261211&strType=C&subcategory=-1: 403 Client Error: Forbidden for url: https://api.bseindia.com/BseIndiaAPI/api/AnnSubCategoryGetData/w?pageno=1&strCat=-1&strPrevDate=20261210&strScrip=544629&strSearch=P&strToDate=20261211&strType=C&subcategory=-1",
+        "COALINDIA announcements: HTTP request failed for https://api.bseindia.com/BseIndiaAPI/api/AnnSubCategoryGetData/w?pageno=1&strCat=-1&strPrevDate=20261210&strScrip=533278&strSearch=P&strToDate=20261211&strType=C&subcategory=-1: 403 Client Error: Forbidden for url: https://api.bseindia.com/BseIndiaAPI/api/AnnSubCategoryGetData/w?pageno=1&strCat=-1&strPrevDate=20261210&strScrip=533278&strSearch=P&strToDate=20261211&strType=C&subcategory=-1"
+      ],
+      "note": "circuit breaker: 5 consecutive failures; skipping the rest of this source for this run",
+      "skipped": false
+    },
+    {
+      "source": "company_ir",
+      "ok": true,
+      "attempted": 10,
+      "succeeded": 9,
+      "articles": 92,
+      "duration_s": 38.68,
+      "errors": [
+        "COALINDIA IR page: HTTP request failed for https://www.coalindia.in/en/investors/: 404 Client Error: Not Found for url: https://www.coalindia.in/en/investors/"
+      ],
+      "note": "WAAREEENER: no filing links found on https://www.waaree.com/investor/stock-exchange-disclosure/; FRESHARA: no IR page configured; COALINDIA: falling back to https://www.coalindia.in/",
+      "skipped": false
+    },
+    {
+      "source": "regulators",
+      "ok": true,
+      "attempted": 7,
+      "succeeded": 5,
+      "articles": 102,
+      "duration_s": 73.25,
+      "errors": [
+        "CDSCO: HTTP request failed for https://cdsco.gov.in/opencms/opencms/en/Notifications/Public-Notices/: HTTPSConnectionPool(host='cdsco.gov.in', port=443): Max retries exceeded with url: /opencms/opencms/en/Notifications/Public-Notices/ (Caused by NewConnectionError(\"HTTPSConnection(host='cdsco.gov.in', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))",
+        "European Medicines Agency: HTTP request failed for https://www.ema.europa.eu/en/rss.xml: 404 Client Error: Not Found for url: https://www.ema.europa.eu/en/rss.xml"
+      ],
+      "note": "",
+      "skipped": false
+    },
+    {
+      "source": "government",
+      "ok": true,
+      "attempted": 4,
+      "succeeded": 2,
+      "articles": 28,
+      "duration_s": 9.29,
+      "errors": [
+        "Ministry of Power: HTTP request failed for https://www.powermin.gov.in/: 403 Client Error: Forbidden for url: https://www.powermin.gov.in/"
+      ],
+      "note": "Ministry of New and Renewable Energy: page reachable but no release-like links found",
+      "skipped": false
+    },
+    {
+      "source": "google_news",
+      "ok": true,
+      "attempted": 280,
+      "succeeded": 280,
+      "articles": 2816,
+      "duration_s": 233.13,
+      "errors": [],
+      "note": "locale coverage: 6 extra request(s) in en-AE, en-NG, en-SG, en-ZA, es-ES; empty results: 74/280 queries returned no items in this window",
+      "skipped": false
+    },
+    {
+      "source": "rss",
+      "ok": true,
+      "attempted": 14,
+      "succeeded": 14,
+      "articles": 240,
+      "duration_s": 11.55,
+      "errors": [],
+      "note": "",
+      "skipped": false
+    },
+    {
+      "source": "reddit",
+      "ok": false,
+      "attempted": 5,
+      "succeeded": 0,
+      "articles": 0,
+      "duration_s": 9.86,
+      "errors": [
+        "'Waaree solar panel review' in r/IndianSkincareAddicts: HTTP request failed for https://www.reddit.com/r/IndianSkincareAddicts/search.json?q=%22Waaree+solar+panel+review%22&restrict_sr=1&sort=new&t=week&limit=25: 403 Client Error: Blocked for url: https://www.reddit.com/r/IndianSkincareAddicts/search.json?q=%22Waaree+solar+panel+review%22&restrict_sr=1&sort=new&t=week&limit=25",
+        "'Waaree solar panel review' in r/IndianHaircare: HTTP request failed for https://www.reddit.com/r/IndianHaircare/search.json?q=%22Waaree+solar+panel+review%22&restrict_sr=1&sort=new&t=week&limit=25: 403 Client Error: Blocked for url: https://www.reddit.com/r/IndianHaircare/search.json?q=%22Waaree+solar+panel+review%22&restrict_sr=1&sort=new&t=week&limit=25",
+        "'Waaree solar panel review' in r/IndianFashionAddicts: HTTP request failed for https://www.reddit.com/r/IndianFashionAddicts/search.json?q=%22Waaree+solar+panel+review%22&restrict_sr=1&sort=new&t=week&limit=25: 403 Client Error: Blocked for url: https://www.reddit.com/r/IndianFashionAddicts/search.json?q=%22Waaree+solar+panel+review%22&restrict_sr=1&sort=new&t=week&limit=25",
+        "'Waaree solar panel review' in r/india: HTTP request failed for https://www.reddit.com/r/india/search.json?q=%22Waaree+solar+panel+review%22&restrict_sr=1&sort=new&t=week&limit=25: 403 Client Error: Blocked for url: https://www.reddit.com/r/india/search.json?q=%22Waaree+solar+panel+review%22&restrict_sr=1&sort=new&t=week&limit=25",
+        "'Waaree solar panel review' in r/IndiaInvestments: HTTP request failed for https://www.reddit.com/r/IndiaInvestments/search.json?q=%22Waaree+solar+panel+review%22&restrict_sr=1&sort=new&t=week&limit=25: 403 Client Error: Blocked for url: https://www.reddit.com/r/IndiaInvestments/search.json?q=%22Waaree+solar+panel+review%22&restrict_sr=1&sort=new&t=week&limit=25"
+      ],
+      "note": "mode: anonymous (public JSON); credentials: REDDIT_CLIENT_ID / REDDIT_CLIENT_SECRET are not set; a cloud runner gets 403 Blocked without them; circuit breaker: 5 consecutive failures; skipping the rest of this source for this run",
+      "skipped": false
+    },
+    {
+      "source": "youtube",
+      "ok": true,
+      "attempted": 20,
+      "succeeded": 20,
+      "articles": 75,
+      "duration_s": 16.21,
+      "errors": [],
+      "note": "quota: 20 search call(s) of a documented 100/day allocation",
+      "skipped": false
+    },
+    {
+      "source": "consumer_signal",
+      "ok": true,
+      "attempted": 13,
+      "succeeded": 13,
+      "articles": 13,
+      "duration_s": 0.0,
+      "errors": [],
+      "note": "held out of clustering; opinion is not a development",
+      "skipped": false
+    },
+    {
+      "source": "link_resolution",
+      "ok": false,
+      "attempted": 20,
+      "succeeded": 0,
+      "articles": 0,
+      "duration_s": 0.0,
+      "errors": [],
+      "note": "landed on news.google.com, 602949 bytes, 57 links, markers: canonical, c-wiz; landed on news.google.com, 600594 bytes, 57 links, markers: canonical, c-wiz",
+      "skipped": false
+    },
+    {
+      "source": "ai_enrichment",
+      "ok": true,
+      "attempted": 0,
+      "succeeded": 0,
+      "articles": 0,
+      "duration_s": 0.0,
+      "errors": [],
+      "note": "provider=gemini model=gemini-3.5-flash | no event reached min_impact_score 9",
+      "skipped": false
+    }
+  ],
+  "events": [
+    {
+      "event_id": "EVENT-WAAREEENER-2026-4154",
+      "title": "Adani’s Tarali project: Forest dept flags cost gap, seeks ₹227 crore | Hindustan Times",
+      "summary": "Adani’s Tarali project: Forest dept flags cost gap, seeks ₹227 crore | Hindustan Times Hindustan Times",
+      "event_date": "2026-12-10",
+      "event_types": [
+        "OTHER"
+      ],
+      "stocks": {
+        "WAAREEENER": {
+          "ticker": "WAAREEENER",
+          "relationship": "INDIRECT",
+          "impact_score": 0,
+          "impact_band": "NOISE",
+          "direction": "UNCERTAIN",
+          "confidence": 0.41,
+          "business_impacts": [
+            "CUSTOMERS"
+          ],
+          "time_horizon": "UNKNOWN",
+          "exposures": [
+            {
+              "exposure_type": "CUSTOMER",
+              "term": "Adani",
+              "relationship": "INDIRECT",
+              "weight": 2.5,
+              "detail": "in headline"
+            }
+          ],
+          "score_reasons": [
+            "+2 Indirect but real exposure",
+            "-2 Single unverified source"
+          ],
+          "direction_reasons": [
+            "No clear directional signal in the available text"
+          ],
+          "confidence_reasons": [
+            "best source quality 3/10",
+            "indirect relationship",
+            "financial implication is quantified"
+          ],
+          "watch_next": [
+            "order flow from Adani"
+          ],
+          "why_it_matters": "This reaches the company indirectly via its customer exposure to Adani. The parts of the business most likely touched are customers. Classified as other.",
+          "ai_analysis": null
+        }
+      },
+      "sources": [
+        {
+          "title": "Adani’s Tarali project: Forest dept flags cost gap, seeks ₹227 crore | Hindustan Times",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOM3o1bkVQQWtDV25RM2JJZHRaYWFRcktFRktwTXhiSFF0aFlrSVBmUTZuQXFXWEVNTjZtVmYyNjBrdHM5TGJkR05HamlxNy1fOFM0cXZrWGxCb0ZxRHI3THVqU0pJcVQ0OXZoNXRFMmlXZDctTU5LR3FNZ185M2Z5dGk2TklyUWhmZmF1SWpRdW1sb2R5RnhUZXpJN2Jlb3U4SzZmMHNTLWphZ1RTeVJadks4bU5CQ1J1akwwOFFJZVhnUmZlRGV4NklTX3ZJQdIB0wFBVV95cUxNbVZsa3dkSkYzMUx4OEhTcE81Q0pNSHBmRktrZ1ppcEs3bW1sVUt3TGplZ1dHdDIyQ3dJQ0Zpa3BvM1NKZktDM2dhM2hwTnFWZTZTajZtX1RQeXdCWjZYX0NGSU4zRmVIbV9uRWFELTFmZXZDb3NCMlRLSTZPMmJLU1JGb1Y5eWVBZ0NEOXk0VkpoMnZTVHFIOWRSUzFCbHZBVHl2QTBVWlBocmxXN25Ob2MyZ2NLQzhKdVFZMUdjR3B3U0ZXTUJ4Ul9tZGpGaU1KZTVB",
+          "source_name": "Hindustan Times",
+          "source_domain": "news.google.com",
+          "source_type": "unknown_news_site",
+          "published": "2026-12-10T02:14:40+00:00",
+          "is_official": false,
+          "quality": 3
+        }
+      ],
+      "article_count": 1,
+      "source_count": 1,
+      "primary_source": "Hindustan Times",
+      "cluster_key": "WAAREEENER|OTHER|adani-dept-flags-forest-project-tarali",
+      "is_international": false,
+      "tags": [],
+      "first_seen": "2026-12-11T00:23:11.603886+00:00",
+      "last_updated": "2026-12-11T00:23:11.604001+00:00",
+      "event_history": [
+        {
+          "timestamp": "2026-12-11T00:23:11.603988+00:00",
+          "change": "created",
+          "detail": "1 source(s) from 1 domain(s)"
+        }
+      ],
+      "price_reaction": {}
+    },
+    {
+      "event_id": "EVENT-GLOBAL-2026-9850",
+      "title": "Saudi Central Bank Raises Interest Rates by 25 Basis Points - Fana News -",
+      "summary": "Saudi Central Bank Raises Interest Rates by 25 Basis Points Fana News -",
+      "event_date": "2026-12-09",
+      "event_types": [
+        "INTEREST_RATE"
+      ],
+      "stocks": {
+        "TMB": {
+          "ticker": "TMB",
+          "relationship": "SECTOR",
+          "impact_score": 0,
+          "impact_band": "NOISE",
+          "direction": "MIXED",
+          "confidence": 0.28,
+          "business_impacts": [
+            "MARGIN",
+            "DEMAND"
+          ],
+          "time_horizon": "SHORT_TERM",
+          "exposures": [
+            {
+              "exposure_type": "INDUSTRY",
+              "term": "repo rate",
+              "relationship": "SECTOR",
+              "weight": 2.0,
+              "detail": "in headline"
+            }
+          ],
+          "score_reasons": [
+            "+1 Industry-level relevance",
+            "-3 Passing mention without a quantified development",
+            "-2 Single unverified source"
+          ],
+          "direction_reasons": [
+            "rate moves hit margins and credit demand in opposite directions"
+          ],
+          "confidence_reasons": [
+            "best source quality 3/10",
+            "sector relationship",
+            "no quantified financial implication"
+          ],
+          "watch_next": [
+            "deposit repricing lag",
+            "loan book mix (fixed versus floating)",
+            "credit demand response",
+            "margin guidance"
+          ],
+          "why_it_matters": "This is industry-level news rather than company news via its industry exposure to repo rate. The parts of the business most likely touched are margin, demand. Classified as interest rate.",
+          "ai_analysis": null
+        },
+        "HDFCBANK": {
+          "ticker": "HDFCBANK",
+          "relationship": "SECTOR",
+          "impact_score": 0,
+          "impact_band": "NOISE",
+          "direction": "MIXED",
+          "confidence": 0.28,
+          "business_impacts": [
+            "MARGIN",
+            "DEMAND"
+          ],
+          "time_horizon": "SHORT_TERM",
+          "exposures": [
+            {
+              "exposure_type": "INDUSTRY",
+              "term": "repo rate",
+              "relationship": "SECTOR",
+              "weight": 2.0,
+              "detail": "in headline"
+            }
+          ],
+          "score_reasons": [
+            "+1 Industry-level relevance",
+            "-3 Passing mention without a quantified development",
+            "-2 Single unverified source"
+          ],
+          "direction_reasons": [
+            "rate moves hit margins and credit demand in opposite directions"
+          ],
+          "confidence_reasons": [
+            "best source quality 3/10",
+            "sector relationship",
+            "no quantified financial implication"
+          ],
+          "watch_next": [
+            "deposit repricing lag",
+            "loan book mix (fixed versus floating)",
+            "credit demand response",
+            "margin guidance"
+          ],
+          "why_it_matters": "This is industry-level news rather than company news via its industry exposure to repo rate. The parts of the business most likely touched are margin, demand. Classified as interest rate.",
+          "ai_analysis": null
+        }
+      },
+      "sources": [
+        {
+          "title": "Central Bank of Oman Raises Repo Rate by 25 Basis Points",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE50SWRfdXg2OW9Jc0Y0SEx5UGdvSWtMMFk4ZnpST2l1U3dRTlNsaDZmaEIwcVVrbXMtUVJfV2RBek11NFVTYngza1VyZlZVZXhZOWpteUdjUWF6WjRV",
+          "source_name": "وكالة الأنباء العمانية (العمانية)",
+          "source_domain": "news.google.com",
+          "source_type": "unknown_news_site",
+          "published": "2026-12-09T21:00:00+00:00",
+          "is_official": false,
+          "quality": 3
+        },
+        {
+          "title": "Saudi Central Bank Raises Interest Rates by 25 Basis Points - Fana News -",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQWU44VG1Pc1YtVHBGUVl6RGREci1Jd0VIN3kzUUUwek9JbzkyaGRaQ0hZZTVyWFlkbTVpVTZWaHc4TFBaZG5MTHY0YVFtSEVqcno4SU9WS2JDcF85V2tiVjZ3V0hZMHB4aGN4a1Z3Q0k5X19YMFFVc2s0MUF4cC1SODlZNF9IVXlNVjU0WjdDQkJydl9ObXN5LVAtN1NOZw",
+          "source_name": "Fana News -",
+          "source_domain": "news.google.com",
+          "source_type": "unknown_news_site",
+          "published": "2026-12-09T22:46:07+00:00",
+          "is_official": false,
+          "quality": 3
+        },
+        {
+          "title": "Saudi Central Bank Raises Repo Rate by 25 Basis Points",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNdTVZd3lRVnRPcGFkQndKbnh2SGhqcWtYOTRMX1JoMFc2WHBhTGNZdFEtcnc5RHZmQmx1T0gtbTEtbkttSGFSTEprZkdLUzcwUHIzUDFycVpwNk84dlo3UDEtUm56QWhLY0NLSXVJLTV3eE5kRjUxOUNzMHpibDV4eU5uUHhndFVpaU8yYmE2bmNtQUE",
+          "source_name": "صحيفة مال",
+          "source_domain": "news.google.com",
+          "source_type": "unknown_news_site",
+          "published": "2026-12-09T19:54:43+00:00",
+          "is_official": false,
+          "quality": 3
+        },
+        {
+          "title": "Federal Reserve Raises Rates Another 25 Basis Points; China's Central Bank Doesn't Follow, Pivots to Interest Rate Corridor Reform",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5LWEFUdTNpdWNIenBycXVzLTVkeTNYSmpaQ1BpRWxXTF9GT1o4X2VZM3FUMVFuUlBtcUJhdXlma2JfaDJwWlhIRkFGNzlUaGduVWo5MGc0d2dxdmFURHE1N0xsUXBMNHZXVVB3Njk3LVR0M3hfbmc",
+          "source_name": "BigGo Finance",
+          "source_domain": "news.google.com",
+          "source_type": "unknown_news_site",
+          "published": "2026-12-10T18:15:00+00:00",
+          "is_official": false,
+          "quality": 3
+        },
+        {
+          "title": "US Fed Meeting Updates: 5 Key Things to Watch After the Federal Reserve Raises Interest Rates by 25 Basis Points",
+          "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNNDJPeTZxOU93UGxKUHNVZVlpRy10c25adlhjenpidmdsSWFpMFBEUU1pWGRiMVBXM0NHOGtUNFJEVm9MYU8tb3JqSk5YcFNPVHRwd0VKVlRycms5MmVxMG5rajJGdnRMVElqZm1EWkRXSjZCOHNJUjNXMHZOVTJ5Tk9zMF91YjQ4Z2YzdGR0TEVHUXN3TXh0cE9LVHQ5MzUwS3VnejZFWG82TVY5ZWNDdGdHOHBZRURVVEVReG9YMHBtem5ROWIwUG1WWHJCUGkza1NKTjVpME93QUVGWnVyMDdvdG1yRnRFWHktYjFn",
+          "source_name": "Kotak Neo",
+          "source_domain": "news.google.com",
+          "source_type": "unknown_news_site",
+          "published": "2026-12-10T03:48:10+00:00",
+          "is_official": false,
+          "quality": 3
+        },
+        {
+          "title": "CBO increases repo rates by 25 Basis Points",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOUFl6ZnBDQ1ZEVVNwTlJidkh1MHJWNEZiNnlmSUF6alZsMDlnb3g3N3pYa0NyT2RTbWdENHRxNDgxVURlbVRONTZsRl9ndGx0c2VtYjVRby0yc18tQ1hSRVFtZ0wxZGRpYzdicDAtMUlVWWFxNVlSVTRERXpkS296SDlvUzhKZXh4dEI0LS13X293bnJjZ0ctVGhpVFpGd1dpWDFDaTlmWdIBWkFVX3lxTE8xUHFQSTZWVjVrRHQ0WFlZZXU0U21penF6M21QV1ZTWHB5SHVYd2luV0lHdXktZS14dmNLRi1DdEZSd0RnR05DZFZKOHV5MEEyUEpIX3hFQmNjQQ",
+          "source_name": "Oman Observer",
+          "source_domain": "news.google.com",
+          "source_type": "unknown_news_site",
+          "published": "2026-12-10T06:22:25+00:00",
+          "is_official": false,
+          "quality": 3
+        },
+        {
+          "title": "Saudi Arabia raises repo and reverse repo rates by 25 basis points",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOaUM2OGdnb21xeHQ0UHFJelIxR3J2R0JEdWRCUHVlbTExcEg0NHBHaWFQU3N4MjdrNm1zRENUVkM4WWtIcEV6SUowMzU1UUNrSzN0Zl9BZ1IzRS1LN1VwYUp4RzBDcW9RMi1zWW11S1pnVVNUQkVUakN5RUJia08zOVVHVjl0SC1zcGZYU19id1VCaWNEd0pzQkNkRzZQN1pfdzAyUjh3OHhDRjhlQVRySGt5bEV6akNNR1ZCNi1JSQ",
+          "source_name": "Saudi Gazette",
+          "source_domain": "news.google.com",
+          "source_type": "unknown_news_site",
+          "published": "2026-12-10T12:34:00+00:00",
+          "is_official": false,
+          "quality": 3
+        },
+        {
+          "title": "Defying Trump, US Fed unanimously raises interest rates",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxObm9mU21ab1JMTjkxbS1qRDVtRW9EUFZvbDF4dE00QTE1Vl9xd2VvanFGa1ZJenBYNWN1aVdYOGxNS2F1bGVBOTN3NXl2dko1dEN5UkxCUXlVeU5pelF6eEpQSnBqeHhqNE5nWU5ISUZmOWtFc0JRRFVLQ2lJTDR5STAwb05fUGlpTlpqV0MtOWwwQldCMXRqbGhOUGpFQVFyRnfSAa8BQVVfeXFMUDhZNHotYldkVG5YYzRHakYzQWIzWFlZanh1LTE3TWdmMF9PTm9pR0otUmNYVEM2ZTh3QU5LeWlxdXdna3FXYU9GNTVFemdhQVBEazh0LVAyNExyM2NiSmlBNXo0elVWQ1k1M1B2X09uTktPcFVmUjl1bUFJaGF1MUN2bEd5VXV3MW5WTWhsQl9lVGVrUFNhc20waDhiZTluUDdUc2taQTBNVHBQQ0Rydw",
+          "source_name": "DhanamOnline",
+          "source_domain": "news.google.com",
+          "source_type": "unknown_news_site",
+          "published": "2026-12-10T02:15:06+00:00",
+          "is_official": false,
+          "quality": 3
+        },
+        {
+          "title": "US Federal Reserve Raises Interest Rates by 25 Basis Points",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNWHYxZ1BEM0JheEFqTUI0M1Ztd0R3VkRIRHVpZlMxdW1tTFNaZ0NDbU16cnBiT3Q2NC12LTk4ZmpUWDl0NEZpUkN4bnkydlFYRU1zSC1ZWEw5RV9QTlgwR0dGbi04VzNCM19XaFdRVGZpWl81czFOemR6UFdoQS1CTVdWMlROcWNJS1hjMFhXalJCZkFnSVdOLUlKNA",
+          "source_name": "Adda247",
+          "source_domain": "news.google.com",
+          "source_type": "unknown_news_site",
+          "published": "2026-12-10T06:10:01+00:00",
+          "is_official": false,
+          "quality": 3
+        }
+      ],
+      "article_count": 9,
+      "source_count": 1,
+      "primary_source": "وكالة الأنباء العمانية (العمانية)",
+      "cluster_key": "HDFCBANK+TMB|INTEREST_RATE|bank-central-interest-raise-rate-saudi",
+      "is_international": true,
+      "tags": [],
+      "first_seen": "2026-12-10T04:17:05.584205+00:00",
+      "last_updated": "2026-12-11T00:23:42.028862+00:00",
+      "event_history": [
+        {
+          "timestamp": "2026-12-10T04:17:05.584296+00:00",
+          "change": "created",
+          "detail": "3 source(s) from 1 domain(s)"
+        },
+        {
+          "timestamp": "2026-12-10T23:22:34.839379+00:00",
+          "change": "sources added",
+          "detail": "BigGo Finance, Kotak Neo"
+        },
+        {
+          "timestamp": "2026-12-10T23:23:01.072710+00:00",
+          "change": "sources added",
+          "detail": "Oman Observer, Saudi Gazette"
+        },
+        {
+          "timestamp": "2026-12-11T00:23:42.028847+00:00",
+          "change": "sources added",
+          "detail": "Adda247, DhanamOnline"
+        }
+      ],
+      "price_reaction": {}
+    },
+    {
+      "event_id": "EVENT-GLOBAL-2026-9703",
+      "title": "SAT asks SEBI to share more trade data with Jane Street",
+      "summary": "Tribunal allows part of firm's plea for records to challenge market manipulation allegations, rejects wider disclosure request",
+      "event_date": "2026-12-09",
+      "event_types": [
+        "LITIGATION",
+        "OTHER"
+      ],
+      "stocks": {
+        "MSTCLTD": {
+          "ticker": "MSTCLTD",
+          "relationship": "INDIRECT",
+          "impact_score": 1,
+          "impact_band": "NOISE",
+          "direction": "UNCERTAIN",
+          "confidence": 0.44,
+          "business_impacts": [
+            "REGULATION",
+            "REPUTATION"
+          ],
+          "time_horizon": "UNKNOWN",
+          "exposures": [
+            {
+              "exposure_type": "REGULATION",
+              "term": "SEBI",
+              "relationship": "INDIRECT",
+              "weight": 2.3,
+              "detail": "in headline"
+            }
+          ],
+          "score_reasons": [
+            "+2 Indirect but real exposure",
+            "+2 Regulatory or legal action",
+            "-2 Weak indirect connection",
+            "-1 Single source, unconfirmed"
+          ],
+          "direction_reasons": [
+            "No clear directional signal in the available text"
+          ],
+          "confidence_reasons": [
+            "best source quality 7/10",
+            "indirect relationship",
+            "no quantified financial implication"
+          ],
+          "watch_next": [
+            "confirmation from an official or company source"
+          ],
+          "why_it_matters": "This reaches the company indirectly via its regulation exposure to SEBI. The parts of the business most likely touched are regulation, reputation. Classified as litigation.",
+          "ai_analysis": null
+        },
+        "WAAREEENER": {
+          "ticker": "WAAREEENER",
+          "relationship": "INDIRECT",
+          "impact_score": 1,
+          "impact_band": "NOISE",
+          "direction": "UNCERTAIN",
+          "confidence": 0.44,
+          "business_impacts": [
+            "REGULATION",
+            "REPUTATION"
+          ],
+          "time_horizon": "UNKNOWN",
+          "exposures": [
+            {
+              "exposure_type": "REGULATION",
+              "term": "SEBI",
+              "relationship": "INDIRECT",
+              "weight": 2.3,
+              "detail": "in headline"
+            }
+          ],
+          "score_reasons": [
+            "+2 Indirect but real exposure",
+            "+2 Regulatory or legal action",
+            "-2 Weak indirect connection",
+            "-1 Single source, unconfirmed"
+          ],
+          "direction_reasons": [
+            "No clear directional signal in the available text"
+          ],
+          "confidence_reasons": [
+            "best source quality 7/10",
+            "indirect relationship",
+            "no quantified financial implication"
+          ],
+          "watch_next": [
+            "confirmation from an official or company source"
+          ],
+          "why_it_matters": "This reaches the company indirectly via its regulation exposure to SEBI. The parts of the business most likely touched are regulation, reputation. Classified as litigation.",
+          "ai_analysis": null
+        },
+        "JKIPL": {
+          "ticker": "JKIPL",
+          "relationship": "INDIRECT",
+          "impact_score": 1,
+          "impact_band": "NOISE",
+          "direction": "UNCERTAIN",
+          "confidence": 0.44,
+          "business_impacts": [
+            "REGULATION",
+            "REPUTATION"
+          ],
+          "time_horizon": "UNKNOWN",
+          "exposures": [
+            {
+              "exposure_type": "REGULATION",
+              "term": "SEBI",
+              "relationship": "INDIRECT",
+              "weight": 2.3,
+              "detail": "in headline"
+            }
+          ],
+          "score_reasons": [
+            "+2 Indirect but real exposure",
+            "+2 Regulatory or legal action",
+            "-2 Weak indirect connection",
+            "-1 Single source, unconfirmed"
+          ],
+          "direction_reasons": [
+            "No clear directional signal in the available text"
+          ],
+          "confidence_reasons": [
+            "best source quality 7/10",
+            "indirect relationship",
+            "no quantified financial implication"
+          ],
+          "watch_next": [
+            "confirmation from an official or company source"
+          ],
+          "why_it_matters": "This reaches the company indirectly via its regulation exposure to SEBI. The parts of the business most likely touched are regulation, reputation. Classified as litigation.",
+          "ai_analysis": null
+        },
+        "RAVEL": {
+          "ticker": "RAVEL",
+          "relationship": "INDIRECT",
+          "impact_score": 1,
+          "impact_band": "NOISE",
+          "direction": "UNCERTAIN",
+          "confidence": 0.44,
+          "business_impacts": [
+            "REGULATION",
+            "REPUTATION"
+          ],
+          "time_horizon": "UNKNOWN",
+          "exposures": [
+            {
+              "exposure_type": "REGULATION",
+              "term": "SEBI",
+              "relationship": "INDIRECT",
+              "weight": 2.3,
+              "detail": "in headline"
+            }
+          ],
+          "score_reasons": [
+            "+2 Indirect but real exposure",
+            "+2 Regulatory or legal action",
+            "-2 Weak indirect connection",
+            "-1 Single source, unconfirmed"
+          ],
+          "direction_reasons": [
+            "No clear directional signal in the available text"
+          ],
+          "confidence_reasons": [
+            "best source quality 7/10",
+            "indirect relationship",
+            "no quantified financial implication"
+          ],
+          "watch_next": [
+            "confirmation from an official or company source"
+          ],
+          "why_it_matters": "This reaches the company indirectly via its regulation exposure to SEBI. The parts of the business most likely touched are regulation, reputation. Classified as litigation.",
+          "ai_analysis": null
+        },
+        "COALINDIA": {
+          "ticker": "COALINDIA",
+          "relationship": "INDIRECT",
+          "impact_score": 1,
+          "impact_band": "NOISE",
+          "direction": "UNCERTAIN",
+          "confidence": 0.44,
+          "business_impacts": [
+            "REGULATION",
+            "REPUTATION"
+          ],
+          "time_horizon": "UNKNOWN",
+          "exposures": [
+            {
+              "exposure_type": "REGULATION",
+              "term": "SEBI",
+              "relationship": "INDIRECT",
+              "weight": 2.3,
+              "detail": "in headline"
+            }
+          ],
+          "score_reasons": [
+            "+2 Indirect but real exposure",
+            "+2 Regulatory or legal action",
+            "-2 Weak indirect connection",
+            "-1 Single source, unconfirmed"
+          ],
+          "direction_reasons": [
+            "No clear directional signal in the available text"
+          ],
+          "confidence_reasons": [
+            "best source quality 7/10",
+            "indirect relationship",
+            "no quantified financial implication"
+          ],
+          "watch_next": [
+            "confirmation from an official or company source"
+          ],
+          "why_it_matters": "This reaches the company indirectly via its regulation exposure to SEBI. The parts of the business most likely touched are regulation, reputation. Classified as litigation.",
+          "ai_analysis": null
+        },
+        "KSOLVES": {
+          "ticker": "KSOLVES",
+          "relationship": "INDIRECT",
+          "impact_score": 1,
+          "impact_band": "NOISE",
+          "direction": "UNCERTAIN",
+          "confidence": 0.44,
+          "business_impacts": [
+            "REGULATION",
+            "REPUTATION"
+          ],
+          "time_horizon": "UNKNOWN",
+          "exposures": [
+            {
+              "exposure_type": "REGULATION",
+              "term": "SEBI",
+              "relationship": "INDIRECT",
+              "weight": 2.3,
+              "detail": "in headline"
+            }
+          ],
+          "score_reasons": [
+            "+2 Indirect but real exposure",
+            "+2 Regulatory or legal action",
+            "-2 Weak indirect connection",
+            "-1 Single source, unconfirmed"
+          ],
+          "direction_reasons": [
+            "No clear directional signal in the available text"
+          ],
+          "confidence_reasons": [
+            "best source quality 7/10",
+            "indirect relationship",
+            "no quantified financial implication"
+          ],
+          "watch_next": [
+            "confirmation from an official or company source"
+          ],
+          "why_it_matters": "This reaches the company indirectly via its regulation exposure to SEBI. The parts of the business most likely touched are regulation, reputation. Classified as litigation.",
+          "ai_analysis": null
+        },
+        "TMB": {
+          "ticker": "TMB",
+          "relationship": "INDIRECT",
+          "impact_score": 1,
+          "impact_band": "NOISE",
+          "direction": "UNCERTAIN",
+          "confidence": 0.44,
+          "business_impacts": [
+            "REGULATION",
+            "REPUTATION"
+          ],
+          "time_horizon": "UNKNOWN",
+          "exposures": [
+            {
+              "exposure_type": "REGULATION",
+              "term": "SEBI",
+              "relationship": "INDIRECT",
+              "weight": 2.3,
+              "detail": "in headline"
+            }
+          ],
+          "score_reasons": [
+            "+2 Indirect but real exposure",
+            "+2 Regulatory or legal action",
+            "-2 Weak indirect connection",
+            "-1 Single source, unconfirmed"
+          ],
+          "direction_reasons": [
+            "No clear directional signal in the available text"
+          ],
+          "confidence_reasons": [
+            "best source quality 7/10",
+            "indirect relationship",
+            "no quantified financial implication"
+          ],
+          "watch_next": [
+            "confirmation from an official or company source"
+          ],
+          "why_it_matters": "This reaches the company indirectly via its regulation exposure to SEBI. The parts of the business most likely touched are regulation, reputation. Classified as litigation.",
+          "ai_analysis": null
+        },
+        "SUPRIYA": {
+          "ticker": "SUPRIYA",
+          "relationship": "INDIRECT",
+          "impact_score": 1,
+          "impact_band": "NOISE",
+          "direction": "UNCERTAIN",
+          "confidence": 0.44,
+          "business_impacts": [
+            "REGULATION",
+            "REPUTATION"
+          ],
+          "time_horizon": "UNKNOWN",
+          "exposures": [
+            {
+              "exposure_type": "REGULATION",
+              "term": "SEBI",
+              "relationship": "INDIRECT",
+              "weight": 2.3,
+              "detail": "in headline"
+            }
+          ],
+          "score_reasons": [
+            "+2 Indirect but real exposure",
+            "+2 Regulatory or legal action",
+            "-2 Weak indirect connection",
+            "-1 Single source, unconfirmed"
+          ],
+          "direction_reasons": [
+            "No clear directional signal in the available text"
+          ],
+          "confidence_reasons": [
+            "best source quality 7/10",
+            "indirect relationship",
+            "no quantified financial implication"
+          ],
+          "watch_next": [
+            "confirmation from an official or company source"
+          ],
+          "why_it_matters": "This reaches the company indirectly via its regulation exposure to SEBI. The parts of the business most likely touched are regulation, reputation. Classified as litigation.",
+          "ai_analysis": null
+        },
+        "HDFCBANK": {
+          "ticker": "HDFCBANK",
+          "relationship": "INDIRECT",
+          "impact_score": 1,
+          "impact_band": "NOISE",
+          "direction": "UNCERTAIN",
+          "confidence": 0.44,
+          "business_impacts": [
+            "REGULATION",
+            "REPUTATION"
+          ],
+          "time_horizon": "UNKNOWN",
+          "exposures": [
+            {
+              "exposure_type": "REGULATION",
+              "term": "SEBI",
+              "relationship": "INDIRECT",
+              "weight": 2.3,
+              "detail": "in headline"
+            }
+          ],
+          "score_reasons": [
+            "+2 Indirect but real exposure",
+            "+2 Regulatory or legal action",
+            "-2 Weak indirect connection",
+            "-1 Single source, unconfirmed"
+          ],
+          "direction_reasons": [
+            "No clear directional signal in the available text"
+          ],
+          "confidence_reasons": [
+            "best source quality 7/10",
+            "indirect relationship",
+            "no quantified financial implication"
+          ],
+          "watch_next": [
+            "confirmation from an official or company source"
+          ],
+          "why_it_matters": "This reaches the company indirectly via its regulation exposure to SEBI. The parts of the business most likely touched are regulation, reputation. Classified as litigation.",
+          "ai_analysis": null
+        },
+        "ASHOKA": {
+          "ticker": "ASHOKA",
+          "relationship": "INDIRECT",
+          "impact_score": 1,
+          "impact_band": "NOISE",
+          "direction": "UNCERTAIN",
+          "confidence": 0.44,
+          "business_impacts": [
+            "REGULATION",
+            "REPUTATION"
+          ],
+          "time_horizon": "UNKNOWN",
+          "exposures": [
+            {
+              "exposure_type": "REGULATION",
+              "term": "SEBI",
+              "relationship": "INDIRECT",
+              "weight": 2.3,
+              "detail": "in headline"
+            }
+          ],
+          "score_reasons": [
+            "+2 Indirect but real exposure",
+            "+2 Regulatory or legal action",
+            "-2 Weak indirect connection",
+            "-1 Single source, unconfirmed"
+          ],
+          "direction_reasons": [
+            "No clear directional signal in the available text"
+          ],
+          "confidence_reasons": [
+            "best source quality 7/10",
+            "indirect relationship",
+            "no quantified financial implication"
+          ],
+          "watch_next": [
+            "confirmation from an official or company source"
+          ],
+          "why_it_matters": "This reaches the company indirectly via its regulation exposure to SEBI. The parts of the business most likely touched are regulation, reputation. Classified as litigation.",
+          "ai_analysis": null
+        }
+      },
+      "sources": [
+        {
+          "title": "SAT asks SEBI to share more trade data with Jane Street",
+          "url": "https://www.thehindubusinessline.com/markets/sat-directs-sebi-to-share-select-documents-with-jane-street/article71794757.ece",
+          "source_name": "The Hindu BusinessLine Markets",
+          "source_domain": "thehindubusinessline.com",
+          "source_type": "established_newspaper",
+          "published": "2026-12-09T13:46:18+00:00",
+          "is_official": false,
+          "quality": 7
+        },
+        {
+          "title": "SAT orders SEBI to share documents with Jane Street",
+          "url": "https://www.thehindubusinessline.com/markets/court-orders-markets-regulator-to-share-documents-with-jane-street/article71794363.ece",
+          "source_name": "The Hindu BusinessLine Markets",
+          "source_domain": "thehindubusinessline.com",
+          "source_type": "established_newspaper",
+          "published": "2026-12-09T06:32:30+00:00",
+          "is_official": false,
+          "quality": 7
+        },
+        {
+          "title": "SAT asks Sebi to share missing trade data with Jane Street",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxORGFRdGpNMlFZdU1SOHY3UzJuaEx2WEZxeThGVDRMUUNKbkFXVi0tNThWMS1VTFJXY1JhV3l6OVExOEIweU1FdUtXblVSMms5ejM5ODdjbDhXcGtxUUhFM0xkTWJBMzh3Z004UTZjRkdpa2RDN0p2cEgzNGFKeGN6enczQjg5bGdweTZQREpJWU9pcUdvcDNtb2E2TGNNUFBZcVlzTlhVdE4yUlBKWFdvY1lnMlg5U19wdExGOF9wSk1UWFZWd2l3Q2drLWfSAdIBQVVfeXFMTTh3TGJsdVNkc1J2WlQ3bWhmc085N2lXSDhjRXNJNWxUREN4Wkp3eW91NVNfYnlMVUxLX3phcmtnckRadm5Lam1pOGM1WS0xSzN1ZklHOVUwOG5HdnhJcFhNVDVaekV1cm5lNmhIRDdOWlB2SzYtNUhzZDZVRUNQaG4zNlRhODB3ZGZWN2NJbGFWZW5UdndlUnlGSGlXS3h3Q2xaMXJERVAtMGFac202V3FLZ1BRWTZxX01qcTBNMENndEdtZ0cyS1lSb0hlUFZ1RnpB",
+          "source_name": "The Economic Times",
+          "source_domain": "news.google.com",
+          "source_type": "unknown_news_site",
+          "published": "2026-12-10T02:28:11+00:00",
+          "is_official": false,
+          "quality": 3
+        }
+      ],
+      "article_count": 3,
+      "source_count": 2,
+      "primary_source": "The Hindu BusinessLine Markets",
+      "cluster_key": "ASHOKA+COALINDIA+HDFCBANK+JKIPL+KSOLVES+MSTCLTD+RAVEL+SUPRIYA+TMB+WAAREEENER|LITIGATION|asks-more-sat-sebi-share-trade",
+      "is_international": false,
+      "tags": [],
+      "first_seen": "2026-12-09T21:22:03.778553+00:00",
+      "last_updated": "2026-12-11T00:23:42.982530+00:00",
+      "event_history": [
+        {
+          "timestamp": "2026-12-09T21:22:03.778622+00:00",
+          "change": "created",
+          "detail": "2 source(s) from 1 domain(s)"
+        },
+        {
+          "timestamp": "2026-12-11T00:23:42.982494+00:00",
+          "change": "sources added",
+          "detail": "The Economic Times"
+        },
+        {
+          "timestamp": "2026-12-11T00:23:42.982515+00:00",
+          "change": "categories added",
+          "detail": "OTHER"
+        }
+      ],
+      "price_reaction": {}
+    },
+    {
+      "event_id": "EVENT-TMB-2026-1964",
+      "title": "Karnataka Bank Downgraded to 'Buy' by MarketsMOJO Amid Valuation Improvements",
+      "summary": "Karnataka Bank Downgraded to 'Buy' by MarketsMOJO Amid Valuation Improvements MarketsMojo",
+      "event_date": "2026-12-05",
+      "event_types": [
+        "OTHER"
+      ],
+      "stocks": {
+        "TMB": {
+          "ticker": "TMB",
+          "relationship": "INDIRECT",
+          "impact_score": 0,
+          "impact_band": "NOISE",
+          "direction": "POSITIVE",
+          "confidence": 0.3,
+          "business_impacts": [
+            "COMPETITION"
+          ],
+          "time_horizon": "UNKNOWN",
+          "exposures": [
+            {
+              "exposure_type": "COMPETITOR",
+              "term": "Karnataka Bank",
+              "relationship": "INDIRECT",
+              "weight": 2.5,
+              "detail": "in headline"
+            }
+          ],
+          "score_reasons": [
+            "+2 Indirect but real exposure",
+            "-2 Single unverified source"
+          ],
+          "direction_reasons": [
+            "a competitor (Karnataka Bank) is under pressure"
+          ],
+          "confidence_reasons": [
+            "best source quality 3/10",
+            "indirect relationship",
+            "no quantified financial implication"
+          ],
+          "watch_next": [
+            "Karnataka Bank's follow-up announcements"
+          ],
+          "why_it_matters": "This reaches the company indirectly via its competitor exposure to Karnataka Bank. The parts of the business most likely touched are competition. Classified as other.",
+          "ai_analysis": null
+        }
+      },
+      "sources": [
+        {
+          "title": "Karnataka Bank Downgraded to 'Buy' by MarketsMOJO Amid Valuation Improvements",
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPdnVXM01ubHBTWFJSN0lMZTR1N2NpRnJPVHdsZGZ6NnZBTENCUktFYUJISHowVWxQaG82ZnZjaU5zTnVZbnRkRE9tQzVTOTdNRmkyZm5WMWZvM2dlRG80WC1wUXVHdER0TDNobzQxa3o2TDNZYjBHbENJNm1IT2h4NGxPakMwTkk4SVJyc2lLQllZREQ5azJRMjVGSi1reDQ0c0VseVgydlpxa2lnUzZwamp5RWtNdE1CbDJxcjhMWGtRd1hBcXZxaDNwNGpzZ2t4Wkk4",
+          "source_name": "MarketsMojo",
+          "source_domain": "news.google.com",
+          "source_type": "unknown_news_site",
+          "published": "2026-12-05T03:12:06+00:00",
+          "is_official": false,
+          "quality": 3
+        },
+        {
+          "title": "Karur Vysya Bank Downgraded to Buy by MarketsMOJO Amid Technical and Valuation Shifts",
+          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPcXdvTTZjdnpsZXV0NlJFYUpqYnhmanZhd1A0Y1R2X2Y1ZWdKenVhV3ptNHkwVUh0UnlSai1FM1h5YWpac295S1BCaklSckkyRTZsQVRHX3pVWXkzMmE2SVQ0Y2RmSmlFd2YzU01lNnJfekhvTjBLa05NN2Z5Yzd4Z09BV3JXalREV2lIaWFNa3BET25mcE1EQkVNU0NQM19HZldFYkY4WUVDb3JQUEpQOUlTeW1JRUt2NVY2bHE2a0JwWEMzZ0laOElRbDIxUFEzczItVFlyYS00X2RBZWljOA",
+          "source_name": "MarketsMojo",
+          "source_domain": "news.google.com",
+          "source_type": "unknown_news_site",
+          "published": "2026-12-10T05:18:40+00:00",
+          "is_official": false,
+          "quality": 3
+        }
+      ],
+      "article_count": 2,
+      "source_count": 1,
+      "primary_source": "MarketsMojo",
+      "cluster_key": "TMB|OTHER|bank-buy-downgraded-karnataka-marketsmojo-valuation",
+      "is_international": false,
+      "tags": [],
+      "first_seen": "2026-12-05T21:26:17.004066+00:00",
+      "last_updated": "2026-12-11T00:23:43.422726+00:00",
+      "event_history": [
+        {
+          "timestamp": "2026-12-05T21:26:17.004125+00:00",
+          "change": "created",
+          "detail": "1 source(s) from 1 domain(s)"
+        },
+        {
+          "timestamp": "2026-12-11T00:23:43.422711+00:00",
+          "change": "sources added",
+          "detail": "MarketsMojo"
+        }
+      ],
+      "price_reaction": {}
+    },
+    {
+      "event_id": "EVENT-GLOBAL-2026-10013",
+      "title": "These banks are offering attractive interest rates on FDs for senior citizens; how much gain can you get on an investment of ₹10 lakh?",
+      "summary": "These banks are offering attractive interest rates on FDs for senior citizens; how much gain can you get on an investment of ₹10 lakh? Dailyhunt",
+      "event_date": "2026-12-10",
+      "event_types": [
+        "INTEREST_RATE"
+      ],
+      "stocks": {
+        "TMB": {
+          "ticker": "TMB",
+          "relationship": "MACRO",
+          "impact_score": 0,
+          "impact_band": "NOISE",
+          "direction": "MIXED",
+          "confidence": 0.26,
+          "business_impacts": [
+            "MARGIN",
+            "DEMAND"
+          ],
+          "time_horizon": "SHORT_TERM",
+          "exposures": [
+            {
+              "exposure_type": "MACRO",
+              "term": "interest rates",
+              "relationship": "MACRO",
+              "weight": 1.5,
+              "detail": "in headline"
+            }
+          ],
+          "score_reasons": [
+            "+1 Economy-wide relevance",
+            "-3 Passing mention without a quantified development",
+            "-2 Single unverified source"
+          ],
+          "direction_reasons": [
+            "rate moves hit margins and credit demand in opposite directions"
+          ],
+          "confidence_reasons": [
+            "best source quality 3/10",
+            "macro relationship",
+            "no quantified financial implication"
+          ],
+          "watch_next": [
+            "deposit repricing lag",
+            "loan book mix (fixed versus floating)",
+            "credit demand response",
+            "margin guidance"
+          ],
+          "why_it_matters": "This is an economy-wide development the company shares with others via its macro exposure to interest rates. The parts of the business most likely touched are margin, demand. Classified as interest rate.",
+          "ai_analysis": null
+        },
+        "HDFCBANK": {
+          "ticker": "HDFCBANK",
+          "relationship": "MACRO",
+          "impact_score": 0,
+          "impact_band": "NOISE",
+          "direction": "MIXED",
+          "confidence": 0.26,
+          "business_impacts": [
+            "MARGIN",
+            "DEMAND"
+          ],
+          "time_horizon": "SHORT_TERM",
+          "exposures": [
+            {
+              "exposure_type": "MACRO",
+              "term": "interest rates",
+              "relationship": "MACRO",
+              "weight": 1.5,
+              "detail": "in headline"
+            }
+          ],
+          "score_reasons": [
+            "+1 Economy-wide relevance",
+            "-3 Passing mention without a quantified development",
+            "-2 Single unverified source"
+          ],
+          "direction_reasons": [
+            "rate moves hit margins and credit demand in opposite directions"
+          ],
+          "confidence_reasons": [
+            "best source quality 3/10",
+            "macro relationship",
+            "no quantified financial implication"
+          ],
+          "watch_next": [
+            "deposit repricing lag",
+            "loan book mix (fixed versus floating)",
+            "credit demand response",
+            "margin guidance"
+          ],
+          "why_it_matters": "This is an economy-wide development the company shares with others via its macro exposure to interest rates. The parts of the business most likely touched are margin, demand. Classified as interest rate.",
+          "ai_analysis": null
+        }
+      },
+      "sources": [
+        {
+          "title": "These banks are offering attractive interest rates on FDs for senior citizens; how much gain can you get on an investment of ₹10 lakh?",
+          "url": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxOeHRySk9GR2Z1cDY0Ny1lWmdlbnhobTQ3SjExQVdkdXJKVU5NVEVnVl9wR1g1VEY4QW5PUUo3QXhaVFhYVVRUeldxd3d5NWRtaWFJU1hOOTlkS2J6NC1ocllNNDUyRC1LU2JFNFoyVXhUUDJ4bVJub2ZfbXM0QUY3Um5iRGdMM3BXXy1xdnpGUGdIZWVLS3RHZnF1cGlvZzNjU1FkcFNWUW55QlFCMDRYc0lMblZEX3ZMMG5KV1R3UTNYV0Jjci1mUDdHWkQ0UllUQUdvTXYyUTRGU3VUVmRhZkVOVTJOWWptdDlVUkxHZlZZNXlJUXRvLTYweW16VXpLQXZUWldubzdsT2hyTjZTb3hXd1ZrVG5pZ1hVcFBBTzBQdV9peTgxbV8ydXc3THNmVVRhR0ZLMy03NlNtZWdOYXVMZw",
+          "source_name": "Dailyhunt",
+          "source_domain": "news.google.com",
+          "source_type": "unknown_news_site",
+          "published": "2026-12-10T06:41:38+00:00",
+          "is_official": false,
+          "quality": 3
+        }
+      ],
+      "article_count": 1,
+      "source_count": 1,
+      "primary_source": "Dailyhunt",
+      "cluster_key": "HDFCBANK+TMB|INTEREST_RATE|attractive-bank-fds-interest-offering-rate",
+      "is_international": false,
+      "tags": [],
+      "first_seen": "2026-12-11T00:23:15.813629+00:00",
+      "last_updated": "2026-12-11T00:23:15.813706+00:00",
+      "event_history": [
+        {
+          "timestamp": "2026-12-11T00:23:15.813698+00:00",
+          "change": "created",
+          "detail": "1 source(s) from 1 domain(s)"
+        }
+      ],
+      "price_reaction": {}
+    },
+    {
+      "event_id": "EVENT-KSOLVES-2026-3890",
+      "title": "Bronstein, Gewirtz & Grossman, LLC Encourages Salesforce, Inc. (C",
+      "summary": "Bronstein, Gewirtz & Grossman, LLC Encourages Salesforce, Inc. (C The National Law Review",
+      "event_date": "2026-12-10",
+      "event_types": [
+        "OTHER"
+      ],
+      "stocks": {
+        "KSOLVES": {
+          "ticker": "KSOLVES",
+          "relationship": "INDIRECT",
+          "impact_score": 2,
+          "impact_band": "NOISE",
+          "direction": "UNCERTAIN",
+          "confidence": 0.3,
+          "business_impacts": [
+            "SUPPLY"
+          ],
+          "time_horizon": "UNKNOWN",
+          "exposures": [
+            {
+              "exposure_type": "SUPPLIER",
+              "term": "Salesforce",
+              "relationship": "INDIRECT",
+              "weight": 2.5,
+              "detail": "in headline"
+            },
+            {
+              "exposure_type": "TECHNOLOGY",
+              "term": "Salesforce",
+              "relationship": "SECTOR",
+              "weight": 0.9,
+              "detail": "in headline"
+            }
+          ],
+          "score_reasons": [
+            "+2 Indirect but real exposure",
+            "+2 International market development",
+            "-2 Single unverified source"
+          ],
+          "direction_reasons": [
+            "No clear directional signal in the available text"
+          ],
+          "confidence_reasons": [
+            "best source quality 3/10",
+            "indirect relationship",
+            "no quantified financial implication"
+          ],
+          "watch_next": [
+            "supply terms from Salesforce"
+          ],
+          "why_it_matters": "This reaches the company indirectly via its supplier, technology exposure to Salesforce, and Salesforce. The parts of the business most likely touched are supply. Classified as other.",
+          "ai_analysis": null
+        }
+      },
+      "sources": [
+        {
+          "title": "Bronstein, Gewirtz & Grossman, LLC Encourages Salesforce, Inc. (C",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPRHJyTVFlcmRXUFZmaWtQRHk4a05mZV9KUGQ4djFHY1N4TU9QR0s0MlFzY0lnZ1lZcnFsZEY3VVdXN295U0dUZkNyQnFKeEFpb1B3YjNwTGRxTEF6NDVtdXlseHhwUFF5WnRjYWd1MWMxejJ4V3NiZFAyRzlWVFRuUk5tOGN4Vk1va2FWdUZWWUFQeE5SVWkwQU1haVJXc1hxQld4aTNlLURfMWl3LW9z",
+          "source_name": "The National Law Review",
+          "source_domain": "news.google.com",
+          "source_type": "unknown_news_site",
+          "published": "2026-12-10T13:45:06+00:00",
+          "is_official": false,
+          "quality": 3
+        },
+        {
+          "title": "Bronstein, Gewirtz & Grossman, LLC Encourages Salesforce, Inc. (CRM) Investors to Inquire about Securities Investigation",
+          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPMWRuejg0OEpvVlM5VURMRFFZd2FVTlFDUFRTX3p4N0ZOV1AtN0ZzWWZMb1dUN2E2aTdCLXZqc3UtVkZNU2x5U0hUOGJoYjRzNXFQWW02S0w4LTlXWHhHMXItN3dDZTZSeHNvZG9FLUxlM0tJSlE3bDVWTnJjYkxpdlE4UDZJd2NZN3hPbmpYcXZlOXl6ZVBPSzMwRS1kSzVobTA2T0dDVkFFRjhpLTFyVDctaDFJd2FBSmtPdnZyeV9QR1VUUFhOMlZET2VDV0JhdklBZ19obnBoVFFYWkZBeGF3TGM",
+          "source_name": "ACCESS Newswire",
+          "source_domain": "news.google.com",
+          "source_type": "unknown_news_site",
+          "published": "2026-12-10T07:00:00+00:00",
+          "is_official": false,
+          "quality": 3
+        }
+      ],
+      "article_count": 2,
+      "source_count": 1,
+      "primary_source": "The National Law Review",
+      "cluster_key": "KSOLVES|OTHER|bronstein-encourages-gewirtz-grossman-llc-salesforce",
+      "is_international": true,
+      "tags": [],
+      "first_seen": "2026-12-10T23:13:58.450608+00:00",
+      "last_updated": "2026-12-11T00:23:44.407175+00:00",
+      "event_history": [
+        {
+          "timestamp": "2026-12-10T23:13:58.450680+00:00",
+          "change": "created",
+          "detail": "1 source(s) from 1 domain(s)"
+        },
+        {
+          "timestamp": "2026-12-11T00:23:44.407161+00:00",
+          "change": "sources added",
+          "detail": "ACCESS Newswire"
+        }
+      ],
+      "price_reaction": {}
+    },
+    {
+      "event_id": "EVENT-GLOBAL-2026-9743",
+      "title": "Gold prices near ₹1.30 lakh, silver at ₹1.58 lakh: Bullion could rally tonight despite US Fed rate hike, expert says",
+      "summary": "Gold prices near ₹1.30 lakh, silver at ₹1.58 lakh: Bullion could rally tonight despite US Fed rate hike, expert says Livemint",
+      "event_date": "2026-12-09",
+      "event_types": [
+        "INTEREST_RATE"
+      ],
+      "stocks": {
+        "TMB": {
+          "ticker": "TMB",
+          "relationship": "INDIRECT",
+          "impact_score": 0,
+          "impact_band": "NOISE",
+          "direction": "MIXED",
+          "confidence": 0.15,
+          "business_impacts": [
+            "MARGIN",
+            "DEMAND",
+            "PRICING"
+          ],
+          "time_horizon": "SHORT_TERM",
+          "exposures": [
+            {
+              "exposure_type": "COMMODITY",
+              "term": "gold prices",
+              "relationship": "INDIRECT",
+              "weight": 2.5,
+              "detail": "throughput commodity; in headline"
+            }
+          ],
+          "score_reasons": [
+            "+2 Indirect but real exposure",
+            "-3 Speculative or unconfirmed report",
+            "-2 Single unverified source"
+          ],
+          "direction_reasons": [
+            "rate moves hit margins and credit demand in opposite directions"
+          ],
+          "confidence_reasons": [
+            "best source quality 3/10",
+            "indirect relationship",
+            "no quantified financial implication",
+            "speculative language"
+          ],
+          "watch_next": [
+            "deposit repricing lag",
+            "loan book mix (fixed versus floating)",
+            "credit demand response",
+            "margin guidance"
+          ],
+          "why_it_matters": "This reaches the company indirectly via its commodity exposure to gold prices. The parts of the business most likely touched are margin, demand, pricing. Classified as interest rate.",
+          "ai_analysis": null
+        },
+        "WAAREEENER": {
+          "ticker": "WAAREEENER",
+          "relationship": "INDIRECT",
+          "impact_score": 0,
+          "impact_band": "NOISE",
+          "direction": "NEGATIVE",
+          "confidence": 0.15,
+          "business_impacts": [
+            "MARGIN",
+            "DEMAND",
+            "INPUT_COST"
+          ],
+          "time_horizon": "SHORT_TERM",
+          "exposures": [
+            {
+              "exposure_type": "COMMODITY",
+              "term": "silver",
+              "relationship": "INDIRECT",
+              "weight": 3.0,
+              "detail": "input commodity; in headline"
+            }
+          ],
+          "score_reasons": [
+            "+2 Indirect but real exposure",
+            "-3 Speculative or unconfirmed report",
+            "-2 Single unverified source"
+          ],
+          "direction_reasons": [
+            "silver is an input cost and is moving up"
+          ],
+          "confidence_reasons": [
+            "best source quality 3/10",
+            "indirect relationship",
+            "no quantified financial implication",
+            "speculative language"
+          ],
+          "watch_next": [
+            "deposit repricing lag",
+            "loan book mix (fixed versus floating)",
+            "credit demand response",
+            "margin guidance"
+          ],
+          "why_it_matters": "This reaches the company indirectly via its commodity exposure to silver. The parts of the business most likely touched are margin, demand, input cost. Classified as interest rate.",
+          "ai_analysis": null
+        }
+      },
+      "sources": [
+        {
+          "title": "Gold prices face US Fed test tonight: What a 25 or 50 bps rate hike could mean for Indian buyers",
+          "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQeldUa2k1VTFUOXc1RWVyT1laNFdRZlZlLWgxNlJYZEFkVmwxRUE5RkpOM1lKUFEtdlpUUklLblpZSndjZk0wRGNBREdtdUxzTmUySUdieTBfekRKUzZ5aDZDRW5Kc2w5ZlhjSjI3a2dLcFhXVTVjUmd6bUdBcEFVZUhLOC1wMnUwdF9YTFAwV3RVdWUxYTZFQUNUQjQzNGlZQjVzcU9JdmJ6aTdyam1lSE1ieGU2UVQ4RFdXcnExRVNMM2dOdHI0dkF0TWFDMHBNekxRUU9uOUlSdkxJMWV4ZGhOWGdjVlk1Ry1LQ285d21WVWtvaFRZYXVFaXpJd9IBgwJBVV95cUxPLV8yUG1QX2tCejduR29IVGFLY0tacUVUR1dRTVRvSVFwbTZTcVZ6REEyaTEwelJndzVSbFRXbTU0WG1hejdXT1J5Mm1KclBDTnRIT3pPTkpPM2l1VkJnVUN2ZDV1akthbnhsTVgzZDhUbzlvbDFwcFlIRUhaMHpGTHRXTmxGXzdxU3hlUUlieEVqLURoalg2VjkxS1RiYW5lN1BkakRXemNqMWh0VHg5ZWZRM3Z0eGpuR0diSTV6RjByZUcydDJ3b0M0S3B4QUVpdVhqbFk1UkVGbE5xZHRHNGEtUEZGeEV6YkNfYkVQMERnaE1RYlZvOWVDVHpYY3JMNmZn",
+          "source_name": "Moneycontrol.com",
+          "source_domain": "news.google.com",
+          "source_type": "unknown_news_site",
+          "published": "2026-12-09T03:33:37+00:00",
+          "is_official": false,
+          "quality": 3
+        },
+        {
+          "title": "Gold prices near ₹1.30 lakh, silver at ₹1.58 lakh: Bullion could rally tonight despite US Fed rate hike, expert says",
+          "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOYUhiUXMzb1RUdHN3MzhXN1RmNGd1RThSWG1PVC1qa3I1b1pfSkFrLWItVGpYZko3T1pDSXh2Qlg1bVJrdF9jVmFCdXFBcnU5aFJzOWwxN1NWck92QTFNQ184OXBmWURaOWJfZHhBM0doWWp2Q3o0MmxieV8tYVpTS0MzY1N1ejJramE2dFhzbU9kenJLSHZ1SDJNcU1mTk9Ea3hPa1pBY1FQZXZYYi1lUnNNdDFOTnRkV2p4dUFRX0l0OFBRYVNVTEt0NTZPcTFfZ2hxd245QllVQi1pbzQ0aHNpOXVXQVpqLXlndk5kQVg0NERpQ1hkSDlfWXo4cUtGUV92ZkYyRXA5ZVHSAZACQVVfeXFMTkRFdUlIblh3ZTVVSXd5T1FhQ0k5UnNtZnZkQmQ2RjRXbjdvRGdVSVpRMjBqd2RLTWFVWHBFaVVCUXNTendHZTVuMTNKbXZRYm16U21mN3YzNTAtT0N5NldtODNEb1NfZng5S2MwQjZYRlRuX21PUHBJXzlIMzczUVNxY0p4MUxNNkxHelRHOU1kWGNKUExRQmRnNlV0WlA1X01ZNFgwdVlXLVBucGtmRl9xRUxHM0hfSkRpeXV6UW9mbHVWamZXQmtNYnFjbXlnTDVqTGF5QVNjNEh1U1Z3RTFxRUN5cWVIZ01JVWZUVkdCazdyaVc4bktJeW9xYUtFN21ZamJtdmwtaUdjcVNyRWg",
+          "source_name": "Livemint",
+          "source_domain": "news.google.com",
+          "source_type": "unknown_news_site",
+          "published": "2026-12-09T08:32:14+00:00",
+          "is_official": false,
+          "quality": 3
+        },
+        {
+          "title": "How US Fed Rate Hike Impacts Gold Prices in India",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNcWJ6MHNMZml1YlhoLWxPMWIxUFpKaDlmRXh5ZTRVcno2UHF0OTd5NzNERnRKbVVkS3Boa2V4aXV2Qk1GaHd4MVlfVGtqMWh2TGE2LWFZQTNkekgycnZKRHRFSnJ6QUdBN1p2ejYtd1NWWnpDS1IyX1ZQOVRrdFFFZ0Z3YktESzIt",
+          "source_name": "IndianEagle",
+          "source_domain": "news.google.com",
+          "source_type": "unknown_news_site",
+          "published": "2026-12-10T07:02:47+00:00",
+          "is_official": false,
+          "quality": 3
+        }
+      ],
+      "article_count": 3,
+      "source_count": 1,
+      "primary_source": "Moneycontrol.com",
+      "cluster_key": "TMB+WAAREEENER|INTEREST_RATE|1.30-1.58-gold-near-price-silver",
+      "is_international": false,
+      "tags": [],
+      "first_seen": "2026-12-09T21:23:43.511800+00:00",
+      "last_updated": "2026-12-11T00:23:44.715022+00:00",
+      "event_history": [
+        {
+          "timestamp": "2026-12-09T21:23:43.511872+00:00",
+          "change": "created",
+          "detail": "2 source(s) from 1 domain(s)"
+        },
+        {
+          "timestamp": "2026-12-11T00:23:44.715007+00:00",
+          "change": "sources added",
+          "detail": "IndianEagle"
+        }
+      ],
+      "price_reaction": {}
+    },
+    {
+      "event_id": "EVENT-MSTCLTD-2026-0850",
+      "title": "SAIL shares slide 6% as govt kicks off 3.5% OFS at 8.8% discount; when can retail investors bid?",
+      "summary": "SAIL shares slide 6% as govt kicks off 3.5% OFS at 8.8% discount; when can retail investors bid? Dailyhunt",
+      "event_date": "2026-12-10",
+      "event_types": [
+        "FUNDRAISING"
+      ],
+      "stocks": {
+        "MSTCLTD": {
+          "ticker": "MSTCLTD",
+          "relationship": "INDIRECT",
+          "impact_score": 0,
+          "impact_band": "NOISE",
+          "direction": "UNCERTAIN",
+          "confidence": 0.41,
+          "business_impacts": [
+            "BALANCE_SHEET",
+            "CUSTOMERS"
+          ],
+          "time_horizon": "UNKNOWN",
+          "exposures": [
+            {
+              "exposure_type": "CUSTOMER",
+              "term": "SAIL",
+              "relationship": "INDIRECT",
+              "weight": 2.5,
+              "detail": "in headline"
+            }
+          ],
+          "score_reasons": [
+            "+2 Indirect but real exposure",
+            "-2 Single unverified source"
+          ],
+          "direction_reasons": [
+            "FUNDRAISING cuts both ways — growth against capital, cost or execution risk"
+          ],
+          "confidence_reasons": [
+            "best source quality 3/10",
+            "indirect relationship",
+            "financial implication is quantified"
+          ],
+          "watch_next": [
+            "order flow from SAIL"
+          ],
+          "why_it_matters": "This reaches the company indirectly via its customer exposure to SAIL. The parts of the business most likely touched are balance sheet, customers. Classified as fundraising.",
+          "ai_analysis": null
+        }
+      },
+      "sources": [
+        {
+          "title": "SAIL shares slide 6% as govt kicks off 3.5% OFS at 8.8% discount; when can retail investors bid?",
+          "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQdVpON01QeVY5WU1BdnFEN3R0MWxFWHRoWC1HQlNKdDJXdFJRVzdoRUJaYW9kdm1ZYlRwQ1oxbDRfSElwcjI1NGw1MFBpdmllUG83SWV6a21XZnFWdGpLLUZldGVQTldsdTljZHlXVzFqSHJpSmo2YjVSNzR3bWRGbnZQZzVtbDM1X2pDLXRqNTJCQzZBYTNESGZTZXpDcHdZYXRzWDJfbUJJejBWdktGLVdWNEx5RXRyQmFzYy16elo3S3FqT0JTZWxpYzFXSHFoZWM0TlBTWWtqZmRiNW5yUVl1X2dQeExNWUI3elczV1JnbzEzYUxUWmhsSmRGRFE",
+          "source_name": "Dailyhunt",
+          "source_domain": "news.google.com",
+          "source_type": "unknown_news_site",
+          "published": "2026-12-10T09:11:30+00:00",
+          "is_official": false,
+          "quality": 3
+        }
+      ],
+      "article_count": 1,
+      "source_count": 1,
+      "primary_source": "Dailyhunt",
+      "cluster_key": "MSTCLTD|FUNDRAISING|govt-kicks-off-sail-share-slide",
+      "is_international": false,
+      "tags": [],
+      "first_seen": "2026-12-11T00:23:19.217684+00:00",
+      "last_updated": "2026-12-11T00:23:19.217778+00:00",
+      "event_history": [
+        {
+          "timestamp": "2026-12-11T00:23:19.217766+00:00",
+          "change": "created",
+          "detail": "1 source(s) from 1 domain(s)"
+        }
+      ],
+      "price_reaction": {}
+    },
+    {
+      "event_id": "EVENT-GLOBAL-2026-10014",
+      "title": "South Indian Bank NSE:SOUTHBANK Opens Guindy Branch Dec 2026",
+      "summary": "South Indian Bank NSE:SOUTHBANK Opens Guindy Branch Dec 2026 Kalkine India",
+      "event_date": "2026-12-10",
+      "event_types": [
+        "OTHER"
+      ],
+      "stocks": {
+        "MSTCLTD": {
+          "ticker": "MSTCLTD",
+          "relationship": "INDIRECT",
+          "impact_score": 0,
+          "impact_band": "NOISE",
+          "direction": "UNCERTAIN",
+          "confidence": 0.3,
+          "business_impacts": [],
+          "time_horizon": "UNKNOWN",
+          "exposures": [
+            {
+              "exposure_type": "REGULATION",
+              "term": "NSE",
+              "relationship": "INDIRECT",
+              "weight": 2.3,
+              "detail": "in headline"
+            },
+            {
+              "exposure_type": "GEOGRAPHY",
+              "term": "India",
+              "relationship": "WEAK",
+              "weight": 0.2,
+              "detail": ""
+            }
+          ],
+          "score_reasons": [
+            "+2 Indirect but real exposure",
+            "-2 Single unverified source"
+          ],
+          "direction_reasons": [
+            "No clear directional signal in the available text"
+          ],
+          "confidence_reasons": [
+            "best source quality 3/10",
+            "indirect relationship",
+            "no quantified financial implication"
+          ],
+          "watch_next": [
+            "confirmation from an official or company source"
+          ],
+          "why_it_matters": "This reaches the company indirectly via its geography, regulation exposure to NSE, and India. Classified as other.",
+          "ai_analysis": null
+        },
+        "WAAREEENER": {
+          "ticker": "WAAREEENER",
+          "relationship": "INDIRECT",
+          "impact_score": 0,
+          "impact_band": "NOISE",
+          "direction": "UNCERTAIN",
+          "confidence": 0.3,
+          "business_impacts": [],
+          "time_horizon": "UNKNOWN",
+          "exposures": [
+            {
+              "exposure_type": "REGULATION",
+              "term": "NSE",
+              "relationship": "INDIRECT",
+              "weight": 2.3,
+              "detail": "in headline"
+            },
+            {
+              "exposure_type": "GEOGRAPHY",
+              "term": "India",
+              "relationship": "WEAK",
+              "weight": 0.2,
+              "detail": ""
+            }
+          ],
+          "score_reasons": [
+            "+2 Indirect but real exposure",
+            "-2 Single unverified source"
+          ],
+          "direction_reasons": [
+            "No clear directional signal in the available text"
+          ],
+          "confidence_reasons": [
+            "best source quality 3/10",
+            "indirect relationship",
+            "no quantified financial implication"
+          ],
+          "watch_next": [
+            "confirmation from an official or company source"
+          ],
+          "why_it_matters": "This reaches the company indirectly via its geography, regulation exposure to NSE, and India. Classified as other.",
+          "ai_analysis": null
+        },
+        "FRESHARA": {
+          "ticker": "FRESHARA",
+          "relationship": "INDIRECT",
+          "impact_score": 0,
+          "impact_band": "NOISE",
+          "direction": "UNCERTAIN",
+          "confidence": 0.3,
+          "business_impacts": [],
+          "time_horizon": "UNKNOWN",
+          "exposures": [
+            {
+              "exposure_type": "REGULATION",
+              "term": "NSE",
+              "relationship": "INDIRECT",
+              "weight": 2.3,
+              "detail": "in headline"
+            },
+            {
+              "exposure_type": "GEOGRAPHY",
+              "term": "India",
+              "relationship": "WEAK",
+              "weight": 0.2,
+              "detail": ""
+            }
+          ],
+          "score_reasons": [
+            "+2 Indirect but real exposure",
+            "-2 Single unverified source"
+          ],
+          "direction_reasons": [
+            "No clear directional signal in the available text"
+          ],
+          "confidence_reasons": [
+            "best source quality 3/10",
+            "indirect relationship",
+            "no quantified financial implication"
+          ],
+          "watch_next": [
+            "confirmation from an official or company source"
+          ],
+          "why_it_matters": "This reaches the company indirectly via its geography, regulation exposure to NSE, and India. Classified as other.",
+          "ai_analysis": null
+        },
+        "JKIPL": {
+          "ticker": "JKIPL",
+          "relationship": "INDIRECT",
+          "impact_score": 0,
+          "impact_band": "NOISE",
+          "direction": "UNCERTAIN",
+          "confidence": 0.3,
+          "business_impacts": [],
+          "time_horizon": "UNKNOWN",
+          "exposures": [
+            {
+              "exposure_type": "REGULATION",
+              "term": "NSE",
+              "relationship": "INDIRECT",
+              "weight": 2.3,
+              "detail": "in headline"
+            },
+            {
+              "exposure_type": "GEOGRAPHY",
+              "term": "India",
+              "relationship": "WEAK",
+              "weight": 0.2,
+              "detail": ""
+            }
+          ],
+          "score_reasons": [
+            "+2 Indirect but real exposure",
+            "-2 Single unverified source"
+          ],
+          "direction_reasons": [
+            "No clear directional signal in the available text"
+          ],
+          "confidence_reasons": [
+            "best source quality 3/10",
+            "indirect relationship",
+            "no quantified financial implication"
+          ],
+          "watch_next": [
+            "confirmation from an official or company source"
+          ],
+          "why_it_matters": "This reaches the company indirectly via its geography, regulation exposure to NSE, and India. Classified as other.",
+          "ai_analysis": null
+        },
+        "COALINDIA": {
+          "ticker": "COALINDIA",
+          "relationship": "INDIRECT",
+          "impact_score": 0,
+          "impact_band": "NOISE",
+          "direction": "UNCERTAIN",
+          "confidence": 0.3,
+          "business_impacts": [],
+          "time_horizon": "UNKNOWN",
+          "exposures": [
+            {
+              "exposure_type": "REGULATION",
+              "term": "NSE",
+              "relationship": "INDIRECT",
+              "weight": 2.3,
+              "detail": "in headline"
+            },
+            {
+              "exposure_type": "GEOGRAPHY",
+              "term": "India",
+              "relationship": "WEAK",
+              "weight": 0.2,
+              "detail": ""
+            }
+          ],
+          "score_reasons": [
+            "+2 Indirect but real exposure",
+            "-2 Single unverified source"
+          ],
+          "direction_reasons": [
+            "No clear directional signal in the available text"
+          ],
+          "confidence_reasons": [
+            "best source quality 3/10",
+            "indirect relationship",
+            "no quantified financial implication"
+          ],
+          "watch_next": [
+            "confirmation from an official or company source"
+          ],
+          "why_it_matters": "This reaches the company indirectly via its geography, regulation exposure to NSE, and India. Classified as other.",
+          "ai_analysis": null
+        },
+        "KSOLVES": {
+          "ticker": "KSOLVES",
+          "relationship": "INDIRECT",
+          "impact_score": 0,
+          "impact_band": "NOISE",
+          "direction": "UNCERTAIN",
+          "confidence": 0.3,
+          "business_impacts": [],
+          "time_horizon": "UNKNOWN",
+          "exposures": [
+            {
+              "exposure_type": "REGULATION",
+              "term": "NSE",
+              "relationship": "INDIRECT",
+              "weight": 2.3,
+              "detail": "in headline"
+            },
+            {
+              "exposure_type": "GEOGRAPHY",
+              "term": "India",
+              "relationship": "WEAK",
+              "weight": 0.2,
+              "detail": ""
+            }
+          ],
+          "score_reasons": [
+            "+2 Indirect but real exposure",
+            "-2 Single unverified source"
+          ],
+          "direction_reasons": [
+            "No clear directional signal in the available text"
+          ],
+          "confidence_reasons": [
+            "best source quality 3/10",
+            "indirect relationship",
+            "no quantified financial implication"
+          ],
+          "watch_next": [
+            "confirmation from an official or company source"
+          ],
+          "why_it_matters": "This reaches the company indirectly via its geography, regulation exposure to NSE, and India. Classified as other.",
+          "ai_analysis": null
+        },
+        "TMB": {
+          "ticker": "TMB",
+          "relationship": "INDIRECT",
+          "impact_score": 0,
+          "impact_band": "NOISE",
+          "direction": "UNCERTAIN",
+          "confidence": 0.3,
+          "business_impacts": [
+            "COMPETITION"
+          ],
+          "time_horizon": "UNKNOWN",
+          "exposures": [
+            {
+              "exposure_type": "COMPETITOR",
+              "term": "Indian Bank",
+              "relationship": "INDIRECT",
+              "weight": 2.5,
+              "detail": "in headline"
+            },
+            {
+              "exposure_type": "COMPETITOR",
+              "term": "South Indian Bank",
+              "relationship": "INDIRECT",
+              "weight": 2.5,
+              "detail": "in headline"
+            },
+            {
+              "exposure_type": "REGULATION",
+              "term": "NSE",
+              "relationship": "INDIRECT",
+              "weight": 2.3,
+              "detail": "in headline"
+            },
+            {
+              "exposure_type": "GEOGRAPHY",
+              "term": "India",
+              "relationship": "WEAK",
+              "weight": 0.2,
+              "detail": ""
+            }
+          ],
+          "score_reasons": [
+            "+2 Indirect but real exposure",
+            "-2 Single unverified source"
+          ],
+          "direction_reasons": [
+            "No clear directional signal in the available text"
+          ],
+          "confidence_reasons": [
+            "best source quality 3/10",
+            "indirect relationship",
+            "no quantified financial implication"
+          ],
+          "watch_next": [
+            "Indian Bank's follow-up announcements",
+            "South Indian Bank's follow-up announcements"
+          ],
+          "why_it_matters": "This reaches the company indirectly via its competitor exposure to Indian Bank, and South Indian Bank. The parts of the business most likely touched are competition. Classified as other.",
+          "ai_analysis": null
+        },
+        "SUPRIYA": {
+          "ticker": "SUPRIYA",
+          "relationship": "INDIRECT",
+          "impact_score": 0,
+          "impact_band": "NOISE",
+          "direction": "UNCERTAIN",
+          "confidence": 0.3,
+          "business_impacts": [],
+          "time_horizon": "UNKNOWN",
+          "exposures": [
+            {
+              "exposure_type": "REGULATION",
+              "term": "NSE",
+              "relationship": "INDIRECT",
+              "weight": 2.3,
+              "detail": "in headline"
+            },
+            {
+              "exposure_type": "GEOGRAPHY",
+              "term": "India",
+              "relationship": "WEAK",
+              "weight": 0.2,
+              "detail": ""
+            }
+          ],
+          "score_reasons": [
+            "+2 Indirect but real exposure",
+            "-2 Single unverified source"
+          ],
+          "direction_reasons": [
+            "No clear directional signal in the available text"
+          ],
+          "confidence_reasons": [
+            "best source quality 3/10",
+            "indirect relationship",
+            "no quantified financial implication"
+          ],
+          "watch_next": [
+            "confirmation from an official or company source"
+          ],
+          "why_it_matters": "This reaches the company indirectly via its geography, regulation exposure to NSE, and India. Classified as other.",
+          "ai_analysis": null
+        },
+        "HDFCBANK": {
+          "ticker": "HDFCBANK",
+          "relationship": "INDIRECT",
+          "impact_score": 0,
+          "impact_band": "NOISE",
+          "direction": "UNCERTAIN",
+          "confidence": 0.3,
+          "business_impacts": [],
+          "time_horizon": "UNKNOWN",
+          "exposures": [
+            {
+              "exposure_type": "REGULATION",
+              "term": "NSE",
+              "relationship": "INDIRECT",
+              "weight": 2.3,
+              "detail": "in headline"
+            },
+            {
+              "exposure_type": "GEOGRAPHY",
+              "term": "India",
+              "relationship": "WEAK",
+              "weight": 0.2,
+              "detail": ""
+            }
+          ],
+          "score_reasons": [
+            "+2 Indirect but real exposure",
+            "-2 Single unverified source"
+          ],
+          "direction_reasons": [
+            "No clear directional signal in the available text"
+          ],
+          "confidence_reasons": [
+            "best source quality 3/10",
+            "indirect relationship",
+            "no quantified financial implication"
+          ],
+          "watch_next": [
+            "confirmation from an official or company source"
+          ],
+          "why_it_matters": "This reaches the company indirectly via its geography, regulation exposure to NSE, and India. Classified as other.",
+          "ai_analysis": null
+        },
+        "ASHOKA": {
+          "ticker": "ASHOKA",
+          "relationship": "INDIRECT",
+          "impact_score": 0,
+          "impact_band": "NOISE",
+          "direction": "UNCERTAIN",
+          "confidence": 0.3,
+          "business_impacts": [],
+          "time_horizon": "UNKNOWN",
+          "exposures": [
+            {
+              "exposure_type": "REGULATION",
+              "term": "NSE",
+              "relationship": "INDIRECT",
+              "weight": 2.3,
+              "detail": "in headline"
+            },
+            {
+              "exposure_type": "GEOGRAPHY",
+              "term": "India",
+              "relationship": "WEAK",
+              "weight": 0.2,
+              "detail": ""
+            }
+          ],
+          "score_reasons": [
+            "+2 Indirect but real exposure",
+            "-2 Single unverified source"
+          ],
+          "direction_reasons": [
+            "No clear directional signal in the available text"
+          ],
+          "confidence_reasons": [
+            "best source quality 3/10",
+            "indirect relationship",
+            "no quantified financial implication"
+          ],
+          "watch_next": [
+            "confirmation from an official or company source"
+          ],
+          "why_it_matters": "This reaches the company indirectly via its geography, regulation exposure to NSE, and India. Classified as other.",
+          "ai_analysis": null
+        }
+      },
+      "sources": [
+        {
+          "title": "South Indian Bank NSE:SOUTHBANK Opens Guindy Branch Dec 2026",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPMTFtbDAzQW8waF9fTURDWkxUaXVyZzlVYVJncjRyS2dMUXZsQmpMblRadFh2S1Zzd0VualZjQWp1V1VVSGI0SFBscG5BcE42ZEdDT0tKRnc2aUI5NjVWMWktZjJ5dmczYmlQeFVEZkxheUptdE1ibm9jUVloeG9JMFFLZTQtMDRUdHY3TUxFOXRBaV9BQmRUdmx6MU9oUFJxX25idW9CQzFrWjFmZG9MSkMtMUlrUzBkWFIxOUFGcjE",
+          "source_name": "Kalkine India",
+          "source_domain": "news.google.com",
+          "source_type": "unknown_news_site",
+          "published": "2026-12-10T09:46:00+00:00",
+          "is_official": false,
+          "quality": 3
+        }
+      ],
+      "article_count": 1,
+      "source_count": 1,
+      "primary_source": "Kalkine India",
+      "cluster_key": "ASHOKA+COALINDIA+FRESHARA+HDFCBANK+JKIPL+KSOLVES+MSTCLTD+SUPRIYA+TMB+WAAREEENER|OTHER|bank-india-nse-opens-south-southbank",
+      "is_international": false,
+      "tags": [],
+      "first_seen": "2026-12-11T00:23:20.481549+00:00",
+      "last_updated": "2026-12-11T00:23:20.481610+00:00",
+      "event_history": [
+        {
+          "timestamp": "2026-12-11T00:23:20.481601+00:00",
+          "change": "created",
+          "detail": "1 source(s) from 1 domain(s)"
+        }
+      ],
+      "price_reaction": {}
+    },
+    {
+      "event_id": "EVENT-GLOBAL-2026-9952",
+      "title": "State-run lender's strong dollar bids drag rupee, fuel RBI intervention speculation",
+      "summary": "State-run lender's strong dollar bids drag rupee, fuel RBI intervention speculation The Economic Times",
+      "event_date": "2026-12-10",
+      "event_types": [
+        "CURRENCY"
+      ],
+      "stocks": {
+        "TMB": {
+          "ticker": "TMB",
+          "relationship": "INDIRECT",
+          "impact_score": 0,
+          "impact_band": "NOISE",
+          "direction": "UNCERTAIN",
+          "confidence": 0.15,
+          "business_impacts": [
+            "REVENUE",
+            "MARGIN"
+          ],
+          "time_horizon": "SHORT_TERM",
+          "exposures": [
+            {
+              "exposure_type": "REGULATION",
+              "term": "RBI",
+              "relationship": "INDIRECT",
+              "weight": 2.3,
+              "detail": "in headline"
+            }
+          ],
+          "score_reasons": [
+            "+2 Indirect but real exposure",
+            "-2 Weak indirect connection",
+            "-3 Speculative or unconfirmed report",
+            "-2 Single unverified source"
+          ],
+          "direction_reasons": [
+            "No clear directional signal in the available text"
+          ],
+          "confidence_reasons": [
+            "best source quality 3/10",
+            "indirect relationship",
+            "no quantified financial implication",
+            "speculative language"
+          ],
+          "watch_next": [
+            "confirmation from an official or company source"
+          ],
+          "why_it_matters": "This reaches the company indirectly via its regulation exposure to RBI. The parts of the business most likely touched are revenue, margin. Classified as currency.",
+          "ai_analysis": null
+        },
+        "HDFCBANK": {
+          "ticker": "HDFCBANK",
+          "relationship": "INDIRECT",
+          "impact_score": 0,
+          "impact_band": "NOISE",
+          "direction": "UNCERTAIN",
+          "confidence": 0.15,
+          "business_impacts": [
+            "REVENUE",
+            "MARGIN"
+          ],
+          "time_horizon": "SHORT_TERM",
+          "exposures": [
+            {
+              "exposure_type": "REGULATION",
+              "term": "RBI",
+              "relationship": "INDIRECT",
+              "weight": 2.3,
+              "detail": "in headline"
+            }
+          ],
+          "score_reasons": [
+            "+2 Indirect but real exposure",
+            "-2 Weak indirect connection",
+            "-3 Speculative or unconfirmed report",
+            "-2 Single unverified source"
+          ],
+          "direction_reasons": [
+            "No clear directional signal in the available text"
+          ],
+          "confidence_reasons": [
+            "best source quality 3/10",
+            "indirect relationship",
+            "no quantified financial implication",
+            "speculative language"
+          ],
+          "watch_next": [
+            "confirmation from an official or company source"
+          ],
+          "why_it_matters": "This reaches the company indirectly via its regulation exposure to RBI. The parts of the business most likely touched are revenue, margin. Classified as currency.",
+          "ai_analysis": null
+        }
+      },
+      "sources": [
+        {
+          "title": "State-run lender's strong dollar bids drag rupee, fuel RBI intervention speculation",
+          "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOSjJISUhYUTJQOExCdkpfU05SZEN2aXpOOXBJVUFFSTYwWDVlWFRXZzVVRkh0QXE4VUpZTGVtT0gycVlZUm53di1ydmctTHFCYkdaSWg0UFh4bGxKR1JDeTdzUmZIUlJtLXF4bEN6V0tjVTdYbU5JMU5SYzJndXlxUHc5M0xDRi0wa3E2VzRjQVRhb05CNWh3M011UFRFNmlGNWQtSVBsQVBIZ0ItNDJOajhfa3JJX2c3OFBHOHc3NWR2a2lGSzMzSGszSDB3TFpyNjY2dWlQMGZMRExkQ012WGdJUzVvUy150gHoAUFVX3lxTE5KMkhJSFhRMlA4TEJ2Sl9TTlJkQ3Zpek45cElVQUVJNjBYNWVYVFdnNVVGSHRBcThVSllMZW1PSDJxWVlSbnd2LXJ2Zy1McUJiR1pJaDRQWHhsbEpHUkN5N3NSZkhSUm0tcXhsQ3pXS2NVN1htTkkxTlJjMmd1eXFQdzkzTENGLTBrcTZXNGNBVGFvTkI1aHczTXVQVEU2aUY1ZC1JUGxBUEhnQi00Mk5qOF9rcklfZzc4UEc4dzc1ZHZraUZLMzNIazNIMHdMWnI2NjZ1aVAwZkxETGRDTXZYZ0lTNW9TLXk",
+          "source_name": "The Economic Times",
+          "source_domain": "news.google.com",
+          "source_type": "unknown_news_site",
+          "published": "2026-12-10T10:23:00+00:00",
+          "is_official": false,
+          "quality": 3
+        },
+        {
+          "title": "INDIA RUPEE-State-run lender's strong dollar bids drag rupee, fuel RBI intervention speculation",
+          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOVHM5VmhGZkl1UVhTOTM5MF9DVTVqb2gyY2dUQkNYOFJSOWdSZ2lEUXotb0ZwRmxNVVhRNGJlQmxycTdfaExYcmRZV3g1TEtKbzhIOW9tVzJvOW91NlVrQmMyUUN1bnJEc1JKS0lnWmpqdjEtZUJPTmd6Y1IwM2pZcnlKVFBXQ3c0Q0R3MU1wSWxOYTdKVlNYVlBEcEQ2X0FadXVvd1BHSzlnc0FpOXBEQm1LT1FlMXlqTmxmMFNnLThGb2ZnSnVaQ3FkVXpJRXBhRHlmV3FlYzdHbXRCYnQ4dw",
+          "source_name": "marketscreener.com",
+          "source_domain": "news.google.com",
+          "source_type": "unknown_news_site",
+          "published": "2026-12-10T10:05:51+00:00",
+          "is_official": false,
+          "quality": 3
+        }
+      ],
+      "article_count": 2,
+      "source_count": 1,
+      "primary_source": "The Economic Times",
+      "cluster_key": "HDFCBANK+TMB|CURRENCY|bids-dollar-drag-lender-rupee-state-run",
+      "is_international": false,
+      "tags": [],
+      "first_seen": "2026-12-10T23:11:51.454848+00:00",
+      "last_updated": "2026-12-11T00:23:46.252782+00:00",
+      "event_history": [
+        {
+          "timestamp": "2026-12-10T23:11:51.454926+00:00",
+          "change": "created",
+          "detail": "1 source(s) from 1 domain(s)"
+        },
+        {
+          "timestamp": "2026-12-11T00:23:46.252766+00:00",
+          "change": "sources added",
+          "detail": "marketscreener.com"
+        }
+      ],
+      "price_reaction": {}
+    },
+    {
+      "event_id": "EVENT-GLOBAL-2026-9871",
+      "title": "Guidance on Responsible Adoption of Artificial Intelligence (RAAI Guidance) in the Financial Sector, 2026",
+      "summary": "The Reserve Bank of India (RBI) had set up a Committee to develop a Framework for Responsible and Ethical Enablement of Artificial Intelligence (FREE-AI) in the Financial Sector on December 26, 2024 . The Committee, after extensive deliberations with various stakeholders, submitted its report on August 13, 2025 which has since been published. 2. Basis the above report and further consultation, the Reserve Bank has prepared the ' Guidance on Responsible Adoption of Artificial Intelligence in the Financial Sector, 2026 ', as a principle-based framework with best-practices, to guide entities adop",
+      "event_date": "2026-12-10",
+      "event_types": [
+        "GUIDANCE",
+        "TECHNOLOGY",
+        "REGULATORY",
+        "NEW_PRODUCT"
+      ],
+      "stocks": {
+        "KSOLVES": {
+          "ticker": "KSOLVES",
+          "relationship": "SECTOR",
+          "impact_score": 6,
+          "impact_band": "RELEVANT",
+          "direction": "UNCERTAIN",
+          "confidence": 0.7,
+          "business_impacts": [
+            "REVENUE",
+            "DEMAND",
+            "PRODUCT",
+            "COMPETITION",
+            "REGULATION"
+          ],
+          "time_horizon": "MEDIUM_TERM",
+          "exposures": [
+            {
+              "exposure_type": "TECHNOLOGY",
+              "term": "artificial intelligence",
+              "relationship": "SECTOR",
+              "weight": 1.5,
+              "detail": "in headline"
+            },
+            {
+              "exposure_type": "GEOGRAPHY",
+              "term": "India",
+              "relationship": "WEAK",
+              "weight": 0.2,
+              "detail": ""
+            }
+          ],
+          "score_reasons": [
+            "+1 Industry-level relevance",
+            "+2 Earnings or guidance at a related company",
+            "+3 Original regulator announcement"
+          ],
+          "direction_reasons": [
+            "TECHNOLOGY cuts both ways — growth against capital, cost or execution risk"
+          ],
+          "confidence_reasons": [
+            "best source quality 10/10",
+            "two independent sources",
+            "official confirmation available",
+            "sector relationship",
+            "no quantified financial implication"
+          ],
+          "watch_next": [
+            "assumptions behind the guidance",
+            "execution track record",
+            "formal order or circular text",
+            "compliance deadline"
+          ],
+          "why_it_matters": "This is industry-level news rather than company news via its geography, technology exposure to artificial intelligence, and India. The parts of the business most likely touched are revenue, demand, product. Classified as guidance.",
+          "ai_analysis": null
+        },
+        "TMB": {
+          "ticker": "TMB",
+          "relationship": "INDIRECT",
+          "impact_score": 9,
+          "impact_band": "HIGH",
+          "direction": "UNCERTAIN",
+          "confidence": 0.73,
+          "business_impacts": [
+            "REVENUE",
+            "DEMAND",
+            "PRODUCT",
+            "COMPETITION",
+            "REGULATION"
+          ],
+          "time_horizon": "MEDIUM_TERM",
+          "exposures": [
+            {
+              "exposure_type": "REGULATION",
+              "term": "RBI",
+              "relationship": "INDIRECT",
+              "weight": 1.8,
+              "detail": ""
+            },
+            {
+              "exposure_type": "REGULATION",
+              "term": "Reserve Bank of India",
+              "relationship": "INDIRECT",
+              "weight": 1.8,
+              "detail": ""
+            },
+            {
+              "exposure_type": "GEOGRAPHY",
+              "term": "India",
+              "relationship": "WEAK",
+              "weight": 0.2,
+              "detail": ""
+            }
+          ],
+          "score_reasons": [
+            "+2 Indirect but real exposure",
+            "+2 Earnings or guidance at a related company",
+            "+2 Regulatory or legal action",
+            "+3 Original regulator announcement"
+          ],
+          "direction_reasons": [
+            "TECHNOLOGY cuts both ways — growth against capital, cost or execution risk"
+          ],
+          "confidence_reasons": [
+            "best source quality 10/10",
+            "two independent sources",
+            "official confirmation available",
+            "indirect relationship",
+            "no quantified financial implication"
+          ],
+          "watch_next": [
+            "assumptions behind the guidance",
+            "execution track record",
+            "formal order or circular text",
+            "compliance deadline"
+          ],
+          "why_it_matters": "This reaches the company indirectly via its regulation exposure to RBI, and Reserve Bank of India. The parts of the business most likely touched are revenue, demand, product. Classified as guidance.",
+          "ai_analysis": {
+            "provider": "gemini",
+            "model": "gemini-3.5-flash",
+            "revenue_effect": "Unclear. While compliant AI tools could eventually improve credit underwriting speed and customer conversion, the guidance itself does not directly drive revenue generation in the short term.",
+            "margin_effect": "Slightly negative to neutral in the near term due to mandatory operational and compliance investments before potential AI-driven efficiency gains materialize.",
+            "cost_effect": "Operating costs are expected to rise as the bank invests in AI governance frameworks, third-party model audits, data privacy infrastructure, and specialized risk management talent to meet RBI standards.",
+            "competitive_effect": "As a mid-sized private bank, TMB may face a higher relative cost burden proportional to its tech budget compared to larger private peers (e.g., HDFC Bank, ICICI Bank), potentially widening the tech capabilities gap unless cost-effective vendor solutions are adopted.",
+            "regulatory_effect": "Direct oversight impact. TMB must review its existing and planned AI/ML deployments—such as automated credit scoring, chatbot support, and fraud detection—to ensure compliance with RBI's RAAI guidance and prepare for possible formal binding regulations.",
+            "short_term": "TMB will likely conduct a gap analysis of its current AI systems, establish internal AI oversight protocols, and review vendor contracts for third-party AI tools over the next 0-3 months.",
+            "medium_long_term": "Over 3 months to several years, TMB must formalize responsible AI governance structures, increase IT compliance spend, and potentially slow down experimental tech deployments until full regulatory clarity is established.",
+            "second_order_effects": "Third-party fintech vendors supplying AI solutions to TMB may face consolidation or strict vendor-vetting requirements, while competition for specialized AI audit and risk compliance talent in regional banking hubs could intensify.",
+            "key_uncertainty": "Whether the RBI guidance will transition into rigid, mandatory compliance directives with specific implementation deadlines and penalties for non-compliance.",
+            "monitor_next": [
+              "Formal circulars or mandatory timelines released by the RBI following the RAAI guidance.",
+              "TMB's management commentary on IT spending and AI governance in upcoming quarterly earnings calls.",
+              "Announcements of third-party AI software audits or infrastructure upgrades by TMB.",
+              "Indian Banks' Association (IBA) industry responses or shared implementation guidelines for mid-sized banks."
+            ]
+          }
+        },
+        "HDFCBANK": {
+          "ticker": "HDFCBANK",
+          "relationship": "INDIRECT",
+          "impact_score": 9,
+          "impact_band": "HIGH",
+          "direction": "UNCERTAIN",
+          "confidence": 0.73,
+          "business_impacts": [
+            "REVENUE",
+            "DEMAND",
+            "PRODUCT",
+            "COMPETITION",
+            "REGULATION"
+          ],
+          "time_horizon": "MEDIUM_TERM",
+          "exposures": [
+            {
+              "exposure_type": "REGULATION",
+              "term": "RBI",
+              "relationship": "INDIRECT",
+              "weight": 1.8,
+              "detail": ""
+            },
+            {
+              "exposure_type": "REGULATION",
+              "term": "Reserve Bank of India",
+              "relationship": "INDIRECT",
+              "weight": 1.8,
+              "detail": ""
+            },
+            {
+              "exposure_type": "GEOGRAPHY",
+              "term": "India",
+              "relationship": "WEAK",
+              "weight": 0.2,
+              "detail": ""
+            }
+          ],
+          "score_reasons": [
+            "+2 Indirect but real exposure",
+            "+2 Earnings or guidance at a related company",
+            "+2 Regulatory or legal action",
+            "+3 Original regulator announcement"
+          ],
+          "direction_reasons": [
+            "TECHNOLOGY cuts both ways — growth against capital, cost or execution risk"
+          ],
+          "confidence_reasons": [
+            "best source quality 10/10",
+            "two independent sources",
+            "official confirmation available",
+            "indirect relationship",
+            "no quantified financial implication"
+          ],
+          "watch_next": [
+            "assumptions behind the guidance",
+            "execution track record",
+            "formal order or circular text",
+            "compliance deadline"
+          ],
+          "why_it_matters": "This reaches the company indirectly via its regulation exposure to RBI, and Reserve Bank of India. The parts of the business most likely touched are revenue, demand, product. Classified as guidance.",
+          "ai_analysis": {
+            "provider": "gemini",
+            "model": "gemini-3.5-flash",
+            "revenue_effect": "Unclear in the short term. While RAAI guidance may temporarily slow the deployment of new AI-driven lending and cross-selling tools due to extra governance checks, improved credit risk management could support revenue stability over time.",
+            "margin_effect": "Unclear. Near-term operating margins may experience slight pressure from compliance and technology investments required for AI oversight, though long-term automation efficiencies could offset these costs.",
+            "cost_effect": "Operating costs are expected to increase in the near to medium term due to expenses related to AI governance, algorithmic auditing, model explainability tools, data privacy enhancements, and specialized compliance staffing.",
+            "competitive_effect": "Favorable relative to smaller peers and fintech lenders. As a leading private bank with strong financial resources, HDFC Bank is better positioned to absorb AI compliance costs, strengthening its competitive advantage over smaller institutions.",
+            "regulatory_effect": "High direct impact as an RBI-regulated bank. HDFC Bank will need to align its existing and pipeline AI/ML systems—such as automated underwriting and chatbot operations—with RBI's ethical AI standards and prepare for potential binding rules.",
+            "short_term": "Over the next 0-3 months, HDFC Bank will likely conduct an internal audit of its existing AI models against the RAAI guidelines and establish or expand internal AI governance committees.",
+            "medium_long_term": "Over 3 months to several years, HDFC Bank will need to integrate RAAI principles into product design, ensure third-party vendor compliance, and adapt to any formal regulatory frameworks that RBI introduces.",
+            "second_order_effects": "Potential delays in onboarding new fintech partnerships due to stricter vendor AI compliance checks, alongside increased competition for talent specializing in AI ethics, governance, and model auditing.",
+            "key_uncertainty": "Whether and how quickly the RBI converts this guidance into mandatory regulatory mandates with specific compliance deadlines and monetary penalties.",
+            "monitor_next": [
+              "RBI follow-up notifications or binding regulations regarding RAAI compliance timelines",
+              "HDFC Bank management comments during earnings calls regarding AI compliance expenditures and tech roadmap",
+              "Establishment or updates to HDFC Bank's internal AI governance and ethics committees",
+              "Industry feedback from the Indian Banks' Association (IBA) on operationalizing RAAI principles",
+              "Re-evaluations or adjustments to HDFC Bank's partnerships with AI-focused fintech vendors"
+            ]
+          }
+        }
+      },
+      "sources": [
+        {
+          "title": "Guidance on Responsible Adoption of Artificial Intelligence (RAAI Guidance) in the Financial Sector, 2026",
+          "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64170",
+          "source_name": "Reserve Bank of India",
+          "source_domain": "rbi.org.in",
+          "source_type": "regulator",
+          "published": "2026-12-10T15:40:00+00:00",
+          "is_official": true,
+          "quality": 10
+        },
+        {
+          "title": "RBI Unveils AI Guidance For Financial Sector",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPWmZ1aFlWVjdxSFR2SVBxcFZtNkc3aUVJLVA5REQtckRXTWVuMXpYQUZsUmZBcDhEc09jMFpXY1d3c0N1alRNRU8tX2lzdzJLRUJpWVh1TU0zMEZVOVlhVnBpVkc0WXdhQjU5anpQSXVoeGltZXZfUzQ2RFJKU1ZBOWhETXFzVjZIVkZYLWthUGJGYkpaRFJQLTRnWFItdmN1Qk95b1ZtV2hSY3NoT1ZaOC0wTdIBswFBVV95cUxPWmZ1aFlWVjdxSFR2SVBxcFZtNkc3aUVJLVA5REQtckRXTWVuMXpYQUZsUmZBcDhEc09jMFpXY1d3c0N1alRNRU8tX2lzdzJLRUJpWVh1TU0zMEZVOVlhVnBpVkc0WXdhQjU5anpQSXVoeGltZXZfUzQ2RFJKU1ZBOWhETXFzVjZIVkZYLWthUGJGYkpaRFJQLTRnWFItdmN1Qk95b1ZtV2hSY3NoT1ZaOC0wTQ",
+          "source_name": "Rediff.com",
+          "source_domain": "news.google.com",
+          "source_type": "unknown_news_site",
+          "published": "2026-12-10T16:50:08+00:00",
+          "is_official": false,
+          "quality": 3
+        },
+        {
+          "title": "RBI issues AI framework for financial sector, signals possible regulations as adoption grows",
+          "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQd0pXeEhqek01eG5QVmMtNDhqYTJoQlBEaG5yXy1kd05VNzRmTUtxS2IzbVZ2TXBvVEpIc3JWMmIxa0lUanRhMURrcjJVUmlkTE4yWlh0RHQ2VWF6SlpNVmRkRjJLdWRUWW9xUEtHWmQ3OWVDQWYwazFBNzZqQnNzR0ZqMEFFbmY2TThLdjZ2MzdEWmxZc3R2UTdmRlR3VUdWalVfRmZxT0U0aGlXdFdZbXI1X2ZHZ3otaUcwVDdMc3hKb1pQUWdFNTBTZ0s2YXFNR0oyUzdRX1Q4MDhPSkNlU2F0Ylh3ZEdfbmlNV9IB7AFBVV95cUxQd0pXeEhqek01eG5QVmMtNDhqYTJoQlBEaG5yXy1kd05VNzRmTUtxS2IzbVZ2TXBvVEpIc3JWMmIxa0lUanRhMURrcjJVUmlkTE4yWlh0RHQ2VWF6SlpNVmRkRjJLdWRUWW9xUEtHWmQ3OWVDQWYwazFBNzZqQnNzR0ZqMEFFbmY2TThLdjZ2MzdEWmxZc3R2UTdmRlR3VUdWalVfRmZxT0U0aGlXdFdZbXI1X2ZHZ3otaUcwVDdMc3hKb1pQUWdFNTBTZ0s2YXFNR0oyUzdRX1Q4MDhPSkNlU2F0Ylh3ZEdfbmlNVw",
+          "source_name": "bfsi.economictimes.indiatimes.com",
+          "source_domain": "news.google.com",
+          "source_type": "unknown_news_site",
+          "published": "2026-12-10T11:36:52+00:00",
+          "is_official": false,
+          "quality": 3
+        },
+        {
+          "title": "RBI issues responsible-use guidelines for AI adoption in the financial sector",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNeUZxME12S3A4bUI4cURSNUpfOHJvcE5zM1VFTUR1aHluYnZxbmlhdmJ5bm85dzM5NlZ0MkVVcmNIemZ5RmtTZkN5SFdpZlRSbFFSVzd2ZFVLS1p3SjYwWkxhRUc0Q0NiVE8wb19sRkZBNjQ3UUlsWVNRQ1NNdWszcEdOUGdJQWpUOEJha1Y2UmthbVFYcXc",
+          "source_name": "Traders Union",
+          "source_domain": "news.google.com",
+          "source_type": "unknown_news_site",
+          "published": "2026-12-10T10:20:57+00:00",
+          "is_official": false,
+          "quality": 3
+        },
+        {
+          "title": "RBI Issues AI Adoption Guidance for India’s Financial Sector",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNRDBBVFhKMTZRZFliVDV3aVNVLUQ0WU1CZlpIV1Y5X25xbi16bTJaYi1WdWQydEt1bHlPWlhVNk5Oek9zVnFEVk9qcjcwUi1QMnlzVUlTS1JyV1dqcXg2NVh4aGhpUi1GbzN2MjlFcHdIMFNyWF9ieEdPZHNzT0hfd3lkREhTZXdqNTNvMA",
+          "source_name": "OpenGov Asia",
+          "source_domain": "news.google.com",
+          "source_type": "unknown_news_site",
+          "published": "2026-12-10T10:36:12+00:00",
+          "is_official": false,
+          "quality": 3
+        }
+      ],
+      "article_count": 5,
+      "source_count": 2,
+      "primary_source": "Reserve Bank of India",
+      "cluster_key": "HDFCBANK+KSOLVES+TMB|GUIDANCE+TECHNOLOGY|adoption-artificial-guidance-intelligence-raai-responsible",
+      "is_international": false,
+      "tags": [],
+      "first_seen": "2026-12-10T23:07:08.630646+00:00",
+      "last_updated": "2026-12-11T00:23:46.647496+00:00",
+      "event_history": [
+        {
+          "timestamp": "2026-12-10T23:07:08.630761+00:00",
+          "change": "created",
+          "detail": "4 source(s) from 2 domain(s)"
+        },
+        {
+          "timestamp": "2026-12-10T23:17:52.057984+00:00",
+          "change": "ai analysis",
+          "detail": "TMB via gemini"
+        },
+        {
+          "timestamp": "2026-12-10T23:18:37.468641+00:00",
+          "change": "ai analysis",
+          "detail": "HDFCBANK via gemini"
+        },
+        {
+          "timestamp": "2026-12-11T00:23:46.647479+00:00",
+          "change": "sources added",
+          "detail": "OpenGov Asia"
+        }
+      ],
+      "price_reaction": {}
+    },
+    {
+      "event_id": "EVENT-KSOLVES-2026-3917",
+      "title": "RVNL and BEL Sign MoU to Collaborate on Railway Electronics, Power Systems and Artificial Intelligence",
+      "summary": "RVNL and BEL Sign MoU to Collaborate on Railway Electronics, Power Systems and Artificial Intelligence Kotak Neo",
+      "event_date": "2026-12-10",
+      "event_types": [
+        "CONTRACT_WIN",
+        "TECHNOLOGY"
+      ],
+      "stocks": {
+        "KSOLVES": {
+          "ticker": "KSOLVES",
+          "relationship": "SECTOR",
+          "impact_score": 0,
+          "impact_band": "NOISE",
+          "direction": "UNCERTAIN",
+          "confidence": 0.28,
+          "business_impacts": [
+            "REVENUE",
+            "PRODUCT",
+            "COMPETITION"
+          ],
+          "time_horizon": "MEDIUM_TERM",
+          "exposures": [
+            {
+              "exposure_type": "TECHNOLOGY",
+              "term": "artificial intelligence",
+              "relationship": "SECTOR",
+              "weight": 1.5,
+              "detail": "in headline"
+            }
+          ],
+          "score_reasons": [
+            "+1 Industry-level relevance",
+            "-3 Passing mention without a quantified development",
+            "-2 Single unverified source"
+          ],
+          "direction_reasons": [
+            "TECHNOLOGY cuts both ways — growth against capital, cost or execution risk"
+          ],
+          "confidence_reasons": [
+            "best source quality 3/10",
+            "sector relationship",
+            "no quantified financial implication"
+          ],
+          "watch_next": [
+            "confirmation from an official or company source"
+          ],
+          "why_it_matters": "This is industry-level news rather than company news via its technology exposure to artificial intelligence. The parts of the business most likely touched are revenue, product, competition. Classified as contract win.",
+          "ai_analysis": null
+        }
+      },
+      "sources": [
+        {
+          "title": "RVNL and BEL Sign MoU to Collaborate on Railway Electronics, Power Systems and Artificial Intelligence",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOa1k3eXRKRnBBQ0Uta0QwbUtPLUhtZWJRYWlINHpBc3BfMjZuMllUOUNjU2o2dlBQUzhha1E3bWhaS25BTjNTR2w4d3llWFl6azhPdVBDUXVqM1hiZjJpQ0lLQlNRWkZQU0RzQkJmNmEwdXhXdWFrc3J3MllTd0VpYzFsc0NSamRhYXJYMUducEJ4NUc5ckRZNU91dm5SU3BRUHY2LUQwSDdoTkU5MnIwOXoteU93RnExQXhXc1gyb01Oc0c4NjhiTk1pMTUyOFJPTDk4QlRR",
+          "source_name": "Kotak Neo",
+          "source_domain": "news.google.com",
+          "source_type": "unknown_news_site",
+          "published": "2026-12-10T11:05:59+00:00",
+          "is_official": false,
+          "quality": 3
+        }
+      ],
+      "article_count": 1,
+      "source_count": 1,
+      "primary_source": "Kotak Neo",
+      "cluster_key": "KSOLVES|CONTRACT_WIN+TECHNOLOGY|bel-collaborate-mou-railway-rvnl-sign",
+      "is_international": false,
+      "tags": [],
+      "first_seen": "2026-12-11T00:23:23.586854+00:00",
+      "last_updated": "2026-12-11T00:23:23.586915+00:00",
+      "event_history": [
+        {
+          "timestamp": "2026-12-11T00:23:23.586906+00:00",
+          "change": "created",
+          "detail": "1 source(s) from 1 domain(s)"
+        }
+      ],
+      "price_reaction": {}
+    },
+    {
+      "event_id": "EVENT-MSTCLTD-2026-0851",
+      "title": "SAIL OFS: Government Exercises Greenshoe, Will Sell Full 7% Stake; Retail Bidding on 11 December",
+      "summary": "SAIL OFS: Government Exercises Greenshoe, Will Sell Full 7% Stake; Retail Bidding on 11 December PSU Connect News",
+      "event_date": "2026-12-10",
+      "event_types": [
+        "FUNDRAISING"
+      ],
+      "stocks": {
+        "MSTCLTD": {
+          "ticker": "MSTCLTD",
+          "relationship": "INDIRECT",
+          "impact_score": 0,
+          "impact_band": "NOISE",
+          "direction": "UNCERTAIN",
+          "confidence": 0.41,
+          "business_impacts": [
+            "BALANCE_SHEET",
+            "CUSTOMERS"
+          ],
+          "time_horizon": "UNKNOWN",
+          "exposures": [
+            {
+              "exposure_type": "CUSTOMER",
+              "term": "SAIL",
+              "relationship": "INDIRECT",
+              "weight": 2.5,
+              "detail": "in headline"
+            }
+          ],
+          "score_reasons": [
+            "+2 Indirect but real exposure",
+            "-2 Single unverified source"
+          ],
+          "direction_reasons": [
+            "FUNDRAISING cuts both ways — growth against capital, cost or execution risk"
+          ],
+          "confidence_reasons": [
+            "best source quality 3/10",
+            "indirect relationship",
+            "financial implication is quantified"
+          ],
+          "watch_next": [
+            "order flow from SAIL"
+          ],
+          "why_it_matters": "This reaches the company indirectly via its customer exposure to SAIL. The parts of the business most likely touched are balance sheet, customers. Classified as fundraising.",
+          "ai_analysis": null
+        }
+      },
+      "sources": [
+        {
+          "title": "SAIL OFS: Government Exercises Greenshoe, Will Sell Full 7% Stake; Retail Bidding on 11 December",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQa2NTWWNBTlVrZi1mU3Rycm5KRHhKTnFUUUZaMHpWeG5Rd3ZEdW80dDFkWEl1SWFiSEFHM0pES051T0FRakJ0eGE3bUdCZDlJMjlmdEpOT045bmJjM3AtRzdla3RaWldLUENNczQyaUhKbHNnX24yVnE5M2kydTViWHZfa2JlTUNRNE1WZlJDemdnTkhYOGJRdldUVUxUcndBdVZkbEYzVm1pZ2xnbmRr",
+          "source_name": "PSU Connect News",
+          "source_domain": "news.google.com",
+          "source_type": "unknown_news_site",
+          "published": "2026-12-10T12:02:00+00:00",
+          "is_official": false,
+          "quality": 3
+        }
+      ],
+      "article_count": 1,
+      "source_count": 1,
+      "primary_source": "PSU Connect News",
+      "cluster_key": "MSTCLTD|FUNDRAISING|exercises-government-greenshoe-ofs-sail-sell",
+      "is_international": false,
+      "tags": [],
+      "first_seen": "2026-12-11T00:23:24.906084+00:00",
+      "last_updated": "2026-12-11T00:23:24.906154+00:00",
+      "event_history": [
+        {
+          "timestamp": "2026-12-11T00:23:24.906144+00:00",
+          "change": "created",
+          "detail": "1 source(s) from 1 domain(s)"
+        }
+      ],
+      "price_reaction": {}
+    },
+    {
+      "event_id": "EVENT-TMB-2026-2107",
+      "title": "Aditya Birla Sun Life Insurance To Invest Rs 250 Crore In DCB Bank: Here’s What It Gets",
+      "summary": "Aditya Birla Sun Life Insurance To Invest Rs 250 Crore In DCB Bank: Here’s What It Gets شبكة تواصل الإخبارية",
+      "event_date": "2026-12-10",
+      "event_types": [
+        "CAPEX",
+        "OTHER"
+      ],
+      "stocks": {
+        "TMB": {
+          "ticker": "TMB",
+          "relationship": "INDIRECT",
+          "impact_score": 3,
+          "impact_band": "LOW",
+          "direction": "UNCERTAIN",
+          "confidence": 0.41,
+          "business_impacts": [
+            "CASH_FLOW",
+            "BALANCE_SHEET",
+            "COMPETITION"
+          ],
+          "time_horizon": "LONG_TERM",
+          "exposures": [
+            {
+              "exposure_type": "COMPETITOR",
+              "term": "DCB Bank",
+              "relationship": "INDIRECT",
+              "weight": 2.5,
+              "detail": "in headline"
+            }
+          ],
+          "score_reasons": [
+            "+2 Indirect but real exposure",
+            "+3 Strategically important competitor development",
+            "-2 Single unverified source"
+          ],
+          "direction_reasons": [
+            "No clear directional signal in the available text"
+          ],
+          "confidence_reasons": [
+            "best source quality 3/10",
+            "indirect relationship",
+            "financial implication is quantified"
+          ],
+          "watch_next": [
+            "DCB Bank's follow-up announcements"
+          ],
+          "why_it_matters": "This reaches the company indirectly via its competitor exposure to DCB Bank. The parts of the business most likely touched are cash flow, balance sheet, competition. Classified as capex.",
+          "ai_analysis": null
+        }
+      },
+      "sources": [
+        {
+          "title": "Aditya Birla Capital Subsidiary To Invest Up To ₹250 Crore In DCB Bank",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOMlNSeWczREdwYWhQQ0VNNXljSWVtVDdGaEY3M1EtZHd6enNGb3hXYmExTXlSYmJNbmhhSkQ0RmJlbEpWYTExczhQcHAtck1sa190Z1Qwd18zSU5wb3ppUk9zYXlQamxWUkpkbzkxb3ZTVnZTcHEyMWR5ZjNVRTFqN3RvQTg1V0FyTW1TZWFNbUw0MWFhcXlhN20taw",
+          "source_name": "Sahi",
+          "source_domain": "news.google.com",
+          "source_type": "unknown_news_site",
+          "published": "2026-12-10T12:44:50+00:00",
+          "is_official": false,
+          "quality": 3
+        },
+        {
+          "title": "Aditya Birla Sun Life Insurance To Invest Rs 250 Crore In DCB Bank: Here’s What It Gets",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9lRGIxQnhUNDRSZU5qT1o1SW1WcVNxcEhvYVY1Q0R1LWZxYlV1d2x1S0hrSzBfWi1oc0FPRVp5bHFlMXA2NE5SZ0hXeWNhb3ptVHZB",
+          "source_name": "شبكة تواصل الإخبارية",
+          "source_domain": "news.google.com",
+          "source_type": "unknown_news_site",
+          "published": "2026-12-10T14:54:46+00:00",
+          "is_official": false,
+          "quality": 3
+        },
+        {
+          "title": "Aditya Birla Sun Life Insurance to invest ₹250 crore in DCB Bank via preferential issue",
+          "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNLXp5OU00M05DTlI1WEVwM1hqZGtLMGdhQW1WOVdhVHRyN2p1QkVFcVNWYzY0TGMyZ3dYeVNnQkIzcEVTamJpSjJ2Y3VoOVZTWXRPWXZ0dU9WaU5iSXVlaTZmTGM2QW5vOFBxQ1hnTlFlZGRESkNjVWFFMFRMc0pyTGpEVm1yTXdSMUptYzlwRUdOQzRjZzNNVWJsdVBhci0xbDYtMjdoNlB0SFhyLTQ4VEFLcHQ3RzRuejNqcHlZODVoMVZqa2V5SHczUUpSalZZNkFuRWdqS1V5bks0R2w5QXZqNGx5ZEJycXc5MV9sQXVfRlBlU0E40gH8AUFVX3lxTE9vekk0a1Z4MDB2YzlXbEtrUmNGa1F5Q3BBSGJ3cnR6V2VQWHpNVUNkLUt5d0ZELTIzTEZDRUtjRW10V1cwS3p2QTdJY055R2c1a2FjR09qb3pvLVdaT3VaSWphVmtpN2dGdk1zZ2duNGdfRXlMYnZKczJLR3ZwazFiY1dnX1ZwZEhZRl8xUHhiTzNhcUl5a1lCNlROb3BJV3dLRmVUZ1AxQTdVNmV0T3FET3dXR3RWTHNVM1hfVlZNQXA1YmhxN0UwTDRpbkthQzBVMTc2UHJ1UDlPZG44OGpqRVR4bWdiZnFTclJKa0VnbG5kQVpxbHBzM004Vw",
+          "source_name": "CNBC TV18",
+          "source_domain": "news.google.com",
+          "source_type": "unknown_news_site",
+          "published": "2026-12-10T12:16:23+00:00",
+          "is_official": false,
+          "quality": 3
+        }
+      ],
+      "article_count": 3,
+      "source_count": 1,
+      "primary_source": "Sahi",
+      "cluster_key": "TMB|CAPEX|aditya-birla-insurance-invest-life-sun",
+      "is_international": false,
+      "tags": [],
+      "first_seen": "2026-12-10T23:13:31.009943+00:00",
+      "last_updated": "2026-12-11T00:23:47.557034+00:00",
+      "event_history": [
+        {
+          "timestamp": "2026-12-10T23:13:31.010033+00:00",
+          "change": "created",
+          "detail": "2 source(s) from 1 domain(s)"
+        },
+        {
+          "timestamp": "2026-12-11T00:23:47.557013+00:00",
+          "change": "sources added",
+          "detail": "CNBC TV18"
+        },
+        {
+          "timestamp": "2026-12-11T00:23:47.557028+00:00",
+          "change": "categories added",
+          "detail": "OTHER"
+        }
+      ],
+      "price_reaction": {}
+    },
+    {
+      "event_id": "EVENT-GLOBAL-2026-10017",
+      "title": "ICICI Bank Prices USD 60 Million Floating Rate Notes at SOFR + 1.40%",
+      "summary": "ICICI Bank Prices USD 60 Million Floating Rate Notes at SOFR + 1.40% PSU Connect News",
+      "event_date": "2026-12-10",
+      "event_types": [
+        "OTHER"
+      ],
+      "stocks": {
+        "TMB": {
+          "ticker": "TMB",
+          "relationship": "INDIRECT",
+          "impact_score": 0,
+          "impact_band": "NOISE",
+          "direction": "UNCERTAIN",
+          "confidence": 0.41,
+          "business_impacts": [
+            "COMPETITION"
+          ],
+          "time_horizon": "UNKNOWN",
+          "exposures": [
+            {
+              "exposure_type": "COMPETITOR",
+              "term": "ICICI Bank",
+              "relationship": "INDIRECT",
+              "weight": 2.5,
+              "detail": "in headline"
+            }
+          ],
+          "score_reasons": [
+            "+2 Indirect but real exposure",
+            "-2 Single unverified source"
+          ],
+          "direction_reasons": [
+            "No clear directional signal in the available text"
+          ],
+          "confidence_reasons": [
+            "best source quality 3/10",
+            "indirect relationship",
+            "financial implication is quantified"
+          ],
+          "watch_next": [
+            "ICICI Bank's follow-up announcements"
+          ],
+          "why_it_matters": "This reaches the company indirectly via its competitor exposure to ICICI Bank. The parts of the business most likely touched are competition. Classified as other.",
+          "ai_analysis": null
+        },
+        "HDFCBANK": {
+          "ticker": "HDFCBANK",
+          "relationship": "INDIRECT",
+          "impact_score": 0,
+          "impact_band": "NOISE",
+          "direction": "UNCERTAIN",
+          "confidence": 0.41,
+          "business_impacts": [
+            "COMPETITION"
+          ],
+          "time_horizon": "UNKNOWN",
+          "exposures": [
+            {
+              "exposure_type": "COMPETITOR",
+              "term": "ICICI Bank",
+              "relationship": "INDIRECT",
+              "weight": 2.5,
+              "detail": "in headline"
+            }
+          ],
+          "score_reasons": [
+            "+2 Indirect but real exposure",
+            "-2 Single unverified source"
+          ],
+          "direction_reasons": [
+            "No clear directional signal in the available text"
+          ],
+          "confidence_reasons": [
+            "best source quality 3/10",
+            "indirect relationship",
+            "financial implication is quantified"
+          ],
+          "watch_next": [
+            "ICICI Bank's follow-up announcements"
+          ],
+          "why_it_matters": "This reaches the company indirectly via its competitor exposure to ICICI Bank. The parts of the business most likely touched are competition. Classified as other.",
+          "ai_analysis": null
+        }
+      },
+      "sources": [
+        {
+          "title": "ICICI Bank Prices USD 60 Million Floating Rate Notes at SOFR + 1.40%",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQc1lHNFFkV01zNTBaa0NWUlZzVFNBbnpXMTBZYUYyWWc0eEJLLVVFZFFWR2FNVnNWWlRTbnFPSjdWc0E0MWl0RTNlRlh5bW9JWEM1OVl2NXprTExTRnNrNUszVXNJam9kdU53MkJzbFVkRnp5UjZ2OF9qa01xcDkzemUxNnByNXFGSWRWZ2x5SVVtT2VXMmRwalU0RUFkSnNo",
+          "source_name": "PSU Connect News",
+          "source_domain": "news.google.com",
+          "source_type": "unknown_news_site",
+          "published": "2026-12-10T13:22:00+00:00",
+          "is_official": false,
+          "quality": 3
+        }
+      ],
+      "article_count": 1,
+      "source_count": 1,
+      "primary_source": "PSU Connect News",
+      "cluster_key": "HDFCBANK+TMB|OTHER|bank-floating-icici-price-rate-usd",
+      "is_international": false,
+      "tags": [],
+      "first_seen": "2026-12-11T00:23:27.351641+00:00",
+      "last_updated": "2026-12-11T00:23:27.351697+00:00",
+      "event_history": [
+        {
+          "timestamp": "2026-12-11T00:23:27.351689+00:00",
+          "change": "created",
+          "detail": "1 source(s) from 1 domain(s)"
+        }
+      ],
+      "price_reaction": {}
+    },
+    {
+      "event_id": "EVENT-HDFCBANK-2026-2295",
+      "title": "IndusInd Bank to join Goldman Sachs investor meet in Mumbai on Dec 17",
+      "summary": "IndusInd Bank to join Goldman Sachs investor meet in Mumbai on Dec 17 scanx.trade",
+      "event_date": "2026-12-10",
+      "event_types": [
+        "OTHER"
+      ],
+      "stocks": {
+        "HDFCBANK": {
+          "ticker": "HDFCBANK",
+          "relationship": "INDIRECT",
+          "impact_score": 2,
+          "impact_band": "NOISE",
+          "direction": "UNCERTAIN",
+          "confidence": 0.3,
+          "business_impacts": [
+            "COMPETITION"
+          ],
+          "time_horizon": "UNKNOWN",
+          "exposures": [
+            {
+              "exposure_type": "COMPETITOR",
+              "term": "IndusInd Bank",
+              "relationship": "INDIRECT",
+              "weight": 2.5,
+              "detail": "in headline"
+            }
+          ],
+          "score_reasons": [
+            "+2 Indirect but real exposure",
+            "+2 International market development",
+            "-2 Single unverified source"
+          ],
+          "direction_reasons": [
+            "No clear directional signal in the available text"
+          ],
+          "confidence_reasons": [
+            "best source quality 3/10",
+            "indirect relationship",
+            "no quantified financial implication"
+          ],
+          "watch_next": [
+            "IndusInd Bank's follow-up announcements"
+          ],
+          "why_it_matters": "This reaches the company indirectly via its competitor exposure to IndusInd Bank. The parts of the business most likely touched are competition. Classified as other.",
+          "ai_analysis": null
+        }
+      },
+      "sources": [
+        {
+          "title": "IndusInd Bank to join Goldman Sachs investor meet in Mumbai on Dec 17",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNTkRGc0VYMHYySU1CVkxKSVVTNU9ISmhiOHVQUjRKS093dzRhUWp3Ykt5Q3VsSHBYQ0tNNWQwZEc1WGpTQWNNeHlaTnJIWmgwUzBsWVo2ZFc5OG9COTBsWGt3aHFqcXk4azRpenVOanVHdlZUTlBmV1pObkR5ZmhZcy1EZ203ei0xTHZVN21qTXBxeGl5MkpWTXRkbHo2WWQ5d3k3MElZN0J2VE5a",
+          "source_name": "scanx.trade",
+          "source_domain": "news.google.com",
+          "source_type": "unknown_news_site",
+          "published": "2026-12-10T12:35:57+00:00",
+          "is_official": false,
+          "quality": 3
+        },
+        {
+          "title": "IndusInd Bank INDUSINDBK Goldman Sachs Investor Meet Dec 2026",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQSzhBYjJHWDEwVnFKb1pDNGhfb25YVTZ0RU5fcGoxRkNMbkdNQ2VnWkdQVmFaWnpmX1JCSTJHVGZIc0NGbXBMWFNOa2h1SDFudDd1TXEzODMxeUk1QXVidXZsNnNobnNDa0hSNW5ham1tQkVTQ1lUWWMtVjVRYll0ZkoySlhPbVNnWjRidVhkdjRMaEJURlhZdnRFS1NSVHhMb1Z3XzJ0VWJxbTV5cHVZQXZiaEZCQW1VdWkwR3pZREQtUndlUmc",
+          "source_name": "Kalkine India",
+          "source_domain": "news.google.com",
+          "source_type": "unknown_news_site",
+          "published": "2026-12-10T13:58:00+00:00",
+          "is_official": false,
+          "quality": 3
+        },
+        {
+          "title": "IndusInd Bank To Join Goldman Sachs Investor Meeting On December 17",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQQThkSkdsaElOZ3RHTlZjcDNRZk9rNnloVi1wd2txSjg4UlBYYV84b29PYkZIX2x3bVFZajhzYVBpRGlSVl9IUU85S3hPcjJhaUFLUGdwMFZzU0dGN3RTTUVBM3BYRlZiTWtwVk1ZLTV6NGdlYy1oRTIxaVM3bDVvVFgwSGpNbUo4ZXRpZGQzejRTR29McThPTA",
+          "source_name": "Sahi",
+          "source_domain": "news.google.com",
+          "source_type": "unknown_news_site",
+          "published": "2026-12-10T14:44:54+00:00",
+          "is_official": false,
+          "quality": 3
+        }
+      ],
+      "article_count": 3,
+      "source_count": 1,
+      "primary_source": "scanx.trade",
+      "cluster_key": "HDFCBANK|OTHER|bank-goldman-indusind-investor-join-sachs",
+      "is_international": true,
+      "tags": [],
+      "first_seen": "2026-12-10T23:13:23.948732+00:00",
+      "last_updated": "2026-12-11T00:23:48.283862+00:00",
+      "event_history": [
+        {
+          "timestamp": "2026-12-10T23:13:23.948805+00:00",
+          "change": "created",
+          "detail": "1 source(s) from 1 domain(s)"
+        },
+        {
+          "timestamp": "2026-12-11T00:23:48.283847+00:00",
+          "change": "sources added",
+          "detail": "Kalkine India, Sahi"
+        }
+      ],
+      "price_reaction": {}
+    },
+    {
+      "event_id": "EVENT-GLOBAL-2026-9704",
+      "title": "SulaFest to be held on February 6 and 7, 2027",
+      "summary": "On the NSE, Sula Vineyards shares traded at ₹136.94 at 1:05 pm on December 9, down ₹0.80, or 0.58%",
+      "event_date": "2026-12-09",
+      "event_types": [
+        "OTHER"
+      ],
+      "stocks": {
+        "MSTCLTD": {
+          "ticker": "MSTCLTD",
+          "relationship": "INDIRECT",
+          "impact_score": 0,
+          "impact_band": "NOISE",
+          "direction": "UNCERTAIN",
+          "confidence": 0.55,
+          "business_impacts": [],
+          "time_horizon": "UNKNOWN",
+          "exposures": [
+            {
+              "exposure_type": "REGULATION",
+              "term": "NSE",
+              "relationship": "INDIRECT",
+              "weight": 1.8,
+              "detail": ""
+            }
+          ],
+          "score_reasons": [
+            "+2 Indirect but real exposure",
+            "-2 Weak indirect connection",
+            "-1 Single source, unconfirmed"
+          ],
+          "direction_reasons": [
+            "No clear directional signal in the available text"
+          ],
+          "confidence_reasons": [
+            "best source quality 7/10",
+            "indirect relationship",
+            "financial implication is quantified"
+          ],
+          "watch_next": [
+            "confirmation from an official or company source"
+          ],
+          "why_it_matters": "This reaches the company indirectly via its regulation exposure to NSE. Classified as other.",
+          "ai_analysis": null
+        },
+        "WAAREEENER": {
+          "ticker": "WAAREEENER",
+          "relationship": "INDIRECT",
+          "impact_score": 0,
+          "impact_band": "NOISE",
+          "direction": "UNCERTAIN",
+          "confidence": 0.55,
+          "business_impacts": [],
+          "time_horizon": "UNKNOWN",
+          "exposures": [
+            {
+              "exposure_type": "REGULATION",
+              "term": "NSE",
+              "relationship": "INDIRECT",
+              "weight": 1.8,
+              "detail": ""
+            }
+          ],
+          "score_reasons": [
+            "+2 Indirect but real exposure",
+            "-2 Weak indirect connection",
+            "-1 Single source, unconfirmed"
+          ],
+          "direction_reasons": [
+            "No clear directional signal in the available text"
+          ],
+          "confidence_reasons": [
+            "best source quality 7/10",
+            "indirect relationship",
+            "financial implication is quantified"
+          ],
+          "watch_next": [
+            "confirmation from an official or company source"
+          ],
+          "why_it_matters": "This reaches the company indirectly via its regulation exposure to NSE. Classified as other.",
+          "ai_analysis": null
+        },
+        "FRESHARA": {
+          "ticker": "FRESHARA",
+          "relationship": "INDIRECT",
+          "impact_score": 0,
+          "impact_band": "NOISE",
+          "direction": "UNCERTAIN",
+          "confidence": 0.55,
+          "business_impacts": [],
+          "time_horizon": "UNKNOWN",
+          "exposures": [
+            {
+              "exposure_type": "REGULATION",
+              "term": "NSE",
+              "relationship": "INDIRECT",
+              "weight": 1.8,
+              "detail": ""
+            }
+          ],
+          "score_reasons": [
+            "+2 Indirect but real exposure",
+            "-2 Weak indirect connection",
+            "-1 Single source, unconfirmed"
+          ],
+          "direction_reasons": [
+            "No clear directional signal in the available text"
+          ],
+          "confidence_reasons": [
+            "best source quality 7/10",
+            "indirect relationship",
+            "financial implication is quantified"
+          ],
+          "watch_next": [
+            "confirmation from an official or company source"
+          ],
+          "why_it_matters": "This reaches the company indirectly via its regulation exposure to NSE. Classified as other.",
+          "ai_analysis": null
+        },
+        "JKIPL": {
+          "ticker": "JKIPL",
+          "relationship": "INDIRECT",
+          "impact_score": 0,
+          "impact_band": "NOISE",
+          "direction": "UNCERTAIN",
+          "confidence": 0.55,
+          "business_impacts": [],
+          "time_horizon": "UNKNOWN",
+          "exposures": [
+            {
+              "exposure_type": "REGULATION",
+              "term": "NSE",
+              "relationship": "INDIRECT",
+              "weight": 1.8,
+              "detail": ""
+            }
+          ],
+          "score_reasons": [
+            "+2 Indirect but real exposure",
+            "-2 Weak indirect connection",
+            "-1 Single source, unconfirmed"
+          ],
+          "direction_reasons": [
+            "No clear directional signal in the available text"
+          ],
+          "confidence_reasons": [
+            "best source quality 7/10",
+            "indirect relationship",
+            "financial implication is quantified"
+          ],
+          "watch_next": [
+            "confirmation from an official or company source"
+          ],
+          "why_it_matters": "This reaches the company indirectly via its regulation exposure to NSE. Classified as other.",
+          "ai_analysis": null
+        },
+        "COALINDIA": {
+          "ticker": "COALINDIA",
+          "relationship": "INDIRECT",
+          "impact_score": 0,
+          "impact_band": "NOISE",
+          "direction": "UNCERTAIN",
+          "confidence": 0.55,
+          "business_impacts": [],
+          "time_horizon": "UNKNOWN",
+          "exposures": [
+            {
+              "exposure_type": "REGULATION",
+              "term": "NSE",
+              "relationship": "INDIRECT",
+              "weight": 1.8,
+              "detail": ""
+            }
+          ],
+          "score_reasons": [
+            "+2 Indirect but real exposure",
+            "-2 Weak indirect connection",
+            "-1 Single source, unconfirmed"
+          ],
+          "direction_reasons": [
+            "No clear directional signal in the available text"
+          ],
+          "confidence_reasons": [
+            "best source quality 7/10",
+            "indirect relationship",
+            "financial implication is quantified"
+          ],
+          "watch_next": [
+            "confirmation from an official or company source"
+          ],
+          "why_it_matters": "This reaches the company indirectly via its regulation exposure to NSE. Classified as other.",
+          "ai_analysis": null
+        },
+        "KSOLVES": {
+          "ticker": "KSOLVES",
+          "relationship": "INDIRECT",
+          "impact_score": 0,
+          "impact_band": "NOISE",
+          "direction": "UNCERTAIN",
+          "confidence": 0.55,
+          "business_impacts": [],
+          "time_horizon": "UNKNOWN",
+          "exposures": [
+            {
+              "exposure_type": "REGULATION",
+              "term": "NSE",
+              "relationship": "INDIRECT",
+              "weight": 1.8,
+              "detail": ""
+            }
+          ],
+          "score_reasons": [
+            "+2 Indirect but real exposure",
+            "-2 Weak indirect connection",
+            "-1 Single source, unconfirmed"
+          ],
+          "direction_reasons": [
+            "No clear directional signal in the available text"
+          ],
+          "confidence_reasons": [
+            "best source quality 7/10",
+            "indirect relationship",
+            "financial implication is quantified"
+          ],
+          "watch_next": [
+            "confirmation from an official or company source"
+          ],
+          "why_it_matters": "This reaches the company indirectly via its regulation exposure to NSE. Classified as other.",
+          "ai_analysis": null
+        },
+        "TMB": {
+          "ticker": "TMB",
+          "relationship": "INDIRECT",
+          "impact_score": 0,
+          "impact_band": "NOISE",
+          "direction": "UNCERTAIN",
+          "confidence": 0.55,
+          "business_impacts": [],
+          "time_horizon": "UNKNOWN",
+          "exposures": [
+            {
+              "exposure_type": "REGULATION",
+              "term": "NSE",
+              "relationship": "INDIRECT",
+              "weight": 1.8,
+              "detail": ""
+            }
+          ],
+          "score_reasons": [
+            "+2 Indirect but real exposure",
+            "-2 Weak indirect connection",
+            "-1 Single source, unconfirmed"
+          ],
+          "direction_reasons": [
+            "No clear directional signal in the available text"
+          ],
+          "confidence_reasons": [
+            "best source quality 7/10",
+            "indirect relationship",
+            "financial implication is quantified"
+          ],
+          "watch_next": [
+            "confirmation from an official or company source"
+          ],
+          "why_it_matters": "This reaches the company indirectly via its regulation exposure to NSE. Classified as other.",
+          "ai_analysis": null
+        },
+        "SUPRIYA": {
+          "ticker": "SUPRIYA",
+          "relationship": "INDIRECT",
+          "impact_score": 0,
+          "impact_band": "NOISE",
+          "direction": "UNCERTAIN",
+          "confidence": 0.55,
+          "business_impacts": [],
+          "time_horizon": "UNKNOWN",
+          "exposures": [
+            {
+              "exposure_type": "REGULATION",
+              "term": "NSE",
+              "relationship": "INDIRECT",
+              "weight": 1.8,
+              "detail": ""
+            }
+          ],
+          "score_reasons": [
+            "+2 Indirect but real exposure",
+            "-2 Weak indirect connection",
+            "-1 Single source, unconfirmed"
+          ],
+          "direction_reasons": [
+            "No clear directional signal in the available text"
+          ],
+          "confidence_reasons": [
+            "best source quality 7/10",
+            "indirect relationship",
+            "financial implication is quantified"
+          ],
+          "watch_next": [
+            "confirmation from an official or company source"
+          ],
+          "why_it_matters": "This reaches the company indirectly via its regulation exposure to NSE. Classified as other.",
+          "ai_analysis": null
+        },
+        "HDFCBANK": {
+          "ticker": "HDFCBANK",
+          "relationship": "INDIRECT",
+          "impact_score": 0,
+          "impact_band": "NOISE",
+          "direction": "UNCERTAIN",
+          "confidence": 0.55,
+          "business_impacts": [],
+          "time_horizon": "UNKNOWN",
+          "exposures": [
+            {
+              "exposure_type": "REGULATION",
+              "term": "NSE",
+              "relationship": "INDIRECT",
+              "weight": 1.8,
+              "detail": ""
+            }
+          ],
+          "score_reasons": [
+            "+2 Indirect but real exposure",
+            "-2 Weak indirect connection",
+            "-1 Single source, unconfirmed"
+          ],
+          "direction_reasons": [
+            "No clear directional signal in the available text"
+          ],
+          "confidence_reasons": [
+            "best source quality 7/10",
+            "indirect relationship",
+            "financial implication is quantified"
+          ],
+          "watch_next": [
+            "confirmation from an official or company source"
+          ],
+          "why_it_matters": "This reaches the company indirectly via its regulation exposure to NSE. Classified as other.",
+          "ai_analysis": null
+        },
+        "ASHOKA": {
+          "ticker": "ASHOKA",
+          "relationship": "INDIRECT",
+          "impact_score": 0,
+          "impact_band": "NOISE",
+          "direction": "UNCERTAIN",
+          "confidence": 0.55,
+          "business_impacts": [],
+          "time_horizon": "UNKNOWN",
+          "exposures": [
+            {
+              "exposure_type": "REGULATION",
+              "term": "NSE",
+              "relationship": "INDIRECT",
+              "weight": 1.8,
+              "detail": ""
+            }
+          ],
+          "score_reasons": [
+            "+2 Indirect but real exposure",
+            "-2 Weak indirect connection",
+            "-1 Single source, unconfirmed"
+          ],
+          "direction_reasons": [
+            "No clear directional signal in the available text"
+          ],
+          "confidence_reasons": [
+            "best source quality 7/10",
+            "indirect relationship",
+            "financial implication is quantified"
+          ],
+          "watch_next": [
+            "confirmation from an official or company source"
+          ],
+          "why_it_matters": "This reaches the company indirectly via its regulation exposure to NSE. Classified as other.",
+          "ai_analysis": null
+        }
+      },
+      "sources": [
+        {
+          "title": "SulaFest to be held on February 6 and 7, 2027",
+          "url": "https://www.thehindubusinessline.com/companies/sulafest-2027-dates-set-as-sula-returns-to-nashik/article71794585.ece",
+          "source_name": "The Hindu BusinessLine Markets",
+          "source_domain": "thehindubusinessline.com",
+          "source_type": "established_newspaper",
+          "published": "2026-12-09T09:02:05+00:00",
+          "is_official": false,
+          "quality": 7
+        },
+        {
+          "title": "India AI Fest 2027 reveals its logo at NITI Aayog; event will be held in Bengaluru from February 15 to 18",
+          "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxORjVWRVYwZjRaSG1GSC1GWnNTZEFUbmt0ZG5jbFpIcEtyU1FRWVQ0aE9NZWpxTmRZT1BKbW1fT215VzZuclRja2NiZ0IwNjM2RWZjVmJLVERnMXBibDdrTWIxcndMLWdvNmU2ODhVaW9mZlhvdk9mMUZFRmk1N1FWY19ZYlFETng2NmR2bXBKTUxqSjlCVmVTMm90em4tTWlHc1dsQlNCSUFkMHppV2NKZHpmQmRXbTJNTHNndEZJZVp5akdYYjNocGQ2NnZuMFlUb1A1cjlWYXg3Q0VjV0ZBbjd2OVVHTVRIOW1NVtIB8gFBVV95cUxOMmw5NDA5RDEzMGpHdks1REUwTFBnaGg4QWJZZEpub3hFWWNLekpsNDVsaTN1eW5LSzJRUVN3emh3Z0V3ZFM3OTVfN2cwOTVFY2d3OFRhRmdOamFmVEdqNHhxQ2xQSm94LUZXMlNKY0ZMbTczWlVvbF9aX2VZTUFfMjJSS2I5YkhhQ2xWMkZQZm1JczlkS1h5cG5GLUVuZmRyNDdHOEFXbzdHU2hjcWtrZEVqQjFFZjhxNjkwQVMtdkVheEt2eGdBekFhaEJxSGlxejl0VmJPMWJVbHVyUUpTSXg5OHFpb2k0RkVvMzRyamZodw",
+          "source_name": "Careers360",
+          "source_domain": "news.google.com",
+          "source_type": "unknown_news_site",
+          "published": "2026-12-10T15:54:48+00:00",
+          "is_official": false,
+          "quality": 3
+        }
+      ],
+      "article_count": 2,
+      "source_count": 2,
+      "primary_source": "The Hindu BusinessLine Markets",
+      "cluster_key": "ASHOKA+COALINDIA+FRESHARA+HDFCBANK+JKIPL+KSOLVES+MSTCLTD+SUPRIYA+TMB+WAAREEENER|OTHER|2027-february-held-sulafest",
+      "is_international": false,
+      "tags": [],
+      "first_seen": "2026-12-09T21:22:09.793576+00:00",
+      "last_updated": "2026-12-11T00:23:48.466505+00:00",
+      "event_history": [
+        {
+          "timestamp": "2026-12-09T21:22:09.793626+00:00",
+          "change": "created",
+          "detail": "1 source(s) from 1 domain(s)"
+        },
+        {
+          "timestamp": "2026-12-11T00:23:48.466491+00:00",
+          "change": "sources added",
+          "detail": "Careers360"
+        }
+      ],
+      "price_reaction": {}
+    },
+    {
+      "event_id": "EVENT-JKIPL-2026-0933",
+      "title": "Caterpillar falls as data center construction halt raises AI spending concerns",
+      "summary": "Caterpillar falls as data center construction halt raises AI spending concerns TradingView",
+      "event_date": "2026-12-10",
+      "event_types": [
+        "OTHER"
+      ],
+      "stocks": {
+        "JKIPL": {
+          "ticker": "JKIPL",
+          "relationship": "INDIRECT",
+          "impact_score": 2,
+          "impact_band": "NOISE",
+          "direction": "NEGATIVE",
+          "confidence": 0.3,
+          "business_impacts": [
+            "SUPPLY"
+          ],
+          "time_horizon": "UNKNOWN",
+          "exposures": [
+            {
+              "exposure_type": "SUPPLIER",
+              "term": "Caterpillar",
+              "relationship": "INDIRECT",
+              "weight": 2.5,
+              "detail": "in headline"
+            }
+          ],
+          "score_reasons": [
+            "+2 Indirect but real exposure",
+            "+2 International market development",
+            "-2 Single unverified source"
+          ],
+          "direction_reasons": [
+            "supply from a known supplier is disrupted"
+          ],
+          "confidence_reasons": [
+            "best source quality 3/10",
+            "indirect relationship",
+            "no quantified financial implication"
+          ],
+          "watch_next": [
+            "supply terms from Caterpillar"
+          ],
+          "why_it_matters": "This reaches the company indirectly via its supplier exposure to Caterpillar. The parts of the business most likely touched are supply. Classified as other.",
+          "ai_analysis": null
+        }
+      },
+      "sources": [
+        {
+          "title": "Caterpillar falls as data center construction halt raises AI spending concerns",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPekNtVVMwVEFSR1VJaWRRM0tvSTBhc2pvVjhOQjhiQk5wTnVjNE94VVFXaHEzTmk0b2Fzc0hFQi1IUVZWMFpnOFV4NFNuZHBQTEU3bHF2NzRzX3RvQWVFZXVDWFpGbVhMZDByVzJBZmd4RFk2MjhLakl6Mm1qUFlrNC1ZTWp3R3JpOVo4Q3lVdTN1RlNvRndsOEU4TUtWdG5qc2VlRTdkaFRQRXpuMmVYZW1vUHpzS0RIT01WR3NGWWphRDllTEdMUFZwU3FCOVVLZjFWa1VoV0o",
+          "source_name": "TradingView",
+          "source_domain": "news.google.com",
+          "source_type": "unknown_news_site",
+          "published": "2026-12-10T17:24:25+00:00",
+          "is_official": false,
+          "quality": 3
+        },
+        {
+          "title": "Caterpillar falls as data center construction halt raises AI spending concerns (CAT:NYSE)",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQYTNxTVBscTAtRjVsR2xXTzVPWElVYVY3Zzhfc2M3c25JbjMzZE5HQzQ1VUdnRkNobWU3ZlVtM2ZwZnl4d08tSFhEb1I1VDc3Vmk3clJyWXBHZ0llaVZzOEllYzVudTJwelZmdGREZHJqTzdGN0RZSkZPQzc3WVU0TTd5SFBBMDAxN3BURW9fS0MtUGJWVWRGQzEyOGpFMUxmeWZPa24zZEFjbWZWS2RNZ2g2aHF0VlE",
+          "source_name": "Seeking Alpha",
+          "source_domain": "news.google.com",
+          "source_type": "unknown_news_site",
+          "published": "2026-12-10T17:24:25+00:00",
+          "is_official": false,
+          "quality": 3
+        }
+      ],
+      "article_count": 2,
+      "source_count": 1,
+      "primary_source": "TradingView",
+      "cluster_key": "JKIPL|OTHER|caterpillar-center-construction-data-fall-halt",
+      "is_international": true,
+      "tags": [],
+      "first_seen": "2026-12-10T23:15:39.618526+00:00",
+      "last_updated": "2026-12-11T00:23:48.633487+00:00",
+      "event_history": [
+        {
+          "timestamp": "2026-12-10T23:15:39.618599+00:00",
+          "change": "created",
+          "detail": "1 source(s) from 1 domain(s)"
+        },
+        {
+          "timestamp": "2026-12-11T00:23:48.633474+00:00",
+          "change": "sources added",
+          "detail": "Seeking Alpha"
+        }
+      ],
+      "price_reaction": {}
+    },
+    {
+      "event_id": "EVENT-HDFCBANK-2026-2305",
+      "title": "Fed board approves new rules that lower banks' capital requirements",
+      "summary": "Fed board approves new rules that lower banks' capital requirements TradingView",
+      "event_date": "2026-12-10",
+      "event_types": [
+        "REGULATORY"
+      ],
+      "stocks": {
+        "HDFCBANK": {
+          "ticker": "HDFCBANK",
+          "relationship": "SECTOR",
+          "impact_score": 0,
+          "impact_band": "NOISE",
+          "direction": "NEUTRAL",
+          "confidence": 0.28,
+          "business_impacts": [
+            "REGULATION"
+          ],
+          "time_horizon": "MEDIUM_TERM",
+          "exposures": [
+            {
+              "exposure_type": "INDUSTRY",
+              "term": "capital requirement",
+              "relationship": "SECTOR",
+              "weight": 2.0,
+              "detail": "in headline"
+            }
+          ],
+          "score_reasons": [
+            "+1 Industry-level relevance",
+            "+2 International market development",
+            "-3 Passing mention without a quantified development",
+            "-2 Single unverified source"
+          ],
+          "direction_reasons": [
+            "No company-specific directional signal"
+          ],
+          "confidence_reasons": [
+            "best source quality 3/10",
+            "sector relationship",
+            "no quantified financial implication"
+          ],
+          "watch_next": [
+            "formal order or circular text",
+            "compliance deadline",
+            "company response or clarification",
+            "precedent for peers"
+          ],
+          "why_it_matters": "This is industry-level news rather than company news via its industry exposure to capital requirement. The parts of the business most likely touched are regulation. Classified as regulatory.",
+          "ai_analysis": null
+        }
+      },
+      "sources": [
+        {
+          "title": "Fed board approves new rules that lower banks' capital requirements",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPNjFMeUc2V2lvNEhRYVpGR0lqT3B5NnBhay1DNU5nSjFscXJMc3V4UWlBb09KQ2lYX0hPYnpRNjhYeE0ycGdnT1QwSllZcV9ZSmNwajZCV3BZMk5wVS1SQlJuYy1UOW4zUnVqNF9hSHJRcWFfR0hhQ0Ntd0c2dnRSd2JWUG41RFJKTk1peVRiRVZLWkhPZHFPLWNfV0R0eTZBMWdWRUU5aGNSLXVxMnJYUGZOei1jOUt3eTBueUdEbHNlV1ZGX3pDcQ",
+          "source_name": "TradingView",
+          "source_domain": "news.google.com",
+          "source_type": "unknown_news_site",
+          "published": "2026-12-10T18:25:07+00:00",
+          "is_official": false,
+          "quality": 3
+        }
+      ],
+      "article_count": 1,
+      "source_count": 1,
+      "primary_source": "TradingView",
+      "cluster_key": "HDFCBANK|REGULATORY|approve-bank-board-fall-fed-rules",
+      "is_international": true,
+      "tags": [],
+      "first_seen": "2026-12-11T00:23:30.824546+00:00",
+      "last_updated": "2026-12-11T00:23:30.824603+00:00",
+      "event_history": [
+        {
+          "timestamp": "2026-12-11T00:23:30.824595+00:00",
+          "change": "created",
+          "detail": "1 source(s) from 1 domain(s)"
+        }
+      ],
+      "price_reaction": {}
+    },
+    {
+      "event_id": "EVENT-KSOLVES-2026-3918",
+      "title": "IBM, AWS Launch Joint Group to Scale Enterprise Agentic AI, Post-Quantum Security",
+      "summary": "IBM, AWS Launch Joint Group to Scale Enterprise Agentic AI, Post-Quantum Security Security Boulevard",
+      "event_date": "2026-12-10",
+      "event_types": [
+        "OTHER"
+      ],
+      "stocks": {
+        "KSOLVES": {
+          "ticker": "KSOLVES",
+          "relationship": "INDIRECT",
+          "impact_score": 0,
+          "impact_band": "NOISE",
+          "direction": "UNCERTAIN",
+          "confidence": 0.3,
+          "business_impacts": [
+            "SUPPLY"
+          ],
+          "time_horizon": "UNKNOWN",
+          "exposures": [
+            {
+              "exposure_type": "SUPPLIER",
+              "term": "AWS",
+              "relationship": "INDIRECT",
+              "weight": 2.5,
+              "detail": "in headline"
+            }
+          ],
+          "score_reasons": [
+            "+2 Indirect but real exposure",
+            "-2 Single unverified source"
+          ],
+          "direction_reasons": [
+            "No clear directional signal in the available text"
+          ],
+          "confidence_reasons": [
+            "best source quality 3/10",
+            "indirect relationship",
+            "no quantified financial implication"
+          ],
+          "watch_next": [
+            "supply terms from AWS"
+          ],
+          "why_it_matters": "This reaches the company indirectly via its supplier exposure to AWS. The parts of the business most likely touched are supply. Classified as other.",
+          "ai_analysis": null
+        }
+      },
+      "sources": [
+        {
+          "title": "IBM, AWS Launch Joint Group to Scale Enterprise Agentic AI, Post-Quantum Security",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNeWpIRk5MaXh6Rl91dHktRHNwMXpjVE13MWJ5MzFmQkpPdEVGVl9YTTRTYUFRMnlnWG5iMUdRRVc2SXJtbTVmQWZ0MmtCcHctSXZ5ZTJnenRXR0l3Q3l5UWlnY2w5N3FEQnNRVW54NGNDOTVvcWt2ZEFWU0dpUHdTWjcwbnR5U3RxSThKLXJmYnFUd1Zzc3Y2akJjX3lSSDZtOENqR3J2N1Y0aFZyTWRnNTVTTm80Mk1ZRHc",
+          "source_name": "Security Boulevard",
+          "source_domain": "news.google.com",
+          "source_type": "unknown_news_site",
+          "published": "2026-12-10T19:16:29+00:00",
+          "is_official": false,
+          "quality": 3
+        }
+      ],
+      "article_count": 1,
+      "source_count": 1,
+      "primary_source": "Security Boulevard",
+      "cluster_key": "KSOLVES|OTHER|aws-group-ibm-joint-launch-scale",
+      "is_international": false,
+      "tags": [],
+      "first_seen": "2026-12-11T00:23:31.794398+00:00",
+      "last_updated": "2026-12-11T00:23:31.794477+00:00",
+      "event_history": [
+        {
+          "timestamp": "2026-12-11T00:23:31.794466+00:00",
+          "change": "created",
+          "detail": "1 source(s) from 1 domain(s)"
+        }
+      ],
+      "price_reaction": {}
+    },
+    {
+      "event_id": "EVENT-WAAREEENER-2026-4155",
+      "title": "Adani Group may debut in semiconductor sector, to widen workforce: CDO Rakesh Dhanda",
+      "summary": "Adani Group may debut in semiconductor sector, to widen workforce: CDO Rakesh Dhanda electronics.economictimes.indiatimes.com",
+      "event_date": "2026-12-10",
+      "event_types": [
+        "OTHER"
+      ],
+      "stocks": {
+        "WAAREEENER": {
+          "ticker": "WAAREEENER",
+          "relationship": "INDIRECT",
+          "impact_score": 0,
+          "impact_band": "NOISE",
+          "direction": "UNCERTAIN",
+          "confidence": 0.15,
+          "business_impacts": [
+            "CUSTOMERS"
+          ],
+          "time_horizon": "UNKNOWN",
+          "exposures": [
+            {
+              "exposure_type": "CUSTOMER",
+              "term": "Adani",
+              "relationship": "INDIRECT",
+              "weight": 2.5,
+              "detail": "in headline"
+            }
+          ],
+          "score_reasons": [
+            "+2 Indirect but real exposure",
+            "+2 International market development",
+            "-3 Speculative or unconfirmed report",
+            "-2 Single unverified source"
+          ],
+          "direction_reasons": [
+            "No clear directional signal in the available text"
+          ],
+          "confidence_reasons": [
+            "best source quality 3/10",
+            "indirect relationship",
+            "no quantified financial implication",
+            "speculative language"
+          ],
+          "watch_next": [
+            "order flow from Adani"
+          ],
+          "why_it_matters": "This reaches the company indirectly via its customer exposure to Adani. The parts of the business most likely touched are customers. Classified as other.",
+          "ai_analysis": null
+        }
+      },
+      "sources": [
+        {
+          "title": "Adani Group may debut in semiconductor sector, to widen workforce: CDO Rakesh Dhanda",
+          "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOcE5QNldmM1NJYmlzN2pySkhZOGFWM0VDbHd2Z3dqX1I1Z21Fa2ZPRFBjbUlma2FSTGY5dURPTlRwM1o2Y2t0NXJpT1hFSV9FMnB6RDZDMjZYaDFjbzJVWmZwTXExVVloRFNZXy1pdU1RRm9teGtFczRVeS1qWEFuMnBOVWxxZ1dVYmc2NF9DQUxoUjlSY3p6REo3QVh1M0Z3TVRYQVJTR2JUQTN6NHh0UjVkYV9qc1JtSGZDRktjdHk0blJIMFBMeEh6VERwTjM3MmYxWmlYcm8xOC0xQktuY0NjMTFyY0FJV3RzRF81bXRMeEXSAfgBQVVfeXFMTk5IYk52ODFUNDkzdmpKdnNMajNvQWEzd1FfWjB3Sm1jVzE1a3psTUk1XzZ4RXN0V1FJdUtDQlpHNVJ0OExZLU5xWmM5WUNiVS11NXEtY013RkFVblJtS1NmM3ZnWkhjYXo1RC12M1lUS3VaQTdJcXVEZ0E0NTFMeEpOQWozRGoteE05YWJHVDM3T29QV0Y4RjdoZThpMmxjMlFvdndLZTIzZ1Z6dE0yMnpYTEp1R3Q2T2l1T0hGUnp3bWdqMmt1eTZKUHpVMG1DWFlhTW9VYU5WSGRTeC1WY2k4YmdrdTg2SHQ0QjZXOWlRRV94dFFKMU4",
+          "source_name": "electronics.economictimes.indiatimes.com",
+          "source_domain": "news.google.com",
+          "source_type": "unknown_news_site",
+          "published": "2026-12-10T21:08:50+00:00",
+          "is_official": false,
+          "quality": 3
+        }
+      ],
+      "article_count": 1,
+      "source_count": 1,
+      "primary_source": "electronics.economictimes.indiatimes.com",
+      "cluster_key": "WAAREEENER|OTHER|adani-debut-group-sector-semiconductor-widen",
+      "is_international": true,
+      "tags": [],
+      "first_seen": "2026-12-11T00:23:32.899379+00:00",
+      "last_updated": "2026-12-11T00:23:32.899460+00:00",
+      "event_history": [
+        {
+          "timestamp": "2026-12-11T00:23:32.899449+00:00",
+          "change": "created",
+          "detail": "1 source(s) from 1 domain(s)"
+        }
+      ],
+      "price_reaction": {}
+    },
+    {
+      "event_id": "EVENT-MSTCLTD-2026-0853",
+      "title": "Hancock Prospecting greenlights $1.3 billion Mulga Downs iron ore mine",
+      "summary": "Hancock Prospecting greenlights $1.3 billion Mulga Downs iron ore mine https://megaproject.com/",
+      "event_date": "2026-12-10",
+      "event_types": [
+        "OTHER"
+      ],
+      "stocks": {
+        "MSTCLTD": {
+          "ticker": "MSTCLTD",
+          "relationship": "INDIRECT",
+          "impact_score": 2,
+          "impact_band": "NOISE",
+          "direction": "UNCERTAIN",
+          "confidence": 0.41,
+          "business_impacts": [
+            "PRICING"
+          ],
+          "time_horizon": "UNKNOWN",
+          "exposures": [
+            {
+              "exposure_type": "COMMODITY",
+              "term": "iron ore",
+              "relationship": "INDIRECT",
+              "weight": 2.5,
+              "detail": "throughput commodity; in headline"
+            }
+          ],
+          "score_reasons": [
+            "+2 Indirect but real exposure",
+            "+2 International market development",
+            "-2 Single unverified source"
+          ],
+          "direction_reasons": [
+            "iron ore is handled rather than bought or sold; volume matters more than price"
+          ],
+          "confidence_reasons": [
+            "best source quality 3/10",
+            "indirect relationship",
+            "financial implication is quantified"
+          ],
+          "watch_next": [
+            "iron ore over the next few weeks"
+          ],
+          "why_it_matters": "This reaches the company indirectly via its commodity exposure to iron ore. The parts of the business most likely touched are pricing. Classified as other.",
+          "ai_analysis": null
+        }
+      },
+      "sources": [
+        {
+          "title": "Hancock Prospecting greenlights $1.3 billion Mulga Downs iron ore mine",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQM1RvM3ZxeVF5QXZPM1BqLXJkOVNmRjdEaHNiMjZTb0tXclVwdzl5WjFZdVZaY1NNSVd5VllLaTNTTk1fSEV1dGIyd0dfV3B5WWU1TlhvMHUwNDdqTE9YOC1LSDVsdHZQeDBqVlM4SW9SNEhVUF9UTkJqNDNxOWpHYVZkREhaYVBnTG9CNW52M1BUQy00ZEhQcVdEOUhzVkc4X0lKS2kwT0c",
+          "source_name": "https://megaproject.com/",
+          "source_domain": "news.google.com",
+          "source_type": "unknown_news_site",
+          "published": "2026-12-10T21:10:53+00:00",
+          "is_official": false,
+          "quality": 3
+        }
+      ],
+      "article_count": 1,
+      "source_count": 1,
+      "primary_source": "https://megaproject.com/",
+      "cluster_key": "MSTCLTD|OTHER|1.3-downs-greenlights-hancock-mulga-prospecting",
+      "is_international": true,
+      "tags": [],
+      "first_seen": "2026-12-11T00:23:34.011922+00:00",
+      "last_updated": "2026-12-11T00:23:34.011984+00:00",
+      "event_history": [
+        {
+          "timestamp": "2026-12-11T00:23:34.011975+00:00",
+          "change": "created",
+          "detail": "1 source(s) from 1 domain(s)"
+        }
+      ],
+      "price_reaction": {}
+    },
+    {
+      "event_id": "EVENT-KSOLVES-2026-3919",
+      "title": "Customer Zero: What Thousands of Customer Conversations Taught Us",
+      "summary": "Customer Zero: What Thousands of Customer Conversations Taught Us Salesforce",
+      "event_date": "2026-12-10",
+      "event_types": [
+        "OTHER"
+      ],
+      "stocks": {
+        "KSOLVES": {
+          "ticker": "KSOLVES",
+          "relationship": "INDIRECT",
+          "impact_score": 0,
+          "impact_band": "NOISE",
+          "direction": "UNCERTAIN",
+          "confidence": 0.3,
+          "business_impacts": [
+            "SUPPLY"
+          ],
+          "time_horizon": "UNKNOWN",
+          "exposures": [
+            {
+              "exposure_type": "SUPPLIER",
+              "term": "Salesforce",
+              "relationship": "INDIRECT",
+              "weight": 2.0,
+              "detail": ""
+            },
+            {
+              "exposure_type": "TECHNOLOGY",
+              "term": "Salesforce",
+              "relationship": "SECTOR",
+              "weight": 0.9,
+              "detail": ""
+            }
+          ],
+          "score_reasons": [
+            "+2 Indirect but real exposure",
+            "-2 Single unverified source"
+          ],
+          "direction_reasons": [
+            "No clear directional signal in the available text"
+          ],
+          "confidence_reasons": [
+            "best source quality 3/10",
+            "indirect relationship",
+            "no quantified financial implication"
+          ],
+          "watch_next": [
+            "supply terms from Salesforce"
+          ],
+          "why_it_matters": "This reaches the company indirectly via its supplier, technology exposure to Salesforce, and Salesforce. The parts of the business most likely touched are supply. Classified as other.",
+          "ai_analysis": null
+        }
+      },
+      "sources": [
+        {
+          "title": "Customer Zero: What Thousands of Customer Conversations Taught Us",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBHSDNEOU5MXzVwejI5TWxiZmN6Q1AtbmlmYXE4dkZNUGpmS2R0aWs2TkdSY01jd0pITjJTMWs2d0dqYlNLcWVLanRRYnZyaXRJUGEycnlFOHdGUQ",
+          "source_name": "Salesforce",
+          "source_domain": "news.google.com",
+          "source_type": "unknown_news_site",
+          "published": "2026-12-10T22:06:02+00:00",
+          "is_official": false,
+          "quality": 3
+        }
+      ],
+      "article_count": 1,
+      "source_count": 1,
+      "primary_source": "Salesforce",
+      "cluster_key": "KSOLVES|OTHER|conversations-customer-customer-taught-thousands-zero",
+      "is_international": false,
+      "tags": [],
+      "first_seen": "2026-12-11T00:23:34.990895+00:00",
+      "last_updated": "2026-12-11T00:23:34.990955+00:00",
+      "event_history": [
+        {
+          "timestamp": "2026-12-11T00:23:34.990946+00:00",
+          "change": "created",
+          "detail": "1 source(s) from 1 domain(s)"
+        }
+      ],
+      "price_reaction": {}
+    },
+    {
+      "event_id": "EVENT-KSOLVES-2026-3818",
+      "title": "Salesforce and Google Cloud launch GeminiForce, bringing CRM data into Gemini",
+      "summary": "Salesforce and Google Cloud launch GeminiForce, bringing CRM data into Gemini Crypto Briefing",
+      "event_date": "2026-12-09",
+      "event_types": [
+        "OTHER"
+      ],
+      "stocks": {
+        "KSOLVES": {
+          "ticker": "KSOLVES",
+          "relationship": "INDIRECT",
+          "impact_score": 2,
+          "impact_band": "NOISE",
+          "direction": "UNCERTAIN",
+          "confidence": 0.3,
+          "business_impacts": [
+            "SUPPLY"
+          ],
+          "time_horizon": "UNKNOWN",
+          "exposures": [
+            {
+              "exposure_type": "SUPPLIER",
+              "term": "Google Cloud",
+              "relationship": "INDIRECT",
+              "weight": 2.5,
+              "detail": "in headline"
+            },
+            {
+              "exposure_type": "SUPPLIER",
+              "term": "Salesforce",
+              "relationship": "INDIRECT",
+              "weight": 2.5,
+              "detail": "in headline"
+            },
+            {
+              "exposure_type": "TECHNOLOGY",
+              "term": "Salesforce",
+              "relationship": "SECTOR",
+              "weight": 0.9,
+              "detail": "in headline"
+            }
+          ],
+          "score_reasons": [
+            "+2 Indirect but real exposure",
+            "+2 International market development",
+            "-2 Single unverified source"
+          ],
+          "direction_reasons": [
+            "No clear directional signal in the available text"
+          ],
+          "confidence_reasons": [
+            "best source quality 3/10",
+            "indirect relationship",
+            "no quantified financial implication"
+          ],
+          "watch_next": [
+            "supply terms from Google Cloud",
+            "supply terms from Salesforce"
+          ],
+          "why_it_matters": "This reaches the company indirectly via its supplier exposure to Google Cloud, and Salesforce. The parts of the business most likely touched are supply. Classified as other.",
+          "ai_analysis": null
+        }
+      },
+      "sources": [
+        {
+          "title": "Google and Salesforce launch Geminiforce, putting CRM data inside Gemini",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPcU8xSzhNRHhqbGFsSDRDcHZxa0hIdVlscGFMWFRYQVZITUhxY3MzR0I3VjFZcFRpckFRVE5zb080MFdrLUVFYTNpTnFXODhRSGRIOG83NDVDTWtQMGpMUlpLMF9tZ1Roanp1VzJZcC1JNHRBUzV0ZmRMc1ZnMVpoZUhyTU1oUnZaQzFXTjRTTTE2bTdFNmFF",
+          "source_name": "MLQ.ai",
+          "source_domain": "news.google.com",
+          "source_type": "unknown_news_site",
+          "published": "2026-12-09T19:07:30+00:00",
+          "is_official": false,
+          "quality": 3
+        },
+        {
+          "title": "Salesforce and Google Cloud Launch Geminiforce to Boost Team Productivity",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQMnBkak8ydXV0VGdFaGNLNHFtVjRuSHJRSnRRN1NjdERKeWhtRkwxWmx1dWZGWmZhd2h1S3gxdGs3Sjc2ZmoyNktZTWV0UndqUzBvUkE1Uk9QU05VX3dISnBFLUlETEdfZFpLeUg5bHVZRmxnNzhfLXR6WURZekJMRkpVZHl2TnFEVnN5OEQzYWZWWl83Rm1ybHB2SEowTVlxTUJn",
+          "source_name": "Small Business Trends",
+          "source_domain": "news.google.com",
+          "source_type": "unknown_news_site",
+          "published": "2026-12-09T20:10:01+00:00",
+          "is_official": false,
+          "quality": 3
+        },
+        {
+          "title": "Salesforce and Google Cloud launch GeminiForce, bringing CRM data into Gemini",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5tZmxyZXNzX3p6R1FTTmlLUHQyTURHa0VobW9FRkZ6Umhja0VsbV8yV0VzbUxocFJSU0lPWlQwaEMzYVhUVlZ2ZGFuaDBidGRoSnhXWURUZlAyUHJjeXVpcWRfcjBlU0kyZ0M4RTNSUWZnS09mWnlCMTBB",
+          "source_name": "Crypto Briefing",
+          "source_domain": "news.google.com",
+          "source_type": "unknown_news_site",
+          "published": "2026-12-09T14:36:51+00:00",
+          "is_official": false,
+          "quality": 3
+        },
+        {
+          "title": "Geminiforce Puts 3 Salesforce Apps Inside Google’s Gemini",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPVzJCZ01jNERtWWN4bUpoYy1KWlo5ZmoyaHRzckVTdDhpUlpGdEJQdUZCel9JaVYzSDNFZzN4V0RhTjZIZVJXb09XUFVYbC1Tbi1lSjhMT29BME1BUnFhaWpSMzJJb0Zib2tfMFFOTWRiUXFFS2tDNXhqVkpUaExjbUFsS3pCS2s1R0poNA",
+          "source_name": "FourWeekMBA",
+          "source_domain": "news.google.com",
+          "source_type": "unknown_news_site",
+          "published": "2026-12-09T16:58:17+00:00",
+          "is_official": false,
+          "quality": 3
+        },
+        {
+          "title": "Google Cloud & Salesforce launch Geminiforce for Agentic AI",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOUmRPUVVJM3o4RE1QVTR1UWtBYUx1c245bnY1ckotWWw2QlpwVXRQTGlQbVJ2cnBCZ3k0UG92b2R2dXpVYnNaQmxHUVh5cUdsb3FQakdZZC0wSmt1ZWplTndRU3hDaGRia3RPbTY5cmRjX2syVkJrQTM0bDhJWW1qMi1tTnFIbUxrM1htTzdtR0lzeUFKYU5TRGItX3p2TVRCV0hLZ1VNY2w",
+          "source_name": "AI Magazine",
+          "source_domain": "news.google.com",
+          "source_type": "unknown_news_site",
+          "published": "2026-12-10T10:56:05+00:00",
+          "is_official": false,
+          "quality": 3
+        },
+        {
+          "title": "Google Cloud and Salesforce bring CRM to Gemini",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1kYmVYM0Y4alJvWmxOM0RYUzgwZEtIYm1kZ2FNYlFIOXQtY0t5WFlLT0FmMlJKUmtRWmQtQmRvdWZrZjZoaFItRDdROC1BeTBXYjZoZ3NWdWl2MUt2SzRBc0Z6ZWx4bXh4U19ZME9hWW56TERfQzd4a24yQUE2SFU",
+          "source_name": "Portal ERP",
+          "source_domain": "news.google.com",
+          "source_type": "unknown_news_site",
+          "published": "2026-12-10T22:12:27+00:00",
+          "is_official": false,
+          "quality": 3
+        }
+      ],
+      "article_count": 6,
+      "source_count": 1,
+      "primary_source": "MLQ.ai",
+      "cluster_key": "KSOLVES|OTHER|bringing-cloud-geminiforce-google-launch-salesforce",
+      "is_international": true,
+      "tags": [],
+      "first_seen": "2026-12-09T21:27:21.098653+00:00",
+      "last_updated": "2026-12-11T00:23:49.955462+00:00",
+      "event_history": [
+        {
+          "timestamp": "2026-12-09T21:27:21.098723+00:00",
+          "change": "created",
+          "detail": "3 source(s) from 1 domain(s)"
+        },
+        {
+          "timestamp": "2026-12-09T21:33:15.877647+00:00",
+          "change": "sources added",
+          "detail": "FourWeekMBA"
+        },
+        {
+          "timestamp": "2026-12-10T23:23:51.386795+00:00",
+          "change": "sources added",
+          "detail": "AI Magazine"
+        },
+        {
+          "timestamp": "2026-12-11T00:23:49.955449+00:00",
+          "change": "sources added",
+          "detail": "Portal ERP"
+        }
+      ],
+      "price_reaction": {}
+    },
+    {
+      "event_id": "EVENT-JKIPL-2026-0941",
+      "title": "Caterpillar Stock Plunges Nearly 8% Amid $45bn AI Deal Concerns",
+      "summary": "Caterpillar Stock Plunges Nearly 8% Amid $45bn AI Deal Concerns Stocks Down Under",
+      "event_date": "2026-12-10",
+      "event_types": [
+        "OTHER"
+      ],
+      "stocks": {
+        "JKIPL": {
+          "ticker": "JKIPL",
+          "relationship": "INDIRECT",
+          "impact_score": 2,
+          "impact_band": "NOISE",
+          "direction": "UNCERTAIN",
+          "confidence": 0.41,
+          "business_impacts": [
+            "SUPPLY"
+          ],
+          "time_horizon": "UNKNOWN",
+          "exposures": [
+            {
+              "exposure_type": "SUPPLIER",
+              "term": "Caterpillar",
+              "relationship": "INDIRECT",
+              "weight": 2.5,
+              "detail": "in headline"
+            }
+          ],
+          "score_reasons": [
+            "+2 Indirect but real exposure",
+            "+2 International market development",
+            "-2 Single unverified source"
+          ],
+          "direction_reasons": [
+            "No clear directional signal in the available text"
+          ],
+          "confidence_reasons": [
+            "best source quality 3/10",
+            "indirect relationship",
+            "financial implication is quantified"
+          ],
+          "watch_next": [
+            "supply terms from Caterpillar"
+          ],
+          "why_it_matters": "This reaches the company indirectly via its supplier exposure to Caterpillar. The parts of the business most likely touched are supply. Classified as other.",
+          "ai_analysis": null
+        }
+      },
+      "sources": [
+        {
+          "title": "Caterpillar Stock Plunges Nearly 8% Amid $45bn AI Deal Concerns",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5uVkRHVGtEbUhWWDBEbWdvZHZqOG05Mlk0REJ3MFVXVk5vQ1VPRGh2Q2hWZVFfajhSYk13Vmh4ZWRJbGxkeVl4aVNyZWhHeXZRUFB2Sjc0RFVmczh1M0V0M1VaMHZQdlpyRGE0RzFMaTV2UWJBVWktQ09uVjVDV0U",
+          "source_name": "Stocks Down Under",
+          "source_domain": "news.google.com",
+          "source_type": "unknown_news_site",
+          "published": "2026-12-10T22:42:20+00:00",
+          "is_official": false,
+          "quality": 3
+        }
+      ],
+      "article_count": 1,
+      "source_count": 1,
+      "primary_source": "Stocks Down Under",
+      "cluster_key": "JKIPL|OTHER|45bn-caterpillar-contract-fall-nearly-share",
+      "is_international": true,
+      "tags": [],
+      "first_seen": "2026-12-11T00:23:36.701189+00:00",
+      "last_updated": "2026-12-11T00:23:36.701243+00:00",
+      "event_history": [
+        {
+          "timestamp": "2026-12-11T00:23:36.701235+00:00",
+          "change": "created",
+          "detail": "1 source(s) from 1 domain(s)"
+        }
+      ],
+      "price_reaction": {}
+    },
+    {
+      "event_id": "EVENT-GLOBAL-2026-10018",
+      "title": "Taming inflation dragon: RBI delivers jumbo rate hike",
+      "summary": "Taming inflation dragon: RBI delivers jumbo rate hike The Pioneer",
+      "event_date": "2026-12-10",
+      "event_types": [
+        "INTEREST_RATE",
+        "MACRO"
+      ],
+      "stocks": {
+        "TMB": {
+          "ticker": "TMB",
+          "relationship": "INDIRECT",
+          "impact_score": 0,
+          "impact_band": "NOISE",
+          "direction": "MIXED",
+          "confidence": 0.3,
+          "business_impacts": [
+            "MARGIN",
+            "DEMAND"
+          ],
+          "time_horizon": "SHORT_TERM",
+          "exposures": [
+            {
+              "exposure_type": "REGULATION",
+              "term": "RBI",
+              "relationship": "INDIRECT",
+              "weight": 2.3,
+              "detail": "in headline"
+            }
+          ],
+          "score_reasons": [
+            "+2 Indirect but real exposure",
+            "-2 Weak indirect connection",
+            "-2 Single unverified source"
+          ],
+          "direction_reasons": [
+            "rate moves hit margins and credit demand in opposite directions"
+          ],
+          "confidence_reasons": [
+            "best source quality 3/10",
+            "indirect relationship",
+            "no quantified financial implication"
+          ],
+          "watch_next": [
+            "deposit repricing lag",
+            "loan book mix (fixed versus floating)",
+            "credit demand response",
+            "margin guidance"
+          ],
+          "why_it_matters": "This reaches the company indirectly via its regulation exposure to RBI. The parts of the business most likely touched are margin, demand. Classified as interest rate.",
+          "ai_analysis": null
+        },
+        "HDFCBANK": {
+          "ticker": "HDFCBANK",
+          "relationship": "INDIRECT",
+          "impact_score": 0,
+          "impact_band": "NOISE",
+          "direction": "MIXED",
+          "confidence": 0.3,
+          "business_impacts": [
+            "MARGIN",
+            "DEMAND"
+          ],
+          "time_horizon": "SHORT_TERM",
+          "exposures": [
+            {
+              "exposure_type": "REGULATION",
+              "term": "RBI",
+              "relationship": "INDIRECT",
+              "weight": 2.3,
+              "detail": "in headline"
+            }
+          ],
+          "score_reasons": [
+            "+2 Indirect but real exposure",
+            "-2 Weak indirect connection",
+            "-2 Single unverified source"
+          ],
+          "direction_reasons": [
+            "rate moves hit margins and credit demand in opposite directions"
+          ],
+          "confidence_reasons": [
+            "best source quality 3/10",
+            "indirect relationship",
+            "no quantified financial implication"
+          ],
+          "watch_next": [
+            "deposit repricing lag",
+            "loan book mix (fixed versus floating)",
+            "credit demand response",
+            "margin guidance"
+          ],
+          "why_it_matters": "This reaches the company indirectly via its regulation exposure to RBI. The parts of the business most likely touched are margin, demand. Classified as interest rate.",
+          "ai_analysis": null
+        }
+      },
+      "sources": [
+        {
+          "title": "Taming inflation dragon: RBI delivers jumbo rate hike",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPUFN5Z044QTVWdGlSb013eER6TkwwdTlIUk1pb3A1NE9TdlFmSnozWjZmQ2JpRnlvNmdsN2FaZE5rM24weEtrQm5sY2twSW5JZlpSanJray1PRVV5dDRFNVp5ZTFEaWF4VlJxaVdKRkRTMmtOZmlHUG9aQkJ1cWwzd0x6MlFZNDRDRGpj0gGYAUFVX3lxTE9INGpFV1lMcHR3VVJLLUJjaFVNUGlMSXFIbDdaTUlvOU5kWXN6WFZWQk9yaFctc196S3JVZU4tS2NORFdsT1lYa1M2d0h4a09OdjkwdWkzLWpRT0pkRmtZMFNRTzJkc3hfMXZlRjVPVGRCVTJ0UUxBZS0yWjNIOU9mdVotWnVZbngtYWM0N0RUeTZqTk5LZ0dv",
+          "source_name": "The Pioneer",
+          "source_domain": "news.google.com",
+          "source_type": "unknown_news_site",
+          "published": "2026-12-10T23:02:19+00:00",
+          "is_official": false,
+          "quality": 3
+        }
+      ],
+      "article_count": 1,
+      "source_count": 1,
+      "primary_source": "The Pioneer",
+      "cluster_key": "HDFCBANK+TMB|INTEREST_RATE+MACRO|delivers-dragon-inflation-jumbo-rbi-taming",
+      "is_international": false,
+      "tags": [],
+      "first_seen": "2026-12-11T00:23:37.623896+00:00",
+      "last_updated": "2026-12-11T00:23:37.623952+00:00",
+      "event_history": [
+        {
+          "timestamp": "2026-12-11T00:23:37.623943+00:00",
+          "change": "created",
+          "detail": "1 source(s) from 1 domain(s)"
+        }
+      ],
+      "price_reaction": {}
+    },
+    {
+      "event_id": "EVENT-WAAREEENER-2026-4156",
+      "title": "Billionaire Gautam Adani's bond sale draws $161m on day one",
+      "summary": "Billionaire Gautam Adani's bond sale draws $161m on day one Billionaires.Africa",
+      "event_date": "2026-12-10",
+      "event_types": [
+        "DEBT"
+      ],
+      "stocks": {
+        "WAAREEENER": {
+          "ticker": "WAAREEENER",
+          "relationship": "INDIRECT",
+          "impact_score": 4,
+          "impact_band": "LOW",
+          "direction": "UNCERTAIN",
+          "confidence": 0.3,
+          "business_impacts": [
+            "DEBT",
+            "BALANCE_SHEET",
+            "CUSTOMERS",
+            "EXPORTS"
+          ],
+          "time_horizon": "UNKNOWN",
+          "exposures": [
+            {
+              "exposure_type": "CUSTOMER",
+              "term": "Adani",
+              "relationship": "INDIRECT",
+              "weight": 2.5,
+              "detail": "in headline"
+            },
+            {
+              "exposure_type": "GEOGRAPHY",
+              "term": "Africa",
+              "relationship": "WEAK",
+              "weight": 0.8,
+              "detail": "export market"
+            }
+          ],
+          "score_reasons": [
+            "+2 Indirect but real exposure",
+            "+2 International market development",
+            "+2 Names a key geography for this company",
+            "-2 Single unverified source"
+          ],
+          "direction_reasons": [
+            "No clear directional signal in the available text"
+          ],
+          "confidence_reasons": [
+            "best source quality 3/10",
+            "indirect relationship",
+            "no quantified financial implication"
+          ],
+          "watch_next": [
+            "order flow from Adani"
+          ],
+          "why_it_matters": "This reaches the company indirectly via its customer, geography exposure to Adani, and Africa. The parts of the business most likely touched are debt, balance sheet, customers. Classified as debt.",
+          "ai_analysis": null
+        }
+      },
+      "sources": [
+        {
+          "title": "Billionaire Gautam Adani's bond sale draws $161m on day one",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQeGVwa1JvQmRUZFNuYjVCczVIWmRYVmtTZDBXbUxtem5xMzdPNnJsaEVneC1RXzdQbHpnTndZOW1LUHFTVEttenVzZE1PanVWdGtaZTVMR2paZFBMQm54WXFVWFlJWEJkZUFFMGpQVldlQVloXzl5NzBwRWxLRkNDRV9nM3J4Yk4tOUVHZmIzQkhpV1VuZlV5OWR0ZUh6eDlhNDhVUV9BLUJ4am9kdGpEcWpCWl9Lc1BxRUppX1pOeVU3UDg",
+          "source_name": "Billionaires.Africa",
+          "source_domain": "news.google.com",
+          "source_type": "unknown_news_site",
+          "published": "2026-12-10T23:09:29+00:00",
+          "is_official": false,
+          "quality": 3
+        }
+      ],
+      "article_count": 1,
+      "source_count": 1,
+      "primary_source": "Billionaires.Africa",
+      "cluster_key": "WAAREEENER|DEBT|adani-billionaire-bond-draws-gautam-sale",
+      "is_international": true,
+      "tags": [],
+      "first_seen": "2026-12-11T00:23:38.433407+00:00",
+      "last_updated": "2026-12-11T00:23:38.433479+00:00",
+      "event_history": [
+        {
+          "timestamp": "2026-12-11T00:23:38.433470+00:00",
+          "change": "created",
+          "detail": "1 source(s) from 1 domain(s)"
+        }
+      ],
+      "price_reaction": {}
+    },
+    {
+      "event_id": "EVENT-KSOLVES-2026-3880",
+      "title": "Salesforce in talks to acquire Israeli cybersecurity startup Noma for up to $1.7 billion",
+      "summary": "Salesforce in talks to acquire Israeli cybersecurity startup Noma for up to $1.7 billion CTech",
+      "event_date": "2026-12-10",
+      "event_types": [
+        "ACQUISITION",
+        "OTHER"
+      ],
+      "stocks": {
+        "KSOLVES": {
+          "ticker": "KSOLVES",
+          "relationship": "INDIRECT_STRONG",
+          "impact_score": 3,
+          "impact_band": "LOW",
+          "direction": "UNCERTAIN",
+          "confidence": 0.31,
+          "business_impacts": [
+            "BALANCE_SHEET",
+            "REVENUE",
+            "SUPPLY"
+          ],
+          "time_horizon": "LONG_TERM",
+          "exposures": [
+            {
+              "exposure_type": "SUPPLIER",
+              "term": "Salesforce",
+              "relationship": "INDIRECT",
+              "weight": 2.5,
+              "detail": "in headline"
+            },
+            {
+              "exposure_type": "TECHNOLOGY",
+              "term": "Salesforce",
+              "relationship": "SECTOR",
+              "weight": 0.9,
+              "detail": "in headline"
+            }
+          ],
+          "score_reasons": [
+            "+3 Close, specific exposure to this company",
+            "+2 Acquisition, merger or divestiture",
+            "+3 Development at a known counterparty (Salesforce)",
+            "-3 Speculative or unconfirmed report",
+            "-2 Single unverified source"
+          ],
+          "direction_reasons": [
+            "ACQUISITION cuts both ways — growth against capital, cost or execution risk"
+          ],
+          "confidence_reasons": [
+            "best source quality 3/10",
+            "indirect strong relationship",
+            "financial implication is quantified",
+            "speculative language"
+          ],
+          "watch_next": [
+            "supply terms from Salesforce"
+          ],
+          "why_it_matters": "This reaches the company through a close, specific exposure via its supplier, technology exposure to Salesforce, and Salesforce. The parts of the business most likely touched are balance sheet, revenue, supply. Classified as acquisition.",
+          "ai_analysis": null
+        }
+      },
+      "sources": [
+        {
+          "title": "Salesforce in talks to acquire Israeli cybersecurity startup Noma for up to $1.7 billion",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5RMTBhNjZiSm1aZTFhUHBrUkJnQzN4Mzh1YmpCaE1Pd04yenBmclBrdFdhNlBkQ1FMU3VzU0R3LUZDRW5LbTgwY1U2NTNJdlVTXzdpenhuREgtRkZackNQT1FjNTFtNFU",
+          "source_name": "CTech",
+          "source_domain": "news.google.com",
+          "source_type": "unknown_news_site",
+          "published": "2026-12-10T10:49:00+00:00",
+          "is_official": false,
+          "quality": 3
+        },
+        {
+          "title": "Salesforce in talks to buy Israeli AI-agent security startup Noma for up to $1.7B",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPRk5zdGFuWGUxOEl3bnVYdloyZmM0OUZMZkJyR3VBZnJiVnFOWWVlNHUtRXk5WGZWUVJlekdiVWExT3FkQVBPZHNOSkxzYnAzN3Z1RlZ3T1dUamRBTkprZUwwa01lakx1OWxpTUVBNndqTWVYY0xLVnNGeG9YeVN2Szg2VjBwc3NrQnRfTTV3enVCVE1maENDTERLLXJ3MS1SYnI0NG8xNHBTLUpobnNlUFQySW8",
+          "source_name": "Dealroom",
+          "source_domain": "news.google.com",
+          "source_type": "unknown_news_site",
+          "published": "2026-12-10T15:16:32+00:00",
+          "is_official": false,
+          "quality": 3
+        },
+        {
+          "title": "Salesforce reportedly in talks to buy AI security startup Noma for $1.7B",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNYVJ2UzNNeG5HZlBQQzdwZ0dhQUZlM251WkN5LUJWSmF1NXFBbEZZWGloUzhlSXRUNzA0MUkza1hUR1NLX2h2WmtIUEdWaEVlN3Z0VExQcEk1WHh3YWJ1QjRsdHFiLTVyTGVSeG9BNTRabURTWVBPSVptSURKak0xMlhhQlZkUEp4VXlqb09HZmJvUFRMakE",
+          "source_name": "MLQ.ai",
+          "source_domain": "news.google.com",
+          "source_type": "unknown_news_site",
+          "published": "2026-12-10T11:42:26+00:00",
+          "is_official": false,
+          "quality": 3
+        },
+        {
+          "title": "Salesforce in talks to buy AI cybersecurity startup Noma Security for $1.7 bn",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFB6ZEg4Uk8tc3RlNDdMWUVoMG05NGMzRjdibXZkWmJ0eVd1ZnU3YzNjdjVJRmdNWnJpbUl5aW1zNmNDa29IUkdnajRhV3JDTHFuTlRacU5reDgzd0I1dHFnZVc3Yi1lUFc3Wm5IYjNpUlgwVmZzUmxGMEV3",
+          "source_name": "Beinsure",
+          "source_domain": "news.google.com",
+          "source_type": "unknown_news_site",
+          "published": "2026-12-10T23:21:08+00:00",
+          "is_official": false,
+          "quality": 3
+        }
+      ],
+      "article_count": 4,
+      "source_count": 1,
+      "primary_source": "CTech",
+      "cluster_key": "KSOLVES|ACQUISITION|acquire-cybersecurity-israeli-salesforce-startup-talks",
+      "is_international": true,
+      "tags": [],
+      "first_seen": "2026-12-10T23:12:10.715839+00:00",
+      "last_updated": "2026-12-11T00:23:50.871064+00:00",
+      "event_history": [
+        {
+          "timestamp": "2026-12-10T23:12:10.715946+00:00",
+          "change": "created",
+          "detail": "1 source(s) from 1 domain(s)"
+        },
+        {
+          "timestamp": "2026-12-10T23:24:02.503048+00:00",
+          "change": "sources added",
+          "detail": "Dealroom, MLQ.ai"
+        },
+        {
+          "timestamp": "2026-12-10T23:24:02.503065+00:00",
+          "change": "categories added",
+          "detail": "OTHER"
+        },
+        {
+          "timestamp": "2026-12-11T00:23:50.871052+00:00",
+          "change": "sources added",
+          "detail": "Beinsure"
+        }
+      ],
+      "price_reaction": {}
+    },
+    {
+      "event_id": "EVENT-GLOBAL-2026-10019",
+      "title": "Banks seek uniform loan documents; in talks with RBI for standardisation",
+      "summary": "Banks seek uniform loan documents; in talks with RBI for standardisation The Economic Times",
+      "event_date": "2026-12-11",
+      "event_types": [
+        "OTHER"
+      ],
+      "stocks": {
+        "TMB": {
+          "ticker": "TMB",
+          "relationship": "INDIRECT",
+          "impact_score": 0,
+          "impact_band": "NOISE",
+          "direction": "UNCERTAIN",
+          "confidence": 0.15,
+          "business_impacts": [],
+          "time_horizon": "UNKNOWN",
+          "exposures": [
+            {
+              "exposure_type": "REGULATION",
+              "term": "RBI",
+              "relationship": "INDIRECT",
+              "weight": 2.3,
+              "detail": "in headline"
+            }
+          ],
+          "score_reasons": [
+            "+2 Indirect but real exposure",
+            "-2 Weak indirect connection",
+            "-3 Speculative or unconfirmed report",
+            "-2 Single unverified source"
+          ],
+          "direction_reasons": [
+            "No clear directional signal in the available text"
+          ],
+          "confidence_reasons": [
+            "best source quality 3/10",
+            "indirect relationship",
+            "no quantified financial implication",
+            "speculative language"
+          ],
+          "watch_next": [
+            "confirmation from an official or company source"
+          ],
+          "why_it_matters": "This reaches the company indirectly via its regulation exposure to RBI. Classified as other.",
+          "ai_analysis": null
+        },
+        "HDFCBANK": {
+          "ticker": "HDFCBANK",
+          "relationship": "INDIRECT",
+          "impact_score": 0,
+          "impact_band": "NOISE",
+          "direction": "UNCERTAIN",
+          "confidence": 0.15,
+          "business_impacts": [],
+          "time_horizon": "UNKNOWN",
+          "exposures": [
+            {
+              "exposure_type": "REGULATION",
+              "term": "RBI",
+              "relationship": "INDIRECT",
+              "weight": 2.3,
+              "detail": "in headline"
+            }
+          ],
+          "score_reasons": [
+            "+2 Indirect but real exposure",
+            "-2 Weak indirect connection",
+            "-3 Speculative or unconfirmed report",
+            "-2 Single unverified source"
+          ],
+          "direction_reasons": [
+            "No clear directional signal in the available text"
+          ],
+          "confidence_reasons": [
+            "best source quality 3/10",
+            "indirect relationship",
+            "no quantified financial implication",
+            "speculative language"
+          ],
+          "watch_next": [
+            "confirmation from an official or company source"
+          ],
+          "why_it_matters": "This reaches the company indirectly via its regulation exposure to RBI. Classified as other.",
+          "ai_analysis": null
+        }
+      },
+      "sources": [
+        {
+          "title": "Banks seek uniform loan documents; in talks with RBI for standardisation",
+          "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNV1I3Tjl0ZTljS2NEc1NxZ1FhUFJ6WVJBaGJLTTBjVWZ0dVZ6c0lmMW1ZekRvZ1dzSDJvdlBpTm91RDdsM3RBc3lQNjdjTXpnZDI3bHFMb2hNREhvRzB4QkVFMzBfTUp4TGlXd2dhSlNyZVdMOHg1akYwenhWTzhMbHVwbzZOUFMyMUNyWldOeXRVRS1WbU1SaURQV1lTLTYycGNxWl8wdFNHaXlLVUhnbXFZYnNZTko5MFkxREJEa01PeXFuZXRKTFpzbEJPQ19SUm4tZXZvTkI2cWFHSDBpcVNQdzA0eXF4THh6ODc3b9IB9AFBVV95cUxOang2dmlSb21aVElXWjZNckl2SlZUWXZyZzF1eWM1eTdnS3ptVjRGZkk3LWd1bXZWQU9TVnR5STJweERHWU05ZnZlSWx1dDNLd3Z0VkNkM0Znb0w2UXZkaGk2dXh5dS1XMFBKQ3dXTWFqODhkMTJQUTZiUUlDaTdiamVqbzZUUmNtYWRNa0l6VHJ2UnNwWXFrQkVlMWVhQlVLdnJUZjQtOXZweGk0SjhpWG9TYzZtUVN3X3RYRXo1RjdtUmRvSjA3dEw2bzNVMURvWFdnV1F4RGJGRHVUYnpiV1QyaTNjeWZDbk5zTTlWSDM5MVpx",
+          "source_name": "The Economic Times",
+          "source_domain": "news.google.com",
+          "source_type": "unknown_news_site",
+          "published": "2026-12-11T00:00:00+00:00",
+          "is_official": false,
+          "quality": 3
+        }
+      ],
+      "article_count": 1,
+      "source_count": 1,
+      "primary_source": "The Economic Times",
+      "cluster_key": "HDFCBANK+TMB|OTHER|bank-documents-loan-seek-talks-uniform",
+      "is_international": false,
+      "tags": [],
+      "first_seen": "2026-12-11T00:23:40.386718+00:00",
+      "last_updated": "2026-12-11T00:23:40.386774+00:00",
+      "event_history": [
+        {
+          "timestamp": "2026-12-11T00:23:40.386765+00:00",
+          "change": "created",
+          "detail": "1 source(s) from 1 domain(s)"
+        }
+      ],
+      "price_reaction": {}
+    }
+  ],
+  "consumer": [
+    {
+      "ticker": "WAAREEENER",
+      "mentions": 11,
+      "positive": 2,
+      "negative": 0,
+      "neutral": 9,
+      "engagement": 0,
+      "terms": {
+        "Waaree solar module": 10,
+        "Waaree rooftop solar installation": 1
+      },
+      "examples": [
+        {
+          "title": "Waaree solar panels #waaree #automobile #sochkedekhosolar",
+          "url": "https://www.youtube.com/watch?v=kTzpwpfgT3k",
+          "source": "suntech Solar energy ⚡🔥.  kamlesh ",
+          "polarity": "positive"
+        },
+        {
+          "title": "Solar Panel Warranty Explained in Hindi | Product vs Performance Warranty | Waaree TOPCon 87.4%",
+          "url": "https://www.youtube.com/watch?v=PImRysSmkCM",
+          "source": "Deltawatt Energy",
+          "polarity": "neutral"
+        },
+        {
+          "title": "Waaree 3KW Hybrid Solar System Price 2026 | PM Surya Ghar Yojana | Solar Panel System For Home",
+          "url": "https://www.youtube.com/watch?v=PajW1uElmhc",
+          "source": "Solar Hub",
+          "polarity": "neutral"
+        }
+      ],
+      "net": 2,
+      "leaning": "mostly positive",
+      "previous_mentions": 11,
+      "mention_change": 0,
+      "net_change": 0
+    },
+    {
+      "ticker": "JKIPL",
+      "mentions": 1,
+      "positive": 0,
+      "negative": 0,
+      "neutral": 1,
+      "engagement": 0,
+      "terms": {
+        "HexL backhoe loader": 1
+      },
+      "examples": [
+        {
+          "title": "Cuando una pieza es urgente, cada hora cuenta.",
+          "url": "https://www.youtube.com/watch?v=iaUMdyAF_og",
+          "source": "HexL Construction Equipment",
+          "polarity": "neutral"
+        }
+      ],
+      "net": 0,
+      "leaning": "too few to read",
+      "previous_mentions": 1,
+      "mention_change": 0,
+      "net_change": 0
+    },
+    {
+      "ticker": "RAVEL",
+      "mentions": 1,
+      "positive": 0,
+      "negative": 0,
+      "neutral": 1,
+      "engagement": 0,
+      "terms": {
+        "Anti Grey Serum": 1
+      },
+      "examples": [
+        {
+          "title": "Arata hair growth serum and anti grey serum #90dayschallenge #crueltyfree #arata",
+          "url": "https://www.youtube.com/watch?v=x_3oXs611bY",
+          "source": "nishu's world",
+          "polarity": "neutral"
+        }
+      ],
+      "net": 0,
+      "leaning": "too few to read",
+      "previous_mentions": 1,
+      "mention_change": 0,
+      "net_change": 0
+    }
+  ]
+}
