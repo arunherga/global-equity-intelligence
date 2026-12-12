@@ -9,59 +9,43 @@
   "stocks": {
     "WAAREEENER": {
       "ticker": "WAAREEENER",
-      "relationship": "SECTOR",
-      "impact_score": 0,
+      "relationship": "INDIRECT",
+      "impact_score": 2,
       "impact_band": "NOISE",
-      "direction": "NEUTRAL",
-      "confidence": 0.23,
+      "direction": "UNCERTAIN",
+      "confidence": 0.3,
       "business_impacts": [
         "PRODUCT",
-        "REVENUE"
+        "REVENUE",
+        "INPUT_COST"
       ],
       "time_horizon": "UNKNOWN",
       "exposures": [
         {
-          "exposure_type": "PRODUCT",
-          "term": "solar modules",
-          "relationship": "SECTOR",
-          "weight": 1.7,
-          "detail": "in headline"
-        },
-        {
-          "exposure_type": "PRODUCT",
-          "term": "bifacial modules",
-          "relationship": "SECTOR",
-          "weight": 1.2,
-          "detail": ""
-        },
-        {
-          "exposure_type": "TECHNOLOGY",
-          "term": "bifacial",
-          "relationship": "SECTOR",
-          "weight": 0.9,
-          "detail": ""
+          "exposure_type": "COMMODITY",
+          "term": "aluminium",
+          "relationship": "INDIRECT",
+          "weight": 3.0,
+          "detail": "input commodity; in headline"
         }
       ],
       "score_reasons": [
-        "+1 Industry-level relevance",
+        "+2 Indirect but real exposure",
         "+2 International market development",
-        "-3 Passing mention without a quantified development",
-        "-3 Speculative or unconfirmed report",
-        "-1 Single source, unconfirmed"
+        "-2 Single unverified source"
       ],
       "direction_reasons": [
-        "No company-specific directional signal"
+        "No clear directional signal in the available text"
       ],
       "confidence_reasons": [
-        "best source quality 6/10",
-        "sector relationship",
-        "no quantified financial implication",
-        "speculative language"
+        "best source quality 3/10",
+        "indirect relationship",
+        "no quantified financial implication"
       ],
       "watch_next": [
-        "confirmation from an official or company source"
+        "aluminium over the next few weeks"
       ],
-      "why_it_matters": "This is industry-level news rather than company news via its product exposure to solar modules, and bifacial modules. The parts of the business most likely touched are product, revenue. Classified as new product.",
+      "why_it_matters": "This reaches the company indirectly via its commodity exposure to aluminium. The parts of the business most likely touched are product, revenue, input cost. Classified as new product.",
       "ai_analysis": null
     }
   },
@@ -85,16 +69,26 @@
       "published": "2026-12-10T04:43:00+00:00",
       "is_official": false,
       "quality": 6
+    },
+    {
+      "title": "Voltec Solar invests €1.5m as it unveils a lightweight 7.5 kg aluminium-framed module",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNTWFHQXVzREFKSS1DU1pnRWNGdlFhU3RPQnFGblhjMTNsekJRUDlQNXFva0tCSUg4bVVuNjYzZEt2VVMxRjBuUk1xNVFnUkhocENTcS1WWG43TS1vbE5PSE55aDlHZEZGMDNiWDNWUWVjWXNVbVppMnV5OTdWcld6ME9DS2hHSWZWc2tFN3hSUHctcXVmQ2o1Q0ZQdnYtX3VMaXJxX1RNNVFXTmxzOWlTdzJPLW1BenRNMThQV3ZB",
+      "source_name": "AL Circle",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-11T08:43:15+00:00",
+      "is_official": false,
+      "quality": 3
     }
   ],
-  "article_count": 2,
-  "source_count": 2,
+  "article_count": 3,
+  "source_count": 3,
   "primary_source": "PV Magazine",
   "cluster_key": "WAAREEENER|NEW_PRODUCT|framed-launch-module-solar-voltec-weighing",
   "is_international": true,
   "tags": [],
   "first_seen": "2026-12-09T21:22:30.859972+00:00",
-  "last_updated": "2026-12-10T23:22:13.428121+00:00",
+  "last_updated": "2026-12-12T06:44:11.920803+00:00",
   "event_history": [
     {
       "timestamp": "2026-12-09T21:22:30.860032+00:00",
@@ -105,6 +99,16 @@
       "timestamp": "2026-12-10T23:22:13.428104+00:00",
       "change": "sources added",
       "detail": "PV Magazine India"
+    },
+    {
+      "timestamp": "2026-12-12T06:44:11.920777+00:00",
+      "change": "sources added",
+      "detail": "AL Circle"
+    },
+    {
+      "timestamp": "2026-12-12T06:44:11.920795+00:00",
+      "change": "impact raised",
+      "detail": "WAAREEENER 0 -> 2"
     }
   ],
   "price_reaction": {}
