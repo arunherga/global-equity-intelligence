@@ -1,0 +1,131 @@
+{
+  "event_id": "EVENT-GLOBAL-2026-10317",
+  "title": "S&P 500 sell-off leaves ServiceNow and Salesforce oversold",
+  "summary": "S&P 500 sell-off leaves ServiceNow and Salesforce oversold Traders Union",
+  "event_date": "2026-12-12",
+  "event_types": [
+    "OTHER"
+  ],
+  "stocks": {
+    "KSOLVES": {
+      "ticker": "KSOLVES",
+      "relationship": "INDIRECT",
+      "impact_score": 0,
+      "impact_band": "NOISE",
+      "direction": "UNCERTAIN",
+      "confidence": 0.3,
+      "business_impacts": [
+        "SUPPLY"
+      ],
+      "time_horizon": "UNKNOWN",
+      "exposures": [
+        {
+          "exposure_type": "SUPPLIER",
+          "term": "Salesforce",
+          "relationship": "INDIRECT",
+          "weight": 2.5,
+          "detail": "in headline"
+        },
+        {
+          "exposure_type": "SUPPLIER",
+          "term": "ServiceNow",
+          "relationship": "INDIRECT",
+          "weight": 2.5,
+          "detail": "in headline"
+        },
+        {
+          "exposure_type": "TECHNOLOGY",
+          "term": "Salesforce",
+          "relationship": "SECTOR",
+          "weight": 0.9,
+          "detail": "in headline"
+        }
+      ],
+      "score_reasons": [
+        "+2 Indirect but real exposure",
+        "-2 Single unverified source"
+      ],
+      "direction_reasons": [
+        "No clear directional signal in the available text"
+      ],
+      "confidence_reasons": [
+        "best source quality 3/10",
+        "indirect relationship",
+        "no quantified financial implication"
+      ],
+      "watch_next": [
+        "supply terms from Salesforce",
+        "supply terms from ServiceNow"
+      ],
+      "why_it_matters": "This reaches the company indirectly via its supplier exposure to Salesforce, and ServiceNow. The parts of the business most likely touched are supply. Classified as other.",
+      "ai_analysis": null
+    },
+    "TMB": {
+      "ticker": "TMB",
+      "relationship": "SECTOR",
+      "impact_score": 0,
+      "impact_band": "NOISE",
+      "direction": "NEUTRAL",
+      "confidence": 0.28,
+      "business_impacts": [
+        "CUSTOMERS"
+      ],
+      "time_horizon": "UNKNOWN",
+      "exposures": [
+        {
+          "exposure_type": "CUSTOMER",
+          "term": "traders",
+          "relationship": "SECTOR",
+          "weight": 1.0,
+          "detail": "generic role"
+        }
+      ],
+      "score_reasons": [
+        "+1 Industry-level relevance",
+        "-3 Passing mention without a quantified development",
+        "-2 Single unverified source"
+      ],
+      "direction_reasons": [
+        "No company-specific directional signal"
+      ],
+      "confidence_reasons": [
+        "best source quality 3/10",
+        "sector relationship",
+        "no quantified financial implication"
+      ],
+      "watch_next": [
+        "order flow from traders"
+      ],
+      "why_it_matters": "This is industry-level news rather than company news via its customer exposure to traders. The parts of the business most likely touched are customers. Classified as other.",
+      "ai_analysis": null
+    }
+  },
+  "sources": [
+    {
+      "title": "S&P 500 sell-off leaves ServiceNow and Salesforce oversold",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQTkJHd05zVGZTMkhZd0Z0RG1GdWg3ME5ZVllQLXVKZndsV25iUVFxdTV3MmhRMTNMSFRZUDZRRVhYbmNZYWZOa1FCYTdQaXF3eTRNMUlKbnU0bDZfSWRKeDh5d19ZS2xkREpBMjhxLUJOWVdfM1M1RG1La3ljZFhlVlZjbkhyQnVNNnA0YzA2RlZudlpTQ3VNVmVVanVndw",
+      "source_name": "Traders Union",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-12T13:39:27+00:00",
+      "is_official": false,
+      "quality": 3
+    }
+  ],
+  "article_count": 1,
+  "source_count": 1,
+  "primary_source": "Traders Union",
+  "cluster_key": "KSOLVES+TMB|OTHER|500-leaves-s&p-salesforce-sell-off-servicenow",
+  "is_international": false,
+  "tags": [],
+  "first_seen": "2026-12-12T22:31:37.968146+00:00",
+  "last_updated": "2026-12-12T22:31:37.968206+00:00",
+  "event_history": [
+    {
+      "timestamp": "2026-12-12T22:31:37.968197+00:00",
+      "change": "created",
+      "detail": "1 source(s) from 1 domain(s)"
+    }
+  ],
+  "price_reaction": {}
+}
