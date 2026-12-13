@@ -14,20 +14,16 @@
   "stocks": {
     "TMB": {
       "ticker": "TMB",
-      "relationship": "INDIRECT_STRONG",
-      "impact_score": 11,
-      "impact_band": "VERY_HIGH",
-      "direction": "MIXED",
-      "confidence": 0.94,
+      "relationship": "INDIRECT",
+      "impact_score": 4,
+      "impact_band": "LOW",
+      "direction": "UNCERTAIN",
+      "confidence": 0.78,
       "business_impacts": [
         "REVENUE",
-        "REGULATION",
-        "MARGIN",
-        "DEMAND",
-        "DEBT",
-        "BALANCE_SHEET"
+        "REGULATION"
       ],
-      "time_horizon": "IMMEDIATE",
+      "time_horizon": "MEDIUM_TERM",
       "exposures": [
         {
           "exposure_type": "REGULATION",
@@ -35,53 +31,23 @@
           "relationship": "INDIRECT",
           "weight": 2.3,
           "detail": "in headline"
-        },
-        {
-          "exposure_type": "COMPETITOR",
-          "term": "ICICI Bank",
-          "relationship": "INDIRECT",
-          "weight": 2.0,
-          "detail": ""
-        },
-        {
-          "exposure_type": "REGULATION",
-          "term": "Reserve Bank of India",
-          "relationship": "INDIRECT",
-          "weight": 1.8,
-          "detail": ""
-        },
-        {
-          "exposure_type": "INDUSTRY",
-          "term": "repo rate",
-          "relationship": "SECTOR",
-          "weight": 1.5,
-          "detail": ""
-        },
-        {
-          "exposure_type": "GEOGRAPHY",
-          "term": "India",
-          "relationship": "WEAK",
-          "weight": 0.2,
-          "detail": ""
         }
       ],
       "score_reasons": [
-        "+3 Close, specific exposure to this company",
-        "+2 Earnings or guidance at a related company",
+        "+2 Indirect but real exposure",
         "+4 Regulatory or legal action",
         "+3 Government policy or tender development",
         "+3 Original regulator announcement",
-        "+2 3 independent sources",
+        "-2 Weak indirect connection",
         "-6 Scheduled statistical release, not a development"
       ],
       "direction_reasons": [
-        "rate moves hit margins and credit demand in opposite directions"
+        "No clear directional signal in the available text"
       ],
       "confidence_reasons": [
         "best source quality 10/10",
-        "3 independent sources",
         "official confirmation available",
-        "indirect strong relationship",
+        "indirect relationship",
         "financial implication is quantified"
       ],
       "watch_next": [
@@ -90,43 +56,21 @@
         "competing bidders",
         "formal order or circular text"
       ],
-      "why_it_matters": "This reaches the company through a close, specific exposure via its competitor, regulation exposure to RBI, and ICICI Bank. The parts of the business most likely touched are revenue, regulation, margin. Classified as tender.",
-      "ai_analysis": {
-        "provider": "gemini",
-        "model": "gemini-3.5-flash",
-        "revenue_effect": "Neutral to slightly positive. Easing short-term liquidity constraints allows TMB to support lending activities without halting credit disbursement, though the overnight tenure limits direct impact on overall interest revenue.",
-        "margin_effect": "Slightly positive or stabilizing. Access to RBI liquidity at repo-linked rates relieves short-term margin pressure by reducing reliance on costlier interbank overnight borrowings or high-cost bulk deposits.",
-        "cost_effect": "Lowers marginal short-term borrowing costs for TMB by providing cheaper liquidity access through the RBI repo facility compared to tighter interbank call money markets or the Marginal Standing Facility (MSF).",
-        "competitive_effect": "Neutral. Liquidity injections benefit the banking system broadly, helping regional and mid-sized private banks like TMB manage daily reserve requirements without having to aggressively compete on short-term deposit rates against larger peers like ICICI Bank.",
-        "regulatory_effect": "Operation under standard Reserve Bank of India (RBI) Liquidity Adjustment Facility (LAF) regulations, requiring adequate sovereign securities (SLR bounds) as collateral.",
-        "short_term": "Provides immediate liquidity relief over the next 0-3 months, helping TMB manage daily cash reserve ratio (CRR) compliance and short-term liquidity coverage ratios (LCR) smoothly.",
-        "medium_long_term": "Minimal impact over 3+ months from a single overnight operation; long-term financial health will depend on broader RBI monetary policy, repo rate adjustments, and deposit growth trends.",
-        "second_order_effects": "Reduced pressure on overnight money markets could curb the immediate rise in short-term Certificate of Deposit (CD) yields, slowing the rise in broader wholesale borrowing costs for private banks.",
-        "key_uncertainty": "TMB's specific liquidity position and the degree of its active participation in this specific RBI VRR auction.",
-        "monitor_next": [
-          "RBI Weighted Average Call Rate (WACR) and VRR auction cut-off yields",
-          "Overall banking system liquidity deficit/surplus levels published by RBI",
-          "TMB's quarterly Cost of Funds and Net Interest Margin (NIM) trends",
-          "TMB's Liquidity Coverage Ratio (LCR) disclosures"
-        ]
-      }
+      "why_it_matters": "This reaches the company indirectly via its regulation exposure to RBI. The parts of the business most likely touched are revenue, regulation. Classified as tender.",
+      "ai_analysis": null
     },
     "HDFCBANK": {
       "ticker": "HDFCBANK",
-      "relationship": "DIRECT",
-      "impact_score": 15,
-      "impact_band": "CRITICAL",
-      "direction": "MIXED",
-      "confidence": 0.89,
+      "relationship": "INDIRECT",
+      "impact_score": 4,
+      "impact_band": "LOW",
+      "direction": "UNCERTAIN",
+      "confidence": 0.78,
       "business_impacts": [
         "REVENUE",
-        "REGULATION",
-        "MARGIN",
-        "DEMAND",
-        "DEBT",
-        "BALANCE_SHEET"
+        "REGULATION"
       ],
-      "time_horizon": "IMMEDIATE",
+      "time_horizon": "MEDIUM_TERM",
       "exposures": [
         {
           "exposure_type": "REGULATION",
@@ -134,34 +78,24 @@
           "relationship": "INDIRECT",
           "weight": 2.3,
           "detail": "in headline"
-        },
-        {
-          "exposure_type": "INDUSTRY",
-          "term": "repo rate",
-          "relationship": "SECTOR",
-          "weight": 2.0,
-          "detail": "in headline"
         }
       ],
       "score_reasons": [
-        "+5 Direct company event",
-        "+3 Earnings or guidance",
+        "+2 Indirect but real exposure",
         "+4 Regulatory or legal action",
         "+3 Government policy or tender development",
         "+3 Original regulator announcement",
-        "+2 3 independent sources",
-        "+2 Company appears in the headline",
+        "-2 Weak indirect connection",
         "-6 Scheduled statistical release, not a development"
       ],
       "direction_reasons": [
-        "rate moves hit margins and credit demand in opposite directions"
+        "No clear directional signal in the available text"
       ],
       "confidence_reasons": [
         "best source quality 10/10",
-        "3 independent sources",
         "official confirmation available",
-        "direct relationship",
-        "no quantified financial implication"
+        "indirect relationship",
+        "financial implication is quantified"
       ],
       "watch_next": [
         "bid outcome",
@@ -169,27 +103,8 @@
         "competing bidders",
         "formal order or circular text"
       ],
-      "why_it_matters": "This is news about the company itself. The parts of the business most likely touched are revenue, regulation, margin. Classified as tender.",
-      "ai_analysis": {
-        "provider": "gemini",
-        "model": "gemini-3.5-flash",
-        "revenue_effect": "Unclear in the immediate term, though short-term liquidity support enables HDFC Bank to maintain uninterrupted credit delivery and manage daily balance sheet requirements.",
-        "margin_effect": "Net Interest Margins (NIM) may experience minor temporary pressure or stabilization depending on the auction's cut-off yield compared to HDFC Bank's marginal cost of funds and interbank call rates.",
-        "cost_effect": "Directly impacts short-term borrowing costs, as the VRR window provides access to central bank funds, helping cap reliance on potentially higher-cost interbank call money markets.",
-        "competitive_effect": "Neutral to slightly advantageous, as HDFC Bank's strong low-cost deposit base reduces reliance on central bank liquidity relative to smaller peer banks during tight liquidity periods.",
-        "regulatory_effect": "Standard compliance under RBI's Liquidity Adjustment Facility (LAF) framework, requiring collateralization using eligible government securities.",
-        "short_term": "Provides immediate liquidity management for the next 0-3 months, helping smooth out temporary liquidity tightness and manage short-term cash mismatches.",
-        "medium_long_term": "Minimal direct long-term impact from a single overnight auction, though repeated VRR interventions reflect broader RBI liquidity management that influences systemic credit growth and interest rate cycles.",
-        "second_order_effects": "Stabilization of overnight interbank call money rates and potential easing of short-term money market instrument yields, such as Certificates of Deposit (CDs).",
-        "key_uncertainty": "The final cut-off yield of the VRR auction and the overall persistent scale of systemic liquidity deficit in the Indian banking system.",
-        "monitor_next": [
-          "Cut-off yield and total bid-to-cover ratio in the RBI VRR auction",
-          "Daily systemic liquidity deficit/surplus levels published by the RBI",
-          "Overnight call money market rates and short-term Certificate of Deposit (CD) yields",
-          "HDFC Bank's Net Interest Margin (NIM) trend in upcoming quarterly reporting",
-          "Revisions to HDFC Bank's fixed deposit and repo-linked lending rates"
-        ]
-      }
+      "why_it_matters": "This reaches the company indirectly via its regulation exposure to RBI. The parts of the business most likely touched are revenue, regulation. Classified as tender.",
+      "ai_analysis": null
     }
   },
   "sources": [
@@ -1312,16 +1227,26 @@
       "published": "2026-12-07T10:34:35+00:00",
       "is_official": false,
       "quality": 3
+    },
+    {
+      "title": "RBI to conduct 14-day Variable Rate Repo (VRR) auction under LAF on December 14, 2026",
+      "url": "http://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64189",
+      "source_name": "Reserve Bank of India",
+      "source_domain": "rbi.org.in",
+      "source_type": "regulator",
+      "published": "2026-12-11T19:10:00+00:00",
+      "is_official": true,
+      "quality": 10
     }
   ],
-  "article_count": 112,
+  "article_count": 113,
   "source_count": 4,
   "primary_source": "Reserve Bank of India",
   "cluster_key": "HDFCBANK+TMB|REGULATORY+TENDER|conduct-overnight-rate-rbi-repo-variable",
   "is_international": false,
   "tags": [],
   "first_seen": "2026-11-30T19:33:33.954986+00:00",
-  "last_updated": "2026-12-07T20:15:19.904708+00:00",
+  "last_updated": "2026-12-13T05:23:28.593268+00:00",
   "event_history": [
     {
       "timestamp": "2026-11-30T19:33:33.955074+00:00",
@@ -1397,6 +1322,21 @@
       "timestamp": "2026-12-07T20:15:19.904702+00:00",
       "change": "impact raised",
       "detail": "HDFCBANK 4 -> 15"
+    },
+    {
+      "timestamp": "2026-12-13T05:23:28.593239+00:00",
+      "change": "sources added",
+      "detail": "Reserve Bank of India"
+    },
+    {
+      "timestamp": "2026-12-13T05:23:28.593258+00:00",
+      "change": "direction changed",
+      "detail": "TMB MIXED -> UNCERTAIN"
+    },
+    {
+      "timestamp": "2026-12-13T05:23:28.593264+00:00",
+      "change": "direction changed",
+      "detail": "HDFCBANK MIXED -> UNCERTAIN"
     }
   ],
   "price_reaction": {}
