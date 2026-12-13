@@ -459,43 +459,38 @@
     },
     "ASHOKA": {
       "ticker": "ASHOKA",
-      "relationship": "INDIRECT",
-      "impact_score": 2,
-      "impact_band": "NOISE",
-      "direction": "UNCERTAIN",
-      "confidence": 0.41,
+      "relationship": "INDIRECT_STRONG",
+      "impact_score": 6,
+      "impact_band": "RELEVANT",
+      "direction": "NEGATIVE",
+      "confidence": 0.46,
       "business_impacts": [
         "REVENUE",
-        "CAPACITY"
+        "CAPACITY",
+        "COMPETITION"
       ],
       "time_horizon": "MEDIUM_TERM",
       "exposures": [
         {
-          "exposure_type": "REGULATION",
-          "term": "NSE",
+          "exposure_type": "COMPETITOR",
+          "term": "Kalpataru Projects",
           "relationship": "INDIRECT",
-          "weight": 2.3,
+          "weight": 2.5,
           "detail": "in headline"
-        },
-        {
-          "exposure_type": "GEOGRAPHY",
-          "term": "India",
-          "relationship": "WEAK",
-          "weight": 0.2,
-          "detail": ""
         }
       ],
       "score_reasons": [
-        "+2 Indirect but real exposure",
+        "+3 Close, specific exposure to this company",
         "+2 Order activity at a related company",
+        "+3 Strategically important competitor development",
         "-2 Single unverified source"
       ],
       "direction_reasons": [
-        "No clear directional signal in the available text"
+        "a competitor (Kalpataru Projects) is doing well"
       ],
       "confidence_reasons": [
         "best source quality 3/10",
-        "indirect relationship",
+        "indirect strong relationship",
         "financial implication is quantified"
       ],
       "watch_next": [
@@ -504,7 +499,7 @@
         "realised margin on the order",
         "whether extra capacity is needed"
       ],
-      "why_it_matters": "This reaches the company indirectly via its geography, regulation exposure to NSE, and India. The parts of the business most likely touched are revenue, capacity. Classified as order win.",
+      "why_it_matters": "This reaches the company through a close, specific exposure via its competitor exposure to Kalpataru Projects. The parts of the business most likely touched are revenue, capacity, competition. Classified as order win.",
       "ai_analysis": null
     }
   },
@@ -518,21 +513,41 @@
       "published": "2026-11-28T01:41:00+00:00",
       "is_official": false,
       "quality": 3
+    },
+    {
+      "title": "Kalpataru Projects International wins orders worth ₹2,957 crore",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOTE44R0xqTHdLUWNuei1sQjlIMk1ucTY4d3FNZy1NTXN0V0pwT3VVWHJ4dE1YMVdILW1Qb0xVREZUSXZSLXppX2gtZ0hqZnZLMlVmNEtZc0dnLWdwenc4dXBJYThfemJOZ01HZ2swdXM0R2xKU1FkX3VGTC05NVZmaTdpbnNpblZtM1Z1cWtmMmhfXzgtLVNEcFc0U0d0ZjhoT3VNMUZyME9FX2trLWI1MUtGd05rWWgtUTkw",
+      "source_name": "scanx.trade",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-13T03:03:22+00:00",
+      "is_official": false,
+      "quality": 3
     }
   ],
-  "article_count": 1,
+  "article_count": 2,
   "source_count": 1,
   "primary_source": "Kalkine India",
   "cluster_key": "ASHOKA+COALINDIA+FRESHARA+HDFCBANK+JKIPL+KSOLVES+MSTCLTD+SUPRIYA+TMB+WAAREEENER|ORDER_WIN|international-kec-kec-nse-order-win",
   "is_international": false,
   "tags": [],
   "first_seen": "2026-11-28T15:49:30.240707+00:00",
-  "last_updated": "2026-11-28T15:49:30.240789+00:00",
+  "last_updated": "2026-12-13T21:59:12.553366+00:00",
   "event_history": [
     {
       "timestamp": "2026-11-28T15:49:30.240779+00:00",
       "change": "created",
       "detail": "1 source(s) from 1 domain(s)"
+    },
+    {
+      "timestamp": "2026-12-13T21:59:12.553341+00:00",
+      "change": "sources added",
+      "detail": "scanx.trade"
+    },
+    {
+      "timestamp": "2026-12-13T21:59:12.553362+00:00",
+      "change": "impact raised",
+      "detail": "ASHOKA 2 -> 6"
     }
   ],
   "price_reaction": {}

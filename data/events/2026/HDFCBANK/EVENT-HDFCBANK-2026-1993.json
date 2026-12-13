@@ -53,11 +53,11 @@
     },
     "HDFCBANK": {
       "ticker": "HDFCBANK",
-      "relationship": "SECTOR",
-      "impact_score": 0,
-      "impact_band": "NOISE",
-      "direction": "NEUTRAL",
-      "confidence": 0.28,
+      "relationship": "DIRECT",
+      "impact_score": 5,
+      "impact_band": "RELEVANT",
+      "direction": "UNCERTAIN",
+      "confidence": 0.4,
       "business_impacts": [],
       "time_horizon": "UNKNOWN",
       "exposures": [
@@ -70,22 +70,22 @@
         }
       ],
       "score_reasons": [
-        "+1 Industry-level relevance",
-        "-3 Passing mention without a quantified development",
+        "+5 Direct company event",
+        "+2 Company appears in the headline",
         "-2 Single unverified source"
       ],
       "direction_reasons": [
-        "No company-specific directional signal"
+        "No clear directional signal in the available text"
       ],
       "confidence_reasons": [
         "best source quality 3/10",
-        "sector relationship",
+        "direct relationship",
         "no quantified financial implication"
       ],
       "watch_next": [
         "confirmation from an official or company source"
       ],
-      "why_it_matters": "This is industry-level news rather than company news via its industry exposure to UPI transactions. Classified as other.",
+      "why_it_matters": "This is news about the company itself. Classified as other.",
       "ai_analysis": null
     }
   },
@@ -299,16 +299,26 @@
       "published": "2026-12-09T08:50:46+00:00",
       "is_official": false,
       "quality": 3
+    },
+    {
+      "title": "HDFC Bank to Discontinue SMS Alerts for UPI Transactions up to Rs 500",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNnhDTm1haVZRTjdKTnV0VGRqUUp0NWxEaHJtZXdreElxWFIzR3c1SEdXa3EwbFNKcjN4X0RuRjJKQU5DV3hYVHNpcldzeHV1REtySW83QTlZRy15Nm9XcFdwbjNCNUlOd3RmdHpVTVZEeTBMRGZDQVRhdDlLRk5FVHdzbVBpYWIteUlvMnluM29KbHRKNW9tcURkM0xRdDRKc1JsSGpFYnAxOUE",
+      "source_name": "The Live Nagpur",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-13T14:01:41+00:00",
+      "is_official": false,
+      "quality": 3
     }
   ],
-  "article_count": 21,
+  "article_count": 22,
   "source_count": 2,
   "primary_source": "Livemint Companies",
   "cluster_key": "HDFCBANK+TMB|OTHER|alerts-bank-hdfc-payments-sms-upi",
   "is_international": false,
   "tags": [],
   "first_seen": "2026-11-27T16:56:30.637320+00:00",
-  "last_updated": "2026-12-09T21:32:24.917900+00:00",
+  "last_updated": "2026-12-13T21:59:36.476975+00:00",
   "event_history": [
     {
       "timestamp": "2026-11-27T16:56:30.637398+00:00",
@@ -389,6 +399,16 @@
       "timestamp": "2026-12-09T21:32:24.917896+00:00",
       "change": "direction changed",
       "detail": "HDFCBANK UNCERTAIN -> NEUTRAL"
+    },
+    {
+      "timestamp": "2026-12-13T21:59:36.476947+00:00",
+      "change": "sources added",
+      "detail": "The Live Nagpur"
+    },
+    {
+      "timestamp": "2026-12-13T21:59:36.476971+00:00",
+      "change": "impact raised",
+      "detail": "HDFCBANK 0 -> 5"
     }
   ],
   "price_reaction": {}

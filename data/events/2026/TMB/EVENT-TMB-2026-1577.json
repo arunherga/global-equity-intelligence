@@ -11,13 +11,11 @@
     "TMB": {
       "ticker": "TMB",
       "relationship": "INDIRECT",
-      "impact_score": 0,
-      "impact_band": "NOISE",
+      "impact_score": 3,
+      "impact_band": "LOW",
       "direction": "UNCERTAIN",
-      "confidence": 0.2,
+      "confidence": 0.41,
       "business_impacts": [
-        "REVENUE",
-        "DEMAND",
         "PRICING",
         "INPUT_COST"
       ],
@@ -33,9 +31,7 @@
       ],
       "score_reasons": [
         "+2 Indirect but real exposure",
-        "+2 Earnings or guidance at a related company",
-        "+2 Movement in a relevant commodity",
-        "-4 Opinion, preview or stock-tip piece",
+        "+3 Price shock in a commodity this company is exposed to",
         "-2 Single unverified source"
       ],
       "direction_reasons": [
@@ -44,16 +40,15 @@
       "confidence_reasons": [
         "best source quality 3/10",
         "indirect relationship",
-        "no quantified financial implication",
-        "opinion piece"
+        "financial implication is quantified"
       ],
       "watch_next": [
-        "assumptions behind the guidance",
-        "execution track record",
         "whether the price move persists",
-        "contract repricing lag"
+        "contract repricing lag",
+        "inventory position",
+        "hedging disclosure"
       ],
-      "why_it_matters": "This reaches the company indirectly via its commodity exposure to gold prices. The parts of the business most likely touched are revenue, demand, pricing. Classified as guidance.",
+      "why_it_matters": "This reaches the company indirectly via its commodity exposure to gold prices. The parts of the business most likely touched are pricing, input cost. Classified as commodity.",
       "ai_analysis": null
     }
   },
@@ -67,21 +62,41 @@
       "published": "2026-11-22T11:13:26+00:00",
       "is_official": false,
       "quality": 3
+    },
+    {
+      "title": "Gold prices fell sharply in 2026. Will they recover in 2027?",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPUXRueS1WejduVU9Xcy0zWFRKaG9RNUZaSzBzRnUwMU5Cc195eVZQXzBzSEVCUGlpOHluMW9tSzAxM243UkNweEdjeDdWVnRpUnBLZW9MRWc5ZU5MbFRRb1ZhbTl6THJEd2ZSVnlQNjVNUHRmLWNNUnFWQ0dkTTYwSnpqSmxIU1YxVk1Fd2N6TGE5VVh5MmkyRXRIQllZbFVMUUVPVnQ0c1l5cUZxekUybTE4SzBjM0R1eXhpckRR",
+      "source_name": "Euronews.com",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-13T06:16:56+00:00",
+      "is_official": false,
+      "quality": 3
     }
   ],
-  "article_count": 1,
+  "article_count": 2,
   "source_count": 1,
   "primary_source": "TradingKey",
   "cluster_key": "TMB|COMMODITY+GUIDANCE|2027-continue-fall-gold-gold-price",
   "is_international": false,
   "tags": [],
   "first_seen": "2026-11-22T14:52:48.323927+00:00",
-  "last_updated": "2026-11-22T14:52:48.324028+00:00",
+  "last_updated": "2026-12-13T21:59:17.380296+00:00",
   "event_history": [
     {
       "timestamp": "2026-11-22T14:52:48.324018+00:00",
       "change": "created",
       "detail": "1 source(s) from 1 domain(s)"
+    },
+    {
+      "timestamp": "2026-12-13T21:59:17.380273+00:00",
+      "change": "sources added",
+      "detail": "Euronews.com"
+    },
+    {
+      "timestamp": "2026-12-13T21:59:17.380291+00:00",
+      "change": "impact raised",
+      "detail": "TMB 0 -> 3"
     }
   ],
   "price_reaction": {}
