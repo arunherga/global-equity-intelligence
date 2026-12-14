@@ -12,20 +12,11 @@
       "relationship": "INDIRECT",
       "impact_score": 0,
       "impact_band": "NOISE",
-      "direction": "POSITIVE",
+      "direction": "UNCERTAIN",
       "confidence": 0.41,
-      "business_impacts": [
-        "COMPETITION"
-      ],
+      "business_impacts": [],
       "time_horizon": "UNKNOWN",
       "exposures": [
-        {
-          "exposure_type": "COMPETITOR",
-          "term": "HDFC Bank",
-          "relationship": "INDIRECT",
-          "weight": 2.5,
-          "detail": "in headline"
-        },
         {
           "exposure_type": "REGULATION",
           "term": "IRDAI",
@@ -36,10 +27,11 @@
       ],
       "score_reasons": [
         "+2 Indirect but real exposure",
+        "-2 Weak indirect connection",
         "-2 Single unverified source"
       ],
       "direction_reasons": [
-        "a competitor (HDFC Bank) is under pressure"
+        "No clear directional signal in the available text"
       ],
       "confidence_reasons": [
         "best source quality 3/10",
@@ -47,9 +39,9 @@
         "financial implication is quantified"
       ],
       "watch_next": [
-        "HDFC Bank's follow-up announcements"
+        "confirmation from an official or company source"
       ],
-      "why_it_matters": "This reaches the company indirectly via its competitor, regulation exposure to HDFC Bank, and IRDAI. The parts of the business most likely touched are competition. Classified as other.",
+      "why_it_matters": "This reaches the company indirectly via its regulation exposure to IRDAI. Classified as other.",
       "ai_analysis": null
     },
     "HDFCBANK": {
@@ -177,16 +169,26 @@
       "published": "2026-12-13T08:22:59+00:00",
       "is_official": false,
       "quality": 3
+    },
+    {
+      "title": "IRDAI Fines HDFC Ergo ₹2 Crore, Orders Refund of Excess Pre…",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPSWdkckJ5TTVJYklobFpwcm80UmR5UmZKdVRlb2duQ1UxejQzbExrejRHelNQZUY2TlNIMFY0akRtWWE3MDliNmE5TGJSVU9VN2xOdXNJeU1Fc3BGc01MWFpHcGY4NWNXYjJaOW9WbXlnR3FCQ2NqWGltMVhFeHZSZmZPWXFUc19WZTZiRlZCZTd4TXp4SGVCQ1MyN1A3c2wtd2w3VFRTM2pYWXNfQm5FcTc0b1BQN0NyS3h1MUx2UklTejRuWEE",
+      "source_name": "Gujarat Samachar",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-13T11:16:06+00:00",
+      "is_official": false,
+      "quality": 3
     }
   ],
-  "article_count": 8,
+  "article_count": 9,
   "source_count": 1,
   "primary_source": "TaxGuru",
   "cluster_key": "HDFCBANK+TMB|OTHER|ergo-hdfc-irdai-order-penalises-rs.",
   "is_international": false,
   "tags": [],
   "first_seen": "2026-12-12T22:29:40.184947+00:00",
-  "last_updated": "2026-12-13T21:59:23.145401+00:00",
+  "last_updated": "2026-12-14T04:32:35.652586+00:00",
   "event_history": [
     {
       "timestamp": "2026-12-12T22:29:40.185028+00:00",
@@ -212,6 +214,16 @@
       "timestamp": "2026-12-13T21:59:23.145397+00:00",
       "change": "impact raised",
       "detail": "HDFCBANK 1 -> 5"
+    },
+    {
+      "timestamp": "2026-12-14T04:32:35.652559+00:00",
+      "change": "sources added",
+      "detail": "Gujarat Samachar"
+    },
+    {
+      "timestamp": "2026-12-14T04:32:35.652576+00:00",
+      "change": "direction changed",
+      "detail": "TMB POSITIVE -> UNCERTAIN"
     }
   ],
   "price_reaction": {}

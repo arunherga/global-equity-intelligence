@@ -12,7 +12,7 @@
       "relationship": "INDIRECT",
       "impact_score": 0,
       "impact_band": "NOISE",
-      "direction": "NEGATIVE",
+      "direction": "UNCERTAIN",
       "confidence": 0.3,
       "business_impacts": [
         "COMPETITION"
@@ -25,6 +25,13 @@
           "relationship": "INDIRECT",
           "weight": 2.5,
           "detail": "in headline"
+        },
+        {
+          "exposure_type": "COMPETITOR",
+          "term": "ICICI Bank",
+          "relationship": "INDIRECT",
+          "weight": 2.5,
+          "detail": "in headline"
         }
       ],
       "score_reasons": [
@@ -32,7 +39,7 @@
         "-2 Single unverified source"
       ],
       "direction_reasons": [
-        "a competitor (HDFC Bank) is doing well"
+        "No clear directional signal in the available text"
       ],
       "confidence_reasons": [
         "best source quality 3/10",
@@ -40,9 +47,10 @@
         "no quantified financial implication"
       ],
       "watch_next": [
-        "HDFC Bank's follow-up announcements"
+        "HDFC Bank's follow-up announcements",
+        "ICICI Bank's follow-up announcements"
       ],
-      "why_it_matters": "This reaches the company indirectly via its competitor exposure to HDFC Bank. The parts of the business most likely touched are competition. Classified as other.",
+      "why_it_matters": "This reaches the company indirectly via its competitor exposure to HDFC Bank, and ICICI Bank. The parts of the business most likely touched are competition. Classified as other.",
       "ai_analysis": null
     },
     "HDFCBANK": {
@@ -95,16 +103,26 @@
       "published": "2026-11-28T11:43:07+00:00",
       "is_official": false,
       "quality": 3
+    },
+    {
+      "title": "HDFC Bank, ICICI Bank, Canara Bank SMS alert rules to change from January 2027: What customers need to know",
+      "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQVDN6VXdlbkdVS2NHajY2ajBRMjYzNFdmRDJFQlhxWmlPMHJRSVVDLTBBT0dEc3c5X2I3RmhpVFRWV2t2ZUhVQmEwVkM2YnlWdjIyMWw1ZWIwVVI0MFhiQnFwWjJjRFVtZ1VBOUlJclpidlc0cGhvUnM4VTBSOHNlY0dhRFJ1LWpMZ01YcjhJeGRHTWRVSmg3eUVBd2VMQlpWcW1TVnhGMVkwXzRrQkdEWjhEM1Z6VW9yVFRKY2JuUkdTRVpPSVJwdUVSNmgxVzhOQzdHbklnNG5YWGZ1YjluUHVvbi1LTnUySUpwTWZLSmFkZnRNTktxSUppUkc1SDNxUE5SUVBXVkFERzYwdDZV0gGUAkFVX3lxTE1FZlVrdE1xbzRTNDlPUFVkcEVQSnpKNFN3cjh6S2txUkJ5Si1GUjRJZmkyRTVCaUVxOGN6ajlZU1hYRTgzclhCYlE3YVc2eGtrclpoTjNDOEZRbFBwY3VVRmxBdFlydFN2dlVON2RlNEdmdzU3aDl1MF9MSjc2OXFnSjk4RkdFc3RoUlFIdTJPd2ZNY2FOaWEzMXVuMmRyVllrc3ZoQTFXT2EzNVU5LWdTTHJnamxsbmloUllCTWpuLUVhSmViOV9GN1NFTkNCeFlzcFlWTHJnZFgyMVNHSkh3WjRIT3FxQ3REUTVJYnRsYmdBZ01IeHI0S21EMXZEQ3ZncnJVLTYyOVJGbnJpaTluN3NiaQ",
+      "source_name": "Business Today",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-13T22:30:11+00:00",
+      "is_official": false,
+      "quality": 3
     }
   ],
-  "article_count": 2,
+  "article_count": 3,
   "source_count": 1,
   "primary_source": "Times Bull",
   "cluster_key": "HDFCBANK+TMB|OTHER|bank-beware-customers-hdfc-service-stop",
   "is_international": false,
   "tags": [],
   "first_seen": "2026-11-28T15:50:18.331631+00:00",
-  "last_updated": "2026-11-28T15:57:43.744840+00:00",
+  "last_updated": "2026-12-14T04:32:42.944542+00:00",
   "event_history": [
     {
       "timestamp": "2026-11-28T15:50:18.331706+00:00",
@@ -120,6 +138,16 @@
       "timestamp": "2026-11-28T15:57:43.744833+00:00",
       "change": "direction changed",
       "detail": "TMB UNCERTAIN -> NEGATIVE"
+    },
+    {
+      "timestamp": "2026-12-14T04:32:42.944521+00:00",
+      "change": "sources added",
+      "detail": "Business Today"
+    },
+    {
+      "timestamp": "2026-12-14T04:32:42.944537+00:00",
+      "change": "direction changed",
+      "detail": "TMB NEGATIVE -> UNCERTAIN"
     }
   ],
   "price_reaction": {}

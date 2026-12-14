@@ -4,59 +4,23 @@
   "summary": "Brent crude trades at $90.85 and WTI at $82.37, while MCX crude oil futures gain up to 0.54% amid escalating tensions in West Asia.",
   "event_date": "2026-12-09",
   "event_types": [
-    "OTHER"
+    "OTHER",
+    "COMMODITY"
   ],
   "stocks": {
     "RAVEL": {
       "ticker": "RAVEL",
-      "relationship": "INDIRECT",
-      "impact_score": 1,
-      "impact_band": "NOISE",
+      "relationship": "INDIRECT_STRONG",
+      "impact_score": 8,
+      "impact_band": "HIGH",
       "direction": "NEGATIVE",
-      "confidence": 0.55,
+      "confidence": 0.48,
       "business_impacts": [
-        "INPUT_COST"
-      ],
-      "time_horizon": "UNKNOWN",
-      "exposures": [
-        {
-          "exposure_type": "COMMODITY",
-          "term": "crude oil",
-          "relationship": "INDIRECT",
-          "weight": 3.0,
-          "detail": "input commodity; in headline"
-        }
-      ],
-      "score_reasons": [
-        "+2 Indirect but real exposure",
-        "-1 Single source, unconfirmed"
-      ],
-      "direction_reasons": [
-        "crude oil is an input cost and is moving up"
-      ],
-      "confidence_reasons": [
-        "best source quality 7/10",
-        "indirect relationship",
-        "financial implication is quantified"
-      ],
-      "watch_next": [
-        "crude oil over the next few weeks"
-      ],
-      "why_it_matters": "This reaches the company indirectly via its commodity exposure to crude oil. The parts of the business most likely touched are input cost. Classified as other.",
-      "ai_analysis": null
-    },
-    "SUPRIYA": {
-      "ticker": "SUPRIYA",
-      "relationship": "INDIRECT",
-      "impact_score": 3,
-      "impact_band": "LOW",
-      "direction": "NEGATIVE",
-      "confidence": 0.55,
-      "business_impacts": [
+        "PRICING",
         "INPUT_COST",
         "EXPORTS"
       ],
-      "time_horizon": "UNKNOWN",
+      "time_horizon": "SHORT_TERM",
       "exposures": [
         {
           "exposure_type": "COMMODITY",
@@ -67,14 +31,16 @@
         },
         {
           "exposure_type": "GEOGRAPHY",
-          "term": "Asia",
+          "term": "Middle East",
           "relationship": "WEAK",
-          "weight": 0.2,
-          "detail": ""
+          "weight": 0.8,
+          "detail": "export market"
         }
       ],
       "score_reasons": [
-        "+2 Indirect but real exposure",
+        "+3 Close, specific exposure to this company",
+        "+2 Movement in a relevant commodity",
+        "+2 International market development",
         "+2 Names a key geography for this company",
         "-1 Single source, unconfirmed"
       ],
@@ -83,13 +49,69 @@
       ],
       "confidence_reasons": [
         "best source quality 7/10",
-        "indirect relationship",
-        "financial implication is quantified"
+        "indirect strong relationship",
+        "no quantified financial implication"
       ],
       "watch_next": [
-        "crude oil over the next few weeks"
+        "whether the price move persists",
+        "contract repricing lag",
+        "inventory position",
+        "hedging disclosure"
       ],
-      "why_it_matters": "This reaches the company indirectly via its commodity, geography exposure to crude oil, and Asia. The parts of the business most likely touched are input cost, exports. Classified as other.",
+      "why_it_matters": "This reaches the company through a close, specific exposure via its commodity, geography exposure to crude oil, and Middle East. The parts of the business most likely touched are pricing, input cost, exports. Classified as commodity.",
+      "ai_analysis": null
+    },
+    "SUPRIYA": {
+      "ticker": "SUPRIYA",
+      "relationship": "INDIRECT_STRONG",
+      "impact_score": 8,
+      "impact_band": "HIGH",
+      "direction": "NEGATIVE",
+      "confidence": 0.48,
+      "business_impacts": [
+        "PRICING",
+        "INPUT_COST",
+        "EXPORTS"
+      ],
+      "time_horizon": "SHORT_TERM",
+      "exposures": [
+        {
+          "exposure_type": "COMMODITY",
+          "term": "crude oil",
+          "relationship": "INDIRECT",
+          "weight": 3.0,
+          "detail": "input commodity; in headline"
+        },
+        {
+          "exposure_type": "GEOGRAPHY",
+          "term": "Middle East",
+          "relationship": "WEAK",
+          "weight": 0.8,
+          "detail": "export market"
+        }
+      ],
+      "score_reasons": [
+        "+3 Close, specific exposure to this company",
+        "+2 Movement in a relevant commodity",
+        "+2 International market development",
+        "+2 Names a key geography for this company",
+        "-1 Single source, unconfirmed"
+      ],
+      "direction_reasons": [
+        "crude oil is an input cost and is moving up"
+      ],
+      "confidence_reasons": [
+        "best source quality 7/10",
+        "indirect strong relationship",
+        "no quantified financial implication"
+      ],
+      "watch_next": [
+        "whether the price move persists",
+        "contract repricing lag",
+        "inventory position",
+        "hedging disclosure"
+      ],
+      "why_it_matters": "This reaches the company through a close, specific exposure via its commodity, geography exposure to crude oil, and Middle East. The parts of the business most likely touched are pricing, input cost, exports. Classified as commodity.",
       "ai_analysis": null
     }
   },
@@ -103,21 +125,51 @@
       "published": "2026-12-09T04:40:45+00:00",
       "is_official": false,
       "quality": 7
+    },
+    {
+      "title": "Crude oil prices rise as reports of attacks on Saudi energy targets emerge",
+      "url": "https://www.thehindubusinessline.com/markets/commodities/crude-oil-prices-rise-as-reports-of-attacks-on-saudi-energy-targets-emerge/article71812764.ece",
+      "source_name": "The Hindu BusinessLine Markets",
+      "source_domain": "thehindubusinessline.com",
+      "source_type": "established_newspaper",
+      "published": "2026-12-14T04:15:06+00:00",
+      "is_official": false,
+      "quality": 7
     }
   ],
-  "article_count": 1,
+  "article_count": 2,
   "source_count": 1,
   "primary_source": "The Hindu BusinessLine Markets",
   "cluster_key": "RAVEL+SUPRIYA|OTHER|continued-crude-edge-oil-price-rise",
-  "is_international": false,
+  "is_international": true,
   "tags": [],
   "first_seen": "2026-12-09T21:22:02.727740+00:00",
-  "last_updated": "2026-12-09T21:22:02.727805+00:00",
+  "last_updated": "2026-12-14T04:32:31.258438+00:00",
   "event_history": [
     {
       "timestamp": "2026-12-09T21:22:02.727795+00:00",
       "change": "created",
       "detail": "1 source(s) from 1 domain(s)"
+    },
+    {
+      "timestamp": "2026-12-14T04:32:31.258404+00:00",
+      "change": "sources added",
+      "detail": "The Hindu BusinessLine Markets"
+    },
+    {
+      "timestamp": "2026-12-14T04:32:31.258423+00:00",
+      "change": "categories added",
+      "detail": "COMMODITY"
+    },
+    {
+      "timestamp": "2026-12-14T04:32:31.258430+00:00",
+      "change": "impact raised",
+      "detail": "RAVEL 1 -> 8"
+    },
+    {
+      "timestamp": "2026-12-14T04:32:31.258434+00:00",
+      "change": "impact raised",
+      "detail": "SUPRIYA 3 -> 8"
     }
   ],
   "price_reaction": {}

@@ -4,50 +4,62 @@
   "summary": "30 per cent gold price slump forces borrowers to pay up fast DT Next",
   "event_date": "2026-11-27",
   "event_types": [
-    "COMMODITY"
+    "COMMODITY",
+    "TENDER",
+    "INDUSTRY_DEMAND"
   ],
   "stocks": {
     "TMB": {
       "ticker": "TMB",
-      "relationship": "INDIRECT",
-      "impact_score": 3,
+      "relationship": "SECTOR",
+      "impact_score": 4,
       "impact_band": "LOW",
-      "direction": "UNCERTAIN",
-      "confidence": 0.41,
+      "direction": "NEUTRAL",
+      "confidence": 0.39,
       "business_impacts": [
+        "REVENUE",
         "PRICING",
-        "INPUT_COST"
+        "INPUT_COST",
+        "DEMAND"
       ],
       "time_horizon": "SHORT_TERM",
       "exposures": [
         {
-          "exposure_type": "COMMODITY",
-          "term": "gold prices",
-          "relationship": "INDIRECT",
-          "weight": 2.5,
-          "detail": "throughput commodity; in headline"
+          "exposure_type": "PRODUCT",
+          "term": "gold loans",
+          "relationship": "SECTOR",
+          "weight": 1.7,
+          "detail": "in headline"
+        },
+        {
+          "exposure_type": "GEOGRAPHY",
+          "term": "India",
+          "relationship": "WEAK",
+          "weight": 0.2,
+          "detail": ""
         }
       ],
       "score_reasons": [
-        "+2 Indirect but real exposure",
-        "+3 Price shock in a commodity this company is exposed to",
+        "+1 Industry-level relevance",
+        "+3 Government policy or tender development",
+        "+2 Major industry-level development",
         "-2 Single unverified source"
       ],
       "direction_reasons": [
-        "gold prices is handled rather than bought or sold; volume matters more than price"
+        "No company-specific directional signal"
       ],
       "confidence_reasons": [
         "best source quality 3/10",
-        "indirect relationship",
+        "sector relationship",
         "financial implication is quantified"
       ],
       "watch_next": [
-        "whether the price move persists",
-        "contract repricing lag",
-        "inventory position",
-        "hedging disclosure"
+        "bid outcome",
+        "order value",
+        "competing bidders",
+        "whether the price move persists"
       ],
-      "why_it_matters": "This reaches the company indirectly via its commodity exposure to gold prices. The parts of the business most likely touched are pricing, input cost. Classified as commodity.",
+      "why_it_matters": "This is industry-level news rather than company news via its geography, product exposure to gold loans, and India. The parts of the business most likely touched are revenue, pricing, input cost. Classified as tender.",
       "ai_analysis": null
     }
   },
@@ -81,16 +93,26 @@
       "published": "2026-12-05T09:30:18+00:00",
       "is_official": false,
       "quality": 3
+    },
+    {
+      "title": "Gold loan lenders step up recoveries as prices fall 35% from January peak; borrowers face demands for extra jewellery or partial repayment, with auctions lined up for December and January",
+      "url": "https://news.google.com/rss/articles/CBMihANBVV95cUxPc3RqWUVOQ3dLd05aTkVwcVFEM2JrR0g2bGZmbGNvOWlkLWZERFdTT05GQ05HSi1QNF92dVNUVlBERmZDS3ZOdlY5b0dKeEpOci00aDRVZGszamZDdGZCc3pBQkMxb2VlYlo1SXdGSjZvNmlzTTVRckd6b2hNNThtMWR3b2VrbUlVOUhza3Z5ODdMa0NRazBKWmVUbF9FU2FNYzBhSFd5a09oN2JNNVA5aGplUV9INFlfLUhsT1B0NS15VjNRUFM3dElDS196ZTlQaDYzSVljU19jM3JuUVJjWVpBQXVCUUlVZzhKZEZrRmRCTjVoaHlmd3Y5NjRxb3hIdVFEaVc5LVg0bjd3WThnbW1yRzJwd254eHRFcVJMUGp5Yk9GcFJzZGY1YkUtLXhkbkhoUWh5YnZkZVBfR1JaV3NENnBXaXlka1dCZ0ZEQWpIdllSWG03NkszZWpqR3RzdlFlODI0OXZjYjZIT25mYlNLcXQ3QUR3TlpKNlBzaWtVd3Bk",
+      "source_name": "The Times of India",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-14T01:31:00+00:00",
+      "is_official": false,
+      "quality": 3
     }
   ],
-  "article_count": 3,
+  "article_count": 4,
   "source_count": 1,
   "primary_source": "DT Next",
   "cluster_key": "TMB|COMMODITY|borrowers-fall-forces-gold-pay-price",
   "is_international": false,
   "tags": [],
   "first_seen": "2026-11-27T16:57:34.395087+00:00",
-  "last_updated": "2026-12-05T21:29:44.380061+00:00",
+  "last_updated": "2026-12-14T04:32:50.867291+00:00",
   "event_history": [
     {
       "timestamp": "2026-11-27T16:57:34.395146+00:00",
@@ -106,6 +128,21 @@
       "timestamp": "2026-12-05T21:29:44.380043+00:00",
       "change": "sources added",
       "detail": "Bhaskar English"
+    },
+    {
+      "timestamp": "2026-12-14T04:32:50.867266+00:00",
+      "change": "sources added",
+      "detail": "The Times of India"
+    },
+    {
+      "timestamp": "2026-12-14T04:32:50.867282+00:00",
+      "change": "categories added",
+      "detail": "TENDER, INDUSTRY_DEMAND"
+    },
+    {
+      "timestamp": "2026-12-14T04:32:50.867287+00:00",
+      "change": "impact raised",
+      "detail": "TMB 3 -> 4"
     }
   ],
   "price_reaction": {}
