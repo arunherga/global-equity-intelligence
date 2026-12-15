@@ -10,10 +10,10 @@
     "WAAREEENER": {
       "ticker": "WAAREEENER",
       "relationship": "INDIRECT",
-      "impact_score": 0,
+      "impact_score": 1,
       "impact_band": "NOISE",
       "direction": "UNCERTAIN",
-      "confidence": 0.3,
+      "confidence": 0.41,
       "business_impacts": [],
       "time_horizon": "UNKNOWN",
       "exposures": [
@@ -23,25 +23,68 @@
           "relationship": "INDIRECT",
           "weight": 2.3,
           "detail": "in headline"
+        },
+        {
+          "exposure_type": "REGULATION",
+          "term": "Ministry of Power",
+          "relationship": "INDIRECT",
+          "weight": 1.8,
+          "detail": ""
         }
       ],
       "score_reasons": [
         "+2 Indirect but real exposure",
-        "-2 Weak indirect connection",
-        "-2 Single unverified source"
+        "-1 Single source, unconfirmed"
       ],
       "direction_reasons": [
         "No clear directional signal in the available text"
       ],
       "confidence_reasons": [
-        "best source quality 3/10",
+        "best source quality 6/10",
         "indirect relationship",
         "no quantified financial implication"
       ],
       "watch_next": [
         "confirmation from an official or company source"
       ],
-      "why_it_matters": "This reaches the company indirectly via its regulation exposure to CERC. Classified as other.",
+      "why_it_matters": "This reaches the company indirectly via its regulation exposure to CERC, and Ministry of Power. Classified as other.",
+      "ai_analysis": null
+    },
+    "COALINDIA": {
+      "ticker": "COALINDIA",
+      "relationship": "INDIRECT",
+      "impact_score": 0,
+      "impact_band": "NOISE",
+      "direction": "UNCERTAIN",
+      "confidence": 0.41,
+      "business_impacts": [],
+      "time_horizon": "UNKNOWN",
+      "exposures": [
+        {
+          "exposure_type": "REGULATION",
+          "term": "Ministry of Power",
+          "relationship": "INDIRECT",
+          "weight": 1.8,
+          "detail": ""
+        }
+      ],
+      "score_reasons": [
+        "+2 Indirect but real exposure",
+        "-2 Weak indirect connection",
+        "-1 Single source, unconfirmed"
+      ],
+      "direction_reasons": [
+        "No clear directional signal in the available text"
+      ],
+      "confidence_reasons": [
+        "best source quality 6/10",
+        "indirect relationship",
+        "no quantified financial implication"
+      ],
+      "watch_next": [
+        "confirmation from an official or company source"
+      ],
+      "why_it_matters": "This reaches the company indirectly via its regulation exposure to Ministry of Power. Classified as other.",
       "ai_analysis": null
     }
   },
@@ -55,21 +98,46 @@
       "published": "2026-12-11T09:32:01+00:00",
       "is_official": false,
       "quality": 3
+    },
+    {
+      "title": "CERC Approves Revision of Hindustan Power Exchange’s Green Energy Contracts",
+      "url": "https://www.mercomindia.com/cerc-approves-revision-of-hindustan-power-exchanges-green-energy-contracts",
+      "source_name": "Mercom India",
+      "source_domain": "mercomindia.com",
+      "source_type": "specialized_trade_publication",
+      "published": "2026-12-15T14:35:31+00:00",
+      "is_official": false,
+      "quality": 6
     }
   ],
-  "article_count": 1,
-  "source_count": 1,
+  "article_count": 2,
+  "source_count": 2,
   "primary_source": "Saur Energy",
   "cluster_key": "WAAREEENER|OTHER|contract-following-green-hpx-power-restructure",
   "is_international": false,
   "tags": [],
   "first_seen": "2026-12-11T23:51:43.430737+00:00",
-  "last_updated": "2026-12-11T23:51:43.430810+00:00",
+  "last_updated": "2026-12-15T11:14:48.967737+00:00",
   "event_history": [
     {
       "timestamp": "2026-12-11T23:51:43.430799+00:00",
       "change": "created",
       "detail": "1 source(s) from 1 domain(s)"
+    },
+    {
+      "timestamp": "2026-12-15T11:14:48.967710+00:00",
+      "change": "sources added",
+      "detail": "Mercom India"
+    },
+    {
+      "timestamp": "2026-12-15T11:14:48.967729+00:00",
+      "change": "impact raised",
+      "detail": "WAAREEENER 0 -> 1"
+    },
+    {
+      "timestamp": "2026-12-15T11:14:48.967734+00:00",
+      "change": "stock added",
+      "detail": "COALINDIA (INDIRECT)"
     }
   ],
   "price_reaction": {}

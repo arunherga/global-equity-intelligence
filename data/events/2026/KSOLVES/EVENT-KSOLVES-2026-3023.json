@@ -10,22 +10,16 @@
     "KSOLVES": {
       "ticker": "KSOLVES",
       "relationship": "INDIRECT",
-      "impact_score": 0,
-      "impact_band": "NOISE",
+      "impact_score": 4,
+      "impact_band": "LOW",
       "direction": "UNCERTAIN",
       "confidence": 0.3,
       "business_impacts": [
-        "SUPPLY"
+        "SUPPLY",
+        "EXPORTS"
       ],
       "time_horizon": "UNKNOWN",
       "exposures": [
-        {
-          "exposure_type": "SUPPLIER",
-          "term": "AWS",
-          "relationship": "INDIRECT",
-          "weight": 2.5,
-          "detail": "in headline"
-        },
         {
           "exposure_type": "SUPPLIER",
           "term": "Salesforce",
@@ -39,10 +33,19 @@
           "relationship": "SECTOR",
           "weight": 0.9,
           "detail": "in headline"
+        },
+        {
+          "exposure_type": "GEOGRAPHY",
+          "term": "Australia",
+          "relationship": "WEAK",
+          "weight": 0.8,
+          "detail": "export market"
         }
       ],
       "score_reasons": [
         "+2 Indirect but real exposure",
+        "+2 International market development",
+        "+2 Names a key geography for this company",
         "-2 Single unverified source"
       ],
       "direction_reasons": [
@@ -54,10 +57,9 @@
         "no quantified financial implication"
       ],
       "watch_next": [
-        "supply terms from AWS",
         "supply terms from Salesforce"
       ],
-      "why_it_matters": "This reaches the company indirectly via its supplier exposure to AWS, and Salesforce. The parts of the business most likely touched are supply. Classified as other.",
+      "why_it_matters": "This reaches the company indirectly via its supplier, technology exposure to Salesforce, and Salesforce. The parts of the business most likely touched are supply, exports. Classified as other.",
       "ai_analysis": null
     }
   },
@@ -71,21 +73,41 @@
       "published": "2026-11-23T22:39:07+00:00",
       "is_official": false,
       "quality": 3
+    },
+    {
+      "title": "Salesforce & OpenAI launch ChatGPTforce for businesses",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQcVJhSGFObUJqVEFPaERsTHpPaWphaXpSUlgwSmhCdmJqNXhvaUhlbjRzbkhRSGI4Q1UzLWNyQlBNenBmOUFyMVRFcmdNdXA5NnFYWF9tUndwaEFZaGtJQXVuN3QzZ2tEMTRWQk1kRWE4THE4dWVoeExNZHlScjM0R3g4cFgwc19Wc2VEWTNR",
+      "source_name": "ChannelLife Australia",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-14T21:50:00+00:00",
+      "is_official": false,
+      "quality": 3
     }
   ],
-  "article_count": 1,
+  "article_count": 2,
   "source_count": 1,
   "primary_source": "GeekWire",
   "cluster_key": "KSOLVES|OTHER|aws-exec-moves-nabs-salesforce-tech",
-  "is_international": false,
+  "is_international": true,
   "tags": [],
   "first_seen": "2026-11-24T01:58:40.038872+00:00",
-  "last_updated": "2026-11-24T01:58:40.038943+00:00",
+  "last_updated": "2026-12-15T11:15:39.942563+00:00",
   "event_history": [
     {
       "timestamp": "2026-11-24T01:58:40.038937+00:00",
       "change": "created",
       "detail": "1 source(s) from 1 domain(s)"
+    },
+    {
+      "timestamp": "2026-12-15T11:15:39.942545+00:00",
+      "change": "sources added",
+      "detail": "ChannelLife Australia"
+    },
+    {
+      "timestamp": "2026-12-15T11:15:39.942560+00:00",
+      "change": "impact raised",
+      "detail": "KSOLVES 0 -> 4"
     }
   ],
   "price_reaction": {}

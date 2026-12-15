@@ -5,21 +5,23 @@
   "event_date": "2026-12-09",
   "event_types": [
     "TENDER",
-    "ORDER_WIN"
+    "ORDER_WIN",
+    "TECHNOLOGY"
   ],
   "stocks": {
     "WAAREEENER": {
       "ticker": "WAAREEENER",
       "relationship": "SECTOR",
-      "impact_score": 0,
-      "impact_band": "NOISE",
-      "direction": "NEUTRAL",
-      "confidence": 0.38,
+      "impact_score": 5,
+      "impact_band": "RELEVANT",
+      "direction": "UNCERTAIN",
+      "confidence": 0.49,
       "business_impacts": [
         "REVENUE",
-        "CAPACITY"
+        "PRODUCT",
+        "COMPETITION"
       ],
-      "time_horizon": "MEDIUM_TERM",
+      "time_horizon": "LONG_TERM",
       "exposures": [
         {
           "exposure_type": "INDUSTRY",
@@ -27,42 +29,28 @@
           "relationship": "SECTOR",
           "weight": 2.0,
           "detail": "in headline"
-        },
-        {
-          "exposure_type": "PRODUCT",
-          "term": "solar modules",
-          "relationship": "SECTOR",
-          "weight": 1.2,
-          "detail": ""
-        },
-        {
-          "exposure_type": "PRODUCT",
-          "term": "inverters",
-          "relationship": "SECTOR",
-          "weight": 0.9,
-          "detail": ""
         }
       ],
       "score_reasons": [
         "+1 Industry-level relevance",
-        "-3 Passing mention without a quantified development",
+        "+3 Government policy or tender development",
+        "+2 Major industry-level development",
         "-1 Single source, unconfirmed"
       ],
       "direction_reasons": [
-        "No company-specific directional signal"
+        "TECHNOLOGY cuts both ways — growth against capital, cost or execution risk"
       ],
       "confidence_reasons": [
         "best source quality 6/10",
         "sector relationship",
-        "no quantified financial implication"
+        "financial implication is quantified"
       ],
       "watch_next": [
         "bid outcome",
         "order value",
-        "competing bidders",
-        "order execution schedule"
+        "competing bidders"
       ],
-      "why_it_matters": "This is industry-level news rather than company news via its industry, product exposure to rooftop solar, and solar modules. The parts of the business most likely touched are revenue, capacity. Classified as tender.",
+      "why_it_matters": "This is industry-level news rather than company news via its industry exposure to rooftop solar. The parts of the business most likely touched are revenue, product, competition. Classified as tender.",
       "ai_analysis": null
     }
   },
@@ -76,21 +64,46 @@
       "published": "2026-12-09T17:47:15+00:00",
       "is_official": false,
       "quality": 6
+    },
+    {
+      "title": "IIT Guwahati Floats O&M Tender for Rooftop Solar Project",
+      "url": "https://www.mercomindia.com/iit-guwahati-floats-om-tender-for-rooftop-solar-project",
+      "source_name": "Mercom India",
+      "source_domain": "mercomindia.com",
+      "source_type": "specialized_trade_publication",
+      "published": "2026-12-15T13:43:02+00:00",
+      "is_official": false,
+      "quality": 6
     }
   ],
-  "article_count": 1,
+  "article_count": 2,
   "source_count": 1,
   "primary_source": "Mercom India",
   "cluster_key": "WAAREEENER|ORDER_WIN+TENDER|bos-contract-floats-rajasthan-rate-tender",
   "is_international": false,
   "tags": [],
   "first_seen": "2026-12-09T21:22:34.719130+00:00",
-  "last_updated": "2026-12-09T21:22:34.719190+00:00",
+  "last_updated": "2026-12-15T11:14:48.676972+00:00",
   "event_history": [
     {
       "timestamp": "2026-12-09T21:22:34.719181+00:00",
       "change": "created",
       "detail": "1 source(s) from 1 domain(s)"
+    },
+    {
+      "timestamp": "2026-12-15T11:14:48.676947+00:00",
+      "change": "sources added",
+      "detail": "Mercom India"
+    },
+    {
+      "timestamp": "2026-12-15T11:14:48.676964+00:00",
+      "change": "categories added",
+      "detail": "TECHNOLOGY"
+    },
+    {
+      "timestamp": "2026-12-15T11:14:48.676969+00:00",
+      "change": "impact raised",
+      "detail": "WAAREEENER 0 -> 5"
     }
   ],
   "price_reaction": {}

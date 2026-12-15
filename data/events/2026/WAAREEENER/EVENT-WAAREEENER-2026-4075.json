@@ -9,46 +9,55 @@
   "stocks": {
     "WAAREEENER": {
       "ticker": "WAAREEENER",
-      "relationship": "SECTOR",
-      "impact_score": 0,
+      "relationship": "INDIRECT",
+      "impact_score": 1,
       "impact_band": "NOISE",
-      "direction": "NEUTRAL",
-      "confidence": 0.38,
-      "business_impacts": [],
+      "direction": "UNCERTAIN",
+      "confidence": 0.41,
+      "business_impacts": [
+        "CUSTOMERS"
+      ],
       "time_horizon": "UNKNOWN",
       "exposures": [
         {
-          "exposure_type": "PRODUCT",
-          "term": "battery energy storage",
-          "relationship": "SECTOR",
-          "weight": 1.7,
+          "exposure_type": "CUSTOMER",
+          "term": "SECI",
+          "relationship": "INDIRECT",
+          "weight": 2.5,
           "detail": "in headline"
         },
         {
-          "exposure_type": "TECHNOLOGY",
-          "term": "battery energy storage system",
-          "relationship": "SECTOR",
-          "weight": 1.0,
+          "exposure_type": "CUSTOMER",
+          "term": "Solar Energy Corporation of India",
+          "relationship": "INDIRECT",
+          "weight": 2.0,
           "detail": ""
+        },
+        {
+          "exposure_type": "GEOGRAPHY",
+          "term": "India",
+          "relationship": "WEAK",
+          "weight": 0.7,
+          "detail": "in headline"
         }
       ],
       "score_reasons": [
-        "+1 Industry-level relevance",
-        "-3 Passing mention without a quantified development",
+        "+2 Indirect but real exposure",
         "-1 Single source, unconfirmed"
       ],
       "direction_reasons": [
-        "No company-specific directional signal"
+        "No clear directional signal in the available text"
       ],
       "confidence_reasons": [
         "best source quality 6/10",
-        "sector relationship",
+        "indirect relationship",
         "no quantified financial implication"
       ],
       "watch_next": [
-        "confirmation from an official or company source"
+        "order flow from SECI",
+        "order flow from Solar Energy Corporation of India"
       ],
-      "why_it_matters": "This is industry-level news rather than company news via its product, technology exposure to battery energy storage, and battery energy storage system. Classified as other.",
+      "why_it_matters": "This reaches the company indirectly via its customer exposure to SECI, and Solar Energy Corporation of India. The parts of the business most likely touched are customers. Classified as other.",
       "ai_analysis": null
     }
   },
@@ -72,16 +81,26 @@
       "published": "2026-12-11T13:37:05+00:00",
       "is_official": false,
       "quality": 6
+    },
+    {
+      "title": "SECI Invites Bids for Pumped Storage Projects Across India",
+      "url": "https://www.mercomindia.com/seci-invites-bids-for-pumped-storage-projects-across-india",
+      "source_name": "Mercom India",
+      "source_domain": "mercomindia.com",
+      "source_type": "specialized_trade_publication",
+      "published": "2026-12-15T12:50:53+00:00",
+      "is_official": false,
+      "quality": 6
     }
   ],
-  "article_count": 2,
+  "article_count": 3,
   "source_count": 2,
   "primary_source": "Indian Masterminds",
   "cluster_key": "WAAREEENER|OTHER|000-bids-invites-projects-seci-solar",
   "is_international": false,
   "tags": [],
   "first_seen": "2026-12-09T21:26:59.183690+00:00",
-  "last_updated": "2026-12-11T23:56:34.778258+00:00",
+  "last_updated": "2026-12-15T11:14:48.495256+00:00",
   "event_history": [
     {
       "timestamp": "2026-12-09T21:26:59.183756+00:00",
@@ -97,6 +116,16 @@
       "timestamp": "2026-12-11T23:56:34.778254+00:00",
       "change": "direction changed",
       "detail": "WAAREEENER UNCERTAIN -> NEUTRAL"
+    },
+    {
+      "timestamp": "2026-12-15T11:14:48.495233+00:00",
+      "change": "sources added",
+      "detail": "Mercom India"
+    },
+    {
+      "timestamp": "2026-12-15T11:14:48.495252+00:00",
+      "change": "impact raised",
+      "detail": "WAAREEENER 0 -> 1"
     }
   ],
   "price_reaction": {}

@@ -4,7 +4,9 @@
   "summary": "Lulu Group opens Rs 600 cr food processing hub in Greater Noida The Pioneer",
   "event_date": "2026-12-13",
   "event_types": [
-    "OTHER"
+    "OTHER",
+    "EXPANSION",
+    "NEW_PLANT"
   ],
   "stocks": {
     "FRESHARA": {
@@ -12,10 +14,15 @@
       "relationship": "SECTOR",
       "impact_score": 0,
       "impact_band": "NOISE",
-      "direction": "NEUTRAL",
-      "confidence": 0.28,
-      "business_impacts": [],
-      "time_horizon": "UNKNOWN",
+      "direction": "UNCERTAIN",
+      "confidence": 0.52,
+      "business_impacts": [
+        "GEOGRAPHY",
+        "REVENUE",
+        "CAPACITY",
+        "BALANCE_SHEET"
+      ],
+      "time_horizon": "LONG_TERM",
       "exposures": [
         {
           "exposure_type": "PRODUCT",
@@ -27,21 +34,65 @@
       ],
       "score_reasons": [
         "+1 Industry-level relevance",
-        "-3 Passing mention without a quantified development",
-        "-2 Single unverified source"
+        "-1 Single source, unconfirmed"
       ],
       "direction_reasons": [
-        "No company-specific directional signal"
+        "NEW_PLANT cuts both ways — growth against capital, cost or execution risk"
       ],
       "confidence_reasons": [
-        "best source quality 3/10",
+        "best source quality 7/10",
         "sector relationship",
-        "no quantified financial implication"
+        "financial implication is quantified"
       ],
       "watch_next": [
-        "confirmation from an official or company source"
+        "capital outlay and funding",
+        "commissioning date",
+        "utilisation ramp"
       ],
-      "why_it_matters": "This is industry-level news rather than company news via its product exposure to food processing. Classified as other.",
+      "why_it_matters": "This is industry-level news rather than company news via its product exposure to food processing. The parts of the business most likely touched are geography, revenue, capacity. Classified as expansion.",
+      "ai_analysis": null
+    },
+    "RAVEL": {
+      "ticker": "RAVEL",
+      "relationship": "SECTOR",
+      "impact_score": 0,
+      "impact_band": "NOISE",
+      "direction": "UNCERTAIN",
+      "confidence": 0.52,
+      "business_impacts": [
+        "GEOGRAPHY",
+        "REVENUE",
+        "CAPACITY",
+        "BALANCE_SHEET"
+      ],
+      "time_horizon": "LONG_TERM",
+      "exposures": [
+        {
+          "exposure_type": "INDUSTRY",
+          "term": "retail expansion",
+          "relationship": "SECTOR",
+          "weight": 1.5,
+          "detail": ""
+        }
+      ],
+      "score_reasons": [
+        "+1 Industry-level relevance",
+        "-1 Single source, unconfirmed"
+      ],
+      "direction_reasons": [
+        "NEW_PLANT cuts both ways — growth against capital, cost or execution risk"
+      ],
+      "confidence_reasons": [
+        "best source quality 7/10",
+        "sector relationship",
+        "financial implication is quantified"
+      ],
+      "watch_next": [
+        "capital outlay and funding",
+        "commissioning date",
+        "utilisation ramp"
+      ],
+      "why_it_matters": "This is industry-level news rather than company news via its industry exposure to retail expansion. The parts of the business most likely touched are geography, revenue, capacity. Classified as expansion.",
       "ai_analysis": null
     }
   },
@@ -55,21 +106,51 @@
       "published": "2026-12-13T21:16:41+00:00",
       "is_official": false,
       "quality": 3
+    },
+    {
+      "title": "LuLu Group opens ₹600 crore food processing hub in Greater Noida; MD says 'This represents 3,500 direct & indirect jobs'",
+      "url": "https://www.livemint.com/companies/news/lulu-group-opens-600-crore-food-processing-hub-in-greater-noida-md-says-this-represents-3-500-direct-indirect-jo-11797252107122.html",
+      "source_name": "Livemint Companies",
+      "source_domain": "livemint.com",
+      "source_type": "established_newspaper",
+      "published": "2026-12-14T13:58:31+00:00",
+      "is_official": false,
+      "quality": 7
     }
   ],
-  "article_count": 1,
-  "source_count": 1,
+  "article_count": 2,
+  "source_count": 2,
   "primary_source": "The Pioneer",
   "cluster_key": "FRESHARA|OTHER|600-food-group-lulu-opens-processing",
   "is_international": false,
   "tags": [],
   "first_seen": "2026-12-13T21:58:21.110404+00:00",
-  "last_updated": "2026-12-13T21:58:21.110478+00:00",
+  "last_updated": "2026-12-15T11:14:36.114659+00:00",
   "event_history": [
     {
       "timestamp": "2026-12-13T21:58:21.110467+00:00",
       "change": "created",
       "detail": "1 source(s) from 1 domain(s)"
+    },
+    {
+      "timestamp": "2026-12-15T11:14:36.114627+00:00",
+      "change": "sources added",
+      "detail": "Livemint Companies"
+    },
+    {
+      "timestamp": "2026-12-15T11:14:36.114643+00:00",
+      "change": "categories added",
+      "detail": "EXPANSION, NEW_PLANT"
+    },
+    {
+      "timestamp": "2026-12-15T11:14:36.114651+00:00",
+      "change": "direction changed",
+      "detail": "FRESHARA NEUTRAL -> UNCERTAIN"
+    },
+    {
+      "timestamp": "2026-12-15T11:14:36.114656+00:00",
+      "change": "stock added",
+      "detail": "RAVEL (SECTOR)"
     }
   ],
   "price_reaction": {}

@@ -11,47 +11,43 @@
   "stocks": {
     "TMB": {
       "ticker": "TMB",
-      "relationship": "INDIRECT",
+      "relationship": "SECTOR",
       "impact_score": 0,
       "impact_band": "NOISE",
-      "direction": "UNCERTAIN",
-      "confidence": 0.5,
+      "direction": "NEUTRAL",
+      "confidence": 0.41,
       "business_impacts": [
         "REVENUE",
         "MARGIN",
-        "PRICING",
-        "INPUT_COST"
+        "CUSTOMERS"
       ],
       "time_horizon": "SHORT_TERM",
       "exposures": [
         {
-          "exposure_type": "REGULATION",
-          "term": "RBI",
-          "relationship": "INDIRECT",
-          "weight": 2.3,
-          "detail": "in headline"
+          "exposure_type": "CUSTOMER",
+          "term": "traders",
+          "relationship": "SECTOR",
+          "weight": 1.0,
+          "detail": "generic role"
         }
       ],
       "score_reasons": [
-        "+2 Indirect but real exposure",
-        "-2 Weak indirect connection"
+        "+1 Industry-level relevance",
+        "-3 Passing mention without a quantified development",
+        "-1 Single source, unconfirmed"
       ],
       "direction_reasons": [
-        "No clear directional signal in the available text"
+        "No company-specific directional signal"
       ],
       "confidence_reasons": [
         "best source quality 7/10",
-        "two independent sources",
-        "indirect relationship",
+        "sector relationship",
         "no quantified financial implication"
       ],
       "watch_next": [
-        "whether the price move persists",
-        "contract repricing lag",
-        "inventory position",
-        "hedging disclosure"
+        "order flow from traders"
       ],
-      "why_it_matters": "This reaches the company indirectly via its regulation exposure to RBI. The parts of the business most likely touched are revenue, margin, pricing. Classified as currency.",
+      "why_it_matters": "This is industry-level news rather than company news via its customer exposure to traders. The parts of the business most likely touched are revenue, margin, customers. Classified as currency.",
       "ai_analysis": null
     },
     "HDFCBANK": {
@@ -140,16 +136,26 @@
       "published": "2026-12-04T04:28:00+00:00",
       "is_official": false,
       "quality": 3
+    },
+    {
+      "title": "Rupee rises 15 paise to 92.02/$ in early trade",
+      "url": "https://www.thehindubusinessline.com/markets/forex/rupee-rises-15-paise-to-9202-in-early-trade/article71816557.ece",
+      "source_name": "The Hindu BusinessLine Markets",
+      "source_domain": "thehindubusinessline.com",
+      "source_type": "established_newspaper",
+      "published": "2026-12-15T04:34:57+00:00",
+      "is_official": false,
+      "quality": 7
     }
   ],
-  "article_count": 4,
+  "article_count": 5,
   "source_count": 2,
   "primary_source": "The Hindu BusinessLine Markets",
   "cluster_key": "TMB|CURRENCY+INDUSTRY_DEMAND|93.09-against-fall-paise-rupee-usa",
   "is_international": false,
   "tags": [],
   "first_seen": "2026-12-03T07:47:11.222459+00:00",
-  "last_updated": "2026-12-04T15:25:36.049811+00:00",
+  "last_updated": "2026-12-15T11:14:39.619756+00:00",
   "event_history": [
     {
       "timestamp": "2026-12-03T07:47:11.222530+00:00",
@@ -175,6 +181,16 @@
       "timestamp": "2026-12-04T15:25:36.049807+00:00",
       "change": "stock added",
       "detail": "HDFCBANK (INDIRECT)"
+    },
+    {
+      "timestamp": "2026-12-15T11:14:39.619736+00:00",
+      "change": "sources added",
+      "detail": "The Hindu BusinessLine Markets"
+    },
+    {
+      "timestamp": "2026-12-15T11:14:39.619752+00:00",
+      "change": "direction changed",
+      "detail": "TMB UNCERTAIN -> NEUTRAL"
     }
   ],
   "price_reaction": {}
