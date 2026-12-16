@@ -12,8 +12,8 @@
       "relationship": "INDIRECT",
       "impact_score": 0,
       "impact_band": "NOISE",
-      "direction": "NEGATIVE",
-      "confidence": 0.41,
+      "direction": "UNCERTAIN",
+      "confidence": 0.3,
       "business_impacts": [
         "INPUT_COST"
       ],
@@ -25,6 +25,13 @@
           "relationship": "INDIRECT",
           "weight": 3.0,
           "detail": "input commodity; in headline"
+        },
+        {
+          "exposure_type": "GEOGRAPHY",
+          "term": "India",
+          "relationship": "WEAK",
+          "weight": 0.7,
+          "detail": "in headline"
         }
       ],
       "score_reasons": [
@@ -32,17 +39,17 @@
         "-2 Single unverified source"
       ],
       "direction_reasons": [
-        "silver is an input cost and is moving up"
+        "No clear directional signal in the available text"
       ],
       "confidence_reasons": [
         "best source quality 3/10",
         "indirect relationship",
-        "financial implication is quantified"
+        "no quantified financial implication"
       ],
       "watch_next": [
         "silver over the next few weeks"
       ],
-      "why_it_matters": "This reaches the company indirectly via its commodity exposure to silver. The parts of the business most likely touched are input cost. Classified as other.",
+      "why_it_matters": "This reaches the company indirectly via its commodity, geography exposure to silver, and India. The parts of the business most likely touched are input cost. Classified as other.",
       "ai_analysis": null
     }
   },
@@ -56,21 +63,41 @@
       "published": "2026-11-27T10:59:52+00:00",
       "is_official": false,
       "quality": 3
+    },
+    {
+      "title": "Gold, silver prices today: MCX gold rate in India at ₹1.26 lakh, silver near ₹1.49 lakh | Is it a right time to buy?",
+      "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOMmRleVBTbDFHNHh2T2x1Yk1hRE1MQ0VGc2ZjZGkyRXFERUNCeTFzQWs5ZDdvaUxLUi13cWpTdDNTQjd6eHZYNmlwM1FsRlFVS0NwU3RBMWV5NnltYXl2T2dESmxiZXNaVXFhYWdKS3ZvOGp5TW1EdU5OdkdLWjdVa3U5bWtiWVFSQVhjZGNqN2tKdWJMblIxWl95WDN5LXZkMVpNWF81TWN2Sm1CUXV6OW4zZm9DdG5reWx4ODc0SlktNm1FZlJIWllFNzdhTDZYQU5FVU1TTXNBUlNnSGJCODBHZng2UEFIU3JhMnRaR01OcGlla1hIUE9WTndWRkN0YTk3TGlvaXZtQdIBjwJBVV95cUxNb3ZkajJ4ZjR6OUQ2UVFMNnY0SUhuOEtsak9PY2c0b1NrWkp6TWxCU1ZOUzdjVGlIcTdaTWlSZEIzWXBwWFhpNTJtbmlpaE41ajJ5Vlh6al9ZTFBlRVdUemFNQmV1RVREWTlTVkp4RE1LRXhLODNsUEpZbklYZ05NbWdhME1yWjV0SEFwNkdiVl9tZVFCOUFRbloyZDBaQlFycDBrdWNiX2N4V1o0eVFJZjJBcWVBNncxOFFoblRham5aMjlFUDcyX0Z2b2hiS0x6STVWRUw2Z0owUUZubVAyUzdRLUtJemlTVWQtT3VjOEJyLVllTHB3Y2lQVHAzM3YzTjc3YjFCWXJWdDN1STh3",
+      "source_name": "Livemint",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-16T10:31:54+00:00",
+      "is_official": false,
+      "quality": 3
     }
   ],
-  "article_count": 1,
+  "article_count": 2,
   "source_count": 1,
   "primary_source": "Livemint",
   "cluster_key": "WAAREEENER|OTHER|mcx-november-price-rate-silver-today",
   "is_international": false,
   "tags": [],
   "first_seen": "2026-11-27T17:00:45.257968+00:00",
-  "last_updated": "2026-11-27T17:00:45.258057+00:00",
+  "last_updated": "2026-12-16T22:36:55.291929+00:00",
   "event_history": [
     {
       "timestamp": "2026-11-27T17:00:45.258046+00:00",
       "change": "created",
       "detail": "1 source(s) from 1 domain(s)"
+    },
+    {
+      "timestamp": "2026-12-16T22:36:55.291910+00:00",
+      "change": "sources added",
+      "detail": "Livemint"
+    },
+    {
+      "timestamp": "2026-12-16T22:36:55.291926+00:00",
+      "change": "direction changed",
+      "detail": "WAAREEENER NEGATIVE -> UNCERTAIN"
     }
   ],
   "price_reaction": {}

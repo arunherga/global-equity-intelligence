@@ -6,7 +6,8 @@
   "event_types": [
     "CURRENCY",
     "INDUSTRY_DEMAND",
-    "COMMODITY"
+    "COMMODITY",
+    "TRADE_POLICY"
   ],
   "stocks": {
     "TMB": {
@@ -14,11 +15,13 @@
       "relationship": "SECTOR",
       "impact_score": 0,
       "impact_band": "NOISE",
-      "direction": "NEUTRAL",
+      "direction": "UNCERTAIN",
       "confidence": 0.41,
       "business_impacts": [
         "REVENUE",
         "MARGIN",
+        "EXPORTS",
+        "REGULATION",
         "CUSTOMERS"
       ],
       "time_horizon": "SHORT_TERM",
@@ -33,11 +36,12 @@
       ],
       "score_reasons": [
         "+1 Industry-level relevance",
+        "+2 Trade policy development",
         "-3 Passing mention without a quantified development",
         "-1 Single source, unconfirmed"
       ],
       "direction_reasons": [
-        "No company-specific directional signal"
+        "TRADE_POLICY cuts both ways — growth against capital, cost or execution risk"
       ],
       "confidence_reasons": [
         "best source quality 7/10",
@@ -45,9 +49,12 @@
         "no quantified financial implication"
       ],
       "watch_next": [
+        "scope of the measure",
+        "affected product codes",
+        "retaliation risk",
         "order flow from traders"
       ],
-      "why_it_matters": "This is industry-level news rather than company news via its customer exposure to traders. The parts of the business most likely touched are revenue, margin, customers. Classified as currency.",
+      "why_it_matters": "This is industry-level news rather than company news via its customer exposure to traders. The parts of the business most likely touched are revenue, margin, exports. Classified as currency.",
       "ai_analysis": null
     },
     "HDFCBANK": {
@@ -146,16 +153,26 @@
       "published": "2026-12-15T04:34:57+00:00",
       "is_official": false,
       "quality": 7
+    },
+    {
+      "title": "Rupee falls by 11 paise to 92.10 against US dollar in early trade",
+      "url": "https://www.thehindubusinessline.com/markets/forex/rupee-falls-by-11-paise-to-9210-against-us-dollar-in-early-trade/article71821017.ece",
+      "source_name": "The Hindu BusinessLine Markets",
+      "source_domain": "thehindubusinessline.com",
+      "source_type": "established_newspaper",
+      "published": "2026-12-16T04:55:50+00:00",
+      "is_official": false,
+      "quality": 7
     }
   ],
-  "article_count": 5,
+  "article_count": 6,
   "source_count": 2,
   "primary_source": "The Hindu BusinessLine Markets",
   "cluster_key": "TMB|CURRENCY+INDUSTRY_DEMAND|93.09-against-fall-paise-rupee-usa",
   "is_international": false,
   "tags": [],
   "first_seen": "2026-12-03T07:47:11.222459+00:00",
-  "last_updated": "2026-12-15T11:14:39.619756+00:00",
+  "last_updated": "2026-12-16T22:35:57.321653+00:00",
   "event_history": [
     {
       "timestamp": "2026-12-03T07:47:11.222530+00:00",
@@ -191,6 +208,21 @@
       "timestamp": "2026-12-15T11:14:39.619752+00:00",
       "change": "direction changed",
       "detail": "TMB UNCERTAIN -> NEUTRAL"
+    },
+    {
+      "timestamp": "2026-12-16T22:35:57.321625+00:00",
+      "change": "sources added",
+      "detail": "The Hindu BusinessLine Markets"
+    },
+    {
+      "timestamp": "2026-12-16T22:35:57.321644+00:00",
+      "change": "categories added",
+      "detail": "TRADE_POLICY"
+    },
+    {
+      "timestamp": "2026-12-16T22:35:57.321649+00:00",
+      "change": "direction changed",
+      "detail": "TMB NEUTRAL -> UNCERTAIN"
     }
   ],
   "price_reaction": {}

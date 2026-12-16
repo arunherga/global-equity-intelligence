@@ -5,76 +5,32 @@
   "event_date": "2026-12-14",
   "event_types": [
     "REGULATORY",
-    "OTHER"
+    "OTHER",
+    "INTEREST_RATE",
+    "MACRO",
+    "COMMODITY"
   ],
   "stocks": {
     "TMB": {
       "ticker": "TMB",
-      "relationship": "SECTOR",
-      "impact_score": 0,
-      "impact_band": "NOISE",
-      "direction": "NEUTRAL",
-      "confidence": 0.28,
-      "business_impacts": [],
-      "time_horizon": "UNKNOWN",
-      "exposures": [
-        {
-          "exposure_type": "INDUSTRY",
-          "term": "deposit rates",
-          "relationship": "SECTOR",
-          "weight": 2.0,
-          "detail": "in headline"
-        },
-        {
-          "exposure_type": "PRODUCT",
-          "term": "deposits",
-          "relationship": "SECTOR",
-          "weight": 0.9,
-          "detail": "in headline"
-        }
-      ],
-      "score_reasons": [
-        "+1 Industry-level relevance",
-        "-3 Passing mention without a quantified development",
-        "-2 Single unverified source"
-      ],
-      "direction_reasons": [
-        "No company-specific directional signal"
-      ],
-      "confidence_reasons": [
-        "best source quality 3/10",
-        "sector relationship",
-        "no quantified financial implication"
-      ],
-      "watch_next": [
-        "confirmation from an official or company source"
-      ],
-      "why_it_matters": "This is industry-level news rather than company news via its industry, product exposure to deposit rates, and deposits. Classified as other.",
-      "ai_analysis": null
-    },
-    "HDFCBANK": {
-      "ticker": "HDFCBANK",
       "relationship": "INDIRECT_STRONG",
       "impact_score": 3,
       "impact_band": "LOW",
-      "direction": "UNCERTAIN",
+      "direction": "MIXED",
       "confidence": 0.35,
       "business_impacts": [
+        "MARGIN",
+        "DEMAND",
+        "PRICING",
+        "INPUT_COST",
         "REGULATION",
         "COMPETITION"
       ],
-      "time_horizon": "MEDIUM_TERM",
+      "time_horizon": "SHORT_TERM",
       "exposures": [
         {
           "exposure_type": "COMPETITOR",
-          "term": "Bank of Baroda",
-          "relationship": "INDIRECT",
-          "weight": 2.5,
-          "detail": "in headline"
-        },
-        {
-          "exposure_type": "COMPETITOR",
-          "term": "ICICI Bank",
+          "term": "HDFC Bank",
           "relationship": "INDIRECT",
           "weight": 2.5,
           "detail": "in headline"
@@ -87,10 +43,10 @@
           "detail": "in headline"
         },
         {
-          "exposure_type": "PRODUCT",
-          "term": "deposits",
+          "exposure_type": "INDUSTRY",
+          "term": "repo rate",
           "relationship": "SECTOR",
-          "weight": 0.9,
+          "weight": 2.0,
           "detail": "in headline"
         }
       ],
@@ -100,7 +56,7 @@
         "-2 Single unverified source"
       ],
       "direction_reasons": [
-        "No clear directional signal in the available text"
+        "rate moves hit margins and credit demand in opposite directions"
       ],
       "confidence_reasons": [
         "best source quality 3/10",
@@ -108,13 +64,86 @@
         "no quantified financial implication"
       ],
       "watch_next": [
-        "formal order or circular text",
-        "compliance deadline",
-        "company response or clarification",
-        "precedent for peers"
+        "deposit repricing lag",
+        "loan book mix (fixed versus floating)",
+        "credit demand response",
+        "margin guidance"
       ],
-      "why_it_matters": "This reaches the company through a close, specific exposure via its competitor exposure to Bank of Baroda, and ICICI Bank. The parts of the business most likely touched are regulation, competition. Classified as regulatory.",
+      "why_it_matters": "This reaches the company through a close, specific exposure via its competitor, regulation exposure to HDFC Bank, and RBI. The parts of the business most likely touched are margin, demand, pricing. Classified as interest rate.",
       "ai_analysis": null
+    },
+    "HDFCBANK": {
+      "ticker": "HDFCBANK",
+      "relationship": "DIRECT",
+      "impact_score": 9,
+      "impact_band": "HIGH",
+      "direction": "MIXED",
+      "confidence": 0.4,
+      "business_impacts": [
+        "MARGIN",
+        "DEMAND",
+        "PRICING",
+        "INPUT_COST",
+        "REGULATION"
+      ],
+      "time_horizon": "SHORT_TERM",
+      "exposures": [
+        {
+          "exposure_type": "REGULATION",
+          "term": "RBI",
+          "relationship": "INDIRECT",
+          "weight": 2.3,
+          "detail": "in headline"
+        },
+        {
+          "exposure_type": "INDUSTRY",
+          "term": "repo rate",
+          "relationship": "SECTOR",
+          "weight": 2.0,
+          "detail": "in headline"
+        }
+      ],
+      "score_reasons": [
+        "+5 Direct company event",
+        "+4 Regulatory or legal action",
+        "+2 Company appears in the headline",
+        "-2 Single unverified source"
+      ],
+      "direction_reasons": [
+        "rate moves hit margins and credit demand in opposite directions"
+      ],
+      "confidence_reasons": [
+        "best source quality 3/10",
+        "direct relationship",
+        "no quantified financial implication"
+      ],
+      "watch_next": [
+        "deposit repricing lag",
+        "loan book mix (fixed versus floating)",
+        "credit demand response",
+        "margin guidance"
+      ],
+      "why_it_matters": "This is news about the company itself. The parts of the business most likely touched are margin, demand, pricing. Classified as interest rate.",
+      "ai_analysis": {
+        "provider": "gemini",
+        "model": "gemini-3.5-flash",
+        "revenue_effect": "Interest income is likely to increase as floating-rate loans linked to the RBI repo rate reprice upward, generating higher interest yields on the bank's asset portfolio.",
+        "margin_effect": "Net Interest Margin (NIM) impact is mixed: margins may expand in the immediate short term as floating-rate loans reprice faster than fixed deposits, but could face pressure over time as term deposits mature and reprice at up to 45 bps higher rates.",
+        "cost_effect": "Interest expense on deposits will increase directly as a result of the up to 45 bps hike in fixed deposit rates, raising the bank's overall cost of funds.",
+        "competitive_effect": "By matching deposit rate hikes by key peers such as SBI, ICICI Bank, and Bank of Baroda, HDFC Bank preserves its competitive position in retail deposit gathering and prevents deposit outflow.",
+        "regulatory_effect": "The adjustment reflects direct compliance with RBI monetary policy signals and transmission requirements for external benchmark-linked lending rates.",
+        "short_term": "In the next 0-3 months, loan yields reprice rapidly while deposit costs rise gradually as older fixed deposits mature, likely offering temporary support to net interest income.",
+        "medium_long_term": "Over 3 months to several years, fully repriced deposits will elevate the cost of liabilities, requiring disciplined asset pricing and strong credit volume growth to defend margins.",
+        "second_order_effects": "Higher borrowing costs across the banking sector could suppress systemic credit demand and potentially increase debt servicing burden on retail and SME borrowers, leading to potential asset quality risks.",
+        "key_uncertainty": "The exact lag between asset repricing and full deposit repricing, along with the degree to which higher lending rates might dampen systemic credit growth.",
+        "monitor_next": [
+          "HDFC Bank's quarterly Net Interest Margin (NIM) and Cost of Funds trajectory",
+          "Growth rates of overall deposits and CASA ratio relative to credit growth",
+          "Asset quality trends, specifically Gross and Net NPA ratios in retail and SME portfolios",
+          "Subsequent RBI Monetary Policy Committee (MPC) rate announcements and policy stance",
+          "Changes in peers' MCLR and deposit rates (e.g., SBI, ICICI Bank)"
+        ]
+      }
     }
   },
   "sources": [
@@ -147,16 +176,136 @@
       "published": "2026-12-15T07:52:36+00:00",
       "is_official": false,
       "quality": 3
+    },
+    {
+      "title": "Bank of Baroda, ICICI Bank and Bajaj Finance hike FD rates after RBI repo rate increase; check latest returns",
+      "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxONmVxVXl1Z3RCLXRhcGhTSDdUNDE0eUZoSEhoUkx4ZTNxbWpXbjUtYzN5NjVENUdoMl9oN05paThqTmplSkZKLUVwdTkyR19qQng0VlZibDkyZ2FaX0FOZlRYOFVFRjBwTFI0dEtvNUI5ZFpMNjROYzRFdUVUYVdUbkhqTDRvbVA2UmliLU4wZHhlNXpDQ3hrQUxzZjZ6b25hUnVzSGRZemZNWXlfWkhwaVZRYlQ0V2F5WEJNYUQxc2VYNmkxakJkMk1VS1o0M0JNRVRSMVRnQ3V1aEROY2FQczlhcmpSbjY2OElnTldvTXc0SzJRa1dFR3dTcDlKVHVNLUpUc2FB0gGLAkFVX3lxTFA0dE5wWnlFV2dYVUJpSnhYa0o5ZzBmckNieUlRbjBoYmtMamdHTWVnOHNxMVNrSDJpQlNYeDB1YkZRWnJsQW9iYmkwY1RySFkybU9oMTlqOG9EYlBoMnJuSFFReGJkVXg1b0ViaW1jVm40S2VUbGxyTEpxTW5EQ05UbEh4Y2Q2QW5TWTR2aUZ4cTV4TWY0cmo3ak5aU0JqYlV5aXE5c0J2WVcwclpxUDI4bE0tbGZkckhOdEwyRWx1VXRzckc1bmFIM0ZzSzU3WnNSR2xmRzRLdmsxcTh0bHRtRGRXUzFKWGFmWEVDV05vUDBxUjVzOEkxYXVWZGR0Sk1BVUF4VjJJQTRsdw",
+      "source_name": "Livemint",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-16T12:47:44+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "CPI Inflation Above RBI's 6% Limit: Will MPC Hike Repo Rate Again Or Pause In February?",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQLXdNUm9vZV9tWjVzUUZzT2ltWE84SjlTYlJaT0R1UzFrdC1EZXNmZlBPZ3hkTXNBcVFFeU9RZ25SNHF6OWRTYUowWFVEZzc4N2NSRmpUdW5WTEJvd2VWdXowXzNCZXFpUV9USlA1X2E1RFVyQVNIdXBwd3B2RHFsazlaU2ZhZGI5cF9uLUFWZWVxNnp4LUhzQVhhdXhDYnZnaDFoWnJlc2hXc2VJalMxa1EzMjhWRlpUeGhKYmQ5MHBCRDQ0a1d5djVnU1lrc0xsajB6b0MzRFbSAdgBQVVfeXFMUC13TVJvb2VfbVo1c1FGc09pbVhPOEo5U2JSWk9EdVMxa3QtRGVzZmZQT2d4ZE1zQXFRRXlPUWduUjRxejlkU2FKMFhVRGc3ODdjUkZqVHVuVkxCb3dlVnV6MF8zQmVxaVFfVEpQNV9hNURVckFTSHVwcHdwdkRxbGs5WlNmYWRiOXBfbi1BVmVlcTZ6eC1Ic0FYYXV4Q2J2Z2gxaFpyZXNoV3NlSWpTMWtRMzI4VkZaVHhoSmJkOTBwQkQ0NGtXeXY1Z1NZa3NMbGowem9DM0RW",
+      "source_name": "News18",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-16T06:29:17+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "FD rates rise after RBI repo rate hike: SBI, HDFC Bank, AU SFB, BoB revise rates; should you lock in?",
+      "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNUmRrQlNMa3hJTHF5UUJFV2hFSWsyaVBCWGljTWM4WGtka01vdTJqM21kazNGTzh5TmkyYXRLM3I0WGdfRFk4eFc5TGRUQUdNRnpvM09hSnNJT005U055RTNKdUdpVnBXNzNjbEd4WnZNSVlIdWdKOFFYdUZ1NVNCczVZSl9kc0c2MXZYSVZVVDliN0hTMllkRnVNMFpId0JlTkFwYnU4SnZJVUxVNmFNREdCZDd4S25ORExnVTIwTzZmQTd5Q3ZJbWRpME5EQW9mUzZYSWQ5MjZySENkUFczcmNabi1ZQTNYZVdfRWdBWEV4aHhqWFZuYXQwVzdXcUc3NnFrUkdtd9IBjAJBVV95cUxPSTdMOXR5Z09wdXFjSThTQ2Z5d0NrNllVbkpQVTA2bng5SUp4NWpVMUJubWRlNEpFWDdTOGJJaFJoMGFpMHBlZnh1ZzVUTEZ2bEtFNkVVd0wwNk1rc29LbkNzVUc5ek1JcUFwTUp6bDY1LVd1YmFsa045eFAzblZncnd5U3dwXzVHUDN1aXkwTFJIcXFFZnZOOG5CdGhKNnRDOHdpZGRGNERtaTZUOUx5dzBLbjVjVHk2eTczNGtMck5Wb05wQU1vTFpPWlI5QXpvNW95bmhiOU02NmRIWW9XNk1jV2tfSW9Qcmlkd3dNd0Z5SEdQdk1FVjBHRGdmVTl3NEhmeHRNalFmMVg1",
+      "source_name": "Business Today",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-16T09:34:15+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "HDFC Bank hikes deposit rates by up to 45 bps after SBI and ICICI moves",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPTDN0Nk9XMVVOTllhS2Vuck5PNFNsdVhzSjJtSTc0SmhrZ3EycENveTZqaHJSUlBydTFrcm9kNGNtMjhXTmZOZkEtOGZkMkNZazJrWFB1VnFZRmowcUcxOE5VVHkyN21HREpZS3pJVGduLWdPZEk4aDdPNmZYZTFaRWdiWUYzcnBPMWhiMUNmSnlrNW1TanZ5NE96VzBpc0k",
+      "source_name": "FlipItMoney",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-16T16:33:06+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "HDFC Bank raises deposit rates by up to 45 bps, follows SBI, ICICI",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQdFljLVplQ0VyWnA4T2J3X1l4QUVyRXRjbXkxc2o0UThMNl9OMUs2c1V6cHNjYldQOGV0T2hJWUVMRk5QZEF0cjhLSlhIR0tYWVZBV1F3ZmJxQ3hDOEs4S1pHM3dWTVZUU1N0T3pUcDFqdG1pVnI1TmJJV1VKVVVFd0FNbWZvWDFDWmRzUG9UdDMtZjNXRnh4NzgxV1Q5M21pZjdZY2ViTFlNWFJidlN1Ujc1b3BPbXdsYW1HVHZnaXJsZ0ZzOEs2VUJMUdIB0AFBVV95cUxNNDNqYTljR0lxY0FoQU92UlhMbXUtVkQzLTJUd3Q3OWpoNVVldzF1bS13S2gxX2J0c01XWEVmeC1SVVZrTEFXZ3RkeGNXTHh6V2JqNVdaUnJ6S2tEMUJHZzNlTkJDUWxtODVWclQ5OXBJNU1KcDg0aS1YeWVUdU03NEFmUjF2YWxCb3BWYXpRcEhUUC1xX05zemJsVndydUkxdWpYNGE5bzRzV3VYekRqeS1hb1Axbnl1ZXBCMTBud2tEM3dEd1AzaEM3U1pfaGJ1",
+      "source_name": "Business Standard",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-16T13:53:21+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "Home Loan EMI May Increase After Repo Rate Hike: What Borrowers Need to Know",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBpYk8zXzU0UW8wd1FCRzk1ODR2R0VkTmpzRExXN01WTS01VUVIRmdWMHd0N2s3TFR6cVlhc21wUWRPZloxZDA3anhrakNTSHBTWWJNbWREV3pMeExlYzI5MDZNRkw0RzRzWU55VkJqai0",
+      "source_name": "LiveChennai",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-16T09:45:18+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "India’s CAD May Hit 1.7% as RBI Rate Hike Risks Rise",
+      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1jUTNndFQ1cHNUelNCSk01US03dmw0WTY0elVlNF81WTFqeW9GNDA5SzlDVnRCdzVaSl9B",
+      "source_name": "Howl.Link",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-16T14:25:38+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "RBI Repo Rate Increased to 6%: Home and Car Loan EMIs May Rise",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1MZF9yODVlV2dseW5YTU5Rd2F6LXY2ZjlKTHMyUlRNYlpnMDFnOG5SRzF6T0dPRlhpTmdBUk03QVY5c3FlZ3NCOHA1VHlhd0Nsc0JRczNQNGtVbVZ5X1ltVDJER1pqTmFwWHp3cnVXbFV1TEk",
+      "source_name": "LiveChennai",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-16T13:48:50+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "SBI, HDFC Bank Hike FD Rate On Select Maturities Up To 35 Basis Points",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNOTVyX2MtYkloX0c2NHBDWUxadXZ3TTNORGVnbF9kSm9aV1JnZWdDb0JxaUZDYXctTDRuTkIyREdFWnNrVHBleTFuYnlYYUVCTm54OE41WWJOY25TUV9rb0FiMjFwcFZUcnJNQlhvYUpjNHNHT20teG4xRFZqdE81d09xYUtqM2VzNi1YSTNZbFVqOExvTmxMYkUwRWFiWTAxSzhV0gGnAUFVX3lxTE1TdGNNdEEtYUFlcmNMLVdJLUxXX1h1YVR6TE1WajVsc3l4ZEM0c05fUXFUNDU3d29vTEs3NHVIbHNjZHJjbXl5QW9HMWFRRTl5QjBib1NDMFZtM1pTaV9PRktSb1pfXzBOTzhhbEFzbEJ0WndweHcydEFRR0U0VFJUTEhjc09oaTdzTFVUU2NlV2IwNTUyVkJJcVRMTDhrM2ozZjJxT0Q4",
+      "source_name": "Daily Excelsior",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-16T13:43:52+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "SBI, HDFC Bank Hike FD Rates Up to 35 Bps After RBI Move",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOVG4wdjZSajE4T0FfU1p5dV9XUVJldHpwZnI2aGM0YWg0d056QVNMNGpXUUFhYnBhRk1BeG5rTnlYamF4Mzk3WG9JOG5IWGJSVzRsdm5kWFpSSkdBOVRkMkVGcS0wSXVjbEJUd2Y3a2tOSXBoc0ZyNkxMUXR3cDRHSF9tVkx0VlQyTUdnTjZaLThUVTJXcWhkcnQ3cHdEb3BOMDMtLUJ4VGotZVnSAbABQVVfeXFMT0pnNkJOQmJsQkFJcVhTSXN6WFlFUmwybVVCYm9hNkp5MmFkQnYzMWlNMnpHZTBMZjVsMG43ZmVLUnBvSHg4TTh4OWRwZ19JcEVMRzhkamNBTmJnbmRHalM5V2FKVEI0MUZiSGZrRi10NVBTLVd6Nm1HMEMxaFZkMG8ySkpHU2xlNzNEZG9MV1dOMEVqaVFPSGJ2VS1VSjRScW84QjZhV2dqbVB5V3hlaGo",
+      "source_name": "Rediff MoneyWiz",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-16T13:35:05+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "SBI, HDFC Bank hike FD rates by up to 35 bps",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQZVJpLUplaWlJTVljeVNUSVFFZkZQcU9Nal9FMXBFTS1qV1c0MVozb2xiWjJRdVJxakdwd0RLdFBIWEpQOFRJSkxPTEk4T0hhbFVSbW13QnA1cXVRanYzLWtHMzhCS1hFWGl6S0NPV1cya0RCYkFROE5QUmowZ0NxTFcwNlY0cGJfVE16ZktNVVhsckxScklLMVVqOTZna3NIc1ZQOTF2cUZFUmNscnhKOW9OSU1VUFpqQWFfNlZjM0J0em8tV1diUXJ30gHPAUFVX3lxTE5Hb1ZSVWdvQmhoN2QwY0FyaDBab1k0UUN2UGJKaXl0QzVRc0ppbHVDSmpVN1QxdTFMUDFPN3VvRVdId1dFWlU5blpmMkUyOVpXZ09iM1FjM3NDa0JJalpWelZlRGhyby11d005ZGxMSEViY01pbkxPMlYyZG10cmtPaUloS3gtRzQ0WXRrdktMZDlLc1phbWQxV3c1cmVCRkRjc2l1TGhuTVlHYTd6Mks4Z2NheXA0MmtKSWtQcmxfbnd1STB4ZWV0N3U1MjcwZw",
+      "source_name": "The Economic Times",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-16T14:07:53+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "What the repo rate hike means for India Inc",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQNVhuSTZqQlNOb2NwMUpUMTRoWmVzN1hyR0ZTZlJsSG1jSUVXNWtnVy1aRVA4d1k5Um8zXzJMZnFVNmMzbkRGVXZqaENHa0IxVVo1MXZKSWRvRzNfYjdYd0lpVXVGUm9HVW1CeTM3NUk0SnJGZlhJOGhvakNZSnZiWFFQSGpJbEFadkMwQ1hYeW1Mai1sdkNGMTFmQlFGYjJHWjAzV3ZvaWQ0Mktl",
+      "source_name": "BusinessLine",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-16T00:45:00+00:00",
+      "is_official": false,
+      "quality": 3
     }
   ],
-  "article_count": 3,
+  "article_count": 15,
   "source_count": 1,
   "primary_source": "FlipItMoney",
   "cluster_key": "HDFCBANK+TMB|REGULATORY|bank-bank-baroda-deposit-icici-revise",
   "is_international": false,
   "tags": [],
   "first_seen": "2026-12-15T10:59:02.879413+00:00",
-  "last_updated": "2026-12-15T11:16:28.670771+00:00",
+  "last_updated": "2026-12-16T22:36:13.539626+00:00",
   "event_history": [
     {
       "timestamp": "2026-12-15T10:59:02.879486+00:00",
@@ -177,6 +326,26 @@
       "timestamp": "2026-12-15T11:16:28.670767+00:00",
       "change": "direction changed",
       "detail": "TMB UNCERTAIN -> NEUTRAL"
+    },
+    {
+      "timestamp": "2026-12-16T22:36:13.539599+00:00",
+      "change": "sources added",
+      "detail": "Business Standard, Business Today, BusinessLine, Daily Excelsior"
+    },
+    {
+      "timestamp": "2026-12-16T22:36:13.539613+00:00",
+      "change": "categories added",
+      "detail": "INTEREST_RATE, MACRO, COMMODITY"
+    },
+    {
+      "timestamp": "2026-12-16T22:36:13.539619+00:00",
+      "change": "impact raised",
+      "detail": "TMB 0 -> 3"
+    },
+    {
+      "timestamp": "2026-12-16T22:36:13.539623+00:00",
+      "change": "impact raised",
+      "detail": "HDFCBANK 3 -> 9"
     }
   ],
   "price_reaction": {}

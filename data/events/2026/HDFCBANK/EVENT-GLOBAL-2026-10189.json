@@ -66,42 +66,28 @@
     },
     "HDFCBANK": {
       "ticker": "HDFCBANK",
-      "relationship": "INDIRECT",
-      "impact_score": 0,
-      "impact_band": "NOISE",
+      "relationship": "DIRECT",
+      "impact_score": 5,
+      "impact_band": "RELEVANT",
       "direction": "MIXED",
-      "confidence": 0.41,
+      "confidence": 0.51,
       "business_impacts": [
         "MARGIN",
-        "DEMAND",
-        "COMPETITION"
+        "DEMAND"
       ],
       "time_horizon": "SHORT_TERM",
       "exposures": [
-        {
-          "exposure_type": "COMPETITOR",
-          "term": "ICICI Bank",
-          "relationship": "INDIRECT",
-          "weight": 2.5,
-          "detail": "in headline"
-        },
         {
           "exposure_type": "MACRO",
           "term": "interest rates",
           "relationship": "MACRO",
           "weight": 1.5,
           "detail": "in headline"
-        },
-        {
-          "exposure_type": "PRODUCT",
-          "term": "deposits",
-          "relationship": "SECTOR",
-          "weight": 0.9,
-          "detail": "in headline"
         }
       ],
       "score_reasons": [
-        "+2 Indirect but real exposure",
+        "+5 Direct company event",
+        "+2 Company appears in the headline",
         "-2 Single unverified source"
       ],
       "direction_reasons": [
@@ -109,7 +95,7 @@
       ],
       "confidence_reasons": [
         "best source quality 3/10",
-        "indirect relationship",
+        "direct relationship",
         "financial implication is quantified"
       ],
       "watch_next": [
@@ -118,7 +104,7 @@
         "credit demand response",
         "margin guidance"
       ],
-      "why_it_matters": "This reaches the company indirectly via its competitor, macro exposure to ICICI Bank, and interest rates. The parts of the business most likely touched are margin, demand, competition. Classified as interest rate.",
+      "why_it_matters": "This is news about the company itself. The parts of the business most likely touched are margin, demand. Classified as interest rate.",
       "ai_analysis": null
     }
   },
@@ -142,16 +128,96 @@
       "published": "2026-12-12T10:32:00+00:00",
       "is_official": false,
       "quality": 3
+    },
+    {
+      "title": "FD Rates Are Rising Again: SBI, HDFC Bank, BoB Hike Rates, Seniors Can Now Earn Up To 8.10%",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNbXlDdGo2aGNjY3ZPT0tac05YMWd1YTl5NHRaOE9PUE5sR2NVdy1RV0s4ek5TQ3BtYWYwY1VYYVhOWVBrcnVKYXhQWUZRbE5CUWZVZHp6UHR5TjNhZlVIRUNoYTRGaGlHS1lzX1Y4Vko0WG5RR25HSHJRcXI2aXp0eVZ0RThWNmpaR1VqZjRCWjA3LU1YUTZJU0dKek9TSlJHa09ITk1nMU9DcEZvZHc1NzIxelZBWG9CTkpQcER3eWpOTnNaOFhDRFhZSdIB0wFBVV95cUxOd0lEcjZ4NDVkMzNTRVNsSHd4cnFBU3VDODc2QWJxSDFYdEQ5V2lONDFBMHVvSHMyWEFicXFWV1lycUM3cGEzc3dNMlBTNVlrWWgyU0Y0SmtpLUMzWXUtSC1tbVVLSGxHMGE0RXphRE9qdkc5Sk5uM2hNVmJ4WktSR1RJaVFIcXhNWGVNQjltQWhhQ0pZaEdWWXpQZWJwOTVDeXJjakpXXzV3OWNwaThpTTNKWmJlLU8tQ3c0UHJ4ekdKSDQwcGJZUzdOaC1lTmczV0Q0",
+      "source_name": "NDTV Profit",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-16T13:19:19+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "HDFC Bank FD Rate Hike: Senior citizens to earn up to 7.50%, check new rates",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOdko2cFJwQkNmRDNZNE5hMHJUbzEta0FjYk5lU3dDNHBjbFh4bG5jUGRhWEY0b2s4UTRrVU1mQ1ZPU09CUXdoXzBaTVRyWmVrd2RvTHFVallydkhPclRtQ3RzUlV0anlCTlVGRExIa183SkdwUWRHaHU3WVlRQVZSanlBOEZ2VkFnUDIzZ0JCVFVQdjIzeTFrT1dQaXhCQmgwTUx6SzEybWc3VnJIXy1ZcVdjZmpsX0t3RFBISGhvOXAyZw",
+      "source_name": "Zee Business",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-16T10:07:37+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "HDFC Bank Hikes FD Rates By Up To 45 Bps: Check Latest Interest Rates For General, Senior Citizens",
+      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOX0Z1UUNHTjZkLXpnWE02ODVQNFppaVlsVDYzZ0IwMkxUWGxJZnRtc2E2QXh4WFRkQW9sNi1DeUV0UXprTnRzcjhsQktYcGZOV3ZXZHBwdzFmV3lySldqbm96Umh1YVdyWGlDUUNXcmtiTWJSTE95WXRSU0hyWldMVHVLbDZmRFRabzg0bFY0SU5INFVUN2wtOVE1V0pEdmZfd1BOOEp6aER2WjNTdE5WbUEteGd6QVJDd0NEdkRLaXhEVUVtSUFPMWVGOE5tT3R3QWJJX3pvNkFzaFV2c3AzZ3lJdXpBZnhPb3M3NVFEVjR5ZU82MW1fOGZR0gH_AUFVX3lxTFB0LVpwSXNhenduajZzdGMzc0JVV2VtdU1hOFF5VDRRWmp2ajhxRzdfeVFPMlRrNzZEdXlYZnUyczJBak42Mm5hM2hpT0huZUkyV2hWMmdLalBkcW1lVV9GdWxWTC1seGE1bUdkVDV0N1A3ZnFNREZBWEZsVE1qcGdJb0g1Wnh4NWNxVlQxeGRub1FWTEZ2NVVmZ01LUzdvNVp0YnV1Z1MxaHE1WW9jckVpRTVWV2J5MUtkUXBVTzhPeDhpVGJRN19XbmN6WExNMlFRWlBUZ25UcUVkZ2M4eG84U2YtYk51cUNHT0J2djNfd1AzTkZVckxjZzg1TGo1Zw",
+      "source_name": "News18",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-16T08:34:05+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "HDFC Bank hikes FD interest rates from December 16: Senior citizens can earn up to 7.50 percent; check...",
+      "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxOaWJpRkZldkkxcVF3alJUMDNkbzBmVkNaY2VLZTdPYnVQallmUGpfLTFub0VGTXo5azk3d284NmZacXBNVU9WTlJOcDAwVU12dzlGVW52enBsNGhSSDE5b3lNSFkwWDhiNUNIMHZURWV6VXZicEFWbDFRcG9HSWc4VDg0d3lkR3JXNzhacnNYX3c0WXFMZnNraDEwc090U1hQUHRMaTZqNUtSdUVHX21TcWlMNHBtQXppQnJTY1NBelVvY1Z0enRJRHBaMzl1a1lQSVFHSWt4eFByVHplUkZPekZubHRrcW1MSFY3cVVSR2ZLb1l3Yk9DNWVyNDFJc2E2OTR5ZFZDb2V5V0hnZ0lRdDR6NmVmejNNaEJBZHVKZ9IBpAJBVV95cUxNSm9NNEM5bXdQclZZaXdCS21zLVJ0ZW1SMFNndHVaMTgwTm9fZnVlWDVTby1zOXY2ckpTUkdCSVRsVE9LYWhrTWNqa1FHQ2llcHU1UVp2X3ZZdEpxSk16LWo4M0N1b2hLMURmVk1nT1YtZkR2LXd2S2dZOGtNSm1kanpESFR3bFlkd2Q3Ul93RWVrR0pYV1JHel9RRW0yM0RMWmktcmpacDQyY1dIVlIwMWxZSFVXWE9odzhKZXJhX0hrNzhiMG9FNVFnVEFvd1dJdjBYanJFZGdEcDZDVllQaURnVlpsaHNVaGtUY2V6MFJxNGI4WlJsOTVMMUg3YlhyTExYU3haMU92Ump2ZHlaYzRyZm03UlRoZ3pXQUlCUERieXRO",
+      "source_name": "Moneycontrol.com",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-16T07:59:44+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "HDFC Bank hikes FD interest rates: Check latest rates for regular, senior citizens - CNBC TV18",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNUTRjaVJuNFloUmFYSUYxajkyNHhwSHp6My1wSXBMWDQyb3VFckJ5NXdwaTBlTFRoSS12c2paR240dDdkN19QZ3h2NGRKdG9OcG4xS3NueDhGcmFlaEhCdEF6SW5fdnNqOUFGODRSV21MRzU2cHZFX19CdWJmanNQanFWZWpjRndhcmJXZk9HT04wR3oydzh6N2xBUnJuS3BWVnNzcUlKdkNDV0prOE5rV1hJWVg",
+      "source_name": "LinkedIn",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-16T09:15:16+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "HDFC Bank hikes FD rates: Check revised fixed deposit interest rates for general and senior citizens effective December 16",
+      "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxQRUo0RUxpYXFBaTFGajZYYjQ0ay1ud3l3MzBBZFQxYldUT0M0WEUwTjM1ZjhPSWJTbi0yd1VJc2YxTVozNUdHSU5BOUpCYW1vc3dsaXNiQXgxNld2cGxEa0JmMjdQWkF4blJESnd2SWJmU2JlT3BPNTZCV180My1JYTN0RXFod29BQ1hNQ2JTeVNVOXVGMEhMbVVNU1Mxc2ZpX04tMDczeGQ4R0dUcXB6Tlg0ek9fMk1fTkdocFJLckgtdGxoVl9tNEFGQjU4aXJBc1QtWmVPeHo3blhxeGlYb1kyQzZfaFE3dUpsZDB5VHdSYnZGV3hSVVdLY1pNa1c1VUs0TF9teFBNNzJJMHVjc0hDN1I2dXQ4YUY2RnZ4T0hsZ01xUHh5ZUJn",
+      "source_name": "Dailyhunt",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-16T14:11:50+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "HDFC Bank increases FD interest rates by up to 45 bps: Senior citizens can now earn up to 7.50% rate; chec",
+      "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxOSHFGS0g4ZlVuWlJ4Y01hN3JUQndSd0Y5ajdZMnNUOFhZbXIzRzV6WGZkMDJ2WGhxaVV0Y0RGTHRvZ3ZoQ0sydEZHZl9rVWw1dHdHRXlIYmJqOWROMktIUG5rRjdqVGVsYVMxXzNyRHl5Q0I3UG02TTRoZ212bURsbXZEeDVoM3FJYjFCLUxqR3NNR08zM1MwSXBYN2F4YklBa3ZQQ1dYUXl4U1o1YUFOUjk0OEphZmN0Z3ZhRjlaLVJ4ZkxvcFkyMktnMDJsRnV6WmZMTUhISUlQNXRxUDFPNnc0STdUQ1pPQ240dXhicUQzSUZVeXVZaHNRRHFDdUtMNUhvR0xCcVl2aGhYY0I3OHdieHXSAZoCQVVfeXFMTmIzM0doUVV4Rk1hLTFZNHZ0cFhuY0FlWmctY0otOFZUdVBBd052bzZHQTJ3LTBDWkJsMWE4eHhPRDBCWDVxVDM4NjBzeWJ1YUlNNWx4bEFfYm5RU1dhaTRYS1NjQjN1dUF5NEhKS0xQekJpdUF4NjJNQWFTVWlnS09uWDg2azQ5eUZ0RTN1cUV0aVFWTVR2dUVPVVVVdkR5QU1XYTFsZ09FTEZhT1NMa2czZnlCTWo3d2RxYVhOX2drLXRzLTFyZEtTQjBfeDd1eWd4T3JDcUUtcEFiTlNoMHJMOHlRNFVJYnJ4WUFDUE5sc05CVGUxVDJiQ25iSS1Uc09hSGxlbVduT2pFcU1Ra3FqVnZmRlhfUkdn",
+      "source_name": "The Economic Times",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-16T06:27:54+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "HDFC Bank raises FD rates; seniors can now earn up to 7.50% interest",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOQzBHcE9yYjVzeElfZ1RHd0ktTnVDbFpDQ2Qwak81dXNta0doLWd0dDFUZVRPRjR1WXZxUTE2VjBzbzU2bUlBRFdMR3ZqYzgtWE05YkpOQnZ3R09udGxFbkdubjk0NHNDMnN2TWp3S1J6NnFJZlo3SEg4VWtxajRPT0JRODVveDUzOWp1RVFyU3pZMkZlQ2ZN",
+      "source_name": "FlipItMoney",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-16T11:12:51+00:00",
+      "is_official": false,
+      "quality": 3
     }
   ],
-  "article_count": 2,
+  "article_count": 10,
   "source_count": 1,
   "primary_source": "Facebook",
   "cluster_key": "HDFCBANK+TMB|INTEREST_RATE|bank-business.-icici-raise-rate-zee",
   "is_international": false,
   "tags": [],
   "first_seen": "2026-12-11T23:55:02.187585+00:00",
-  "last_updated": "2026-12-12T22:33:38.609830+00:00",
+  "last_updated": "2026-12-16T22:36:37.472437+00:00",
   "event_history": [
     {
       "timestamp": "2026-12-11T23:55:02.187936+00:00",
@@ -162,6 +228,16 @@
       "timestamp": "2026-12-12T22:33:38.609813+00:00",
       "change": "sources added",
       "detail": "The Economic Times"
+    },
+    {
+      "timestamp": "2026-12-16T22:36:37.472418+00:00",
+      "change": "sources added",
+      "detail": "Dailyhunt, FlipItMoney, LinkedIn, Moneycontrol.com"
+    },
+    {
+      "timestamp": "2026-12-16T22:36:37.472433+00:00",
+      "change": "impact raised",
+      "detail": "HDFCBANK 0 -> 5"
     }
   ],
   "price_reaction": {}

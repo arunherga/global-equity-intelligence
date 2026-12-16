@@ -9,6 +9,35 @@
   "stocks": {
     "HDFCBANK": {
       "ticker": "HDFCBANK",
+      "relationship": "DIRECT",
+      "impact_score": 5,
+      "impact_band": "RELEVANT",
+      "direction": "UNCERTAIN",
+      "confidence": 0.4,
+      "business_impacts": [],
+      "time_horizon": "UNKNOWN",
+      "exposures": [],
+      "score_reasons": [
+        "+5 Direct company event",
+        "+2 Company appears in the headline",
+        "-2 Single unverified source"
+      ],
+      "direction_reasons": [
+        "No clear directional signal in the available text"
+      ],
+      "confidence_reasons": [
+        "best source quality 3/10",
+        "direct relationship",
+        "no quantified financial implication"
+      ],
+      "watch_next": [
+        "confirmation from an official or company source"
+      ],
+      "why_it_matters": "This is news about the company itself. Classified as other.",
+      "ai_analysis": null
+    },
+    "TMB": {
+      "ticker": "TMB",
       "relationship": "INDIRECT",
       "impact_score": 0,
       "impact_band": "NOISE",
@@ -21,7 +50,7 @@
       "exposures": [
         {
           "exposure_type": "COMPETITOR",
-          "term": "IndusInd Bank",
+          "term": "HDFC Bank",
           "relationship": "INDIRECT",
           "weight": 2.5,
           "detail": "in headline"
@@ -40,9 +69,9 @@
         "no quantified financial implication"
       ],
       "watch_next": [
-        "IndusInd Bank's follow-up announcements"
+        "HDFC Bank's follow-up announcements"
       ],
-      "why_it_matters": "This reaches the company indirectly via its competitor exposure to IndusInd Bank. The parts of the business most likely touched are competition. Classified as other.",
+      "why_it_matters": "This reaches the company indirectly via its competitor exposure to HDFC Bank. The parts of the business most likely touched are competition. Classified as other.",
       "ai_analysis": null
     }
   },
@@ -56,21 +85,46 @@
       "published": "2026-11-26T05:13:00+00:00",
       "is_official": false,
       "quality": 3
+    },
+    {
+      "title": "HDFC Bank, ICICI, Kotak, Axis, SBI, IndusInd shares: Bernstein's 2027 outlook, pecking order",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOZXdwYUpuQllPTUlOUVIxS1RaYm1WaVhpZ2M0THFqRmVyTkZmYjhONU1DRTlKZFBhUXdFZGFjYmJIZFZFSUhLOFBYVFBZajVzQVpja1VxU3p3aFpnaVFUMk5wUDdRSU1HNm1zWHpOeHZqMUVnTzBnSVFtaXc4eDlxdzRjVkJCZ1lCRktDbnRqYko3aXh5Qm1SVDVWazVRSmdkUGx2Nmp3aFkxRmxqVWZLNWFhcXRCWklFaldrc09JRk80NG41VlJ1cks2X1d4d2E5U1plV3QxYWJkUmVOeUppYS1Fd3B0QXfSAewBQVVfeXFMTkZ0LV9EcGxjNVZLeTQ0dUZWNV9MaEJ5T3kxbUpVX1h4NXZOcDlSUjFib2d1QTNsbFp5Zk95MFFuY0hjLTFwZFJfX0RuUzhwWjRKLTdZU0E2OGdoOTI4V2dBcUFfOXAyRGQ3Unh6blctRjdpVkRmamU3cjdkeW1HazdXMmdlNVlZamp3cU1Dd2kxVW52VWFHR1hHTEY2VDBZS3ZLZ1lkWkZqU2ZQcDVUWGFmNUZ2c3Y0SHRVcDdIcUZ6VXFkQXZwbk0weGx1OGtIWDE0UnpwT0UzYmtBUE1aQXkyRFRaRXJSNTl0S1I",
+      "source_name": "Business Today",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-16T04:04:57+00:00",
+      "is_official": false,
+      "quality": 3
     }
   ],
-  "article_count": 1,
+  "article_count": 2,
   "source_count": 1,
   "primary_source": "Univest",
   "cluster_key": "HDFCBANK|OTHER|bank-bank-bank-indusind-private-yes",
   "is_international": false,
   "tags": [],
   "first_seen": "2026-11-26T22:29:05.709039+00:00",
-  "last_updated": "2026-11-26T22:29:05.709109+00:00",
+  "last_updated": "2026-12-16T22:36:23.269491+00:00",
   "event_history": [
     {
       "timestamp": "2026-11-26T22:29:05.709098+00:00",
       "change": "created",
       "detail": "1 source(s) from 1 domain(s)"
+    },
+    {
+      "timestamp": "2026-12-16T22:36:23.269470+00:00",
+      "change": "sources added",
+      "detail": "Business Today"
+    },
+    {
+      "timestamp": "2026-12-16T22:36:23.269484+00:00",
+      "change": "stock added",
+      "detail": "TMB (INDIRECT)"
+    },
+    {
+      "timestamp": "2026-12-16T22:36:23.269488+00:00",
+      "change": "impact raised",
+      "detail": "HDFCBANK 0 -> 5"
     }
   ],
   "price_reaction": {}
