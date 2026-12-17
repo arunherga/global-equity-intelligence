@@ -73,29 +73,23 @@
     },
     "HDFCBANK": {
       "ticker": "HDFCBANK",
-      "relationship": "INDIRECT_STRONG",
-      "impact_score": 1,
-      "impact_band": "NOISE",
+      "relationship": "DIRECT",
+      "impact_score": 5,
+      "impact_band": "RELEVANT",
       "direction": "MIXED",
-      "confidence": 0.35,
+      "confidence": 0.4,
       "business_impacts": [
         "MARGIN",
-        "DEMAND"
+        "DEMAND",
+        "COMPETITION"
       ],
       "time_horizon": "SHORT_TERM",
       "exposures": [
         {
-          "exposure_type": "REGULATION",
-          "term": "RBI",
+          "exposure_type": "COMPETITOR",
+          "term": "ICICI Bank",
           "relationship": "INDIRECT",
-          "weight": 2.3,
-          "detail": "in headline"
-        },
-        {
-          "exposure_type": "INDUSTRY",
-          "term": "repo rate",
-          "relationship": "SECTOR",
-          "weight": 2.0,
+          "weight": 2.5,
           "detail": "in headline"
         },
         {
@@ -114,7 +108,8 @@
         }
       ],
       "score_reasons": [
-        "+3 Close, specific exposure to this company",
+        "+5 Direct company event",
+        "+2 Company appears in the headline",
         "-2 Single unverified source"
       ],
       "direction_reasons": [
@@ -122,7 +117,7 @@
       ],
       "confidence_reasons": [
         "best source quality 3/10",
-        "indirect strong relationship",
+        "direct relationship",
         "no quantified financial implication"
       ],
       "watch_next": [
@@ -131,7 +126,7 @@
         "credit demand response",
         "margin guidance"
       ],
-      "why_it_matters": "This reaches the company through a close, specific exposure via its industry, regulation exposure to RBI, and repo rate. The parts of the business most likely touched are margin, demand. Classified as interest rate.",
+      "why_it_matters": "This is news about the company itself. The parts of the business most likely touched are margin, demand, competition. Classified as interest rate.",
       "ai_analysis": null
     }
   },
@@ -255,16 +250,56 @@
       "published": "2026-12-15T05:31:44+00:00",
       "is_official": false,
       "quality": 3
+    },
+    {
+      "title": "HDFC Bank FD Rates Hike: 3 करोड़ से कम की FD पर बढ़ा ब्याज, जानें नई दरें HDFC Bank ने 16 दिसंबर 2026 से 3 करोड़ रुपये से कम की Fixed Deposit (FD) पर ब्याज दरें बढ़ा दी हैं. अब आम ग्राहकों को 3% से 6.90% और Senior Citizens को 3.50% से 7.50% तक सालाना ब्याज मिलेगा. सबसे ज्यादा बढ़ोतरी 2 साल 1 दिन से 3 साल की FD पर हुई है. इस अवधि में आम ग्राहकों की ब्याज दर 6.55% से बढ़कर 6.90% और Senior Citizens की 7.05% से बढ़कर 7.50% हो गई है. वहीं, 1 साल की FD पर आम ग्राहकों को 6.60% और Senior Citizens को 7.10% ब्याज मिलेगा. जानिए 1 लाख रुपये की FD पर कितना ब्याज मिलेगा, HDFC Bank की दरें SBI से कैसे अलग हैं और पुरानी FD पर नई दरों का क्या असर होगा. नई दरें NRO और NRE FD पर भी लागू हैं. (HDFC Bank FD Rates, HDFC Bank FD Rates Hike, HDFC FD Interest Rates, HDFC Bank Latest FD Rates, HDFC Bank FD Rate 2026, HDFC FD New Rates, Fixed Deposit Interest Rates, FD Interest Rate Hike, HDFC Bank Senior Citizen FD Rates, HDFC FD for Senior Citizens, HDFC Bank 1 Year FD Rate, HDFC Bank 2 Year FD Rate, HDFC Ba",
+      "url": "https://news.google.com/rss/articles/CBMiwgRBVV95cUxPMDFuNzdXb3N3WEkxMnJfbi10TVJWVnp5c0RRTkVscS1HMzRwNjlEZ0VsWExJa0hBWmRKdzJBM3NVc0dqdzFQQWs5S3lYekk2dGJXVVZCUGtwR2YtaTk5aEVVUmFpTkFXUEVQZlBjeEF0R3BEcGZuXzN6Vm9YN0dyOG81N0hRUzQ3MTFzRGhhczUyYkVjLWE5WFpqZDdFaU5wVk1GRzVUY3hkMkh5SUd6NlltMXhOaHdZUWh1WnZ5SnRKbFdiRHFBYTlCcE5zcXozQTU0THpGM2F6Um9hX1lKQjFVYkJpNVNSSEE1SlpMb2VyTzVCLXhPbWlvQ0dwS010MGJ1VmZ6ZjcwRmphVnczMXlxSzN6T3JIUDl2NnBRcnhQUFhtcmc3TlJxZnV2eXpoUzFPZU1MczBaYWhOMFRTaXVwcU9ib0RFMGZVdWdRdGNzYWtMbnBxaWMxbm1WNmdCcEpXM3g0QTNmWDBGYk1NTFJLTWdycEpwcnVJYWRpaHRmNUp4Yk5TekhySlNsTHRYUWhWYkx0YUNUVzQzaGVaVzJDRW9DaWFJVzkzcXBUSWhNSjlJdHBFb2R1MjF0RzRLdGlDLU5JMnlwQkdfWDIyam5BSjJIb1pIcFBEYU5NR0xya3hpeXhZQlBvV1p6WEFZUVk4cGgtc0htLWdFLTRtNVVxQlZGOGQxX0RLcWdjcWpLRGc4emo2VVdOMkdHeE5sR1l2VWtPODViR3N2OTZHTllRRzljNm5qM2dTbkVKUWx1dw",
+      "source_name": "Facebook",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-17T16:00:38+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "HDFC Bank Hikes Interest Rates On Term Deposits",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPdDJrYmhRZHVkenRYbW5EQTNSMDVsaFdwc1dOWkhObkJsR3lUY0dFYWdGVkItUlJobVJzU2lVZXR0UlhJNzZ0NHFMUHFrS1ZlZ2ZzV3AtNmtVSWFIR2RjYkp0eUV2NWJnYXFManMtYkNWXzRBMjJTb3ppWVByREN3SjRsNmJ4QXk4eHVkc3otRXhvQ2NjdlRlc1hzSzF1bHNjMHNxS1NSLURnb3ZKakdPYkdwNXR2OUFHVW1HdWpGVzJCRUk1S3p3T3RFVQ",
+      "source_name": "Rediff.com",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-17T06:52:59+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "SBI vs HDFC Bank vs ICICI Bank vs Bank of Baroda FD rates: Which bank offers the highest interest rate aft",
+      "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxNSTlTdUMwM0g3REZVeHdGaERMMS1vRldoRmhrZkJva3hERTFmbENDWnhMa01GdnA5cmd5aHpqcHZoUG9fRlh5TllCV1BDTUo5QjN4NGY3Vm9KQmRKeFN2SXA4SzJTWElLZkZnUEhLekJiRjJPcVlIM2ZwRUZmelBMVGV0RUU0S2h0Yk5NLWR3TEpkQ1lrTmFyZXJpQnNQdXowZHpDVFhpN2x1SkozUFRYd2U5SXZyNHpDdC04RVRZdGVqbkg0MC1scHlWMnp5NVV3RmdSOXE3aE9KMVFIY0g2c3ByNGJVY0I5ektZYVhBcVFzR1NiYS00a3RGYlRVMnRjLVVqRXk3M0poTldlTmRRMjcyMGIxUVpTUjdFbFl0Nkx2LTlK0gGqAkFVX3lxTE9XUVBuOGpQOHlZWjVpa2lCZ2twc3RSUldsSVBpbTJFdmpIOWYwYkxETjV1VVRSZGFSRkM4dlJzQXp4R3Nwd2ZvY1prMFQwTWNwM2M5cEM1VDZ2RjRIaGZ4bGUyQWVQU3pXRkZJbnU0VDVtZXVFVmZIaVlCd2kxUkV6ajlFSXFjWjIyb0tueTJ3MkZIaXdSRlZYb1ZSN2FoME5wMG9OTDkyb1hrRGhnbW9BVDIwcjZBcmlxTWNwenI0RjdMSGVUdTYxMHU0LWFqR1pEdVNtZlhqVzVKMngtMURod2NWaXhTemJXWW9Va2tmeWFpZ1lxOE1HY29qaFRGMUVXeTJPTF91b3FUUGNZX3M0QktJbkd6dzFyMVNvRE1ZZmFhMFE4NTlscHc",
+      "source_name": "The Economic Times",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-17T03:30:00+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "SBI, HDFC Bank, ICICI Bank FD interest rates vs Post Office Term Deposit rates",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOMjBYOVJuRGo1UWxkV3hCNmZRc0tic3RobTQ4b0ZtOXZMamtvbl9WSk11Ujg3di0yMzhNb0RuRmprQ0NjVXI5ZHNBQVVqbnR1RUxONUxabkRjU3FBZWkzdzNMSWlKc3NIeTlUSldBZkZ4ZDd0WXBzM3lFdEZGS0llQ01YbV9MME5pcnVVUzF1eDdnWTdMUDk5dUg5aDBUVUdlMXAyWnQyTGFkMXJiRzBxdDlQRHlvbTZuMzJYeVBLb1dzaElCX0hveFlyQjUwTkVfTXfSAdIBQVVfeXFMTjIwWDlSbkRqNVFsZFd4QjZmUXNLYnN0aG00OG9GbTl2TGprb25fVkpNdVI4N3YtMjM4TW9EbkZqa0NDY1VyOWRzQUFVam50dUVMTjVMWm5EY1NxQWVpM3czTElpSnNzSHk5VEpXQWZGeGQ3dFlwczN5RXRGRktJZUNNWG1fTDBOaXJ1VVMxdXg3Z1k3TFA5OXVIOWgwVFVHZTFwMlp0MkxhZDFyYkcwcXQ5UER5b202bjMyWHlQS29Xc2hJQl9Ib3hZckI1ME5FX013",
+      "source_name": "bfsi.economictimes.indiatimes.com",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-16T22:57:13+00:00",
+      "is_official": false,
+      "quality": 3
     }
   ],
-  "article_count": 12,
+  "article_count": 16,
   "source_count": 1,
   "primary_source": "Upstox",
   "cluster_key": "HDFCBANK+TMB|INTEREST_RATE|december-deposit-fixed-highest-interest-rate",
   "is_international": false,
   "tags": [],
   "first_seen": "2026-12-04T15:12:21.497991+00:00",
-  "last_updated": "2026-12-15T11:16:14.774587+00:00",
+  "last_updated": "2026-12-17T18:56:24.380987+00:00",
   "event_history": [
     {
       "timestamp": "2026-12-04T15:12:21.498069+00:00",
@@ -320,6 +355,16 @@
       "timestamp": "2026-12-15T11:16:14.774574+00:00",
       "change": "sources added",
       "detail": "CNBC TV18"
+    },
+    {
+      "timestamp": "2026-12-17T18:56:24.380960+00:00",
+      "change": "sources added",
+      "detail": "Facebook, Rediff.com, The Economic Times, bfsi.economictimes.indiatimes.com"
+    },
+    {
+      "timestamp": "2026-12-17T18:56:24.380982+00:00",
+      "change": "impact raised",
+      "detail": "HDFCBANK 1 -> 5"
     }
   ],
   "price_reaction": {}

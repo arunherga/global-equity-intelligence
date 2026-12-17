@@ -9,17 +9,24 @@
   "stocks": {
     "COALINDIA": {
       "ticker": "COALINDIA",
-      "relationship": "SECTOR",
-      "impact_score": 0,
-      "impact_band": "NOISE",
-      "direction": "NEUTRAL",
-      "confidence": 0.28,
+      "relationship": "INDIRECT_STRONG",
+      "impact_score": 5,
+      "impact_band": "RELEVANT",
+      "direction": "POSITIVE",
+      "confidence": 0.35,
       "business_impacts": [
         "PRICING",
         "INPUT_COST"
       ],
       "time_horizon": "SHORT_TERM",
       "exposures": [
+        {
+          "exposure_type": "COMMODITY",
+          "term": "thermal coal prices",
+          "relationship": "INDIRECT",
+          "weight": 3.0,
+          "detail": "output commodity; in headline"
+        },
         {
           "exposure_type": "PRODUCT",
           "term": "thermal coal",
@@ -36,16 +43,17 @@
         }
       ],
       "score_reasons": [
-        "+1 Industry-level relevance",
-        "-3 Passing mention without a quantified development",
+        "+3 Close, specific exposure to this company",
+        "+2 Movement in a relevant commodity",
+        "+2 International market development",
         "-2 Single unverified source"
       ],
       "direction_reasons": [
-        "No company-specific directional signal"
+        "thermal coal prices is a selling price and is moving up"
       ],
       "confidence_reasons": [
         "best source quality 3/10",
-        "sector relationship",
+        "indirect strong relationship",
         "no quantified financial implication"
       ],
       "watch_next": [
@@ -54,7 +62,7 @@
         "inventory position",
         "hedging disclosure"
       ],
-      "why_it_matters": "This is industry-level news rather than company news via its geography, product exposure to thermal coal, and India. The parts of the business most likely touched are pricing, input cost. Classified as commodity.",
+      "why_it_matters": "This reaches the company through a close, specific exposure via its commodity, product exposure to thermal coal prices, and thermal coal. The parts of the business most likely touched are pricing, input cost. Classified as commodity.",
       "ai_analysis": null
     },
     "TMB": {
@@ -119,21 +127,41 @@
       "published": "2026-12-03T16:44:04+00:00",
       "is_official": false,
       "quality": 3
+    },
+    {
+      "title": "India: Portside South African thermal coal prices rise amid higher global benchmarks",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPV0VIVzhhMWxFQlUxUkkzUC1wQWlxMS1MRlVtUlRucU9QYUI3NnhGLWlPVjlCMTd0UElGQWRiY3FhRnVoc2xOSnlmZVBIWnpwX1prb2Jzb3NYU0NDNFVPb1pFdWE2ZkVDNWJyTzMtTlRZWGt3dzMyMk9LYk1WX0VUZGtEYmNETHByeUp4czFCZEg1c2lmQzBIQ3Rxbmk4YVY1ZlByWjEzYlFPaVItWllRdGNNeVpwa2NWMm1fNHlFUEIwaDJWU2pXdw",
+      "source_name": "BigMint",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-17T14:05:00+00:00",
+      "is_official": false,
+      "quality": 3
     }
   ],
-  "article_count": 1,
+  "article_count": 2,
   "source_count": 1,
   "primary_source": "The Coal Trader",
   "cluster_key": "COALINDIA+TMB|COMMODITY|african-coal-india-offers-south-thermal",
-  "is_international": false,
+  "is_international": true,
   "tags": [],
   "first_seen": "2026-12-04T15:10:19.197846+00:00",
-  "last_updated": "2026-12-04T15:10:19.197937+00:00",
+  "last_updated": "2026-12-17T18:58:10.295175+00:00",
   "event_history": [
     {
       "timestamp": "2026-12-04T15:10:19.197924+00:00",
       "change": "created",
       "detail": "1 source(s) from 1 domain(s)"
+    },
+    {
+      "timestamp": "2026-12-17T18:58:10.295149+00:00",
+      "change": "sources added",
+      "detail": "BigMint"
+    },
+    {
+      "timestamp": "2026-12-17T18:58:10.295170+00:00",
+      "change": "impact raised",
+      "detail": "COALINDIA 0 -> 5"
     }
   ],
   "price_reaction": {}

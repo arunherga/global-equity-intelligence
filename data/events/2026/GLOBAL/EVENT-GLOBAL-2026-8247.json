@@ -1,6 +1,6 @@
 {
   "event_id": "EVENT-GLOBAL-2026-8247",
-  "title": "Banks should build relationships, MSMEs must look international for growth: RBI governor",
+  "title": "Governor’s Interaction with MSMEs and Banks",
   "summary": "Banks should build relationships, MSMEs must look international for growth: RBI governor The Economic Times",
   "event_date": "2026-11-27",
   "event_types": [
@@ -10,75 +10,91 @@
     "TMB": {
       "ticker": "TMB",
       "relationship": "INDIRECT",
-      "impact_score": 0,
-      "impact_band": "NOISE",
+      "impact_score": 3,
+      "impact_band": "LOW",
       "direction": "UNCERTAIN",
-      "confidence": 0.3,
+      "confidence": 0.67,
       "business_impacts": [],
       "time_horizon": "UNKNOWN",
       "exposures": [
         {
           "exposure_type": "REGULATION",
-          "term": "RBI",
+          "term": "Reserve Bank of India",
           "relationship": "INDIRECT",
-          "weight": 2.3,
-          "detail": "in headline"
+          "weight": 1.8,
+          "detail": ""
+        },
+        {
+          "exposure_type": "GEOGRAPHY",
+          "term": "India",
+          "relationship": "WEAK",
+          "weight": 0.2,
+          "detail": ""
         }
       ],
       "score_reasons": [
         "+2 Indirect but real exposure",
-        "-2 Weak indirect connection",
-        "-2 Single unverified source"
+        "+3 Original regulator announcement",
+        "-2 Weak indirect connection"
       ],
       "direction_reasons": [
         "No clear directional signal in the available text"
       ],
       "confidence_reasons": [
-        "best source quality 3/10",
+        "best source quality 10/10",
+        "official confirmation available",
         "indirect relationship",
         "no quantified financial implication"
       ],
       "watch_next": [
         "confirmation from an official or company source"
       ],
-      "why_it_matters": "This reaches the company indirectly via its regulation exposure to RBI. Classified as other.",
+      "why_it_matters": "This reaches the company indirectly via its geography, regulation exposure to Reserve Bank of India, and India. Classified as other.",
       "ai_analysis": null
     },
     "HDFCBANK": {
       "ticker": "HDFCBANK",
       "relationship": "INDIRECT",
-      "impact_score": 0,
-      "impact_band": "NOISE",
+      "impact_score": 3,
+      "impact_band": "LOW",
       "direction": "UNCERTAIN",
-      "confidence": 0.3,
+      "confidence": 0.67,
       "business_impacts": [],
       "time_horizon": "UNKNOWN",
       "exposures": [
         {
           "exposure_type": "REGULATION",
-          "term": "RBI",
+          "term": "Reserve Bank of India",
           "relationship": "INDIRECT",
-          "weight": 2.3,
-          "detail": "in headline"
+          "weight": 1.8,
+          "detail": ""
+        },
+        {
+          "exposure_type": "GEOGRAPHY",
+          "term": "India",
+          "relationship": "WEAK",
+          "weight": 0.2,
+          "detail": ""
         }
       ],
       "score_reasons": [
         "+2 Indirect but real exposure",
-        "-2 Weak indirect connection",
-        "-2 Single unverified source"
+        "+3 Original regulator announcement",
+        "-2 Weak indirect connection"
       ],
       "direction_reasons": [
         "No clear directional signal in the available text"
       ],
       "confidence_reasons": [
-        "best source quality 3/10",
+        "best source quality 10/10",
+        "official confirmation available",
         "indirect relationship",
         "no quantified financial implication"
       ],
       "watch_next": [
         "confirmation from an official or company source"
       ],
-      "why_it_matters": "This reaches the company indirectly via its regulation exposure to RBI. Classified as other.",
+      "why_it_matters": "This reaches the company indirectly via its geography, regulation exposure to Reserve Bank of India, and India. Classified as other.",
       "ai_analysis": null
     }
   },
@@ -92,21 +108,51 @@
       "published": "2026-11-27T10:06:02+00:00",
       "is_official": false,
       "quality": 3
+    },
+    {
+      "title": "Governor’s Interaction with MSMEs and Banks",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64214",
+      "source_name": "Reserve Bank of India",
+      "source_domain": "rbi.org.in",
+      "source_type": "regulator",
+      "published": "2026-12-17T19:00:00+00:00",
+      "is_official": true,
+      "quality": 10
     }
   ],
-  "article_count": 1,
-  "source_count": 1,
-  "primary_source": "The Economic Times",
+  "article_count": 2,
+  "source_count": 2,
+  "primary_source": "Reserve Bank of India",
   "cluster_key": "HDFCBANK+TMB|OTHER|bank-build-msmes-must-relationships-should",
   "is_international": false,
   "tags": [],
   "first_seen": "2026-11-27T17:00:28.497380+00:00",
-  "last_updated": "2026-11-27T17:00:28.497459+00:00",
+  "last_updated": "2026-12-17T18:55:48.328442+00:00",
   "event_history": [
     {
       "timestamp": "2026-11-27T17:00:28.497449+00:00",
       "change": "created",
       "detail": "1 source(s) from 1 domain(s)"
+    },
+    {
+      "timestamp": "2026-12-17T18:55:48.328388+00:00",
+      "change": "sources added",
+      "detail": "Reserve Bank of India"
+    },
+    {
+      "timestamp": "2026-12-17T18:55:48.328407+00:00",
+      "change": "official confirmation",
+      "detail": "Reserve Bank of India"
+    },
+    {
+      "timestamp": "2026-12-17T18:55:48.328415+00:00",
+      "change": "impact raised",
+      "detail": "TMB 0 -> 3"
+    },
+    {
+      "timestamp": "2026-12-17T18:55:48.328421+00:00",
+      "change": "impact raised",
+      "detail": "HDFCBANK 0 -> 3"
     }
   ],
   "price_reaction": {}

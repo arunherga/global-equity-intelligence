@@ -4,20 +4,22 @@
   "summary": "Rupee Stages Strong Recovery as Crude Oil Prices Slide, Gains 57 Paise Against Dollar During the Week Hindusthan Samachar English",
   "event_date": "2026-12-12",
   "event_types": [
-    "CURRENCY"
+    "CURRENCY",
+    "COMMODITY"
   ],
   "stocks": {
     "RAVEL": {
       "ticker": "RAVEL",
-      "relationship": "INDIRECT",
-      "impact_score": 0,
-      "impact_band": "NOISE",
-      "direction": "POSITIVE",
-      "confidence": 0.3,
+      "relationship": "INDIRECT_STRONG",
+      "impact_score": 5,
+      "impact_band": "RELEVANT",
+      "direction": "NEGATIVE",
+      "confidence": 0.35,
       "business_impacts": [
+        "PRICING",
+        "INPUT_COST",
         "REVENUE",
-        "MARGIN",
-        "INPUT_COST"
+        "MARGIN"
       ],
       "time_horizon": "SHORT_TERM",
       "exposures": [
@@ -30,34 +32,40 @@
         }
       ],
       "score_reasons": [
-        "+2 Indirect but real exposure",
+        "+3 Close, specific exposure to this company",
+        "+2 Movement in a relevant commodity",
+        "+2 International market development",
         "-2 Single unverified source"
       ],
       "direction_reasons": [
-        "crude oil is an input cost and is moving down"
+        "crude oil is an input cost and is moving up"
       ],
       "confidence_reasons": [
         "best source quality 3/10",
-        "indirect relationship",
+        "indirect strong relationship",
         "no quantified financial implication"
       ],
       "watch_next": [
-        "crude oil over the next few weeks"
+        "whether the price move persists",
+        "contract repricing lag",
+        "inventory position",
+        "hedging disclosure"
       ],
-      "why_it_matters": "This reaches the company indirectly via its commodity exposure to crude oil. The parts of the business most likely touched are revenue, margin, input cost. Classified as currency.",
+      "why_it_matters": "This reaches the company through a close, specific exposure via its commodity exposure to crude oil. The parts of the business most likely touched are pricing, input cost, revenue. Classified as commodity.",
       "ai_analysis": null
     },
     "SUPRIYA": {
       "ticker": "SUPRIYA",
-      "relationship": "INDIRECT",
-      "impact_score": 0,
-      "impact_band": "NOISE",
-      "direction": "POSITIVE",
-      "confidence": 0.3,
+      "relationship": "INDIRECT_STRONG",
+      "impact_score": 5,
+      "impact_band": "RELEVANT",
+      "direction": "NEGATIVE",
+      "confidence": 0.35,
       "business_impacts": [
+        "PRICING",
+        "INPUT_COST",
         "REVENUE",
-        "MARGIN",
-        "INPUT_COST"
+        "MARGIN"
       ],
       "time_horizon": "SHORT_TERM",
       "exposures": [
@@ -70,21 +78,26 @@
         }
       ],
       "score_reasons": [
-        "+2 Indirect but real exposure",
+        "+3 Close, specific exposure to this company",
+        "+2 Movement in a relevant commodity",
+        "+2 International market development",
         "-2 Single unverified source"
       ],
       "direction_reasons": [
-        "crude oil is an input cost and is moving down"
+        "crude oil is an input cost and is moving up"
       ],
       "confidence_reasons": [
         "best source quality 3/10",
-        "indirect relationship",
+        "indirect strong relationship",
         "no quantified financial implication"
       ],
       "watch_next": [
-        "crude oil over the next few weeks"
+        "whether the price move persists",
+        "contract repricing lag",
+        "inventory position",
+        "hedging disclosure"
       ],
-      "why_it_matters": "This reaches the company indirectly via its commodity exposure to crude oil. The parts of the business most likely touched are revenue, margin, input cost. Classified as currency.",
+      "why_it_matters": "This reaches the company through a close, specific exposure via its commodity exposure to crude oil. The parts of the business most likely touched are pricing, input cost, revenue. Classified as commodity.",
       "ai_analysis": null
     }
   },
@@ -108,16 +121,26 @@
       "published": "2026-12-13T13:34:53+00:00",
       "is_official": false,
       "quality": 3
+    },
+    {
+      "title": "Rupee Falls 28 Paise to 92.41 Against US Dollar as Crude Oil Prices Rise",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOelNmTHdlTW12NXRQaW5uMmthT1oyT0haMmxGMVd0Um1NOTV0S3lDbDZzZHhWQl9LWEYxeHNuSW0wbVFqVUgySENiSC1kYmlSTktweVVvV3ctNXFCQnRtN29CNW9iaUUzZUdmd1FJQWR6WWl3SXZmeGNnQWNYRkdqUkltU1dsUmFj",
+      "source_name": "APAC Media",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-17T11:21:37+00:00",
+      "is_official": false,
+      "quality": 3
     }
   ],
-  "article_count": 2,
+  "article_count": 3,
   "source_count": 1,
   "primary_source": "Hindusthan Samachar English",
   "cluster_key": "RAVEL+SUPRIYA|CURRENCY|crude-oil-price-recovery-rupee-stages",
   "is_international": true,
   "tags": [],
   "first_seen": "2026-12-12T22:31:00.461644+00:00",
-  "last_updated": "2026-12-13T21:59:35.583958+00:00",
+  "last_updated": "2026-12-17T18:57:44.288513+00:00",
   "event_history": [
     {
       "timestamp": "2026-12-12T22:31:00.461724+00:00",
@@ -138,6 +161,26 @@
       "timestamp": "2026-12-13T21:59:35.583954+00:00",
       "change": "direction changed",
       "detail": "SUPRIYA NEGATIVE -> POSITIVE"
+    },
+    {
+      "timestamp": "2026-12-17T18:57:44.288477+00:00",
+      "change": "sources added",
+      "detail": "APAC Media"
+    },
+    {
+      "timestamp": "2026-12-17T18:57:44.288497+00:00",
+      "change": "categories added",
+      "detail": "COMMODITY"
+    },
+    {
+      "timestamp": "2026-12-17T18:57:44.288504+00:00",
+      "change": "impact raised",
+      "detail": "RAVEL 0 -> 5"
+    },
+    {
+      "timestamp": "2026-12-17T18:57:44.288509+00:00",
+      "change": "impact raised",
+      "detail": "SUPRIYA 0 -> 5"
     }
   ],
   "price_reaction": {}

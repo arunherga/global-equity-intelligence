@@ -4,7 +4,8 @@
   "summary": "RBI MPC December 2026 meeting: When and where to watch rate decision live Business Standard",
   "event_date": "2026-12-04",
   "event_types": [
-    "OTHER"
+    "OTHER",
+    "INTEREST_RATE"
   ],
   "stocks": {
     "TMB": {
@@ -12,10 +13,13 @@
       "relationship": "INDIRECT",
       "impact_score": 0,
       "impact_band": "NOISE",
-      "direction": "UNCERTAIN",
+      "direction": "MIXED",
       "confidence": 0.3,
-      "business_impacts": [],
-      "time_horizon": "UNKNOWN",
+      "business_impacts": [
+        "MARGIN",
+        "DEMAND"
+      ],
+      "time_horizon": "SHORT_TERM",
       "exposures": [
         {
           "exposure_type": "REGULATION",
@@ -23,15 +27,21 @@
           "relationship": "INDIRECT",
           "weight": 2.3,
           "detail": "in headline"
+        },
+        {
+          "exposure_type": "INDUSTRY",
+          "term": "repo rate",
+          "relationship": "SECTOR",
+          "weight": 2.0,
+          "detail": "in headline"
         }
       ],
       "score_reasons": [
         "+2 Indirect but real exposure",
-        "-2 Weak indirect connection",
         "-2 Single unverified source"
       ],
       "direction_reasons": [
-        "No clear directional signal in the available text"
+        "rate moves hit margins and credit demand in opposite directions"
       ],
       "confidence_reasons": [
         "best source quality 3/10",
@@ -39,9 +49,12 @@
         "no quantified financial implication"
       ],
       "watch_next": [
-        "confirmation from an official or company source"
+        "deposit repricing lag",
+        "loan book mix (fixed versus floating)",
+        "credit demand response",
+        "margin guidance"
       ],
-      "why_it_matters": "This reaches the company indirectly via its regulation exposure to RBI. Classified as other.",
+      "why_it_matters": "This reaches the company indirectly via its industry, regulation exposure to RBI, and repo rate. The parts of the business most likely touched are margin, demand. Classified as interest rate.",
       "ai_analysis": null
     },
     "HDFCBANK": {
@@ -49,10 +62,13 @@
       "relationship": "INDIRECT",
       "impact_score": 0,
       "impact_band": "NOISE",
-      "direction": "UNCERTAIN",
+      "direction": "MIXED",
       "confidence": 0.3,
-      "business_impacts": [],
-      "time_horizon": "UNKNOWN",
+      "business_impacts": [
+        "MARGIN",
+        "DEMAND"
+      ],
+      "time_horizon": "SHORT_TERM",
       "exposures": [
         {
           "exposure_type": "REGULATION",
@@ -60,15 +76,21 @@
           "relationship": "INDIRECT",
           "weight": 2.3,
           "detail": "in headline"
+        },
+        {
+          "exposure_type": "INDUSTRY",
+          "term": "repo rate",
+          "relationship": "SECTOR",
+          "weight": 2.0,
+          "detail": "in headline"
         }
       ],
       "score_reasons": [
         "+2 Indirect but real exposure",
-        "-2 Weak indirect connection",
         "-2 Single unverified source"
       ],
       "direction_reasons": [
-        "No clear directional signal in the available text"
+        "rate moves hit margins and credit demand in opposite directions"
       ],
       "confidence_reasons": [
         "best source quality 3/10",
@@ -76,9 +98,12 @@
         "no quantified financial implication"
       ],
       "watch_next": [
-        "confirmation from an official or company source"
+        "deposit repricing lag",
+        "loan book mix (fixed versus floating)",
+        "credit demand response",
+        "margin guidance"
       ],
-      "why_it_matters": "This reaches the company indirectly via its regulation exposure to RBI. Classified as other.",
+      "why_it_matters": "This reaches the company indirectly via its industry, regulation exposure to RBI, and repo rate. The parts of the business most likely touched are margin, demand. Classified as interest rate.",
       "ai_analysis": null
     }
   },
@@ -102,21 +127,51 @@
       "published": "2026-12-04T04:11:51+00:00",
       "is_official": false,
       "quality": 3
+    },
+    {
+      "title": "RBI MPC December 2026 Meeting Outcome: When And Where To Watch Repo Rate Decision LIVE",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQQ2NLWmdDdjhFUDhfRmJLQy1fSEFJUVB5dkZEZG5DbDJyMlZjNFN0TmNMb240WGM4ZEtTQzYzM0hsQkxIWnBzTUZ1VlMwMC1QSXY4QnhaUHN5WGJ6OTNzaERhTkp6SldNX01mTWNQVzZiSUVqYmlHVW1OMHBHVkpva2lyZFlDU2d2MHBia1NXT0FzVzdwS0piUU53MEdzcnRCdzFlYko4TmpxQXhwaExKY2ZvbU14a3BUUmJ0R1Y3VFExTlhfVzlGWmRBd01YcjlaZEpkaFhZTWRHZTRR0gHiAUFVX3lxTE5PbGNNekJzYlI4TFZPWWpCV3VWUExKQ0VkeG5fOG92eDlVeXJSeDhKMFc4TFBTMGFjTUpIR3ZBYmh2X2xQNnhSN0pId0duRTVkNmFyNGVCRnlWVU1ydW5FdHBKeDJvTW5vdDRqSGxCYU9FU0Fyb0x1aE5MaUt3OVNKZW9tVnY5TGFMeXdsS1Q1SGpXcUVENmZYOFhHQkpIMEp5T0gtb3B3YS1Ha1MzYTBEU0JTWUZKeHg5OG1YNXNQdllSbWUzRFBULXNVY2g5SEtaSjI1d3otNXE1Xzl3ODBmZUE",
+      "source_name": "News18",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-16T23:30:00+00:00",
+      "is_official": false,
+      "quality": 3
     }
   ],
-  "article_count": 2,
+  "article_count": 3,
   "source_count": 1,
   "primary_source": "Business Standard",
   "cluster_key": "HDFCBANK+TMB|OTHER|2026-december-meeting-mpc-rbi-when",
   "is_international": false,
   "tags": [],
   "first_seen": "2026-12-04T15:12:14.168999+00:00",
-  "last_updated": "2026-12-04T15:12:14.169091+00:00",
+  "last_updated": "2026-12-17T18:56:27.611739+00:00",
   "event_history": [
     {
       "timestamp": "2026-12-04T15:12:14.169079+00:00",
       "change": "created",
       "detail": "2 source(s) from 1 domain(s)"
+    },
+    {
+      "timestamp": "2026-12-17T18:56:27.611704+00:00",
+      "change": "sources added",
+      "detail": "News18"
+    },
+    {
+      "timestamp": "2026-12-17T18:56:27.611722+00:00",
+      "change": "categories added",
+      "detail": "INTEREST_RATE"
+    },
+    {
+      "timestamp": "2026-12-17T18:56:27.611730+00:00",
+      "change": "direction changed",
+      "detail": "TMB UNCERTAIN -> MIXED"
+    },
+    {
+      "timestamp": "2026-12-17T18:56:27.611735+00:00",
+      "change": "direction changed",
+      "detail": "HDFCBANK UNCERTAIN -> MIXED"
     }
   ],
   "price_reaction": {}

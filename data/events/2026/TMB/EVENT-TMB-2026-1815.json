@@ -4,20 +4,30 @@
   "summary": "Spot ‌gold was down 0.7% at $3,602.00 per ounce by 0228 GMT, after posting a monthly decline ‌of 6.4% in November",
   "event_date": "2026-12-01",
   "event_types": [
-    "OTHER"
+    "OTHER",
+    "COMMODITY",
+    "GUIDANCE",
+    "INTEREST_RATE",
+    "MACRO",
+    "GEOPOLITICAL"
   ],
   "stocks": {
     "TMB": {
       "ticker": "TMB",
       "relationship": "INDIRECT",
-      "impact_score": 1,
-      "impact_band": "NOISE",
+      "impact_score": 5,
+      "impact_band": "RELEVANT",
       "direction": "UNCERTAIN",
-      "confidence": 0.55,
+      "confidence": 0.41,
       "business_impacts": [
-        "PRICING"
+        "PRICING",
+        "INPUT_COST",
+        "REVENUE",
+        "DEMAND",
+        "MARGIN",
+        "SUPPLY"
       ],
-      "time_horizon": "UNKNOWN",
+      "time_horizon": "SHORT_TERM",
       "exposures": [
         {
           "exposure_type": "COMMODITY",
@@ -29,20 +39,128 @@
       ],
       "score_reasons": [
         "+2 Indirect but real exposure",
-        "-1 Single source, unconfirmed"
+        "+2 Earnings or guidance at a related company",
+        "+3 Price shock in a commodity this company is exposed to",
+        "-2 Single unverified source"
       ],
       "direction_reasons": [
         "gold prices is handled rather than bought or sold; volume matters more than price"
       ],
       "confidence_reasons": [
-        "best source quality 7/10",
+        "best source quality 3/10",
         "indirect relationship",
         "financial implication is quantified"
       ],
       "watch_next": [
-        "gold prices over the next few weeks"
+        "whether the price move persists",
+        "contract repricing lag",
+        "inventory position",
+        "hedging disclosure"
       ],
-      "why_it_matters": "This reaches the company indirectly via its commodity exposure to gold prices. The parts of the business most likely touched are pricing. Classified as other.",
+      "why_it_matters": "This reaches the company indirectly via its commodity exposure to gold prices. The parts of the business most likely touched are pricing, input cost, revenue. Classified as commodity.",
+      "ai_analysis": null
+    },
+    "WAAREEENER": {
+      "ticker": "WAAREEENER",
+      "relationship": "INDIRECT_STRONG",
+      "impact_score": 7,
+      "impact_band": "RELEVANT",
+      "direction": "NEGATIVE",
+      "confidence": 0.46,
+      "business_impacts": [
+        "PRICING",
+        "INPUT_COST",
+        "REVENUE",
+        "DEMAND",
+        "MARGIN",
+        "SUPPLY"
+      ],
+      "time_horizon": "SHORT_TERM",
+      "exposures": [
+        {
+          "exposure_type": "COMMODITY",
+          "term": "silver",
+          "relationship": "INDIRECT",
+          "weight": 3.0,
+          "detail": "input commodity; in headline"
+        }
+      ],
+      "score_reasons": [
+        "+3 Close, specific exposure to this company",
+        "+2 Earnings or guidance at a related company",
+        "+3 Price shock in a commodity this company is exposed to",
+        "+1 The commodity (silver) is the subject of the headline",
+        "-2 Single unverified source"
+      ],
+      "direction_reasons": [
+        "silver is an input cost and is moving up"
+      ],
+      "confidence_reasons": [
+        "best source quality 3/10",
+        "indirect strong relationship",
+        "financial implication is quantified"
+      ],
+      "watch_next": [
+        "whether the price move persists",
+        "contract repricing lag",
+        "inventory position",
+        "hedging disclosure"
+      ],
+      "why_it_matters": "This reaches the company through a close, specific exposure via its commodity exposure to silver. The parts of the business most likely touched are pricing, input cost, revenue. Classified as commodity.",
+      "ai_analysis": null
+    },
+    "HDFCBANK": {
+      "ticker": "HDFCBANK",
+      "relationship": "INDIRECT",
+      "impact_score": 2,
+      "impact_band": "NOISE",
+      "direction": "MIXED",
+      "confidence": 0.3,
+      "business_impacts": [
+        "PRICING",
+        "INPUT_COST",
+        "REVENUE",
+        "DEMAND",
+        "MARGIN",
+        "SUPPLY"
+      ],
+      "time_horizon": "SHORT_TERM",
+      "exposures": [
+        {
+          "exposure_type": "REGULATION",
+          "term": "RBI",
+          "relationship": "INDIRECT",
+          "weight": 2.3,
+          "detail": "in headline"
+        },
+        {
+          "exposure_type": "INDUSTRY",
+          "term": "repo rate",
+          "relationship": "SECTOR",
+          "weight": 2.0,
+          "detail": "in headline"
+        }
+      ],
+      "score_reasons": [
+        "+2 Indirect but real exposure",
+        "+2 Earnings or guidance at a related company",
+        "-2 Single unverified source"
+      ],
+      "direction_reasons": [
+        "rate moves hit margins and credit demand in opposite directions"
+      ],
+      "confidence_reasons": [
+        "best source quality 3/10",
+        "indirect relationship",
+        "no quantified financial implication"
+      ],
+      "watch_next": [
+        "whether the price move persists",
+        "contract repricing lag",
+        "inventory position",
+        "hedging disclosure"
+      ],
+      "why_it_matters": "This reaches the company indirectly via its industry, regulation exposure to RBI, and repo rate. The parts of the business most likely touched are pricing, input cost, revenue. Classified as commodity.",
       "ai_analysis": null
     }
   },
@@ -56,21 +174,126 @@
       "published": "2026-12-01T03:41:10+00:00",
       "is_official": false,
       "quality": 7
+    },
+    {
+      "title": "ECB Hikes Interest Rates by 25 Basis Points to 2.75% Deposit Rate as Energy Shock Lifts 2027 Inflation Forecast to 3.1%",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNa29IVE1PSjVJWUlqelNEb0lWcW4zVjdFZDZiQ0YyeVg3cHgyQnd1Mzc0SWNmb285UHVGLVIxeDNJR3hOcjZBOC04b0t2OUtsT2xHWkJNaUhGc21MNnMtM1RZSzMyaWpZQ1NNS09Ub1RJRW1lSC1uWmNfOGcwWUV0Uy1fWEp0Q2NGcUVSNEJDLTQ1Znp3NzlTMGozeUkwbDlPM0gxS1pmdWxDZWdGajNlZTh3Z2Z3VXkyVXFkYnFFRnoteXBEc0hSZXNGOE9iX1liYkE",
+      "source_name": "MLQ.ai",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-17T13:24:59+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "ECB hikes interest rates again and brings deposit rate to 2.75%",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPenF3SkpOSk0zdHVUM1BXVEswbGdRbGNQTmtFb3VOWmdfaTZRRnpFZXRUMFZhQlFsYVRyODVlTHd1WnQydjNMcHI5NEdQZS0tbkpGdU1Va3VjRVQzRFVVal9Rby05NWhfdE5JWUhEQ25nN1k4N091QjZoRTZvdXFGUkJuejduWnlIdUl4cy0zV3l3WkNt",
+      "source_name": "ING Think",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-17T13:38:35+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "ECB raises deposit rate to 2.75% as inflation stays high",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOaFlxcFpNOE1jWHpZR3dqaG91b0hsOG1kNE5sMlhiWDNjTjVpSGVkUnV6UWZvQ2lxdjFseGpJQzVUZmpqYWJCdVhzTUVyTWdjVnFuWjgzQzJfRjNwbjB2UTR5RGJpaU1fV2VtNm1iczN2MEtoR1hISENqX1l1QUhqOFplR1QzMlZGaU9UNlFsUHRQWjA",
+      "source_name": "www.dukagjini.com",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-17T17:44:06+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "ECB raises interest rates to 2.75% as West Asia conflict fuels inflation",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOU29nTXBfZjlISzYxa2ZkeXlKWEZCY2ItOW1IbFVCMGtzekthY1p2S2VURjBSdzBNY3I4RVNHQUJmYkNiYkFpelFoV2FHalhScncxRHUzVHZmUHpNdUxadGVUcE5jd3JNYUhWV1F1ZkI4RWpMWDhiYVh3RlpvX1dSd1VOQjF5aFpzQld2UzlHNllndnF2Mmgwbkx5OVA3Zm9LWDZ2UGQwWlVQekg0aWFxeEhrS2drQnAzeldBeWt3Q2k0THJzSE1IQlBrcFFoZFBQTnfSAdcBQVVfeXFMTVppS0U1czR6VE9uX2lwajRoam5DTDVkR1cxT2RRcldmbXdtcXZpNXk4a0JvWndENy02YngzSVZsNmY3UVE5UGhRYXAyM2ZBaHFjZFpEbVRLeWdNLWdNUWRFYTJDLVJoRUVyeVFxaWJJRG9yNkFjbHpUOHI0YWlidjFnMzVCWmduM0xiVmFZbjFGbHF2Q3hCZy1oZUNlTTJyM1RHckl4RUQybVhLLVRJZ19vTjZlaVlhLTlfTzJYMVpsOEhRYlFrdU1VbmRNYTVNb0U1d2JRM1U",
+      "source_name": "Business Standard",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-17T14:34:46+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "Gold Prices Could Rise Another Rs 12,000, Silver Rs 13,000, Says Nuvama. Here's The Case",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOQ0NpWWRTVnNDVC04cmlmX1NqZnhSMDV1LVRRQ19UakNrZVpPQk1BMFFYNjl0dUtJZFE3WmJWZkhfcTFQN2tGY091RnRSM1dMSTlfUDc1TGxpTjREWm5iUnZZNFBGTEtKZmZ2WWFtM1VqemFCRlZVRTlicXRZWkZzWlRkSGp3cy1WWWVFQ2pZWVRUclV2MVAzWDJMUEZlZ2JMMGtXakhPMV9kTFBzUlVHOWQwa2c5bFNpeU1PMTN3NEJpczBYM09N0gHPAUFVX3lxTFBSY3F2YWpTRkRXd2dMQ1V6RThuNlR4S3dSWlpPblYtVkxkN2NndlNFZmdaZnZZbjBTajd6V0xmcXNwVUZyajY4NDVLdnJPSktKN2NtbHRYMENnb2dXOElleXJNNmxFNUQzejU4RC1nMnBQRmF5SzlPN0ZZcXZka1gzZzRiMXB3Y1hqbWtPQjRwd2NTNDBfaEVzQVkxNzRRelU1QkZYVEM3QUFqc2RrbGxEUFlhaXl6Wnh1RWpLdVBNTkg5WjdyNEhsdmVrNzBEOA",
+      "source_name": "NDTV Profit",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-17T10:21:40+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "Gold Prices Rebound: Yellow Metal Rates Jump By Rs 1,900; Silver Prices Surge By Nearly Rs 4,000",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNbi14aVM1UXhFZElDZWVmMWkzY3pkdzgtdU9tT2ZKUEFvc3g4UXVRd1pEdHhmWDdGMVlQSGJtaEVqM0JZclU2MnVVRVhFaElPTVk2QzUtVHBZZ3ZwQmdfdnVGR2kwUHBBak9lSV9zOU9uaFFFd0lhS1lVY1RSSHRkNlo2WDBzNmZUOTkxZmZSaUY4TTZUSzFBMExNM0h0VEhjNV9PQjFNYVZMTFk1X1lZS25RanVDblN0M0hEeXhBLTBnV3BfeGJfNFYwbFFZQm13dUVUeNIB3AFBVV95cUxONldsX3hVZGo2cWhDTkNFclduWmpHQkNiUjQ3bDRNSDRTcy1US295QVh5X1dLUWJCbTZHbGwxODlpa28wZnh4V2ZDRTNZaFpWSjgxSDBuMVlpX3N0ZV9tVG8zamhhZXFzWm5RN2tCdUlmRFp5Q2ZSQzk2djE2TWJHSjBuMVV3TEUtay0tSkcwNXQwU0JIdmRsVnhiUkV6NHZXeDQ1bGlOR2hJWWhNWjVYazJxUTQtZUdPMV9EdE5aVGtnVHJmWGktRzlsNHVQS0w4MW1jQkZrRFRQUnkx",
+      "source_name": "NDTV Profit",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-17T04:17:10+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "Gold price forecast: US Dollar at 21-month high, Fed rate hike bets rise; what's next for yellow metal rates? Key levels",
+      "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxNOWJCV2QxMUYwMTY1dmtoNmNtdXBERnNXMGk5NVk2ZG5rTkNEa01SbUZ4ZFpVYWR6VnhXSTEwb3dOdmJ1ZjVjdFl2WGxPdjQwbHJEb0RZVVR3bHZXTEVmdE1hbWNQekllbnJ2ck1BeFB3bEtBV29tNkpITDBESWlpNk5aWmRLRnhSdURzLU9FQTgwOTViOVBOSk1BUV9ZRWxyRW44RVJZZGp2dWlEdUhyQUxnWDVjNXRKenhUdWpUUmFSZmtUYTRsbGQwYVZaNm5JMEV0X0tRY1NETWlLakRWaDZCdFZlSkFNOWd4R2ZoUFJOUUlqMjJwNGRkNlU4Z0d0NXctM0MzSlUzd1FRWW9qdmZjc9IBmAJBVV95cUxNT0ViUjdQcHdpUTctY1FqYUw2Umx0WTJ4dzJ5d1BSZmNKOFJiMDRtcHpSNVR5ZFNXbXotaWtLYnFDSXFtVVExNUJQRkNiWkhPSmNIZEpaNUJtV1VNTkt0c3RXZ1JSemVvOE1yNmFsb0RTeG1IVkREWVB0czdkR05rY080UDdMbjlfbFVHbnVDMmVwUkEtVTR5bzNKNFNSaWFWUnFhbW0ySVNqMGR4LTN2ZG5zbktyZnpVb0V4dTJwMmJQdHhhb1pIaVQ1RTFUSVFCbkJoNWljdkVkTk4zdjU3dVQ5ZXRvd0prXzNvZXB0bzU5TmZRMWRmTEotekI3aDRfMWFfM21RcFM4VnZ4WG01azgtOFU1TE5u",
+      "source_name": "Livemint",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-17T04:34:53+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "rbi repo rate hike forecast",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1icFdQY0JnTkdnQzhoWWptTzRTa2JYSVIyMXNJak16YU9zMEpNdTRFSGY2TUt6cnp0cG1KTkR2RVVXd3pqN3U4dGxvMTlra29TUkxLSHNQT1VNYTVNR3dQN0VBZ3JiemlVMUJWcEtUSHlZZFk4YzZtUXVWanVnUQ",
+      "source_name": "bfsi.economictimes.indiatimes.com",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-17T09:07:04+00:00",
+      "is_official": false,
+      "quality": 3
     }
   ],
-  "article_count": 1,
-  "source_count": 1,
+  "article_count": 9,
+  "source_count": 2,
   "primary_source": "The Hindu BusinessLine Markets",
   "cluster_key": "TMB|OTHER|dollar-fed-gold-price-raise-slip",
   "is_international": false,
   "tags": [],
   "first_seen": "2026-12-01T03:58:44.814283+00:00",
-  "last_updated": "2026-12-01T03:58:44.814371+00:00",
+  "last_updated": "2026-12-17T18:56:53.149862+00:00",
   "event_history": [
     {
       "timestamp": "2026-12-01T03:58:44.814360+00:00",
       "change": "created",
       "detail": "1 source(s) from 1 domain(s)"
+    },
+    {
+      "timestamp": "2026-12-17T18:56:53.149821+00:00",
+      "change": "sources added",
+      "detail": "Business Standard, ING Think, Livemint, MLQ.ai"
+    },
+    {
+      "timestamp": "2026-12-17T18:56:53.149840+00:00",
+      "change": "categories added",
+      "detail": "COMMODITY, GUIDANCE, INTEREST_RATE, MACRO, GEOPOLITICAL"
+    },
+    {
+      "timestamp": "2026-12-17T18:56:53.149847+00:00",
+      "change": "stock added",
+      "detail": "WAAREEENER (INDIRECT_STRONG)"
+    },
+    {
+      "timestamp": "2026-12-17T18:56:53.149852+00:00",
+      "change": "impact raised",
+      "detail": "TMB 1 -> 5"
+    },
+    {
+      "timestamp": "2026-12-17T18:56:53.149858+00:00",
+      "change": "stock added",
+      "detail": "HDFCBANK (INDIRECT)"
     }
   ],
   "price_reaction": {}

@@ -10,17 +10,15 @@
   "stocks": {
     "MSTCLTD": {
       "ticker": "MSTCLTD",
-      "relationship": "INDIRECT_STRONG",
-      "impact_score": 10,
-      "impact_band": "HIGH",
-      "direction": "POSITIVE",
-      "confidence": 0.68,
+      "relationship": "INDIRECT",
+      "impact_score": 0,
+      "impact_band": "NOISE",
+      "direction": "UNCERTAIN",
+      "confidence": 0.41,
       "business_impacts": [
-        "REVENUE",
-        "CAPACITY",
         "CUSTOMERS"
       ],
-      "time_horizon": "MEDIUM_TERM",
+      "time_horizon": "UNKNOWN",
       "exposures": [
         {
           "exposure_type": "CUSTOMER",
@@ -38,45 +36,22 @@
         }
       ],
       "score_reasons": [
-        "+3 Close, specific exposure to this company",
-        "+2 Order activity at a related company",
-        "+3 Development at a known counterparty (Coal India)",
-        "+2 3 independent sources"
+        "+2 Indirect but real exposure",
+        "-2 Single unverified source"
       ],
       "direction_reasons": [
-        "a customer's business is strengthening"
+        "No clear directional signal in the available text"
       ],
       "confidence_reasons": [
-        "best source quality 6/10",
-        "3 independent sources",
-        "indirect strong relationship",
+        "best source quality 3/10",
+        "indirect relationship",
         "financial implication is quantified"
       ],
       "watch_next": [
-        "order execution schedule",
-        "customer identity and concentration",
-        "realised margin on the order",
-        "whether extra capacity is needed"
+        "order flow from Coal India"
       ],
-      "why_it_matters": "This reaches the company through a close, specific exposure via its customer, geography exposure to Coal India, and India. The parts of the business most likely touched are revenue, capacity, customers. Classified as order win.",
-      "ai_analysis": {
-        "provider": "gemini",
-        "model": "gemini-3.5-flash",
-        "revenue_effect": "Potential positive impact on service fee and commission revenue if Coal India utilizes MSTC's e-procurement platform to tender for EPC contracts, solar modules, battery energy storage systems (BESS), and related equipment for this ₹8,000 crore project.",
-        "margin_effect": "Potentially positive. Incremental revenue from platform fees for high-value tenders generally carries high operating margins due to the low marginal cost of conducting digital auctions and procurement processes.",
-        "cost_effect": "Negligible effect on operating costs, as managing additional online procurement tenders or auctions on existing platform infrastructure requires minimal incremental expenditure.",
-        "competitive_effect": "Strengthens MSTC's positioning as the primary e-auction and e-procurement partner for major Indian public sector undertakings (PSUs) as they diversify into green energy and large-scale infrastructure projects.",
-        "regulatory_effect": "Neutral to slightly supportive, benefiting from Indian government mandates encouraging PSUs to conduct transparent, competitive e-procurement and e-auctions.",
-        "short_term": "Over the next 0-3 months, revenue impact will depend on whether Coal India releases the initial EPC and equipment supply procurement tenders via MSTC's platform.",
-        "medium_long_term": "Over 3 months to several years, CIL's multi-billion-rupee capital expenditure in renewables could provide a repeatable source of e-procurement service fees and eventual scrap disposal auction volume upon project execution.",
-        "second_order_effects": "Demonstrated execution in handling complex solar-plus-storage tenders for Coal India could help MSTC capture more green energy procurement business from other state-owned energy companies.",
-        "key_uncertainty": "Whether Coal India mandates MSTC's platform for this specific project's procurement rather than utilizing alternative channels like the Government e-Marketplace (GeM) or internal portals.",
-        "monitor_next": [
-          "Official tender notices issued by Coal India for the 975 MW solar and 2,540 MWh BESS project specifying the procurement platform",
-          "MSTC's quarterly transactional volume and revenue growth from the e-procurement segment",
-          "Coal India's total capital expenditure outlays allocated for renewable energy projects over the upcoming fiscal years"
-        ]
-      }
+      "why_it_matters": "This reaches the company indirectly via its customer, geography exposure to Coal India, and India. The parts of the business most likely touched are customers. Classified as other.",
+      "ai_analysis": null
     },
     "COALINDIA": {
       "ticker": "COALINDIA",
@@ -833,16 +808,26 @@
       "published": "2026-12-15T05:21:26+00:00",
       "is_official": false,
       "quality": 3
+    },
+    {
+      "title": "Coal India awards ₹1,073.74 Crore Battery Storage Project in Telangana",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOYk8tSVNyQmlweTQ1Z1M1RFRqazJyX1FQMjQ1enF0ZER6dUpFVEFKeG5kZzE3dmN0OFFPQ2Q1bC13aVRCd0xHSkJDR1g2eEdoaEhfN0hZNHlNLXNZaHItWG1zTEV6aGVPZ3p6d2JFVHNTRU1FTzNVSUlMeEQwMUtGb1AzdFhXSTlkTlVQd2VNcldMYUlJZFFBNnNHNU9VUmdlX0ZlZFVPMlNCZGhl",
+      "source_name": "Whispers in the Corridors",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-17T17:09:36+00:00",
+      "is_official": false,
+      "quality": 3
     }
   ],
-  "article_count": 31,
+  "article_count": 32,
   "source_count": 3,
   "primary_source": "Kalkine India",
   "cluster_key": "ASHOKA+COALINDIA+FRESHARA+HDFCBANK+JKIPL+KSOLVES+MSTCLTD+SUPRIYA+TMB+WAAREEENER|ORDER_WIN|975-coal-india-letter-win-win",
   "is_international": false,
   "tags": [],
   "first_seen": "2026-12-09T21:25:40.442254+00:00",
-  "last_updated": "2026-12-15T11:16:12.143437+00:00",
+  "last_updated": "2026-12-17T18:58:27.456165+00:00",
   "event_history": [
     {
       "timestamp": "2026-12-09T21:25:40.442365+00:00",
@@ -923,6 +908,16 @@
       "timestamp": "2026-12-15T11:16:12.143433+00:00",
       "change": "direction changed",
       "detail": "COALINDIA POSITIVE -> UNCERTAIN"
+    },
+    {
+      "timestamp": "2026-12-17T18:58:27.456137+00:00",
+      "change": "sources added",
+      "detail": "Whispers in the Corridors"
+    },
+    {
+      "timestamp": "2026-12-17T18:58:27.456157+00:00",
+      "change": "direction changed",
+      "detail": "MSTCLTD POSITIVE -> UNCERTAIN"
     }
   ],
   "price_reaction": {}

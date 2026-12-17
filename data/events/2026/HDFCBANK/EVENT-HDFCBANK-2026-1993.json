@@ -53,39 +53,51 @@
     },
     "HDFCBANK": {
       "ticker": "HDFCBANK",
-      "relationship": "DIRECT",
-      "impact_score": 5,
-      "impact_band": "RELEVANT",
-      "direction": "UNCERTAIN",
-      "confidence": 0.4,
-      "business_impacts": [],
-      "time_horizon": "UNKNOWN",
+      "relationship": "SECTOR",
+      "impact_score": 0,
+      "impact_band": "NOISE",
+      "direction": "NEUTRAL",
+      "confidence": 0.28,
+      "business_impacts": [
+        "REGULATION"
+      ],
+      "time_horizon": "MEDIUM_TERM",
       "exposures": [
         {
-          "exposure_type": "INDUSTRY",
-          "term": "UPI transactions",
+          "exposure_type": "PRODUCT",
+          "term": "UPI payments",
           "relationship": "SECTOR",
-          "weight": 2.0,
+          "weight": 1.7,
           "detail": "in headline"
+        },
+        {
+          "exposure_type": "GEOGRAPHY",
+          "term": "India",
+          "relationship": "WEAK",
+          "weight": 0.2,
+          "detail": ""
         }
       ],
       "score_reasons": [
-        "+5 Direct company event",
-        "+2 Company appears in the headline",
+        "+1 Industry-level relevance",
+        "-3 Passing mention without a quantified development",
         "-2 Single unverified source"
       ],
       "direction_reasons": [
-        "No clear directional signal in the available text"
+        "No company-specific directional signal"
       ],
       "confidence_reasons": [
         "best source quality 3/10",
-        "direct relationship",
+        "sector relationship",
         "no quantified financial implication"
       ],
       "watch_next": [
-        "confirmation from an official or company source"
+        "formal order or circular text",
+        "compliance deadline",
+        "company response or clarification",
+        "precedent for peers"
       ],
-      "why_it_matters": "This is news about the company itself. Classified as other.",
+      "why_it_matters": "This is industry-level news rather than company news via its geography, product exposure to UPI payments, and India. The parts of the business most likely touched are regulation. Classified as regulatory.",
       "ai_analysis": null
     }
   },
@@ -309,16 +321,26 @@
       "published": "2026-12-13T14:01:41+00:00",
       "is_official": false,
       "quality": 3
+    },
+    {
+      "title": "Your bank has new rules, no SMS alerts for UPI payments under Rs 500 anymore",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPODYzSC14Zm1jc1dDRGZ3N3MwMlhFczVJYXpITHFrcXAwVFUtSTBVY2pRUVJ6dUpSbjFheXRhYzdDbnlRdHlyRVo0UV9leGdtaTAzeHF5aElYd0s2N1R0eVQ4SHpmbHFzR1hzUzl5bnBrU2xxMzVuX0oxZjdwWGRwZF9yVFB3aUlRSGRhbGhVOHRjQVlYSXRSelFGQUV5amd6dDAyUXNGbjMteXcyS0tnYi0yWmFDUjhnWWFDRVNlSU40VGt1U1FsQU5OajBMODJ2ZTg0d0hMQzNzdE9pelhn0gHfAUFVX3lxTE84NjNILXhmbWNzV0NEZnc3czAyWEVzNUlhekhMcWtxcDBUVS1JMFVjalFRUnp1SlJuMWF5dGFjN0NueVF0eXJFWjRRX2V4Z21pMDN4cXloSVh3SzY3VHR5VDhIemZscXNHWHNTOXlucGtTbHEzNW5fSjFmN3BYZHBkX3JUUHdpSVFIZGFsaFU4dGNBWVhJdFJ6UUZBRXlqZ3p0MDJRc0ZuMy15dzJLS2diLTJaYUNSOGdZYUNFU2VJTjRUa3VTUWxBTk5qMEw4MnZlODR3SExDM3N0T2l6WGc",
+      "source_name": "India Today",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-17T07:32:52+00:00",
+      "is_official": false,
+      "quality": 3
     }
   ],
-  "article_count": 22,
+  "article_count": 23,
   "source_count": 2,
   "primary_source": "Livemint Companies",
   "cluster_key": "HDFCBANK+TMB|OTHER|alerts-bank-hdfc-payments-sms-upi",
   "is_international": false,
   "tags": [],
   "first_seen": "2026-11-27T16:56:30.637320+00:00",
-  "last_updated": "2026-12-13T21:59:36.476975+00:00",
+  "last_updated": "2026-12-17T18:57:19.518351+00:00",
   "event_history": [
     {
       "timestamp": "2026-11-27T16:56:30.637398+00:00",
@@ -409,6 +431,16 @@
       "timestamp": "2026-12-13T21:59:36.476971+00:00",
       "change": "impact raised",
       "detail": "HDFCBANK 0 -> 5"
+    },
+    {
+      "timestamp": "2026-12-17T18:57:19.518325+00:00",
+      "change": "sources added",
+      "detail": "India Today"
+    },
+    {
+      "timestamp": "2026-12-17T18:57:19.518346+00:00",
+      "change": "direction changed",
+      "detail": "HDFCBANK UNCERTAIN -> NEUTRAL"
     }
   ],
   "price_reaction": {}

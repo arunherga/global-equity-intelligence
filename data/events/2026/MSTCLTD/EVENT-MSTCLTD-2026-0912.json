@@ -47,6 +47,47 @@
       ],
       "why_it_matters": "This reaches the company indirectly via its commodity exposure to steel scrap. The parts of the business most likely touched are exports, regulation, pricing. Classified as export restriction.",
       "ai_analysis": null
+    },
+    "WAAREEENER": {
+      "ticker": "WAAREEENER",
+      "relationship": "INDIRECT",
+      "impact_score": 4,
+      "impact_band": "LOW",
+      "direction": "UNCERTAIN",
+      "confidence": 0.41,
+      "business_impacts": [
+        "EXPORTS",
+        "REGULATION",
+        "INPUT_COST"
+      ],
+      "time_horizon": "UNKNOWN",
+      "exposures": [
+        {
+          "exposure_type": "COMMODITY",
+          "term": "copper",
+          "relationship": "INDIRECT",
+          "weight": 3.0,
+          "detail": "input commodity; in headline"
+        }
+      ],
+      "score_reasons": [
+        "+2 Indirect but real exposure",
+        "+4 Material international trade or tariff policy",
+        "-2 Single unverified source"
+      ],
+      "direction_reasons": [
+        "No clear directional signal in the available text"
+      ],
+      "confidence_reasons": [
+        "best source quality 3/10",
+        "indirect relationship",
+        "financial implication is quantified"
+      ],
+      "watch_next": [
+        "copper over the next few weeks"
+      ],
+      "why_it_matters": "This reaches the company indirectly via its commodity exposure to copper. The parts of the business most likely touched are exports, regulation, input cost. Classified as export restriction.",
+      "ai_analysis": null
     }
   },
   "sources": [
@@ -59,21 +100,51 @@
       "published": "2026-12-16T09:19:00+00:00",
       "is_official": false,
       "quality": 3
+    },
+    {
+      "title": "SMM Aluminum Flash News | Thailand Approves 50% Export Duty on Aluminum, Copper and Ferrous Scrap for One Year",
+      "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPMWZfWnhoc1RHZXR0WXp6ZF9LYW5kRFVNTWpKNHRFc0pQY3VwR2hINEc1UEhTOTdoVUhfUHlaTnpNMkdiOU8xcGhWTElLeERMb09ld1ltZDVaVHZsdjlEWjZKcGoxSDNxNnlWV3hPTkQzUURaR3BwSHhJNVhwZ0ZtRTR5TExXaTZ4cTBubjA2bXVYeVlKb2hZTE9mTDZJcXB5WEhGVGV5a01JWXljWE5ZWVdrWFhDczJSb05La3N1eDEzTHRWcEhieUhKWE0yMk5qajh5U3RzRXBabzI5UFZNU1hNMmlIUnhJZjFHcU1HMm9NMEtJZjRvMEpIRGU4cFhQQXUtYmpOV19Yemp5Q0E",
+      "source_name": "Shanghai Metals Market",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-17T01:30:00+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "Thailand Slaps 50% Export Duty on Iron, Steel, Copper and Aluminum Scrap",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE05a1R5aUNnYzdJbVBkVHlFdTkwYjZxZndyNWhwM0loS1dZekJnNXMyZ1hITkp5YUVpaW5tZ2JUUjRxaVprTlBpbnk3bmc1eE5LY0VCTDJjS1J3ZXpDWjhoNUVYQzRBVW9kdWRmd21sekVMMDEyVXc",
+      "source_name": "BigGo Finance",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-17T03:35:00+00:00",
+      "is_official": false,
+      "quality": 3
     }
   ],
-  "article_count": 1,
+  "article_count": 3,
   "source_count": 1,
   "primary_source": "Shanghai Metals Market",
   "cluster_key": "MSTCLTD|EXPORT_RESTRICTION|flash-scrap-smm-stainless-steel-thailand",
   "is_international": false,
   "tags": [],
   "first_seen": "2026-12-16T22:23:41.701492+00:00",
-  "last_updated": "2026-12-16T22:23:41.701557+00:00",
+  "last_updated": "2026-12-17T18:56:34.406381+00:00",
   "event_history": [
     {
       "timestamp": "2026-12-16T22:23:41.701549+00:00",
       "change": "created",
       "detail": "1 source(s) from 1 domain(s)"
+    },
+    {
+      "timestamp": "2026-12-17T18:56:34.406355+00:00",
+      "change": "sources added",
+      "detail": "BigGo Finance, Shanghai Metals Market"
+    },
+    {
+      "timestamp": "2026-12-17T18:56:34.406376+00:00",
+      "change": "stock added",
+      "detail": "WAAREEENER (INDIRECT)"
     }
   ],
   "price_reaction": {}

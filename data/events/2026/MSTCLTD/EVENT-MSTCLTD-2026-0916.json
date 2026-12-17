@@ -10,7 +10,7 @@
     "MSTCLTD": {
       "ticker": "MSTCLTD",
       "relationship": "INDIRECT",
-      "impact_score": 0,
+      "impact_score": 2,
       "impact_band": "NOISE",
       "direction": "UNCERTAIN",
       "confidence": 0.3,
@@ -36,6 +36,7 @@
       ],
       "score_reasons": [
         "+2 Indirect but real exposure",
+        "+2 International market development",
         "-2 Single unverified source"
       ],
       "direction_reasons": [
@@ -51,6 +52,51 @@
       ],
       "why_it_matters": "This reaches the company indirectly via its commodity, geography exposure to ferrous scrap, and India. The parts of the business most likely touched are pricing. Classified as other.",
       "ai_analysis": null
+    },
+    "WAAREEENER": {
+      "ticker": "WAAREEENER",
+      "relationship": "INDIRECT",
+      "impact_score": 0,
+      "impact_band": "NOISE",
+      "direction": "UNCERTAIN",
+      "confidence": 0.3,
+      "business_impacts": [
+        "INPUT_COST"
+      ],
+      "time_horizon": "UNKNOWN",
+      "exposures": [
+        {
+          "exposure_type": "COMMODITY",
+          "term": "aluminium",
+          "relationship": "INDIRECT",
+          "weight": 3.0,
+          "detail": "input commodity; in headline"
+        },
+        {
+          "exposure_type": "GEOGRAPHY",
+          "term": "India",
+          "relationship": "WEAK",
+          "weight": 0.7,
+          "detail": "in headline"
+        }
+      ],
+      "score_reasons": [
+        "+2 Indirect but real exposure",
+        "-2 Single unverified source"
+      ],
+      "direction_reasons": [
+        "No clear directional signal in the available text"
+      ],
+      "confidence_reasons": [
+        "best source quality 3/10",
+        "indirect relationship",
+        "no quantified financial implication"
+      ],
+      "watch_next": [
+        "aluminium over the next few weeks"
+      ],
+      "why_it_matters": "This reaches the company indirectly via its commodity, geography exposure to aluminium, and India. The parts of the business most likely touched are input cost. Classified as other.",
+      "ai_analysis": null
     }
   },
   "sources": [
@@ -63,21 +109,61 @@
       "published": "2026-12-16T13:09:39+00:00",
       "is_official": false,
       "quality": 3
+    },
+    {
+      "title": "India Keeps Access to EU Aluminium Scrap Under New Waste Export Rules",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1wMlFZcWxGOVhhVGVyV0xwTmZGNUNNMklJQ19nbTR3cGlZSU1XS3gySGFTdzFLQ0RCQnBlVjdWdFBMNEpjWjNxNkpIcmZkZFRHVmFNWE4wYWlxZEdOTE5hWlF3TUNiV3lka1prTUdvZ2dBTkJYcWpj",
+      "source_name": "EU Today",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-17T08:00:00+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "EU Approves India as Source for Ferrous Scrap Metal Imports",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPd2xyc2FsMk9wZ0hxVkhSREpySjhsY1Z2cklRdmNQbnVRMkZaNlpsQV9QeFlKVTdWNmdVTERrbV8wUmhZUExGMXJrSEg2NXEyTlpCZjhsR2I3Q1hDdl92Mm13akk1ZGQ4NTh5emF6a1ZzZzRKdFR1MlNJdHAybTVnbDB2aTZLUXNIX1B4UzNqaw",
+      "source_name": "FlipItMoney",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-17T10:54:40+00:00",
+      "is_official": false,
+      "quality": 3
     }
   ],
-  "article_count": 1,
+  "article_count": 3,
   "source_count": 1,
   "primary_source": "ET Now",
   "cluster_key": "MSTCLTD|OTHER|allows-europe-ferrous-import-india-scrap",
-  "is_international": false,
+  "is_international": true,
   "tags": [],
   "first_seen": "2026-12-16T22:24:45.434657+00:00",
-  "last_updated": "2026-12-16T22:24:45.434725+00:00",
+  "last_updated": "2026-12-17T18:57:41.757796+00:00",
   "event_history": [
     {
       "timestamp": "2026-12-16T22:24:45.434716+00:00",
       "change": "created",
       "detail": "1 source(s) from 1 domain(s)"
+    },
+    {
+      "timestamp": "2026-12-17T18:57:21.365073+00:00",
+      "change": "sources added",
+      "detail": "EU Today"
+    },
+    {
+      "timestamp": "2026-12-17T18:57:21.365093+00:00",
+      "change": "stock added",
+      "detail": "WAAREEENER (INDIRECT)"
+    },
+    {
+      "timestamp": "2026-12-17T18:57:41.757771+00:00",
+      "change": "sources added",
+      "detail": "FlipItMoney"
+    },
+    {
+      "timestamp": "2026-12-17T18:57:41.757790+00:00",
+      "change": "impact raised",
+      "detail": "MSTCLTD 0 -> 2"
     }
   ],
   "price_reaction": {}
