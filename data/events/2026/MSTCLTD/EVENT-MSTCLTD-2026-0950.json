@@ -4,20 +4,22 @@
   "summary": "Iron ore set for second weekly loss as hot metal output hits nine-month low Business Recorder",
   "event_date": "2026-12-18",
   "event_types": [
-    "OTHER"
+    "OTHER",
+    "COMMODITY"
   ],
   "stocks": {
     "MSTCLTD": {
       "ticker": "MSTCLTD",
       "relationship": "INDIRECT",
-      "impact_score": 0,
+      "impact_score": 2,
       "impact_band": "NOISE",
       "direction": "UNCERTAIN",
       "confidence": 0.3,
       "business_impacts": [
-        "PRICING"
+        "PRICING",
+        "INPUT_COST"
       ],
-      "time_horizon": "UNKNOWN",
+      "time_horizon": "SHORT_TERM",
       "exposures": [
         {
           "exposure_type": "COMMODITY",
@@ -29,6 +31,7 @@
       ],
       "score_reasons": [
         "+2 Indirect but real exposure",
+        "+2 Movement in a relevant commodity",
         "-2 Single unverified source"
       ],
       "direction_reasons": [
@@ -40,9 +43,12 @@
         "no quantified financial implication"
       ],
       "watch_next": [
-        "iron ore over the next few weeks"
+        "whether the price move persists",
+        "contract repricing lag",
+        "inventory position",
+        "hedging disclosure"
       ],
-      "why_it_matters": "This reaches the company indirectly via its commodity exposure to iron ore. The parts of the business most likely touched are pricing. Classified as other.",
+      "why_it_matters": "This reaches the company indirectly via its commodity exposure to iron ore. The parts of the business most likely touched are pricing, input cost. Classified as commodity.",
       "ai_analysis": null
     }
   },
@@ -56,21 +62,46 @@
       "published": "2026-12-18T07:40:25+00:00",
       "is_official": false,
       "quality": 3
+    },
+    {
+      "title": "Iron ore price set for second weekly loss as hot metal output hits nine-month low",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOeXg2VHdvZkc5WFNjT21FRnJnSEZXbUxFSmd2ZmM0aHBzU0FKdmt5MXVHYzBoU1IwN1dwNm95X2dVQUJxcERaUnhkMWxiRjVMdW9NTGxfRW5PNF9fQUVtdUxxcEtheFlWVXQ4WGNxbmdqMUR6QXU2Z2RySTdIOWcxWmtETGN6T3ZnSHN2UVRmbDhmbnVUaXBkOG5fTm1WQlhkTldMUTFHV0tvdWVDckE",
+      "source_name": "Mining.com",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-18T16:30:05+00:00",
+      "is_official": false,
+      "quality": 3
     }
   ],
-  "article_count": 1,
+  "article_count": 2,
   "source_count": 1,
   "primary_source": "Business Recorder",
   "cluster_key": "MSTCLTD|OTHER|iron-lose-ore-second-set-weekly",
   "is_international": false,
   "tags": [],
   "first_seen": "2026-12-18T13:10:09.826024+00:00",
-  "last_updated": "2026-12-18T13:10:09.826100+00:00",
+  "last_updated": "2026-12-18T18:24:09.245032+00:00",
   "event_history": [
     {
       "timestamp": "2026-12-18T13:10:09.826090+00:00",
       "change": "created",
       "detail": "1 source(s) from 1 domain(s)"
+    },
+    {
+      "timestamp": "2026-12-18T18:24:09.245010+00:00",
+      "change": "sources added",
+      "detail": "Mining.com"
+    },
+    {
+      "timestamp": "2026-12-18T18:24:09.245023+00:00",
+      "change": "categories added",
+      "detail": "COMMODITY"
+    },
+    {
+      "timestamp": "2026-12-18T18:24:09.245028+00:00",
+      "change": "impact raised",
+      "detail": "MSTCLTD 0 -> 2"
     }
   ],
   "price_reaction": {}

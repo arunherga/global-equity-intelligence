@@ -10,26 +10,18 @@
   "stocks": {
     "TMB": {
       "ticker": "TMB",
-      "relationship": "INDIRECT_STRONG",
-      "impact_score": 10,
-      "impact_band": "HIGH",
-      "direction": "NEGATIVE",
-      "confidence": 0.46,
+      "relationship": "INDIRECT",
+      "impact_score": 1,
+      "impact_band": "NOISE",
+      "direction": "UNCERTAIN",
+      "confidence": 0.27,
       "business_impacts": [
         "BALANCE_SHEET",
         "REVENUE",
-        "REGULATION",
-        "COMPETITION"
+        "REGULATION"
       ],
       "time_horizon": "MEDIUM_TERM",
       "exposures": [
-        {
-          "exposure_type": "COMPETITOR",
-          "term": "City Union Bank",
-          "relationship": "INDIRECT",
-          "weight": 2.5,
-          "detail": "in headline"
-        },
         {
           "exposure_type": "REGULATION",
           "term": "RBI",
@@ -39,20 +31,21 @@
         }
       ],
       "score_reasons": [
-        "+3 Close, specific exposure to this company",
+        "+2 Indirect but real exposure",
         "+4 Regulatory or legal action",
         "+2 Acquisition, merger or divestiture",
-        "+3 Strategically important competitor development",
+        "-2 Weak indirect connection",
+        "-3 Speculative or unconfirmed report",
         "-2 Single unverified source"
       ],
       "direction_reasons": [
-        "a competitor (City Union Bank) is doing well",
         "ACQUISITION cuts both ways — growth against capital, cost or execution risk"
       ],
       "confidence_reasons": [
         "best source quality 3/10",
-        "indirect strong relationship",
-        "financial implication is quantified"
+        "indirect relationship",
+        "financial implication is quantified",
+        "speculative language"
       ],
       "watch_next": [
         "formal order or circular text",
@@ -60,26 +53,8 @@
         "company response or clarification",
         "precedent for peers"
       ],
-      "why_it_matters": "This reaches the company through a close, specific exposure via its competitor, regulation exposure to City Union Bank, and RBI. The parts of the business most likely touched are balance sheet, revenue, regulation. Classified as acquisition.",
-      "ai_analysis": {
-        "provider": "gemini",
-        "model": "gemini-3.5-flash",
-        "revenue_effect": "Unclear in the near term, but potentially negative over time if City Union Bank leverages Kotak Mahindra Bank's product capabilities or network to capture market share in core MSME and retail segments in South India, pressuring TMB's loan growth.",
-        "margin_effect": "Potentially negative if heightened competition in Tamil Nadu and surrounding regions forces TMB to offer higher deposit rates or lower lending yields to retain clients against a reinforced City Union Bank.",
-        "cost_effect": "TMB may face elevated operating and capital expenditures related to technology upgrades and digital banking investments to maintain parity with peers benefiting from larger bank partnerships.",
-        "competitive_effect": "Negative. City Union Bank is one of TMB's primary regional competitors in Tamil Nadu. Strategic backing or technology/commercial alignment between Kotak Mahindra Bank and CUB strengthens CUB's competitive moat relative to regional peers like TMB.",
-        "regulatory_effect": "No direct regulatory impact on TMB, though RBI's approval signals regulatory openness to large private banks taking strategic minority stakes in regional private lenders.",
-        "short_term": "Minimal direct earnings impact over 0-3 months, but potential negative sentiment stock pressure as investors evaluate TMB's standalone competitive positioning relative to CUB.",
-        "medium_long_term": "Risk of losing market share in key South Indian MSME, trade finance, and retail lending pockets if CUB improves its product offerings, digital underwriting, or capital access via its link with Kotak.",
-        "second_order_effects": "Could trigger strategic re-evaluations or search for institutional/tech partnerships among other traditional South Indian private banks, including TMB, to avoid competitive disadvantage.",
-        "key_uncertainty": "Whether Kotak's 9.99% stake remains purely a passive financial investment or evolves into operational, technological, and product-distribution synergies with City Union Bank.",
-        "monitor_next": [
-          "Any formal announcements regarding commercial or technology tie-ups between Kotak Mahindra Bank and City Union Bank",
-          "TMB's quarterly credit growth and deposit market share figures in Tamil Nadu relative to CUB",
-          "Changes in TMB's net interest margin (NIM) and cost-to-income ratio in upcoming earnings reports",
-          "Disclosures on strategic investments or digital initiatives undertaken by TMB to preserve competitiveness"
-        ]
-      }
+      "why_it_matters": "This reaches the company indirectly via its regulation exposure to RBI. The parts of the business most likely touched are balance sheet, revenue, regulation. Classified as acquisition.",
+      "ai_analysis": null
     },
     "HDFCBANK": {
       "ticker": "HDFCBANK",
@@ -165,16 +140,66 @@
       "published": "2026-12-04T22:43:44+00:00",
       "is_official": false,
       "quality": 3
+    },
+    {
+      "title": "Kotak Mahindra Bank gets RBI nod to acquire up to 9.99% stake in IndusInd Bank",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOenU3Ynd1TUFENzJQTE5lb0hLREJhdEVsOXV0Z3lBcUc1MEF3RnFnejlaaGR2eDlpNlQ2SnNfNHMxVDctQzhCZkxvX3h5aGFmSjROVFpUbVRKc1pxamE1ME5hemNUdVBPaVNXazVKOVZiTDRlM1lvejV2N3RtZGgyZ2hwUTZxeF9oMm1jTUM2ZVVWYnB6YmVUTi1nYVZzV1N4elZ4UDdEX19ZRUQ0RUplcThVQXhoYWd4SFZTejBBUHhaT1JiTzdmY0ZhX2lPSjc5WDRGNmtBdXJUeU9BbkhOekpEWjdIZ9IB6wFBVV95cUxQbUtTRXhUdHZVM1doaWV0RmR0Unk5MG9XNzdoQ0ZHNk5JQjFJc0hFcHNmMHJyUUZvZk1xT3FkR3dQWkRKaWdycGlPUnppa0ZYcnJ3S0c5ckFHd2Rza3B2MTUyY0d2azkxR25jb2lpY0ZoX2JoYnozcW9zM3dUTXB0cmJxVXlFdTNyUldsZmkwd1hhV0JZQXlqYjZtRmhGSEF2S2VIQ1h1dlBpX2tFdzQtVF9XeW45ODZOOGN3WnNHbDd0bGhBRGJESEZzckw5ZlNFZm1yWi1xbUxUQkszU0wybzJvM0hBYUhTeWdR",
+      "source_name": "The Economic Times",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-18T15:24:32+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "RBI approves Kotak Mahindra Bank's plan to acquire up to 9.99% in IndusInd Bank",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPb3FodGhBWWJCQmxscFVFR19KMzZxaDd0V2I1UHlla0hrWTN4TEZMamNyRmtMaTg4UG5UVlRnMEYyN0tpWmF6azBObWlYRFZha1JyY1pKWTZweWpnRTJsWGUzTjhZdU5LUmRUZjN1dVZWdnkyV2FmRmdFaUgwVVl5UHUxa1RmVW5GcDNzcGcwSFptYXZRd24tQXpGSEpVSEFyai1LQ0VwTHRXbVItQ3VpYXdWTmE",
+      "source_name": "Business Upturn",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-18T14:29:23+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "RBI clears Kotak Mahindra Bank's proposal to acquire up to 9.99% stake in IndusInd Bank",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOX0g0Y0VjZEtpUjBuY2NtUk1tRmxBUHZuMlBnczlRSTR0V2VOUUN2aU03MGwyQi1ROVU3VGxEa2xGbVpWa2lJMTZOTjFsUzI0aGljWElkUlE1M2N3bGQ3R1V1UUQ4Z0NCNUh2bUxCSk0ybkNBV09zXzFfTTRFUHl2UFhldS11aHZ1RGhzZV9jRU1NTmpUMUV3N1FMcHlSZHR0TDRNelhIQWNMX0hpZkNuSHVjM19NLVR0bFZMRkN1SlEyMVlRLXVFWng1azFxSnhjVEVHcW04aEdWLUI3UDhfMjNINTdnUjFRZUhz0gHwAUFVX3lxTE0ydHcyNnphekhsRHItSmZoUXBGSkgzbllzTXhPeVlQdkpmZHRSVGNwbjRzUWU4XzhBR2JlMEl0UTdVcF9hbmJ2NlRPVFpWMG5uVzhMc0NEdmlJNWhJSkxSeTBvUkkxVFhKeHNFTlNPRkZySGktem1MblM2a3g2NmU0Q2dQOGNoaV8wWVg0dGFHV0tfcldKaF9DYmF2UDc4MFlfQVZaT0NqTEZtZXJNV05Pc0lydkx2SjBnSWtpMmRVcXA4Y1lOVWdkM0FXSFViQjJKZU1uZm1FNjkzTE1rUDhYNkZ6d2w3NkNrLWFqc19NcQ",
+      "source_name": "Business Today",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-18T15:25:10+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "Ujjivan SFB Secures RBI Approval For Kotak Mahindra Bank 9.99% Stake Purchase",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPMEFWMHFLRzBlX2RsazR2RTRJZjBZNlpuNFQyVGRvNXVFWk9veWRUdVdyVENxRDZldTkxMHFBWkJoOHNleDlxZDV4RDgtSW5GeE13MXcxakJ1Q1ExZ09lZzhFY1ZZbllYdG9NenRjNDRzOWdIZ0RtLUlFOFBJNms4d1AwTXJvdmVRRWtELUFDT0RJSlg2VngxNWFGWm9od2hDM0d1NQ",
+      "source_name": "Sahi",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-18T16:04:56+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "Ujjivan Small Finance Bank Limited Gets RBI Approval for Kotak 9.99% Stake",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPaUdnVHJMS3kzQ05MZy1VR2llaHAwbFQ1YlJBTG1mTG5Jdl8xX21ZTElfbzduNWpscF9nRFVVa1lkbEF1Wm9EXzRWX1FfbzR4Wk0zTGpIT21oV1VocFhXWkZsbHA2QjJvX3lHX2VndXh3UjBGRktBcHNXUWwyQU11U180Y0YtQQ",
+      "source_name": "Multibagg AI",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-18T15:25:37+00:00",
+      "is_official": false,
+      "quality": 3
     }
   ],
-  "article_count": 1,
+  "article_count": 6,
   "source_count": 1,
   "primary_source": "scanx.trade",
   "cluster_key": "HDFCBANK+TMB|ACQUISITION+REGULATORY|acquire-approve-bank-kotak-mahindra-rbi",
   "is_international": false,
   "tags": [],
   "first_seen": "2026-12-05T21:26:06.659739+00:00",
-  "last_updated": "2026-12-05T21:27:47.843556+00:00",
+  "last_updated": "2026-12-18T18:23:50.141398+00:00",
   "event_history": [
     {
       "timestamp": "2026-12-05T21:26:06.659818+00:00",
@@ -190,6 +215,16 @@
       "timestamp": "2026-12-05T21:27:47.843536+00:00",
       "change": "ai analysis",
       "detail": "HDFCBANK via gemini"
+    },
+    {
+      "timestamp": "2026-12-18T18:23:50.141375+00:00",
+      "change": "sources added",
+      "detail": "Business Today, Business Upturn, Multibagg AI, Sahi"
+    },
+    {
+      "timestamp": "2026-12-18T18:23:50.141392+00:00",
+      "change": "direction changed",
+      "detail": "TMB NEGATIVE -> UNCERTAIN"
     }
   ],
   "price_reaction": {}

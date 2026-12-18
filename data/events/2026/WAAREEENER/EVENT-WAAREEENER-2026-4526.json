@@ -9,14 +9,21 @@
   "stocks": {
     "WAAREEENER": {
       "ticker": "WAAREEENER",
-      "relationship": "SECTOR",
+      "relationship": "INDIRECT",
       "impact_score": 0,
       "impact_band": "NOISE",
-      "direction": "NEUTRAL",
-      "confidence": 0.28,
+      "direction": "UNCERTAIN",
+      "confidence": 0.41,
       "business_impacts": [],
       "time_horizon": "UNKNOWN",
       "exposures": [
+        {
+          "exposure_type": "REGULATION",
+          "term": "MNRE",
+          "relationship": "INDIRECT",
+          "weight": 2.3,
+          "detail": "in headline"
+        },
         {
           "exposure_type": "INDUSTRY",
           "term": "PM Surya Ghar",
@@ -26,22 +33,21 @@
         }
       ],
       "score_reasons": [
-        "+1 Industry-level relevance",
-        "-3 Passing mention without a quantified development",
+        "+2 Indirect but real exposure",
         "-2 Single unverified source"
       ],
       "direction_reasons": [
-        "No company-specific directional signal"
+        "No clear directional signal in the available text"
       ],
       "confidence_reasons": [
         "best source quality 3/10",
-        "sector relationship",
-        "no quantified financial implication"
+        "indirect relationship",
+        "financial implication is quantified"
       ],
       "watch_next": [
         "confirmation from an official or company source"
       ],
-      "why_it_matters": "This is industry-level news rather than company news via its industry exposure to PM Surya Ghar. Classified as other.",
+      "why_it_matters": "This reaches the company indirectly via its industry, regulation exposure to MNRE, and PM Surya Ghar. Classified as other.",
       "ai_analysis": null
     }
   },
@@ -75,16 +81,26 @@
       "published": "2026-12-18T12:04:30+00:00",
       "is_official": false,
       "quality": 3
+    },
+    {
+      "title": "MNRE Pauses New PM Surya Ghar Applications As 1 Crore Household Target Reached",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOaFRlWkcxbVdDYnRnaVl2X1BmM0RFWE1aZ285RGxRdWdmSFNoNkc0TkxNdUxWTTBEbHFPN1ZBQkZJV2wwOG8zMF90X2h2V282UlRUS3JMeUJaNnctbHRiNlYtNF9LdUNPNUFGZC1UeG0zSUtTdnhaYWoycXZFTVJLMXM2VnplVVIyclU1LVdlYTQ5aFBPXy1xQkpocF9ZOFZyRGJOd3Z0RDZPV29JVkhwY0lxMmFUQQ",
+      "source_name": "SolarQuarter",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-18T13:36:06+00:00",
+      "is_official": false,
+      "quality": 3
     }
   ],
-  "article_count": 3,
+  "article_count": 4,
   "source_count": 1,
   "primary_source": "The Economic Times",
   "cluster_key": "WAAREEENER|OTHER|applications-fresh-government-pauses-surya-under",
   "is_international": false,
   "tags": [],
   "first_seen": "2026-12-18T13:11:36.900301+00:00",
-  "last_updated": "2026-12-18T13:21:23.663858+00:00",
+  "last_updated": "2026-12-18T18:23:42.361485+00:00",
   "event_history": [
     {
       "timestamp": "2026-12-18T13:11:36.900366+00:00",
@@ -95,6 +111,16 @@
       "timestamp": "2026-12-18T13:21:23.663840+00:00",
       "change": "sources added",
       "detail": "Indian Masterminds"
+    },
+    {
+      "timestamp": "2026-12-18T18:23:42.361465+00:00",
+      "change": "sources added",
+      "detail": "SolarQuarter"
+    },
+    {
+      "timestamp": "2026-12-18T18:23:42.361481+00:00",
+      "change": "direction changed",
+      "detail": "WAAREEENER NEUTRAL -> UNCERTAIN"
     }
   ],
   "price_reaction": {}

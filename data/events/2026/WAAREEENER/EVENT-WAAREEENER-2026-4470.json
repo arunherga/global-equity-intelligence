@@ -5,86 +5,46 @@
   "event_date": "2026-12-18",
   "event_types": [
     "EARNINGS",
-    "ANALYST_ACTION"
+    "ANALYST_ACTION",
+    "OTHER"
   ],
   "stocks": {
     "WAAREEENER": {
       "ticker": "WAAREEENER",
-      "relationship": "DIRECT",
-      "impact_score": 12,
-      "impact_band": "VERY_HIGH",
-      "direction": "NEGATIVE",
-      "confidence": 0.68,
-      "business_impacts": [
-        "REVENUE",
-        "MARGIN",
-        "REPUTATION",
-        "COMPETITION"
-      ],
-      "time_horizon": "IMMEDIATE",
+      "relationship": "SECTOR",
+      "impact_score": 0,
+      "impact_band": "NOISE",
+      "direction": "NEUTRAL",
+      "confidence": 0.28,
+      "business_impacts": [],
+      "time_horizon": "UNKNOWN",
       "exposures": [
-        {
-          "exposure_type": "COMPETITOR",
-          "term": "Premier Energies",
-          "relationship": "INDIRECT",
-          "weight": 2.5,
-          "detail": "in headline"
-        },
         {
           "exposure_type": "INDUSTRY",
           "term": "PM Surya Ghar",
           "relationship": "SECTOR",
           "weight": 2.0,
           "detail": "in headline"
-        },
-        {
-          "exposure_type": "INDUSTRY",
-          "term": "module price",
-          "relationship": "SECTOR",
-          "weight": 1.8,
-          "detail": "international topic"
         }
       ],
       "score_reasons": [
-        "+5 Direct company event",
-        "+5 Earnings or guidance with a surprise",
-        "+2 Company appears in the headline"
+        "+1 Industry-level relevance",
+        "-3 Passing mention without a quantified development",
+        "-2 Single unverified source"
       ],
       "direction_reasons": [
-        "reported results moving down"
+        "No company-specific directional signal"
       ],
       "confidence_reasons": [
-        "best source quality 6/10",
-        "two independent sources",
-        "direct relationship",
-        "financial implication is quantified"
+        "best source quality 3/10",
+        "sector relationship",
+        "no quantified financial implication"
       ],
       "watch_next": [
-        "margin trend versus the previous quarter",
-        "management commentary on demand",
-        "order book or loan book disclosure",
-        "any guidance change"
+        "confirmation from an official or company source"
       ],
-      "why_it_matters": "This is news about the company itself. The parts of the business most likely touched are revenue, margin, reputation. Classified as earnings.",
-      "ai_analysis": {
-        "provider": "gemini",
-        "model": "gemini-3.5-flash",
-        "revenue_effect": "Revenue could face immediate downward pressure due to reduced domestic order inflow and volume dispatches if rooftop solar installers delay module purchases while the PM Surya Ghar portal is halted.",
-        "margin_effect": "Gross and operating margins could compress if fixed overhead costs are spread across lower production volumes, or if unsold inventory creates pricing pressure in the domestic market.",
-        "cost_effect": "Finished goods inventory holding costs may rise in the short term, while fixed operating and manufacturing costs could weigh heavier on profitability if factory utilization rates drop.",
-        "competitive_effect": "Industry-wide headwind for domestic manufacturers like Waaree and Premier Energies; players with higher export exposure (e.g., to the US) may be better insulated compared to pure domestic rooftop-focused competitors.",
-        "regulatory_effect": "Directly tied to central government scheme implementation; highlights regulatory and policy execution risks associated with state-subsidized rooftop solar initiatives.",
-        "short_term": "Demand deferrals from residential solar distributors over the next 0-3 months, potential buildup of module inventory, and continued stock price volatility.",
-        "medium_long_term": "If the portal halt is temporary, demand should recover; if prolonged, Waaree may need to reallocate manufacturing capacity toward export markets or C&I/utility-scale projects.",
-        "second_order_effects": "Rooftop installer liquidity strains could lead to working capital stretch across the supply chain; surplus domestic module inventory could spill over and suppress pricing in commercial and industrial solar segments.",
-        "key_uncertainty": "The duration and underlying cause of the PM Surya Ghar portal suspension (whether due to technical upgrades, subsidy budget caps, or policy revisions).",
-        "monitor_next": [
-          "Official statements from the Ministry of New and Renewable Energy (MNRE) regarding the portal status",
-          "Timeline for the reopening of new applications on the PM Surya Ghar portal",
-          "Quarterly module dispatch volumes and domestic vs. export sales mix in upcoming earnings releases",
-          "Domestic module price trends and channel inventory levels across major solar distributors"
-        ]
-      }
+      "why_it_matters": "This is industry-level news rather than company news via its industry exposure to PM Surya Ghar. Classified as other.",
+      "ai_analysis": null
     }
   },
   "sources": [
@@ -107,16 +67,26 @@
       "published": "2026-12-18T05:54:00+00:00",
       "is_official": false,
       "quality": 3
+    },
+    {
+      "title": "Govt halts applications for PM Surya Ghar",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNSWJFRVp5OXg3d2Vzd0FBdXVWSVh4YnhBVWVZMkI0MVo4ZHBzM1F2ZEtGU0IzQ3VWaE1ONEh5Nm5DMF9qR3ZlV25qUUd3WTQwb1o4VGpQUl8taFVsNWQ4TkU2ak9uUXJwUXVhd00zT09YZlEzUHlMeGh0dlBDaVI4VkxwejZTNGtXS2pXUzhiMjhWY1FKWmZWWHJOUHBNdENhVzJPcG15UXpqUTlwYXZ0SEtn0gG4AUFVX3lxTFAyWGxoMDU4MlVXT2FyOEdxT01xNlhHREs3eERIZnNKbmU3cVBiV1dLaDl1cTVXQUFYaEMyVFRBeUZ5Njg1UVlsRVNfY29JdXlfRUY1d01Sc2Q1aFhva0w2YUhUSUlyWm9qeFlsX1hzd01EV285TE9xM3c4QTVJdExFeVFjTFlxRGtkaUpEY3dSVnRsemVkUGdpUG5ELWF5ckNEbHZmZ3ZZejJ6Y2taUmV3elFEYzVKcVU",
+      "source_name": "BusinessLine",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-18T14:34:38+00:00",
+      "is_official": false,
+      "quality": 3
     }
   ],
-  "article_count": 2,
+  "article_count": 3,
   "source_count": 2,
   "primary_source": "ETEnergyWorld",
   "cluster_key": "WAAREEENER|ANALYST_ACTION+EARNINGS|energies-energies-plunge-premier-share-waaree",
   "is_international": false,
   "tags": [],
   "first_seen": "2026-12-18T13:06:17.765579+00:00",
-  "last_updated": "2026-12-18T13:14:41.563940+00:00",
+  "last_updated": "2026-12-18T18:23:50.938274+00:00",
   "event_history": [
     {
       "timestamp": "2026-12-18T13:06:17.765658+00:00",
@@ -127,6 +97,21 @@
       "timestamp": "2026-12-18T13:14:41.563924+00:00",
       "change": "ai analysis",
       "detail": "WAAREEENER via gemini"
+    },
+    {
+      "timestamp": "2026-12-18T18:23:50.938251+00:00",
+      "change": "sources added",
+      "detail": "BusinessLine"
+    },
+    {
+      "timestamp": "2026-12-18T18:23:50.938265+00:00",
+      "change": "categories added",
+      "detail": "OTHER"
+    },
+    {
+      "timestamp": "2026-12-18T18:23:50.938271+00:00",
+      "change": "direction changed",
+      "detail": "WAAREEENER NEGATIVE -> NEUTRAL"
     }
   ],
   "price_reaction": {}

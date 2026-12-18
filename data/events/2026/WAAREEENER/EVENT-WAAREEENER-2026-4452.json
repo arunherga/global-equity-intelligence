@@ -9,11 +9,11 @@
   "stocks": {
     "WAAREEENER": {
       "ticker": "WAAREEENER",
-      "relationship": "INDIRECT",
-      "impact_score": 2,
-      "impact_band": "NOISE",
+      "relationship": "INDIRECT_STRONG",
+      "impact_score": 3,
+      "impact_band": "LOW",
       "direction": "UNCERTAIN",
-      "confidence": 0.3,
+      "confidence": 0.35,
       "business_impacts": [
         "SUPPLY"
       ],
@@ -27,15 +27,22 @@
           "detail": "in headline"
         },
         {
-          "exposure_type": "GEOGRAPHY",
-          "term": "China",
-          "relationship": "WEAK",
+          "exposure_type": "PRODUCT",
+          "term": "TOPCon modules",
+          "relationship": "SECTOR",
+          "weight": 1.7,
+          "detail": "in headline"
+        },
+        {
+          "exposure_type": "TECHNOLOGY",
+          "term": "TOPCon",
+          "relationship": "SECTOR",
           "weight": 0.9,
           "detail": "in headline"
         }
       ],
       "score_reasons": [
-        "+2 Indirect but real exposure",
+        "+3 Close, specific exposure to this company",
         "+2 International market development",
         "-2 Single unverified source"
       ],
@@ -44,13 +51,13 @@
       ],
       "confidence_reasons": [
         "best source quality 3/10",
-        "indirect relationship",
+        "indirect strong relationship",
         "no quantified financial implication"
       ],
       "watch_next": [
         "supply terms from Tongwei"
       ],
-      "why_it_matters": "This reaches the company indirectly via its geography, supplier exposure to Tongwei, and China. The parts of the business most likely touched are supply. Classified as other.",
+      "why_it_matters": "This reaches the company through a close, specific exposure via its product, supplier exposure to Tongwei, and TOPCon modules. The parts of the business most likely touched are supply. Classified as other.",
       "ai_analysis": null
     }
   },
@@ -64,21 +71,41 @@
       "published": "2026-12-17T12:04:18+00:00",
       "is_official": false,
       "quality": 3
+    },
+    {
+      "title": "Tongwei begins mass production of 490 W FULLX TOPCon modules",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOUW52dDNTREVPYmRBY3ctT2FPcklUMExPSmNtUjVZZHBuN3I5TE9zcUV2ci15TUdXdVZJWFA2TWV4T3Vmb2R5bDJoLWlfYW9xZ0ZpUlgyZjZUZVpaeGZ0aEpVUFRMT3RJTFFBY1MzQ0dJNGJfMzBrWkFDdlhrLXR2bUFLWGJZWTN4dm1fbW5rUmQ2QmpsNkQtQjA2SzFxaFkzTEY4elBpUFBXNGpvdUplOUNvbmVJWS1qU3cw",
+      "source_name": "Solarbytes",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-18T10:01:37+00:00",
+      "is_official": false,
+      "quality": 3
     }
   ],
-  "article_count": 1,
+  "article_count": 2,
   "source_count": 1,
   "primary_source": "TaiyangNews",
   "cluster_key": "WAAREEENER|OTHER|490-china-snippets-solar-tnc-tongwei",
   "is_international": true,
   "tags": [],
   "first_seen": "2026-12-17T18:41:39.662616+00:00",
-  "last_updated": "2026-12-17T18:41:39.662717+00:00",
+  "last_updated": "2026-12-18T18:23:31.973813+00:00",
   "event_history": [
     {
       "timestamp": "2026-12-17T18:41:39.662706+00:00",
       "change": "created",
       "detail": "1 source(s) from 1 domain(s)"
+    },
+    {
+      "timestamp": "2026-12-18T18:23:31.973791+00:00",
+      "change": "sources added",
+      "detail": "Solarbytes"
+    },
+    {
+      "timestamp": "2026-12-18T18:23:31.973809+00:00",
+      "change": "impact raised",
+      "detail": "WAAREEENER 2 -> 3"
     }
   ],
   "price_reaction": {}
