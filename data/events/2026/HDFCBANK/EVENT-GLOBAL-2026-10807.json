@@ -54,39 +54,39 @@
     },
     "HDFCBANK": {
       "ticker": "HDFCBANK",
-      "relationship": "INDIRECT",
+      "relationship": "SECTOR",
       "impact_score": 0,
       "impact_band": "NOISE",
-      "direction": "UNCERTAIN",
-      "confidence": 0.41,
+      "direction": "NEUTRAL",
+      "confidence": 0.28,
       "business_impacts": [],
       "time_horizon": "UNKNOWN",
       "exposures": [
         {
-          "exposure_type": "REGULATION",
-          "term": "RBI",
-          "relationship": "INDIRECT",
-          "weight": 2.3,
+          "exposure_type": "INDUSTRY",
+          "term": "bank liquidity",
+          "relationship": "SECTOR",
+          "weight": 2.0,
           "detail": "in headline"
         }
       ],
       "score_reasons": [
-        "+2 Indirect but real exposure",
-        "-2 Weak indirect connection",
+        "+1 Industry-level relevance",
+        "-3 Passing mention without a quantified development",
         "-2 Single unverified source"
       ],
       "direction_reasons": [
-        "No clear directional signal in the available text"
+        "No company-specific directional signal"
       ],
       "confidence_reasons": [
         "best source quality 3/10",
-        "indirect relationship",
-        "financial implication is quantified"
+        "sector relationship",
+        "no quantified financial implication"
       ],
       "watch_next": [
         "confirmation from an official or company source"
       ],
-      "why_it_matters": "This reaches the company indirectly via its regulation exposure to RBI. Classified as other.",
+      "why_it_matters": "This is industry-level news rather than company news via its industry exposure to bank liquidity. Classified as other.",
       "ai_analysis": null
     }
   },
@@ -100,21 +100,41 @@
       "published": "2026-12-17T13:00:18+00:00",
       "is_official": false,
       "quality": 3
+    },
+    {
+      "title": "Advance tax, GST outflows squeeze bank liquidity",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNYU1MUEY2TlVVSGQwRnNNT0tCcEVGVmRGN0hHV1ZjV0RFbUhuaDdtWi1jZ3BVOE4wdU8xTklkM1ZQa1BMRUNYV3Bhb2l0ZjR3Q3YwclZUT0w2N1hWbkZmdnNWbXdmNEwwaUN2MVIzZEh6RktEMUYya1h0eVlxT3UySG0zV3JWZjF4N0psc3VGMnlwWnNqdzdhLUVUcWo2d0lmZXlV0gGwAUFVX3lxTE5UUWd4cUdFbVh6Znl2OE1JUFJtSUp1N2htWnRyVWdlMFRDYlFKSlQxbks3TnRWQTFCcGQ1T1pjNEVyU3pPOWZ4Y1RFdVBOTjhYRWVzRk1DbU8tQVhKNExmSmc1SlNleDRvS3ZQcDlNb2lJTTl5UkRQXzRPRDdzS29kNEwxdmtLT2VVWHdDWHpuM1lORjc3MGNPaTE2SjZ1SkFnLUg0bkFkT1pDMzIxbUZL",
+      "source_name": "The New Indian Express",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-18T02:15:05+00:00",
+      "is_official": false,
+      "quality": 3
     }
   ],
-  "article_count": 1,
+  "article_count": 2,
   "source_count": 1,
   "primary_source": "NiftyTrader",
   "cluster_key": "HDFCBANK+TMB|OTHER|advance-bank-cash-india-short-tax",
   "is_international": false,
   "tags": [],
   "first_seen": "2026-12-17T18:42:13.932244+00:00",
-  "last_updated": "2026-12-17T18:42:13.932346+00:00",
+  "last_updated": "2026-12-18T13:20:22.725684+00:00",
   "event_history": [
     {
       "timestamp": "2026-12-17T18:42:13.932334+00:00",
       "change": "created",
       "detail": "1 source(s) from 1 domain(s)"
+    },
+    {
+      "timestamp": "2026-12-18T13:20:22.725663+00:00",
+      "change": "sources added",
+      "detail": "The New Indian Express"
+    },
+    {
+      "timestamp": "2026-12-18T13:20:22.725680+00:00",
+      "change": "direction changed",
+      "detail": "HDFCBANK UNCERTAIN -> NEUTRAL"
     }
   ],
   "price_reaction": {}

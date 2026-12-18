@@ -4,7 +4,8 @@
   "summary": "Bernstein sees strong 2027 for Indian banks; HDFC Bank, ICICI Bank top preferred picks – Check target prices TradingView",
   "event_date": "2026-12-16",
   "event_types": [
-    "ANALYST_ACTION"
+    "ANALYST_ACTION",
+    "OTHER"
   ],
   "stocks": {
     "TMB": {
@@ -54,22 +55,33 @@
     "HDFCBANK": {
       "ticker": "HDFCBANK",
       "relationship": "DIRECT",
-      "impact_score": 0,
-      "impact_band": "NOISE",
+      "impact_score": 5,
+      "impact_band": "RELEVANT",
       "direction": "UNCERTAIN",
-      "confidence": 0.3,
+      "confidence": 0.4,
       "business_impacts": [
-        "REPUTATION"
+        "COMPETITION"
       ],
-      "time_horizon": "IMMEDIATE",
-      "exposures": [],
+      "time_horizon": "UNKNOWN",
+      "exposures": [
+        {
+          "exposure_type": "COMPETITOR",
+          "term": "ICICI Bank",
+          "relationship": "INDIRECT",
+          "weight": 2.5,
+          "detail": "in headline"
+        },
+        {
+          "exposure_type": "GEOGRAPHY",
+          "term": "India",
+          "relationship": "WEAK",
+          "weight": 0.7,
+          "detail": "in headline"
+        }
+      ],
       "score_reasons": [
         "+5 Direct company event",
         "+2 Company appears in the headline",
-        "-4 Opinion, preview or stock-tip piece",
-        "-5 Market commentary rather than a company development",
-        "-7 Share-price listing or roundup page, not a development",
-        "-2 Scheduled disclosure with no surprise",
         "-2 Single unverified source"
       ],
       "direction_reasons": [
@@ -78,13 +90,12 @@
       "confidence_reasons": [
         "best source quality 3/10",
         "direct relationship",
-        "no quantified financial implication",
-        "opinion piece"
+        "no quantified financial implication"
       ],
       "watch_next": [
-        "confirmation from an official or company source"
+        "ICICI Bank's follow-up announcements"
       ],
-      "why_it_matters": "This is news about the company itself. The parts of the business most likely touched are reputation. Classified as analyst action.",
+      "why_it_matters": "This is news about the company itself. The parts of the business most likely touched are competition. Classified as other.",
       "ai_analysis": null
     }
   },
@@ -118,21 +129,46 @@
       "published": "2026-12-16T04:18:13+00:00",
       "is_official": false,
       "quality": 3
+    },
+    {
+      "title": "Bernstein names HDFC Bank, ICICI Bank top India picks",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOT2RyQTAtVVFCS1JVY0szWnUwekV6WHdkbkxkWEFTVkxTdzhydnF2OVp0MldYSFJfRTNmYVNZb2ZUdjlkaXVOZ29zWHJQOGsyM3IwYW1SRThBUklyTHBIRXFPU1ZhM1BvVDdFNF9aQ2ltZjBsdXg2NGFLMzBUaGNYRC1JUUY1Zkkx",
+      "source_name": "IntelliNews",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-18T01:43:19+00:00",
+      "is_official": false,
+      "quality": 3
     }
   ],
-  "article_count": 3,
+  "article_count": 4,
   "source_count": 1,
   "primary_source": "TradingView",
   "cluster_key": "HDFCBANK+TMB|ANALYST_ACTION|2027-bank-bernstein-hdfc-india-sees",
   "is_international": false,
   "tags": [],
   "first_seen": "2026-12-16T22:22:23.836407+00:00",
-  "last_updated": "2026-12-16T22:22:23.836484+00:00",
+  "last_updated": "2026-12-18T13:20:17.016248+00:00",
   "event_history": [
     {
       "timestamp": "2026-12-16T22:22:23.836475+00:00",
       "change": "created",
       "detail": "3 source(s) from 1 domain(s)"
+    },
+    {
+      "timestamp": "2026-12-18T13:20:17.016221+00:00",
+      "change": "sources added",
+      "detail": "IntelliNews"
+    },
+    {
+      "timestamp": "2026-12-18T13:20:17.016237+00:00",
+      "change": "categories added",
+      "detail": "OTHER"
+    },
+    {
+      "timestamp": "2026-12-18T13:20:17.016244+00:00",
+      "change": "impact raised",
+      "detail": "HDFCBANK 0 -> 5"
     }
   ],
   "price_reaction": {}

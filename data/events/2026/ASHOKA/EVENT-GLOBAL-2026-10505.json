@@ -49,16 +49,24 @@
     },
     "TMB": {
       "ticker": "TMB",
-      "relationship": "SECTOR",
+      "relationship": "INDIRECT",
       "impact_score": 0,
       "impact_band": "NOISE",
-      "direction": "NEUTRAL",
-      "confidence": 0.18,
+      "direction": "UNCERTAIN",
+      "confidence": 0.2,
       "business_impacts": [
+        "COMPETITION",
         "CUSTOMERS"
       ],
       "time_horizon": "UNKNOWN",
       "exposures": [
+        {
+          "exposure_type": "COMPETITOR",
+          "term": "HDFC Bank",
+          "relationship": "INDIRECT",
+          "weight": 2.5,
+          "detail": "in headline"
+        },
         {
           "exposure_type": "CUSTOMER",
           "term": "traders",
@@ -68,24 +76,24 @@
         }
       ],
       "score_reasons": [
-        "+1 Industry-level relevance",
-        "-3 Passing mention without a quantified development",
+        "+2 Indirect but real exposure",
         "-4 Opinion, preview or stock-tip piece",
         "-2 Single unverified source"
       ],
       "direction_reasons": [
-        "No company-specific directional signal"
+        "No clear directional signal in the available text"
       ],
       "confidence_reasons": [
         "best source quality 3/10",
-        "sector relationship",
+        "indirect relationship",
         "no quantified financial implication",
         "opinion piece"
       ],
       "watch_next": [
+        "HDFC Bank's follow-up announcements",
         "order flow from traders"
       ],
-      "why_it_matters": "This is industry-level news rather than company news via its customer exposure to traders. The parts of the business most likely touched are customers. Classified as other.",
+      "why_it_matters": "This reaches the company indirectly via its competitor, customer exposure to HDFC Bank, and traders. The parts of the business most likely touched are competition, customers. Classified as other.",
       "ai_analysis": null
     },
     "JKIPL": {
@@ -121,26 +129,17 @@
     },
     "ASHOKA": {
       "ticker": "ASHOKA",
-      "relationship": "INDIRECT",
-      "impact_score": 0,
+      "relationship": "DIRECT",
+      "impact_score": 1,
       "impact_band": "NOISE",
       "direction": "UNCERTAIN",
-      "confidence": 0.2,
-      "business_impacts": [
-        "SUPPLY"
-      ],
+      "confidence": 0.3,
+      "business_impacts": [],
       "time_horizon": "UNKNOWN",
-      "exposures": [
-        {
-          "exposure_type": "SUPPLIER",
-          "term": "Jinkushal Industries",
-          "relationship": "INDIRECT",
-          "weight": 2.5,
-          "detail": "in headline"
-        }
-      ],
+      "exposures": [],
       "score_reasons": [
-        "+2 Indirect but real exposure",
+        "+5 Direct company event",
+        "+2 Company appears in the headline",
         "-4 Opinion, preview or stock-tip piece",
         "-2 Single unverified source"
       ],
@@ -149,14 +148,76 @@
       ],
       "confidence_reasons": [
         "best source quality 3/10",
-        "indirect relationship",
+        "direct relationship",
         "no quantified financial implication",
         "opinion piece"
       ],
       "watch_next": [
-        "supply terms from Jinkushal Industries"
+        "confirmation from an official or company source"
       ],
-      "why_it_matters": "This reaches the company indirectly via its supplier exposure to Jinkushal Industries. The parts of the business most likely touched are supply. Classified as other.",
+      "why_it_matters": "This is news about the company itself. Classified as other.",
+      "ai_analysis": null
+    },
+    "MSTCLTD": {
+      "ticker": "MSTCLTD",
+      "relationship": "DIRECT",
+      "impact_score": 1,
+      "impact_band": "NOISE",
+      "direction": "UNCERTAIN",
+      "confidence": 0.3,
+      "business_impacts": [],
+      "time_horizon": "UNKNOWN",
+      "exposures": [],
+      "score_reasons": [
+        "+5 Direct company event",
+        "+2 Company appears in the headline",
+        "-4 Opinion, preview or stock-tip piece",
+        "-2 Single unverified source"
+      ],
+      "direction_reasons": [
+        "No clear directional signal in the available text"
+      ],
+      "confidence_reasons": [
+        "best source quality 3/10",
+        "direct relationship",
+        "no quantified financial implication",
+        "opinion piece"
+      ],
+      "watch_next": [
+        "confirmation from an official or company source"
+      ],
+      "why_it_matters": "This is news about the company itself. Classified as other.",
+      "ai_analysis": null
+    },
+    "HDFCBANK": {
+      "ticker": "HDFCBANK",
+      "relationship": "DIRECT",
+      "impact_score": 1,
+      "impact_band": "NOISE",
+      "direction": "UNCERTAIN",
+      "confidence": 0.3,
+      "business_impacts": [],
+      "time_horizon": "UNKNOWN",
+      "exposures": [],
+      "score_reasons": [
+        "+5 Direct company event",
+        "+2 Company appears in the headline",
+        "-4 Opinion, preview or stock-tip piece",
+        "-2 Single unverified source"
+      ],
+      "direction_reasons": [
+        "No clear directional signal in the available text"
+      ],
+      "confidence_reasons": [
+        "best source quality 3/10",
+        "direct relationship",
+        "no quantified financial implication",
+        "opinion piece"
+      ],
+      "watch_next": [
+        "confirmation from an official or company source"
+      ],
+      "why_it_matters": "This is news about the company itself. Classified as other.",
       "ai_analysis": null
     }
   },
@@ -180,16 +241,66 @@
       "published": "2026-12-17T10:42:20+00:00",
       "is_official": false,
       "quality": 3
+    },
+    {
+      "title": "Ashoka Buildcon Trader Analysis | StockIQ",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQOEQweGtoLXF6RHN6MDh1d1Q2SGdkUzF3UTZpZEUtZDEya3R2a2dRMHY5NkJMNlRnZkhxcHdYWFJmelJQcElickYwZm01Um9YTXNfbTJRY3AwZW5iR3kwbVJQcFVPRVhDYXUybWdHTnVYVlNGX2ltLXdQamdMUXpXajBtSGlqY2JLcF9FeHdR",
+      "source_name": "The Economic Times",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-17T18:20:02+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "HDFC Bank Trader Analysis | StockIQ",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQa2hHbGZPZjhXLVdVN3N3Z2kxa0J5TjFaU0g0RzBhMlR0cGlQRUdfaC1lXzV3Si1ETVIwOXVuSGNWNEJCMmxJV2xSVzFBMkVtcjdlS1VMY29INVY1VTAxZHlvSjRPUzlYMm1ZMEotamlkcGRlVlUxZHNlSHJUZWdHdXhkRXU",
+      "source_name": "The Economic Times",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-18T02:16:41+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "ICICI Lombard Trader Analysis | StockIQ",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPYUFGYnhrTWpSdHB4TlgzdXFSX2xiSWd2WS1PS0ZnU2dRX1ExVGtTeExKRzhlVVRZNnJlOG9jbHU4cG05Nk5ON1kyRmJJaGV2MHMxMFhLOWFBUFRPQkM4djZkZEpGaWcwZE4tMDFvOW5TSkd5cXZQLVluUldhanBpTkNqSDJaenlBVUp1TXJncE9lTVZDcl9UcmYtaDljX0RkTkZvVE1NTFBIY3px",
+      "source_name": "The Economic Times",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-18T00:29:37+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "KNR Constructions Trader Analysis | StockIQ",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNcTdiRDlSRlY4NnhZZzlTUDNiRUpFTGxONmpWeTVLZ3E3a05xbUpua21sZFlRWkF5dlhoSzl0bERURHk0V01zV2VtQlQwN3MtOEdYYUMwaEN3OGNNeFNrbjBfcDlXOFBGMUN5Z29MdU0zSnFJcjg4Z0Z0ZWVLS3NuTGl5R0ktYk5jLWFHUG9DbW0",
+      "source_name": "The Economic Times",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-18T00:59:48+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "MSTC Trader Analysis | StockIQ",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1PLUExNFRBVUJhZ2xvbnh6NXB6ZW5NZDlqbTJuWDA3TmV5T2hQSVNOXzNhWW1WbmFVcmNPd1lCVDE0T0I0Q0ZWT3ZnUmdrVWsxZW1lSjdSSDZITEJ3clpwTjdKMTNkMzdMVGJSbWRkSUFRLWx3dkdCVHJOTDVEQQ",
+      "source_name": "The Economic Times",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-17T22:36:08+00:00",
+      "is_official": false,
+      "quality": 3
     }
   ],
-  "article_count": 2,
+  "article_count": 7,
   "source_count": 1,
   "primary_source": "The Economic Times",
   "cluster_key": "KSOLVES+TMB|OTHER|analysis-mastek-stockiq-trader",
   "is_international": false,
   "tags": [],
   "first_seen": "2026-12-15T11:00:00.420451+00:00",
-  "last_updated": "2026-12-17T18:57:40.029911+00:00",
+  "last_updated": "2026-12-18T13:20:08.869807+00:00",
   "event_history": [
     {
       "timestamp": "2026-12-15T11:00:00.420499+00:00",
@@ -210,6 +321,36 @@
       "timestamp": "2026-12-17T18:57:40.029906+00:00",
       "change": "stock added",
       "detail": "ASHOKA (INDIRECT)"
+    },
+    {
+      "timestamp": "2026-12-18T13:20:00.480093+00:00",
+      "change": "sources added",
+      "detail": "The Economic Times"
+    },
+    {
+      "timestamp": "2026-12-18T13:20:00.480112+00:00",
+      "change": "impact raised",
+      "detail": "ASHOKA 0 -> 1"
+    },
+    {
+      "timestamp": "2026-12-18T13:20:08.869776+00:00",
+      "change": "sources added",
+      "detail": "The Economic Times"
+    },
+    {
+      "timestamp": "2026-12-18T13:20:08.869793+00:00",
+      "change": "stock added",
+      "detail": "MSTCLTD (DIRECT)"
+    },
+    {
+      "timestamp": "2026-12-18T13:20:08.869798+00:00",
+      "change": "direction changed",
+      "detail": "TMB NEUTRAL -> UNCERTAIN"
+    },
+    {
+      "timestamp": "2026-12-18T13:20:08.869803+00:00",
+      "change": "stock added",
+      "detail": "HDFCBANK (DIRECT)"
     }
   ],
   "price_reaction": {}

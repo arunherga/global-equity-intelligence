@@ -12,19 +12,15 @@
   "stocks": {
     "KSOLVES": {
       "ticker": "KSOLVES",
-      "relationship": "INDIRECT_STRONG",
-      "impact_score": 6,
-      "impact_band": "RELEVANT",
-      "direction": "NEGATIVE",
-      "confidence": 0.46,
+      "relationship": "INDIRECT",
+      "impact_score": 0,
+      "impact_band": "NOISE",
+      "direction": "UNCERTAIN",
+      "confidence": 0.41,
       "business_impacts": [
-        "BALANCE_SHEET",
-        "REVENUE",
-        "PRICING",
-        "INPUT_COST",
         "COMPETITION"
       ],
-      "time_horizon": "SHORT_TERM",
+      "time_horizon": "UNKNOWN",
       "exposures": [
         {
           "exposure_type": "COMPETITOR",
@@ -35,27 +31,21 @@
         }
       ],
       "score_reasons": [
-        "+3 Close, specific exposure to this company",
-        "+2 Acquisition, merger or divestiture",
-        "+3 Strategically important competitor development",
+        "+2 Indirect but real exposure",
         "-2 Single unverified source"
       ],
       "direction_reasons": [
-        "a competitor (Happiest Minds) is doing well",
-        "ACQUISITION cuts both ways — growth against capital, cost or execution risk"
+        "No clear directional signal in the available text"
       ],
       "confidence_reasons": [
         "best source quality 3/10",
-        "indirect strong relationship",
+        "indirect relationship",
         "financial implication is quantified"
       ],
       "watch_next": [
-        "whether the price move persists",
-        "contract repricing lag",
-        "inventory position",
-        "hedging disclosure"
+        "Happiest Minds's follow-up announcements"
       ],
-      "why_it_matters": "This reaches the company through a close, specific exposure via its competitor exposure to Happiest Minds. The parts of the business most likely touched are balance sheet, revenue, pricing. Classified as acquisition.",
+      "why_it_matters": "This reaches the company indirectly via its competitor exposure to Happiest Minds. The parts of the business most likely touched are competition. Classified as other.",
       "ai_analysis": null
     },
     "ASHOKA": {
@@ -701,16 +691,26 @@
       "published": "2026-12-03T06:56:00+00:00",
       "is_official": false,
       "quality": 3
+    },
+    {
+      "title": "ITC Infotech charts $1 billion path after Happiest Minds deal",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQVzlXYm1LY1oyazE3cV9fLWZZYTF5YVFLbFoxUGNXWEtyTC1EZE1id3d5Z1lFMTljMWtGaTJtTDlUSERmWXdCRXctVU5hUkhyMnoyRXZURTFaZjdJX0JSNGlDdElHN3FTNkxpVEF6bUQxUndYVlVXZFpxTjFjT0lfQXg1d0pHSTBHQ0lDdnY3Z0VOTFN2ZXVrYmRveFI0M29XSm5OOFMtUWo5dmg2VElfLXpSZ042dzU5ZDJGRVVWMlJkSEotRm1FYnpZa0VmUzR2S0HSAdcBQVVfeXFMUGtIaFFXYlFDQ3RxUWRzRDlnd0lMVjJPb3oyakdsdFJEMXFKYlc5VE9vVGhRaF84VDNUdFZJS045MzY0YmVNSXp4aE1EZi0tSXJCWWNFRUxSX3ZRNk53cGdib2FXOUlqVUNnQnF0ckxfcHROZmw4U1lScXVDM2FNd2dKZzJnZlZuUGQwOXdEVTJNYTZWOWhrZ0ZTc1dQWGpDZnM4YmUzSFNQOTVOUDNHMUpVeThsV1ZsTWtzOUdUeDRUdWNzT3FROVJqQ2s2dkZFSG44Y2VLNWM",
+      "source_name": "The Economic Times",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-18T00:30:00+00:00",
+      "is_official": false,
+      "quality": 3
     }
   ],
-  "article_count": 18,
+  "article_count": 19,
   "source_count": 1,
   "primary_source": "Rediff MoneyWiz",
   "cluster_key": "ASHOKA+COALINDIA+FRESHARA+HDFCBANK+JKIPL+KSOLVES+MSTCLTD+SUPRIYA+TMB+WAAREEENER|ACQUISITION+MERGER|cci-happiest-minds-price-rise-share",
   "is_international": false,
   "tags": [],
   "first_seen": "2026-12-03T07:51:00.933142+00:00",
-  "last_updated": "2026-12-03T16:17:24.285021+00:00",
+  "last_updated": "2026-12-18T13:20:11.717962+00:00",
   "event_history": [
     {
       "timestamp": "2026-12-03T07:51:00.933319+00:00",
@@ -726,6 +726,16 @@
       "timestamp": "2026-12-03T16:17:24.285013+00:00",
       "change": "categories added",
       "detail": "OTHER"
+    },
+    {
+      "timestamp": "2026-12-18T13:20:11.717940+00:00",
+      "change": "sources added",
+      "detail": "The Economic Times"
+    },
+    {
+      "timestamp": "2026-12-18T13:20:11.717957+00:00",
+      "change": "direction changed",
+      "detail": "KSOLVES NEGATIVE -> UNCERTAIN"
     }
   ],
   "price_reaction": {}

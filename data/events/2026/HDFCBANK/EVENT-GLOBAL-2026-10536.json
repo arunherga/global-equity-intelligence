@@ -9,17 +9,25 @@
   "stocks": {
     "TMB": {
       "ticker": "TMB",
-      "relationship": "SECTOR",
-      "impact_score": 0,
-      "impact_band": "NOISE",
-      "direction": "NEUTRAL",
-      "confidence": 0.28,
+      "relationship": "INDIRECT_STRONG",
+      "impact_score": 3,
+      "impact_band": "LOW",
+      "direction": "UNCERTAIN",
+      "confidence": 0.35,
       "business_impacts": [
         "REVENUE",
-        "DEMAND"
+        "DEMAND",
+        "COMPETITION"
       ],
       "time_horizon": "MEDIUM_TERM",
       "exposures": [
+        {
+          "exposure_type": "COMPETITOR",
+          "term": "City Union Bank",
+          "relationship": "INDIRECT",
+          "weight": 2.5,
+          "detail": "in headline"
+        },
         {
           "exposure_type": "INDUSTRY",
           "term": "net interest margin",
@@ -29,24 +37,24 @@
         }
       ],
       "score_reasons": [
-        "+1 Industry-level relevance",
+        "+3 Close, specific exposure to this company",
         "+2 Earnings or guidance at a related company",
-        "-3 Passing mention without a quantified development",
         "-2 Single unverified source"
       ],
       "direction_reasons": [
-        "No company-specific directional signal"
+        "No clear directional signal in the available text"
       ],
       "confidence_reasons": [
         "best source quality 3/10",
-        "sector relationship",
+        "indirect strong relationship",
         "no quantified financial implication"
       ],
       "watch_next": [
         "assumptions behind the guidance",
-        "execution track record"
+        "execution track record",
+        "City Union Bank's follow-up announcements"
       ],
-      "why_it_matters": "This is industry-level news rather than company news via its industry exposure to net interest margin. The parts of the business most likely touched are revenue, demand. Classified as guidance.",
+      "why_it_matters": "This reaches the company through a close, specific exposure via its competitor, industry exposure to City Union Bank, and net interest margin. The parts of the business most likely touched are revenue, demand, competition. Classified as guidance.",
       "ai_analysis": null
     },
     "HDFCBANK": {
@@ -102,21 +110,41 @@
       "published": "2026-12-15T04:39:35+00:00",
       "is_official": false,
       "quality": 3
+    },
+    {
+      "title": "City Union Bank Raises Net Interest Margin Guidance For FY27 And FY28",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPVHE0U1l3cnBPYWdzY1RtVW43Sl83T0V4VE85RmZRZ1ZZVWxkQzAtd3I1QllFb0lCcXFZRkR3cThwN1B0ZVhZOFY4LVhWRWlaTW5LaFlYYWtCOHE1NDhzcy0xeUstRFViM0lFb2s4U2I3RjVxY1VBM05DRVRGTVdnR2MxMWpDWUN2MUE4eElValhHV0diZXBsZnRMMA",
+      "source_name": "Sahi",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-18T08:14:54+00:00",
+      "is_official": false,
+      "quality": 3
     }
   ],
-  "article_count": 1,
+  "article_count": 2,
   "source_count": 1,
   "primary_source": "Sahi",
   "cluster_key": "HDFCBANK+TMB|GUIDANCE|bank-canara-interest-maintains-margin-net",
   "is_international": false,
   "tags": [],
   "first_seen": "2026-12-15T11:01:42.508546+00:00",
-  "last_updated": "2026-12-15T11:01:42.508611+00:00",
+  "last_updated": "2026-12-18T13:20:59.606095+00:00",
   "event_history": [
     {
       "timestamp": "2026-12-15T11:01:42.508602+00:00",
       "change": "created",
       "detail": "1 source(s) from 1 domain(s)"
+    },
+    {
+      "timestamp": "2026-12-18T13:20:59.606074+00:00",
+      "change": "sources added",
+      "detail": "Sahi"
+    },
+    {
+      "timestamp": "2026-12-18T13:20:59.606089+00:00",
+      "change": "impact raised",
+      "detail": "TMB 0 -> 3"
     }
   ],
   "price_reaction": {}

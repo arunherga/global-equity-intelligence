@@ -4,7 +4,9 @@
   "summary": "One of the key determinants of India's next phase of solar growth will be its ability to build a competitive domestic manufacturing base. There has been a massive expansion of solar module manufacturing capacity in the country, but it is still essential to reduce reliance on imported components.",
   "event_date": "2026-12-10",
   "event_types": [
-    "OTHER"
+    "OTHER",
+    "TECHNOLOGY",
+    "INDUSTRY_DEMAND"
   ],
   "stocks": {
     "WAAREEENER": {
@@ -12,17 +14,28 @@
       "relationship": "SECTOR",
       "impact_score": 0,
       "impact_band": "NOISE",
-      "direction": "NEUTRAL",
-      "confidence": 0.49,
-      "business_impacts": [],
-      "time_horizon": "UNKNOWN",
+      "direction": "UNCERTAIN",
+      "confidence": 0.38,
+      "business_impacts": [
+        "PRODUCT",
+        "COMPETITION",
+        "DEMAND"
+      ],
+      "time_horizon": "MEDIUM_TERM",
       "exposures": [
         {
           "exposure_type": "PRODUCT",
-          "term": "solar modules",
+          "term": "solar panels",
           "relationship": "SECTOR",
-          "weight": 1.2,
-          "detail": ""
+          "weight": 1.7,
+          "detail": "in headline"
+        },
+        {
+          "exposure_type": "PRODUCT",
+          "term": "inverters",
+          "relationship": "SECTOR",
+          "weight": 0.9,
+          "detail": "in headline"
         },
         {
           "exposure_type": "GEOGRAPHY",
@@ -34,20 +47,21 @@
       ],
       "score_reasons": [
         "+1 Industry-level relevance",
+        "-3 Passing mention without a quantified development",
         "-1 Single source, unconfirmed"
       ],
       "direction_reasons": [
-        "No company-specific directional signal"
+        "TECHNOLOGY cuts both ways — growth against capital, cost or execution risk"
       ],
       "confidence_reasons": [
         "best source quality 6/10",
         "sector relationship",
-        "financial implication is quantified"
+        "no quantified financial implication"
       ],
       "watch_next": [
         "confirmation from an official or company source"
       ],
-      "why_it_matters": "This is industry-level news rather than company news via its geography, product exposure to solar modules, and India. Classified as other.",
+      "why_it_matters": "This is industry-level news rather than company news via its product exposure to solar panels, and inverters. The parts of the business most likely touched are product, competition, demand. Classified as technology.",
       "ai_analysis": null
     }
   },
@@ -61,21 +75,46 @@
       "published": "2026-12-10T10:54:37+00:00",
       "is_official": false,
       "quality": 6
+    },
+    {
+      "title": "Beyond solar panels: Why inverter technology will define India’s next solar growth phase",
+      "url": "https://www.pv-magazine-india.com/2026/12/18/beyond-solar-panels-why-inverter-technology-will-define-indias-next-solar-growth-phase",
+      "source_name": "PV Magazine India",
+      "source_domain": "pv-magazine-india.com",
+      "source_type": "specialized_trade_publication",
+      "published": "2026-12-18T07:04:12+00:00",
+      "is_official": false,
+      "quality": 6
     }
   ],
-  "article_count": 1,
+  "article_count": 2,
   "source_count": 1,
   "primary_source": "PV Magazine India",
   "cluster_key": "WAAREEENER|OTHER|define-india-next-phase-rise-solar",
   "is_international": false,
   "tags": [],
   "first_seen": "2026-12-10T23:08:05.268624+00:00",
-  "last_updated": "2026-12-10T23:08:05.268710+00:00",
+  "last_updated": "2026-12-18T13:19:51.730834+00:00",
   "event_history": [
     {
       "timestamp": "2026-12-10T23:08:05.268700+00:00",
       "change": "created",
       "detail": "1 source(s) from 1 domain(s)"
+    },
+    {
+      "timestamp": "2026-12-18T13:19:51.730804+00:00",
+      "change": "sources added",
+      "detail": "PV Magazine India"
+    },
+    {
+      "timestamp": "2026-12-18T13:19:51.730822+00:00",
+      "change": "categories added",
+      "detail": "TECHNOLOGY, INDUSTRY_DEMAND"
+    },
+    {
+      "timestamp": "2026-12-18T13:19:51.730829+00:00",
+      "change": "direction changed",
+      "detail": "WAAREEENER NEUTRAL -> UNCERTAIN"
     }
   ],
   "price_reaction": {}

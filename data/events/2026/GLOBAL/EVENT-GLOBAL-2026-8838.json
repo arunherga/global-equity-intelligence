@@ -14,12 +14,16 @@
       "relationship": "INDIRECT",
       "impact_score": 0,
       "impact_band": "NOISE",
-      "direction": "UNCERTAIN",
-      "confidence": 0.78,
+      "direction": "MIXED",
+      "confidence": 0.84,
       "business_impacts": [
-        "REVENUE"
+        "REVENUE",
+        "DEBT",
+        "BALANCE_SHEET",
+        "MARGIN",
+        "DEMAND"
       ],
-      "time_horizon": "UNKNOWN",
+      "time_horizon": "SHORT_TERM",
       "exposures": [
         {
           "exposure_type": "REGULATION",
@@ -29,17 +33,10 @@
           "detail": ""
         },
         {
-          "exposure_type": "REGULATION",
-          "term": "Reserve Bank of India",
-          "relationship": "INDIRECT",
-          "weight": 1.8,
-          "detail": ""
-        },
-        {
-          "exposure_type": "GEOGRAPHY",
-          "term": "India",
-          "relationship": "WEAK",
-          "weight": 0.2,
+          "exposure_type": "PRODUCT",
+          "term": "deposits",
+          "relationship": "SECTOR",
+          "weight": 0.9,
           "detail": ""
         }
       ],
@@ -51,10 +48,11 @@
         "-7 Share-price listing or roundup page, not a development"
       ],
       "direction_reasons": [
-        "No clear directional signal in the available text"
+        "rate moves hit margins and credit demand in opposite directions"
       ],
       "confidence_reasons": [
         "best source quality 10/10",
+        "two independent sources",
         "official confirmation available",
         "indirect relationship",
         "financial implication is quantified"
@@ -62,9 +60,10 @@
       "watch_next": [
         "bid outcome",
         "order value",
-        "competing bidders"
+        "competing bidders",
+        "deposit repricing lag"
       ],
-      "why_it_matters": "This reaches the company indirectly via its regulation exposure to RBI, and Reserve Bank of India. The parts of the business most likely touched are revenue. Classified as tender.",
+      "why_it_matters": "This reaches the company indirectly via its product, regulation exposure to RBI, and deposits. The parts of the business most likely touched are revenue, debt, balance sheet. Classified as tender.",
       "ai_analysis": null
     },
     "HDFCBANK": {
@@ -72,12 +71,16 @@
       "relationship": "INDIRECT",
       "impact_score": 0,
       "impact_band": "NOISE",
-      "direction": "UNCERTAIN",
-      "confidence": 0.78,
+      "direction": "MIXED",
+      "confidence": 0.84,
       "business_impacts": [
-        "REVENUE"
+        "REVENUE",
+        "DEBT",
+        "BALANCE_SHEET",
+        "MARGIN",
+        "DEMAND"
       ],
-      "time_horizon": "UNKNOWN",
+      "time_horizon": "SHORT_TERM",
       "exposures": [
         {
           "exposure_type": "REGULATION",
@@ -87,17 +90,10 @@
           "detail": ""
         },
         {
-          "exposure_type": "REGULATION",
-          "term": "Reserve Bank of India",
-          "relationship": "INDIRECT",
-          "weight": 1.8,
-          "detail": ""
-        },
-        {
-          "exposure_type": "GEOGRAPHY",
-          "term": "India",
-          "relationship": "WEAK",
-          "weight": 0.2,
+          "exposure_type": "PRODUCT",
+          "term": "deposits",
+          "relationship": "SECTOR",
+          "weight": 0.9,
           "detail": ""
         }
       ],
@@ -109,10 +105,11 @@
         "-7 Share-price listing or roundup page, not a development"
       ],
       "direction_reasons": [
-        "No clear directional signal in the available text"
+        "rate moves hit margins and credit demand in opposite directions"
       ],
       "confidence_reasons": [
         "best source quality 10/10",
+        "two independent sources",
         "official confirmation available",
         "indirect relationship",
         "financial implication is quantified"
@@ -120,9 +117,10 @@
       "watch_next": [
         "bid outcome",
         "order value",
-        "competing bidders"
+        "competing bidders",
+        "deposit repricing lag"
       ],
-      "why_it_matters": "This reaches the company indirectly via its regulation exposure to RBI, and Reserve Bank of India. The parts of the business most likely touched are revenue. Classified as tender.",
+      "why_it_matters": "This reaches the company indirectly via its product, regulation exposure to RBI, and deposits. The parts of the business most likely touched are revenue, debt, balance sheet. Classified as tender.",
       "ai_analysis": null
     }
   },
@@ -176,16 +174,46 @@
       "published": "2026-12-17T11:45:00+00:00",
       "is_official": true,
       "quality": 10
+    },
+    {
+      "title": "Money Market Operations as on December 17, 2026",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64215",
+      "source_name": "Reserve Bank of India",
+      "source_domain": "rbi.org.in",
+      "source_type": "regulator",
+      "published": "2026-12-18T09:00:00+00:00",
+      "is_official": true,
+      "quality": 10
+    },
+    {
+      "title": "Result of Underwriting Auction conducted on December 18, 2026",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64216",
+      "source_name": "Reserve Bank of India",
+      "source_domain": "rbi.org.in",
+      "source_type": "regulator",
+      "published": "2026-12-18T10:30:00+00:00",
+      "is_official": true,
+      "quality": 10
+    },
+    {
+      "title": "RBI G-Sec Auction 2026: What the Rs 33,000 Crore Underwriting Signals for Home Loan EMIs and FD Rates",
+      "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxPYlctZDBkRmU2TE1mS3o4ZDNuOGdrYW9MRWJMR0Z0WXBLNGh2cFh1Mlp4V2UxbHNCME9MeFJfdGliQkE0OHN6LVJ0TGZ3RW1hQjlDYmNjX1RqS3ZZRzRPTVhfZHpKYlMzbTNzamdzWFR3M29kUllRZ0RPbDFvcTV6LTFyNlNwM096ekQxS2FiR3k0NHIwY1pmYjl3OU1uYkN3WElWRlR5ME5uQWZDQ3RDY280VzRFLWxTdk9oanZfSWhkaTRpcmF0ZVpjVWR6SEZUeGF2Q0dCMDlfZVBOMVRhaVp0SWFXeFZPRmEzck5idkswanp3TVh1RUVMbEZOX09UMk5sem1Yd2xrOUpXVUpiaTJQcXY1RjRpcTRYcG9B",
+      "source_name": "Dailyhunt",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-18T02:54:58+00:00",
+      "is_official": false,
+      "quality": 3
     }
   ],
-  "article_count": 5,
+  "article_count": 8,
   "source_count": 2,
   "primary_source": "Reserve Bank of India",
   "cluster_key": "HDFCBANK+TMB|TENDER|000-auction-government-sale-securities-underwriting",
   "is_international": false,
   "tags": [],
   "first_seen": "2026-12-03T07:46:56.372869+00:00",
-  "last_updated": "2026-12-17T18:55:47.071356+00:00",
+  "last_updated": "2026-12-18T13:19:39.288822+00:00",
   "event_history": [
     {
       "timestamp": "2026-12-03T07:46:56.372951+00:00",
@@ -231,6 +259,21 @@
       "timestamp": "2026-12-17T18:55:47.071349+00:00",
       "change": "direction changed",
       "detail": "HDFCBANK MIXED -> UNCERTAIN"
+    },
+    {
+      "timestamp": "2026-12-18T13:19:39.288792+00:00",
+      "change": "sources added",
+      "detail": "Dailyhunt, Reserve Bank of India"
+    },
+    {
+      "timestamp": "2026-12-18T13:19:39.288810+00:00",
+      "change": "direction changed",
+      "detail": "TMB UNCERTAIN -> MIXED"
+    },
+    {
+      "timestamp": "2026-12-18T13:19:39.288816+00:00",
+      "change": "direction changed",
+      "detail": "HDFCBANK UNCERTAIN -> MIXED"
     }
   ],
   "price_reaction": {}

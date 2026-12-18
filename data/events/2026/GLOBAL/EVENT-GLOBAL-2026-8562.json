@@ -305,38 +305,39 @@
     },
     "HDFCBANK": {
       "ticker": "HDFCBANK",
-      "relationship": "SECTOR",
+      "relationship": "INDIRECT",
       "impact_score": 0,
       "impact_band": "NOISE",
-      "direction": "NEUTRAL",
-      "confidence": 0.28,
+      "direction": "UNCERTAIN",
+      "confidence": 0.3,
       "business_impacts": [],
       "time_horizon": "UNKNOWN",
       "exposures": [
         {
-          "exposure_type": "PRODUCT",
-          "term": "credit cards",
-          "relationship": "SECTOR",
-          "weight": 1.7,
+          "exposure_type": "REGULATION",
+          "term": "RBI",
+          "relationship": "INDIRECT",
+          "weight": 2.3,
           "detail": "in headline"
         }
       ],
       "score_reasons": [
-        "+1 Industry-level relevance",
+        "+2 Indirect but real exposure",
+        "-2 Weak indirect connection",
         "-2 Single unverified source"
       ],
       "direction_reasons": [
-        "No company-specific directional signal"
+        "No clear directional signal in the available text"
       ],
       "confidence_reasons": [
         "best source quality 3/10",
-        "sector relationship",
+        "indirect relationship",
         "no quantified financial implication"
       ],
       "watch_next": [
         "confirmation from an official or company source"
       ],
-      "why_it_matters": "This is industry-level news rather than company news via its product exposure to credit cards. Classified as other.",
+      "why_it_matters": "This reaches the company indirectly via its regulation exposure to RBI. Classified as other.",
       "ai_analysis": null
     },
     "ASHOKA": {
@@ -407,16 +408,26 @@
       "published": "2026-12-01T11:00:52+00:00",
       "is_official": false,
       "quality": 3
+    },
+    {
+      "title": "December 2026 Financial Changes: New Motor Insurance Rules, RBI Policy and Income Tax Deadlines",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOQ1NqT1FmODBoWHE5R3Bjb0QzdC1maFFkU2l0QkxTNFE4cVNRTGgxeVFmUVhFMDR6M2lRRldreFhCcXQxNUhHSkhtLUhrdlBYS2ZXa3BpaVhnN3dTSHFwMVpUWHNwNmt2X2lBM1g2MGlQejRCcHZfM1ZXTVJNTXpURkdqX09acjRYazRSWFRMMHVEa1JLeTM0enZWYkFrSHlaWm0xLXlOM3pfZFNtSW9wRDJkWHdpSW51RXJoUVRsVUJ6WFBS",
+      "source_name": "StudyCafe",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-18T06:40:13+00:00",
+      "is_official": false,
+      "quality": 3
     }
   ],
-  "article_count": 3,
+  "article_count": 4,
   "source_count": 1,
   "primary_source": "Upstox",
   "cluster_key": "ASHOKA+COALINDIA+HDFCBANK+JKIPL+KSOLVES+MSTCLTD+RAVEL+SUPRIYA+TMB+WAAREEENER|OTHER|2026-bank-changes-charges-december-financial",
   "is_international": false,
   "tags": [],
   "first_seen": "2026-11-30T19:35:51.573009+00:00",
-  "last_updated": "2026-12-02T03:09:43.674545+00:00",
+  "last_updated": "2026-12-18T13:20:43.853861+00:00",
   "event_history": [
     {
       "timestamp": "2026-11-30T19:35:51.573075+00:00",
@@ -437,6 +448,16 @@
       "timestamp": "2026-12-02T03:09:43.674541+00:00",
       "change": "direction changed",
       "detail": "HDFCBANK UNCERTAIN -> NEUTRAL"
+    },
+    {
+      "timestamp": "2026-12-18T13:20:43.853838+00:00",
+      "change": "sources added",
+      "detail": "StudyCafe"
+    },
+    {
+      "timestamp": "2026-12-18T13:20:43.853856+00:00",
+      "change": "direction changed",
+      "detail": "HDFCBANK NEUTRAL -> UNCERTAIN"
     }
   ],
   "price_reaction": {}

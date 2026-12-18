@@ -4,17 +4,21 @@
   "summary": "【SMM Stainless Steel Scrap Flash】 EU Waste Export List Delayed; Egyptian Mills Urge Easing of Scrap Restrictions Shanghai Metals Market",
   "event_date": "2026-12-03",
   "event_types": [
-    "OTHER"
+    "OTHER",
+    "EXPORT_RESTRICTION"
   ],
   "stocks": {
     "MSTCLTD": {
       "ticker": "MSTCLTD",
-      "relationship": "INDIRECT",
-      "impact_score": 2,
-      "impact_band": "NOISE",
+      "relationship": "INDIRECT_STRONG",
+      "impact_score": 7,
+      "impact_band": "RELEVANT",
       "direction": "UNCERTAIN",
-      "confidence": 0.3,
+      "confidence": 0.35,
       "business_impacts": [
+        "EXPORTS",
+        "REGULATION",
+        "SUPPLY",
         "PRICING"
       ],
       "time_horizon": "UNKNOWN",
@@ -25,10 +29,25 @@
           "relationship": "INDIRECT",
           "weight": 2.5,
           "detail": "throughput commodity; in headline"
+        },
+        {
+          "exposure_type": "INDUSTRY",
+          "term": "scrap export restrictions",
+          "relationship": "SECTOR",
+          "weight": 2.3,
+          "detail": "international topic; in headline"
+        },
+        {
+          "exposure_type": "SUPPLIER",
+          "term": "recyclers",
+          "relationship": "SECTOR",
+          "weight": 1.0,
+          "detail": "generic role; in headline"
         }
       ],
       "score_reasons": [
-        "+2 Indirect but real exposure",
+        "+3 Close, specific exposure to this company",
+        "+4 Material international trade or tariff policy",
         "+2 International market development",
         "-2 Single unverified source"
       ],
@@ -37,14 +56,32 @@
       ],
       "confidence_reasons": [
         "best source quality 3/10",
-        "indirect relationship",
+        "indirect strong relationship",
         "no quantified financial implication"
       ],
       "watch_next": [
         "steel scrap over the next few weeks"
       ],
-      "why_it_matters": "This reaches the company indirectly via its commodity exposure to steel scrap. The parts of the business most likely touched are pricing. Classified as other.",
-      "ai_analysis": null
+      "why_it_matters": "This reaches the company through a close, specific exposure via its commodity, industry exposure to steel scrap, and scrap export restrictions. The parts of the business most likely touched are exports, regulation, supply. Classified as export restriction.",
+      "ai_analysis": {
+        "provider": "gemini",
+        "model": "gemini-3.5-flash",
+        "revenue_effect": "Unclear. MSTC earns commissions and platform fees on scrap e-auctions. If European export restrictions tighten global scrap supply and raise Indian domestic scrap prices, total gross transaction value (GTV) and fee revenue could rise. Conversely, if scrap import volumes drop sharply, reduced auction volume could weigh on revenue.",
+        "margin_effect": "Unclear. MSTC's core e-auction platform operates on a relatively fixed fee model with high operating leverage, keeping service margins steady. However, any principal scrap trading or recycling joint-venture operations could see margin pressure if scrap procurement costs increase.",
+        "cost_effect": "Operating costs for MSTC's platform services remain largely unaffected. Any scrap shredding or physical recycling operations under affiliate ventures may experience higher raw scrap acquisition costs if global scrap flows tighten.",
+        "competitive_effect": "Neutral to slightly positive. A tighter global scrap market increases the importance of efficient domestic scrap discovery and recycling in India, potentially reinforcing MSTC's role as the primary public-sector e-auction channel for industrial and government scrap.",
+        "regulatory_effect": "No direct regulatory impact on MSTC, as the debate is centered in Europe. However, it may indirectly encourage Indian trade policymakers to monitor scrap import dependencies and promote domestic recycling frameworks.",
+        "short_term": "Implications over the next 0-3 months are limited, as European regulatory discussions take time to materialize into actual policy, though international scrap pricing sentiment may experience temporary volatility.",
+        "medium_long_term": "If Europe restricts scrap exports, global scrap supply could tighten over the medium to long term. This could accelerate domestic Indian scrap generation and auto-shredding initiatives, driving higher long-term auction volumes on MSTC's platform.",
+        "second_order_effects": "Higher imported scrap costs could incentivize Indian steelmakers to rely more heavily on domestic scrap generators, boosting demand for domestic auction services and accelerating investments in local scrap processing infrastructure.",
+        "key_uncertainty": "Whether the European Union ultimately enacts binding scrap export restrictions and whether Indian scrap importers are granted any specific trade exemptions or quotas.",
+        "monitor_next": [
+          "EU legislative updates and final rulings on scrap metal export restrictions",
+          "Trends in benchmark Indian and global stainless steel scrap prices",
+          "Monthly throughput and transaction values on MSTC's scrap e-auction platform",
+          "Indian steel scrap import volume data from European source markets"
+        ]
+      }
     }
   },
   "sources": [
@@ -57,21 +94,61 @@
       "published": "2026-12-03T06:08:00+00:00",
       "is_official": false,
       "quality": 3
+    },
+    {
+      "title": "SMM Stainless Steel Scrap Flash | EU stainless scrap exports diversify as competitiveness in India weakens",
+      "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNVkQtZDFEdzNmeVlJLXc5Q1ZUcjd2VWs0ODRGbjVoUXNZZEk4QWFpVUVPaTFxNFBjRlBBXzBFV3J2bkJIbzgza0RvSEtOZlk1X3p5d2o0OWZlUVo2Y09FQXdlUXZiZlE3ODM4ckJZVkJtYnBsX3pXU1RheUpuVnJWR3N5c2NwMl9QMzZjSlF4YlZRS1BIcE80cUlqT005MGxkaHkwc2o4MVl1UWFKNXF2ZjVvRzB2cWI4UnJFT0lHalNSLVRqRktJaHdZNkl0Tk1qMUViUnJCZnFFZlVEbE1hREtOYWFfdEN4RTFEOGdFSVZRN3NneGpQVDMyY2hIOFNob2Q2WVVjWnJ2WW8",
+      "source_name": "Shanghai Metals Market",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-18T08:30:00+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "SMM Stainless Steel Scrap Flash | European stainless steelmakers and recyclers differ over scrap export restrictions",
+      "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxQZE9yaTRWN2lrcl9URXZEWnBBSng5dFZuUmZOdFFaY1NWeDZaWUMzS0VZbUYycl9YeVMtRzNuNjA5aFB3LVBLVng4bkxBWFFCMXZfRkxVd0JaM0IxU3NhSHZPNE9Bc0RHaEhYV1dyUDlVZ1BfRHFOOF9xaFdWUFZWZDBnb0QxcWYxNnlaTEhwR2g1bGVmXzVnWmlVT0xDbVhJYnRpUVVSM3dsdlAxQVl2cV9jRmtPRnhQOUhWR2JVTkcxcXV6RVFvaXdwekJWRmpGcjFzU2VRSnkzMG5BNTFyTzlKcUpnby1zdlZnazd5Qm9OUUxXa05VbktKc282ZUNVajMtR3dXRU5GdXR1Snc4anBSQmJRYzVS",
+      "source_name": "Shanghai Metals Market",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-18T08:31:00+00:00",
+      "is_official": false,
+      "quality": 3
     }
   ],
-  "article_count": 1,
+  "article_count": 3,
   "source_count": 1,
   "primary_source": "Shanghai Metals Market",
   "cluster_key": "MSTCLTD|OTHER|europe-flash-scrap-smm-stainless-steel",
   "is_international": true,
   "tags": [],
   "first_seen": "2026-12-03T07:56:39.812305+00:00",
-  "last_updated": "2026-12-03T07:56:39.812399+00:00",
+  "last_updated": "2026-12-18T13:21:01.665097+00:00",
   "event_history": [
     {
       "timestamp": "2026-12-03T07:56:39.812388+00:00",
       "change": "created",
       "detail": "1 source(s) from 1 domain(s)"
+    },
+    {
+      "timestamp": "2026-12-18T13:21:01.003020+00:00",
+      "change": "sources added",
+      "detail": "Shanghai Metals Market"
+    },
+    {
+      "timestamp": "2026-12-18T13:21:01.665073+00:00",
+      "change": "sources added",
+      "detail": "Shanghai Metals Market"
+    },
+    {
+      "timestamp": "2026-12-18T13:21:01.665088+00:00",
+      "change": "categories added",
+      "detail": "EXPORT_RESTRICTION"
+    },
+    {
+      "timestamp": "2026-12-18T13:21:01.665093+00:00",
+      "change": "impact raised",
+      "detail": "MSTCLTD 2 -> 7"
     }
   ],
   "price_reaction": {}
