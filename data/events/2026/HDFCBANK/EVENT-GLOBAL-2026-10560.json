@@ -13,21 +13,19 @@
       "relationship": "SECTOR",
       "impact_score": 0,
       "impact_band": "NOISE",
-      "direction": "MIXED",
+      "direction": "NEUTRAL",
       "confidence": 0.28,
       "business_impacts": [
-        "MARGIN",
-        "DEMAND",
         "PRICING",
         "INPUT_COST"
       ],
       "time_horizon": "SHORT_TERM",
       "exposures": [
         {
-          "exposure_type": "MACRO",
-          "term": "interest rates",
-          "relationship": "MACRO",
-          "weight": 1.5,
+          "exposure_type": "INDUSTRY",
+          "term": "deposit rates",
+          "relationship": "SECTOR",
+          "weight": 2.0,
           "detail": "in headline"
         },
         {
@@ -44,7 +42,7 @@
         "-2 Single unverified source"
       ],
       "direction_reasons": [
-        "rate moves hit margins and credit demand in opposite directions"
+        "No company-specific directional signal"
       ],
       "confidence_reasons": [
         "best source quality 3/10",
@@ -52,12 +50,12 @@
         "no quantified financial implication"
       ],
       "watch_next": [
-        "deposit repricing lag",
-        "loan book mix (fixed versus floating)",
-        "credit demand response",
-        "margin guidance"
+        "whether the price move persists",
+        "contract repricing lag",
+        "inventory position",
+        "hedging disclosure"
       ],
-      "why_it_matters": "This is industry-level news rather than company news via its macro, product exposure to interest rates, and deposits. The parts of the business most likely touched are margin, demand, pricing. Classified as interest rate.",
+      "why_it_matters": "This is industry-level news rather than company news via its industry, product exposure to deposit rates, and deposits. The parts of the business most likely touched are pricing, input cost. Classified as commodity.",
       "ai_analysis": null
     },
     "HDFCBANK": {
@@ -140,21 +138,41 @@
       "published": "2026-12-15T07:30:50+00:00",
       "is_official": false,
       "quality": 3
+    },
+    {
+      "title": "Bank deposit rate rises by 34bps in Nov",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNYy02MnkwQnhodUx1dDkyUkxiSXFYV3dIVkRLQVFWOXBOejFtOFpjSm1OejNjOVVXRDRfSVBDOVZ6M1Byc0twOE90eEpZckZlMGdMejVHRmRSUHplRUlsX09ZanRIV2VVRVBTWDdMcjVQRFVFMVZicGpLZ2ItRDkxT3NzZUhQMWtLMWc",
+      "source_name": "Investify",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-19T11:24:02+00:00",
+      "is_official": false,
+      "quality": 3
     }
   ],
-  "article_count": 2,
+  "article_count": 3,
   "source_count": 1,
   "primary_source": "Free Press Journal",
   "cluster_key": "HDFCBANK+TMB|COMMODITY+INTEREST_RATE|bank-baroda-deposit-fixed-makes-more",
   "is_international": false,
   "tags": [],
   "first_seen": "2026-12-15T11:02:36.299161+00:00",
-  "last_updated": "2026-12-15T11:02:36.299244+00:00",
+  "last_updated": "2026-12-19T17:56:39.007528+00:00",
   "event_history": [
     {
       "timestamp": "2026-12-15T11:02:36.299234+00:00",
       "change": "created",
       "detail": "2 source(s) from 1 domain(s)"
+    },
+    {
+      "timestamp": "2026-12-19T17:56:39.007502+00:00",
+      "change": "sources added",
+      "detail": "Investify"
+    },
+    {
+      "timestamp": "2026-12-19T17:56:39.007523+00:00",
+      "change": "direction changed",
+      "detail": "TMB MIXED -> NEUTRAL"
     }
   ],
   "price_reaction": {}
