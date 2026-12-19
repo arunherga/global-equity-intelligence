@@ -48,25 +48,26 @@
     "HDFCBANK": {
       "ticker": "HDFCBANK",
       "relationship": "DIRECT",
-      "impact_score": 0,
-      "impact_band": "NOISE",
+      "impact_score": 5,
+      "impact_band": "RELEVANT",
       "direction": "UNCERTAIN",
       "confidence": 0.4,
-      "business_impacts": [],
+      "business_impacts": [
+        "COMPETITION"
+      ],
       "time_horizon": "UNKNOWN",
       "exposures": [
         {
-          "exposure_type": "REGULATION",
-          "term": "RBI",
+          "exposure_type": "COMPETITOR",
+          "term": "ICICI Bank",
           "relationship": "INDIRECT",
-          "weight": 2.3,
+          "weight": 2.5,
           "detail": "in headline"
         }
       ],
       "score_reasons": [
         "+5 Direct company event",
         "+2 Company appears in the headline",
-        "-5 Market commentary rather than a company development",
         "-2 Single unverified source"
       ],
       "direction_reasons": [
@@ -78,9 +79,9 @@
         "no quantified financial implication"
       ],
       "watch_next": [
-        "confirmation from an official or company source"
+        "ICICI Bank's follow-up announcements"
       ],
-      "why_it_matters": "This is news about the company itself. Classified as other.",
+      "why_it_matters": "This is news about the company itself. The parts of the business most likely touched are competition. Classified as other.",
       "ai_analysis": null
     }
   },
@@ -114,16 +115,56 @@
       "published": "2026-12-18T02:03:20+00:00",
       "is_official": false,
       "quality": 3
+    },
+    {
+      "title": "Bank Holiday Today, December 19: Are SBI, HDFC, ICICI Other Banks Open or Closed? Check Saturday Banking Rules",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPWkVDSi1jZTdLLVBLcWdIMktwWXdMRWtQS1kyT29WbkZGdF9QUlFXT1ZiMzhWTm9RQjdvMkp5VGdFeFotUHpJbWYxc21iUHc2TnpfR2FzbTBqU0E4eFB2djRwYmFoTE5wbVp1RXB1S2xnY19VWFNkam16OElsQVZ3blFRZzRNRFBBdk1GVUwyUUFrQnY0OWFxT3hfWEluMWY4Z0RrenJtQ21FS2N4TjJXQm5JMGRrZkxKT09SVGJDMEFkYng3UHJqNk92VUhoZUxNSHV2X2lRUlJybW9r",
+      "source_name": "Goodreturns",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-19T02:19:42+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "Saturday bank holiday: Are SBI, HDFC Bank, ICICI Bank and others open or closed today, December 19, 2026?",
+      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOc1E3QVJnXzhlSzRUMHhEZVlMc1BHM2FZb3REeWp3dVJCakdBR3BxTmt6eXZVMVB1N2luNGtQMDlBbDNvYmFjSXpqYV9ZRkZ5eWFWOEdpWl9sc281OU14OU9tOTlmWmxHWnJWbmFRNnZ6S0VveFFfS1Z1THVzOTRmdE04VnoxUVlsaWJlQ0drbWsyNk83N21vNkFpUE01dEEzcW5OS2pjMW9UcGRNbmUzNGIxcm53dXRDalVCdHdGTGRSbjM5UmJOQ1plSWdTMmR1WHVPWF9GSVRRUk9SVVI4Ry13THJTXzdxdVNwTFA2cWpTeHZlY0dEQdIB_gFBVV95cUxQS0xza09XYjVsd1Q0eHBjOEtBVjd2bW5SUG1rWm5JLWxaUE9WajNIbkZ4cTJKRldhMzBvXzFFRkx6NUVVOUs1UFk3VUtFam51UGhYbk5PUUEteUswc3EtSUhoZ2VkMVJwNHRWOGpDVXJMMklSUDFRcEtSU1VfTXhzRURPSEYxcHRiaXJIcHo0dnRQM0JNQmdrRHpfajhicUhTYmRwTTJMQXp1YTZMSWpvcEEwSFhUQV8xQVh5ZWVGRWtFQnc4NTN3ZDNOV3JsV2p4RnZWTEtScmRQaVZjNmJpQTVpdWNpT3VZdXBvbUZZdThEcGRfUUZMODdIVnNiUQ",
+      "source_name": "The Economic Times",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-19T01:30:00+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "Saturday bank holiday: Are SBI, PNB, HDFC and other banks open or closed on December 19, 2026?",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQUURYb0c5TUhjX2FIcmF4WGRiU2ZrakctOC1CRTlWcU55cl9UMDBWOTlveGd2QWU0M1FJM2xNTFd2akhTNXdjcTY0eW5fbGVMbjhGZU5qaTlpb3djUmxiMzI5U2FmVXlKSU9Bc1M1bFlzTUl5QkNCQ2RvTXdPeHhDWC00V2ZlNjRvRmxzREZQcWI3cEoxVnllY1JNUU4zTlNXdmtodVIwSFVuVmpjVlNjd1kxMEZDQ3VvdHhmT2Fibk5yeUdLSE9SbzVHbERLc2otWm5RUzBvRkpvY3YzZkNhNXRyVFbSAeoBQVVfeXFMT3lZaVE5SFcyc0VCVVo4UDVFWmxpTlhicmItaGprUEl5VGY4a08yclZnTUZGZDhnOFQ5SUdRT251R3pjUE1UUnYtUG1mRnVBRkF6dTRvc09vc3RINnZXYkRmUW1xTlhJTUdadGl6YTI4OTcxZEx5NjRfbnJ2N3VRT3V6cXhuSS10VFM3Q1g0cFdZZzNmRHUxaUJQNmpaSmk0RExKMU5OWVpoTjlCSTY1Mi1RaklyZUJKZkFGRTlvT2tJU2s1OS1tOFNUVGhIbW50UnRMNkc0WUNfWTcwdnFCSHVfZFV0cExwZzJB",
+      "source_name": "ET Now",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-19T04:46:54+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "Bank holidays next week: SBI, HDFC branches will be closed these four days from 21-27 December. Check RBI calendar",
+      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQT3NWWUJRQUFKWHBDQ3Itdkp5N05aY0hNUFBZd2p2Wjd1cmdUaE16alBrVk1MNmJ5SFNsVEVEaTdncExYUmhWODEwdWVtc1hpZDhYdTBGMTdZSXMtX3FZRm45XzBYN2dKa3hQLXBocmVRYkVYVWNMak8wTUlfeDMySUI2QTFkUlFXQ2c5bXNLVkl0TVJYaTF3MzV1ZXE0MGtUMmRtMXF1T2dod2RkWmZ4VG5UZ1JPUXNXSjJ2dFBGclA1TGRrUzR6emY5Z0ZkRGpReUFteVVyS2RiaGwtMVliRDdfMTItR1lIX045ZlZUVWJ6dTZLRFBXLTJGRlJud9IBgwJBVV95cUxNSlR6bGYtZmdkdlU5bzh5OEk0MC1OZWJxNC1yb25iVXJjVElKRWlpcnU0RF9XV25aT3pydTNSRG5teDNjZjMySzY3dzFpMDBPOHI2MmMzTXE0MXFwbjR1aXRNaE9MTWFoNHY0OVJ4ZXpfY1IwMnVlcEpHTENpYjdyTkdIeTBEMmZBRkFidFVoYkM3TEFWZlFGWWgxTUppOE5vT0phNHQ5Q2VzR3JUaWp0Z1FOeEd0Zi16b1RrSWR3enl1SUdCQ3RJU0dtYnJZVmZVOGpTU01icDByRWV6WjVpNll1MmtkQUJST1RyekhmM2RjSWtVTVAwTDlrRlpUUGQ1TmtN",
+      "source_name": "Livemint",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-19T02:06:39+00:00",
+      "is_official": false,
+      "quality": 3
     }
   ],
-  "article_count": 3,
+  "article_count": 7,
   "source_count": 1,
   "primary_source": "Livemint",
   "cluster_key": "HDFCBANK+TMB|OTHER|bank-branches-hdfc-holiday-sbi-today",
   "is_international": false,
   "tags": [],
   "first_seen": "2026-12-12T06:43:28.148010+00:00",
-  "last_updated": "2026-12-18T13:20:21.771535+00:00",
+  "last_updated": "2026-12-19T12:51:14.486091+00:00",
   "event_history": [
     {
       "timestamp": "2026-12-12T06:43:28.148099+00:00",
@@ -137,6 +178,21 @@
     },
     {
       "timestamp": "2026-12-18T13:20:21.771519+00:00",
+      "change": "sources added",
+      "detail": "Livemint"
+    },
+    {
+      "timestamp": "2026-12-19T12:51:07.461498+00:00",
+      "change": "sources added",
+      "detail": "ET Now, Goodreturns, The Economic Times"
+    },
+    {
+      "timestamp": "2026-12-19T12:51:07.461518+00:00",
+      "change": "impact raised",
+      "detail": "HDFCBANK 0 -> 5"
+    },
+    {
+      "timestamp": "2026-12-19T12:51:14.486073+00:00",
       "change": "sources added",
       "detail": "Livemint"
     }

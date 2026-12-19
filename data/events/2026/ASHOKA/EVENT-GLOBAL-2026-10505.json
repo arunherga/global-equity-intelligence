@@ -49,24 +49,16 @@
     },
     "TMB": {
       "ticker": "TMB",
-      "relationship": "INDIRECT",
+      "relationship": "SECTOR",
       "impact_score": 0,
       "impact_band": "NOISE",
-      "direction": "UNCERTAIN",
-      "confidence": 0.2,
+      "direction": "NEUTRAL",
+      "confidence": 0.18,
       "business_impacts": [
-        "COMPETITION",
         "CUSTOMERS"
       ],
       "time_horizon": "UNKNOWN",
       "exposures": [
-        {
-          "exposure_type": "COMPETITOR",
-          "term": "HDFC Bank",
-          "relationship": "INDIRECT",
-          "weight": 2.5,
-          "detail": "in headline"
-        },
         {
           "exposure_type": "CUSTOMER",
           "term": "traders",
@@ -76,24 +68,24 @@
         }
       ],
       "score_reasons": [
-        "+2 Indirect but real exposure",
+        "+1 Industry-level relevance",
+        "-3 Passing mention without a quantified development",
         "-4 Opinion, preview or stock-tip piece",
         "-2 Single unverified source"
       ],
       "direction_reasons": [
-        "No clear directional signal in the available text"
+        "No company-specific directional signal"
       ],
       "confidence_reasons": [
         "best source quality 3/10",
-        "indirect relationship",
+        "sector relationship",
         "no quantified financial implication",
         "opinion piece"
       ],
       "watch_next": [
-        "HDFC Bank's follow-up announcements",
         "order flow from traders"
       ],
-      "why_it_matters": "This reaches the company indirectly via its competitor, customer exposure to HDFC Bank, and traders. The parts of the business most likely touched are competition, customers. Classified as other.",
+      "why_it_matters": "This is industry-level news rather than company news via its customer exposure to traders. The parts of the business most likely touched are customers. Classified as other.",
       "ai_analysis": null
     },
     "JKIPL": {
@@ -361,16 +353,36 @@
       "published": "2026-12-18T06:03:19+00:00",
       "is_official": false,
       "quality": 3
+    },
+    {
+      "title": "IRB Infra Dev Trader Analysis | StockIQ",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOa0hwcUZzSE1RcklzUE9KcVBrdlZ4bktJNG9MNXYxUUJ3R3hlSENldWJBZkgzaXUybzZZY0NoR2RsTWFHQU9MSk1RVl9lSlRLY1ZoWnFubkVCVmQzRUJfSVQ1QjNXU0pkbzE5eGlLNFJ1Wkh4NHp2UVFodmVIbVRjZm8taG5jUnNWWkoyYW5vZXBPRHlsdUJxOWxleTA2TDdo",
+      "source_name": "The Economic Times",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-19T00:19:38+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "Happiest Minds Trader Analysis | StockIQ",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQdlFuekVic3d0RUlMU2RuaWhLd2s5YU04VjllZ3RYUGliQlVhandkXy1tcG5SRF9Hb2NOWWs5ckJDMnRmUzhVMjRUVXBvNTRxSjFHQXI0bExKdms4Z1RkRVpxNG9NVFNLeGkzMHAxMEUxYjlHN3FNNUp2LW05QXdweUhFQ2hsc0tpbzdoczhONGc1R192OG9UTUgybGpsZVY4",
+      "source_name": "The Economic Times",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-19T08:28:59+00:00",
+      "is_official": false,
+      "quality": 3
     }
   ],
-  "article_count": 10,
+  "article_count": 12,
   "source_count": 1,
   "primary_source": "The Economic Times",
   "cluster_key": "KSOLVES+TMB|OTHER|analysis-mastek-stockiq-trader",
   "is_international": false,
   "tags": [],
   "first_seen": "2026-12-15T11:00:00.420451+00:00",
-  "last_updated": "2026-12-18T18:23:18.085619+00:00",
+  "last_updated": "2026-12-19T12:51:50.632736+00:00",
   "event_history": [
     {
       "timestamp": "2026-12-15T11:00:00.420499+00:00",
@@ -431,6 +443,21 @@
       "timestamp": "2026-12-18T18:23:18.085614+00:00",
       "change": "stock added",
       "detail": "SUPRIYA (INDIRECT)"
+    },
+    {
+      "timestamp": "2026-12-19T12:51:05.284511+00:00",
+      "change": "sources added",
+      "detail": "The Economic Times"
+    },
+    {
+      "timestamp": "2026-12-19T12:51:05.284528+00:00",
+      "change": "direction changed",
+      "detail": "TMB UNCERTAIN -> NEUTRAL"
+    },
+    {
+      "timestamp": "2026-12-19T12:51:50.632719+00:00",
+      "change": "sources added",
+      "detail": "The Economic Times"
     }
   ],
   "price_reaction": {}

@@ -4,20 +4,22 @@
   "summary": "Gold, silver prices today, 1 Dec Tuesday: Check 24K, 22K gold, 999 silver rates in Delhi, Mumbai, Kolkata and others Livemint",
   "event_date": "2026-12-01",
   "event_types": [
-    "OTHER"
+    "OTHER",
+    "COMMODITY"
   ],
   "stocks": {
     "WAAREEENER": {
       "ticker": "WAAREEENER",
-      "relationship": "INDIRECT",
-      "impact_score": 0,
-      "impact_band": "NOISE",
-      "direction": "UNCERTAIN",
-      "confidence": 0.3,
+      "relationship": "INDIRECT_STRONG",
+      "impact_score": 3,
+      "impact_band": "LOW",
+      "direction": "NEGATIVE",
+      "confidence": 0.35,
       "business_impacts": [
+        "PRICING",
         "INPUT_COST"
       ],
-      "time_horizon": "UNKNOWN",
+      "time_horizon": "SHORT_TERM",
       "exposures": [
         {
           "exposure_type": "COMMODITY",
@@ -28,34 +30,39 @@
         }
       ],
       "score_reasons": [
-        "+2 Indirect but real exposure",
+        "+3 Close, specific exposure to this company",
+        "+2 Movement in a relevant commodity",
         "-2 Single unverified source"
       ],
       "direction_reasons": [
-        "No clear directional signal in the available text"
+        "silver is an input cost and is moving up"
       ],
       "confidence_reasons": [
         "best source quality 3/10",
-        "indirect relationship",
+        "indirect strong relationship",
         "no quantified financial implication"
       ],
       "watch_next": [
-        "silver over the next few weeks"
+        "whether the price move persists",
+        "contract repricing lag",
+        "inventory position",
+        "hedging disclosure"
       ],
-      "why_it_matters": "This reaches the company indirectly via its commodity exposure to silver. The parts of the business most likely touched are input cost. Classified as other.",
+      "why_it_matters": "This reaches the company through a close, specific exposure via its commodity exposure to silver. The parts of the business most likely touched are pricing, input cost. Classified as commodity.",
       "ai_analysis": null
     },
     "TMB": {
       "ticker": "TMB",
       "relationship": "INDIRECT",
-      "impact_score": 0,
+      "impact_score": 2,
       "impact_band": "NOISE",
       "direction": "UNCERTAIN",
       "confidence": 0.3,
       "business_impacts": [
-        "PRICING"
+        "PRICING",
+        "INPUT_COST"
       ],
-      "time_horizon": "UNKNOWN",
+      "time_horizon": "SHORT_TERM",
       "exposures": [
         {
           "exposure_type": "COMMODITY",
@@ -67,10 +74,11 @@
       ],
       "score_reasons": [
         "+2 Indirect but real exposure",
+        "+2 Movement in a relevant commodity",
         "-2 Single unverified source"
       ],
       "direction_reasons": [
-        "No clear directional signal in the available text"
+        "gold prices is handled rather than bought or sold; volume matters more than price"
       ],
       "confidence_reasons": [
         "best source quality 3/10",
@@ -78,9 +86,12 @@
         "no quantified financial implication"
       ],
       "watch_next": [
-        "gold prices over the next few weeks"
+        "whether the price move persists",
+        "contract repricing lag",
+        "inventory position",
+        "hedging disclosure"
       ],
-      "why_it_matters": "This reaches the company indirectly via its commodity exposure to gold prices. The parts of the business most likely touched are pricing. Classified as other.",
+      "why_it_matters": "This reaches the company indirectly via its commodity exposure to gold prices. The parts of the business most likely touched are pricing, input cost. Classified as commodity.",
       "ai_analysis": null
     }
   },
@@ -484,16 +495,46 @@
       "published": "2026-12-18T11:01:03+00:00",
       "is_official": false,
       "quality": 3
+    },
+    {
+      "title": "Chennai gold price rises by Rs 80 per sovereign on December 19, 2026; check today's gold, silver rate",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQY0ZLdW5wWjQ2a3kxTk15VmZWZVZlMzZ5YXA3MlRJc2xKVnNBcGhaaGNTNS1xb2pPSHB1eDE3WjZOUDZ4d25XQXNvQ0EtTHZmZUR4QUp1TURqRWRmSlpBelNTekJ0TGRzS01scERCd2ZoTjNLOE9Vd2tUZXY3NXlqZWJaQkNwcFhLVmlmaWVLTUpTMU1FRnBDZnFPQjBiZVNiMlFmcmItMVVJdmhidW9IT01HZHFUckdTVFdOOXpuM3Z3WjJDZ25STWJfZXXSAdoBQVVfeXFMTmNZSEw1QkNEcV9TMVVfZTN2UkcwNjVPUW13a2toY0NWRzA3SmJmdk9PZmo3UV9rUFVyUTlvN25USld3V25ldkhRd1pUTlQzUXZRcEVWenl3X2x0d2N2S3VMX3BVYTFLWFZCcGJEM3EtUWlGOVZKUTU3Qk1GSklWMGN4YWc0TC1tQmJqa1JYSDV2cWxfdmhZTmVKeXBRWWlWSUtTQkNzRVBFR1lOWXYxWlhLcFBMeHA4YmEyV2VDblY5a3ZrbGZHX3F6b3dsUktTZWNqVXBUa1lFT0E",
+      "source_name": "DT Next",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-19T04:28:05+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "Gold rate today: 24k, 22k, 18k gold and silver prices on December 19, 2026",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOYVJlNXZtanhfQXNEN1JBUzVwRDZHOFM4ak1vMy1JQnZrMm5jYWpRMlZxRk03eHl3QlNqcFRHVDFYcmtJY3U2ck5PemJKYXJjaTd3N2FGcUNubFlLNkowVGVRTk51RkxEUEV0eWxCQ3B3LU5PUXhZRzVJd3dhR19od2RPN0RKeERqNGcxdzl4OGdNdkVpeXdFanFlakl4Qk5RN3ljYnYwZFI2SU1QYXFxWUgyONIBuAFBVV95cUxQZGsyaTlZTDQ0SlN4eUFpR2NqUlVNWDRCaEtWUVlfZG5TbFh6ZG1FOVJSbl9DS2s3MEFGNkh2ZktvRTNsNGFnNWVCYUpubGh0QW5TU1VyNDVMNG1jYlpKczdUS2FPSW5sTFVabnhrT0J3eG5mMWpBWTZuaGg2V0Y4dU1aUnpEWTM5QVZKQjYwYUpGOWxyaWFhMWlGbmYxUGJMWkZhX3F5V3NfLU5QakVtR0Riajh1MEVt",
+      "source_name": "Mathrubhumi English",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-19T04:27:58+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "Gold, silver prices today, 19 December: Check retail rates of 24K, 22K gold, 999 silver in Delhi, Mumbai and Kolkata",
+      "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNb3RlR2UwTzlJVnVMYVN6TTI4UFlwdS1WOHd3QndSTDF0ZXhDR3NwZ1JKV1RrNmtMSVlIX3BsM1hhVzM1ZmMxRHQ1RE9VMTZhcXhCRDdyUUhsZEFFd2V3alZvdURnaVNuOEtkR1lXWGxibWJVR1hxQ3Exb0l4ZmdLV1F0dmtZcENIT2xlQWhJYk1HbFdSdW5EUHNuaVlVbHVLQmtSaFA2LTRZajdEQzNmaDBmYkM3ZEJhSzVRdG5iTjVwRFpCTXVyWFdnQ3Q1U09OdVVzSlJLMW5lWEE4NDN5Tk5hSUxMNDBkUDh6LWJ2bFYwaEVPZ21oU3pWRl9zTmJaemF6UERCODdvQdIBjwJBVV95cUxNWmVLU3FBcGttTG9SalBjaTBLcjZIRHFRaU1vbm5LYjFIdWZjcm5UN1BXV1N5bjB2UUxFbVZ6SXpvV2FOOV9LeDlmYWJxSFpDWnVGRnk5WHNQaUtJNnQ1RlF5aEVEc3pSdzFCbFhLUjFaTF8xZDZrNllvWTE4N05aaEhXMThMdkw5OU9rUXRoVTN6ZmRkVHpxRmpGUnR4Mm91Q0cySWN4UVJ4c2RDRXBaRmhsaVY4WjV3T1d2aXMxcXQ4OFBBVjhwODEwN3hqUTlDbnE5eUo5MVVmdlQ2bG5uWWFOTml3QmtjTXlrVFBtQVZNX0htQ2p0cllfT3FtM1ZGZlkySnNwYWhqZVkyWFdv",
+      "source_name": "Livemint",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-19T01:41:52+00:00",
+      "is_official": false,
+      "quality": 3
     }
   ],
-  "article_count": 40,
+  "article_count": 43,
   "source_count": 1,
   "primary_source": "Moneycontrol.com",
   "cluster_key": "WAAREEENER|OTHER|dec-gold-price-silver-today-tuesday",
   "is_international": false,
   "tags": [],
   "first_seen": "2026-12-01T04:00:59.567010+00:00",
-  "last_updated": "2026-12-18T13:20:29.805272+00:00",
+  "last_updated": "2026-12-19T12:51:09.588440+00:00",
   "event_history": [
     {
       "timestamp": "2026-12-01T04:00:59.567075+00:00",
@@ -629,6 +670,26 @@
       "timestamp": "2026-12-18T13:20:29.805255+00:00",
       "change": "sources added",
       "detail": "IBTimes India, Livemint"
+    },
+    {
+      "timestamp": "2026-12-19T12:51:09.588405+00:00",
+      "change": "sources added",
+      "detail": "DT Next, Livemint, Mathrubhumi English"
+    },
+    {
+      "timestamp": "2026-12-19T12:51:09.588423+00:00",
+      "change": "categories added",
+      "detail": "COMMODITY"
+    },
+    {
+      "timestamp": "2026-12-19T12:51:09.588430+00:00",
+      "change": "impact raised",
+      "detail": "WAAREEENER 0 -> 3"
+    },
+    {
+      "timestamp": "2026-12-19T12:51:09.588436+00:00",
+      "change": "impact raised",
+      "detail": "TMB 0 -> 2"
     }
   ],
   "price_reaction": {}

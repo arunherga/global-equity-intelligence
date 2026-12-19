@@ -11,10 +11,10 @@
     "TMB": {
       "ticker": "TMB",
       "relationship": "INDIRECT",
-      "impact_score": 1,
-      "impact_band": "NOISE",
+      "impact_score": 8,
+      "impact_band": "HIGH",
       "direction": "UNCERTAIN",
-      "confidence": 0.27,
+      "confidence": 0.61,
       "business_impacts": [
         "BALANCE_SHEET",
         "REVENUE",
@@ -28,24 +28,35 @@
           "relationship": "INDIRECT",
           "weight": 2.3,
           "detail": "in headline"
+        },
+        {
+          "exposure_type": "REGULATION",
+          "term": "Reserve Bank of India",
+          "relationship": "INDIRECT",
+          "weight": 1.8,
+          "detail": ""
+        },
+        {
+          "exposure_type": "GEOGRAPHY",
+          "term": "India",
+          "relationship": "WEAK",
+          "weight": 0.2,
+          "detail": ""
         }
       ],
       "score_reasons": [
         "+2 Indirect but real exposure",
         "+4 Regulatory or legal action",
-        "+2 Acquisition, merger or divestiture",
-        "-2 Weak indirect connection",
-        "-3 Speculative or unconfirmed report",
-        "-2 Single unverified source"
+        "+2 Acquisition, merger or divestiture"
       ],
       "direction_reasons": [
         "ACQUISITION cuts both ways — growth against capital, cost or execution risk"
       ],
       "confidence_reasons": [
-        "best source quality 3/10",
+        "best source quality 7/10",
+        "two independent sources",
         "indirect relationship",
-        "financial implication is quantified",
-        "speculative language"
+        "financial implication is quantified"
       ],
       "watch_next": [
         "formal order or circular text",
@@ -53,16 +64,34 @@
         "company response or clarification",
         "precedent for peers"
       ],
-      "why_it_matters": "This reaches the company indirectly via its regulation exposure to RBI. The parts of the business most likely touched are balance sheet, revenue, regulation. Classified as acquisition.",
-      "ai_analysis": null
+      "why_it_matters": "This reaches the company indirectly via its regulation exposure to RBI, and Reserve Bank of India. The parts of the business most likely touched are balance sheet, revenue, regulation. Classified as acquisition.",
+      "ai_analysis": {
+        "provider": "gemini",
+        "model": "gemini-3.5-flash",
+        "revenue_effect": "Unclear. The event involves major peer private banks and does not directly impact TMB's regional lending, fee income, or interest earning activities.",
+        "margin_effect": "Unclear. Any indirect margin pressure would depend on whether larger consolidated banking groups pursue aggressive deposit pricing or loan yield competition in TMB's primary regional markets.",
+        "cost_effect": "No direct impact on TMB's operating expenses, cost of funds, or administrative costs.",
+        "competitive_effect": "Slightly challenging long-term. Increased alignment or capital deployment among top-tier private banks like Kotak and IndusInd could strengthen their market dominance, intensifying competition for smaller regional banks like TMB in retail and MSME segments.",
+        "regulatory_effect": "No direct regulatory consequence for TMB, though the approval reinforces RBI's regulatory framework allowing up to 9.99% strategic minority shareholding by private banks in peer institutions.",
+        "short_term": "Minimal to no operational impact on TMB over the next 0-3 months, with effects limited to broader banking sector market sentiment.",
+        "medium_long_term": "Over 3 months to several years, potential consolidation or strategic alliances among larger private sector banks could accelerate competitive pressures in regional markets, while also setting a regulatory precedent for strategic investments in smaller private banks.",
+        "second_order_effects": "Heightened pressure on smaller, regional private banks to accelerate technology investments and operational scale to remain competitive against larger, strategic bank partnerships.",
+        "key_uncertainty": "Whether RBI's approval of minority stake acquisitions signals a broader trend toward consolidation or strategic cross-holdings across the Indian private banking sector.",
+        "monitor_next": [
+          "RBI regulatory guidelines or clarifications regarding cross-bank equity investments",
+          "Competitive deposit pricing dynamics and market share movements in TMB's primary South India market",
+          "Strategic announcements or joint initiatives between Kotak Mahindra Bank and IndusInd Bank",
+          "Changes in institutional shareholding or strategic investment inquiries regarding TMB"
+        ]
+      }
     },
     "HDFCBANK": {
       "ticker": "HDFCBANK",
       "relationship": "INDIRECT_STRONG",
-      "impact_score": 10,
-      "impact_band": "HIGH",
+      "impact_score": 12,
+      "impact_band": "VERY_HIGH",
       "direction": "NEGATIVE",
-      "confidence": 0.46,
+      "confidence": 0.65,
       "business_impacts": [
         "BALANCE_SHEET",
         "REVENUE",
@@ -71,6 +100,13 @@
       ],
       "time_horizon": "MEDIUM_TERM",
       "exposures": [
+        {
+          "exposure_type": "COMPETITOR",
+          "term": "IndusInd Bank",
+          "relationship": "INDIRECT",
+          "weight": 2.5,
+          "detail": "in headline"
+        },
         {
           "exposure_type": "COMPETITOR",
           "term": "Kotak Mahindra Bank",
@@ -84,21 +120,35 @@
           "relationship": "INDIRECT",
           "weight": 2.3,
           "detail": "in headline"
+        },
+        {
+          "exposure_type": "REGULATION",
+          "term": "Reserve Bank of India",
+          "relationship": "INDIRECT",
+          "weight": 1.8,
+          "detail": ""
+        },
+        {
+          "exposure_type": "GEOGRAPHY",
+          "term": "India",
+          "relationship": "WEAK",
+          "weight": 0.2,
+          "detail": ""
         }
       ],
       "score_reasons": [
         "+3 Close, specific exposure to this company",
         "+4 Regulatory or legal action",
         "+2 Acquisition, merger or divestiture",
-        "+3 Strategically important competitor development",
-        "-2 Single unverified source"
+        "+3 Strategically important competitor development"
       ],
       "direction_reasons": [
-        "a competitor (Kotak Mahindra Bank) is doing well",
+        "a competitor (IndusInd Bank, Kotak Mahindra Bank) is doing well",
         "ACQUISITION cuts both ways — growth against capital, cost or execution risk"
       ],
       "confidence_reasons": [
-        "best source quality 3/10",
+        "best source quality 7/10",
+        "two independent sources",
         "indirect strong relationship",
         "financial implication is quantified"
       ],
@@ -108,26 +158,8 @@
         "company response or clarification",
         "precedent for peers"
       ],
-      "why_it_matters": "This reaches the company through a close, specific exposure via its competitor, regulation exposure to Kotak Mahindra Bank, and RBI. The parts of the business most likely touched are balance sheet, revenue, regulation. Classified as acquisition.",
-      "ai_analysis": {
-        "provider": "gemini",
-        "model": "gemini-3.5-flash",
-        "revenue_effect": "Unclear in the short term. In the medium term, increased competition from a Kotak-City Union Bank partnership in South Indian SME and retail segments could marginally hamper HDFC Bank's market share expansion in those specific regions.",
-        "margin_effect": "Unclear. If competitive intensity for regional deposits or high-yielding SME loans increases in Southern India, it could create mild local pricing pressure on net interest margins.",
-        "cost_effect": "No direct cost impact on HDFC Bank, though marketing and customer retention spending in overlapping regional markets could see marginal upward pressure.",
-        "competitive_effect": "Kotak Mahindra Bank's strategic stake in City Union Bank strengthens Kotak's distribution footprint and MSME access in South India, heightening regional competition for HDFC Bank.",
-        "regulatory_effect": "No direct regulatory or compliance consequences for HDFC Bank, as the RBI approval pertains strictly to Kotak Mahindra Bank and City Union Bank.",
-        "short_term": "Minimal immediate financial impact over 0-3 months while Kotak completes the equity purchase and defines its strategic relationship with City Union Bank.",
-        "medium_long_term": "Over 3 months to several years, potential commercial synergies or eventual deeper integration between Kotak and City Union Bank could create a stronger regional competitor in retail banking, deposits, and MSME lending.",
-        "second_order_effects": "May signal broader RBI comfort with strategic minority cross-holdings among private sector banks, potentially encouraging similar strategic stake acquisitions across mid-sized Indian banks.",
-        "key_uncertainty": "Whether Kotak's 9.99% stake remains a passive financial investment or evolves into formal commercial partnerships, co-lending, or a future full merger.",
-        "monitor_next": [
-          "Kotak Mahindra Bank's official disclosure on commercial synergies or co-lending arrangements with City Union Bank",
-          "HDFC Bank's MSME loan growth and deposit market share metrics in South India",
-          "Any further RBI approvals or updates regarding Kotak's shareholding limits in City Union Bank",
-          "Competitive deposit rate trends in regional pockets where City Union Bank has high branch density"
-        ]
-      }
+      "why_it_matters": "This reaches the company through a close, specific exposure via its competitor exposure to IndusInd Bank, and Kotak Mahindra Bank. The parts of the business most likely touched are balance sheet, revenue, regulation. Classified as acquisition.",
+      "ai_analysis": null
     }
   },
   "sources": [
@@ -190,16 +222,126 @@
       "published": "2026-12-18T15:25:37+00:00",
       "is_official": false,
       "quality": 3
+    },
+    {
+      "title": "RBI approves Kotak Mahindra Bank's proposal to acquire up to 9.99% stake in IndusInd Bank — All about the deal",
+      "url": "https://www.livemint.com/companies/news/rbi-approves-kotak-mahindra-bank-proposal-acquire-up-to-9-99-pc-stake-indusind-bank-paid-up-share-capital-all-about-deal-11797660499777.html",
+      "source_name": "Livemint Companies",
+      "source_domain": "livemint.com",
+      "source_type": "established_newspaper",
+      "published": "2026-12-19T06:42:16+00:00",
+      "is_official": false,
+      "quality": 7
+    },
+    {
+      "title": "Kotak Gets RBI Nod for 9.99% Stake in IndusInd Bank",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOVUN2amVUV0h6R0pWejZuak1uaXFHMllKMzd1cDFSOThLTjJnaVhiUTY5WmtkMWxTeEp3azZheTVBYlBNYjc0bnFsU0kwVktZOE5WNFNxNXBxNWQ1VHJRRmt0WDlzWUYxMWFXbG5YbnZ3SUUxZEhpMmgwZkhBVlYyN1lvSTBfMGc",
+      "source_name": "varindia",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-19T07:18:49+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "Kotak Mahindra Bank Gets RBI Approval to Acquire Up to 9.99% Stake in IndusInd Bank Within One Year",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPWU82TXo0dnEyYUdIRkJQbmhUWU1aazdBYWU0ZFJ5V1hrU3JONUlUdnpjMlZ0Yk12TFBTeEg2X0pTTGVlUXM4QVZwWjRfdjNlaWxhR0VjX3FONUkyN3pIZWs5RHVLWmxzOFFNTGF0RUJIUldSOHBCVmZlWXUweDVXc2lWQzBpOXlWc3U5S05IVEs0RlNsYzdZeVBtaDRTdDIwRzVOek5OeVJnY0pyd2FkTVRIYndFWHRjdEFtN0dpbkFFX01KRkdOMkhVTjdVZjdnRFNBLWFIVU9SdG1k",
+      "source_name": "Kotak Neo",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-19T06:44:12+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "Kotak Mahindra Bank Ltd receives RBI nod for acquiring upto 9.99% in Ujjivan Small Finance Bank Ltd | EquityBulls",
+      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9xeGZLNjZvZlpaaHlWekJQVnE2QUlhRGlkZ2lybEE5aXp6RGNQa2tPaUFLcmV5OW5MN2tz",
+      "source_name": "Howl.link",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-18T17:49:04+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "Kotak Mahindra Bank gets RBI approval to acquire up to 9.99 pc stake in IndusInd Bank",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNSS01aGJfb29fRUxTeHRtV1h1b09JYXJTbkhYX0U1ZDViZ3RJaFZMLXRlRllhYURLM0wyTElKTWVDOWk1b2MtNENxQmw2YjBjN0hGRk5wUGxteHlZOGo5a3VKS0xNaXVvRWN1S2RfM0lSRnFOYXVYUmprMlBGRmMzTGEwX2RlaUFLOWxSU0pEcUNwQlIzcmxDMFFoMEQwNjViWVlSWWNGVGtFTTl1ZjVvd2ItU1oxVXhnRWNxNTRMcGp4SnAzNF9jWkIwanZLaFd3MWIzNXhXN09OeU13Rnhv0gHkAUFVX3lxTE5UQVdxb1d3ODZXcVhQUkQ0YUE0OE9SWXRfSnB2LTF1bm1oM0QxRlQ5djVfeTFXMU95NDdqcEp2SHJmcTRGWkNiZ0xES3VWdmd3akZtZ3kycE9zQklUYjFSb3N0b25rbjVYUkg4VVRWMTBEMXBqZUZiYWJwRXpWN0c3azAzUnhMajFCSkxHdDZBMVdWNFl6REJrWXhpMzhBTWJrNGVQX1RZVlZVWF9oOXozdzdTcTdHWUtWOWNaRndxaHl4U19tNlVOd2tUYUMxdEFBbEZ2RzV0SlpEMGJZYUFFdVc1eg",
+      "source_name": "bfsi.economictimes.indiatimes.com",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-19T03:21:11+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "Kotak Mahindra Bank gets RBI approval to buy up to 9.99% in IndusInd Bank",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQLUF6Vm5Ka09mekxRaXJuelFVSHVsLVkzUmVOY0dxMk41Skx2WUlUcmRkbjlfY2I5YzZqVjg5bmdRaVFHdEdBTm5nWkUyMF9kblRZOWNjak5GOWtHZTh3S1RkdktMLUJmaTJDSFpNenNobXRpX1NJSTFtYXU5WXM4NzlFb3JjRTcwLVlfbFVSd1J2bEVRVEl3WGU3eFVZaGJIRDc1b3A4TEw3aU5yTzFiTWhZdkFqUXVWZmJUeXlR0gHDAUFVX3lxTE50Q1RYVzExa3ppOGJIY0g0MUw5TTltVTRzMGFGVmFRT0VmS2RfM1o4T21DNWFRMFVHTGszQU5oX05mUi12WDNuWVMzTEVxMVgzbF9IMHRzM3VhdGFESXhOM3lYMWgwWXJ5bjJ5cHliYjFkY3JxRVMxSnoxVGFYS1NieWotc3FnNnp1ZnJ1V2Q1c2laamtsdjBZbVNLbW5mRzB5SG45VzNRZldyWWE5LWxNTjJIR1R4QVBEaVh1UXIzR1Itcw",
+      "source_name": "ET Now",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-18T15:29:03+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "Kotak Mahindra Bank gets RBI nod to acquire 9.99% stake in IndusInd, Ujjivan Small Finance Bank",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQNWxpLVRiSHJhcHhkMmdPMHpwSFRBS21adWhqOEVnQjd5RGNsVjhRTnhpZFpMMlFTVUhaSWduN2xURGxaZTFtZDZPcW9zU1dQc1NFdnZEek8zNjFjclQ5X3FwMDFfWGlkRW9KYVAxWG5UYUViWkl5VkY0WW43STU4WEw3Yklzb3FJY3hWd0h4SGxJYmVFRjBxNDRSRzZac1lYbG1qMlRuX3Q4NUdHZmVIM2UweDJKazl4aXlxZTFwOHY2LU5MY0FmdU1VVVBGcDBhN3ZMZjc0SUF2RTlYWG9TTmNxdU84U0paSXpjM2h1VdIB9AFBVV95cUxOSndIYWhTaWhmZjdwNWZDOTVxM3VlVzYxZ2JGMlV0bWt3cThUUGFMR1dUUXR0T3NjWXBjUUo5VnEtckZWbmVIcVoxcmZaWjgtdHJPNTZyTFY2UmtjamhkQ3FvVDdBdDV0YUhMbnRTRVM3S0FqNjBSdmR4RWZQQnI5bnRETVktejBldUhjYUFJRDdoVUtDSmx5ZEFaZ0pDaXlVMFRRd2ZDSVloWXFSclMxdkQzZXg1V0pPYTFWTVIzdG1Fb044YndqZndLSHJYLWp2LUFrekJ2alJHbmpESlFrY3J6TkdUNUllOWdaeU81SUxMYVFH",
+      "source_name": "The Economic Times",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-18T15:00:13+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "Kotak Mahindra Bank gets RBI nod to buy up to 9.99% in IndusInd Bank",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQWnNIWEtKUmhKYU9rSjQ0OFhYVTNtWkFLUkNVRGt4clEyYTJQdnVEUGJvNzd1TDZkYVRfLV9ZZTljVGlPNTNBMU5IYzNjb1F0NWE0ZGo1bmcwRmI5WU03ZnFEa1owei0wX1dkd0c1UGZqbll4Tm9yM2ZLTDZwQzB2VWVrOXN5X2htbUs2eHpZOGE0TEYxUXF2R1g2WUx5V3VHRXh0ZGpDM1h5dWdwMWVKcEdxeGlmX3psR2dOMkRUbVhFcFR5Y0Rzc0N4c3pJRGxLTVFVWkJ3d9IB3AFBVV95cUxPYUpTbGhFMjBJRU16UUlXV0lIdXpNV09IOUZ1bjJnbC1WRzNIVU1mNnRJWWJVQmVPT28tQ1VrMWlOamRBX1Btd3NDaHdDU0w0aV9MRXlmdXRjcTdHQ01NeUVJc0JjakowRXFfbUk5N3NtVlFlSlF2Q21nQnZPZXNpbzk0cjJuakFGVjVVb3NNVEdvZFhzT1hObTJBSGZORzNEVEd1SXNGejFBXzY5TGhGbGVHdUtUVGE2T1lSWmM3TExPWDZKREJ0ckdNUDlIa1NxcXdQRDNjRWN5eVVU",
+      "source_name": "Business Standard",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-18T16:27:29+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "RBI allows Kotak Mahindra Bank to acquire up to 9.99 pc stake in IndusInd Bank",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOTHJJX01jcmhIczhod2JrYldGbnFnbHkyV2ZvNnZPNkRuYTBzd2R1MFg3QlFrdUlPdHU5TlJxY0wzMlJwMEM1aTdGYko4cVlNcUZWaS0zWWFjM0RvUUJFMTVVcFFKTHpMbXZUUTVsYXRHQ1ZwYnAzQ3ZjTTNmYnZ3bmktOGM1YTdtTnhCTDA2dmZ2ZWprTGZqcVhJdWNER2ViZ1h6RTdmSQ",
+      "source_name": "Revoi.in",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-19T06:18:28+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "RBI approves Kotak Mahindra Bank's proposal for a 9.99% stake in IndusInd Bank",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNY1QtVDFPSVdNNUNudzMyOWs3eU1NMlAwY3psVk1jTmdGamRRT29tbUFZWDNIUURWM0xzVDc3eW1INU85WGpjV0w5VEhXNzBxejR6NUNpVjhvdUF2WGhyQUFfaGRlWTVZeFFKX1pLSFFNVFRkYnkzLXJ0NVNYRk1WX0dIeUhKdXlMeW5jQS1SQmZIdTRPSzhCbWtBa3FjaEZuNjd4NWw5QWlkbUxMZVFoanRiS3JkeldReEpzek9ud0JqQ03SAdABQVVfeXFMTWdEeDRRRXg3YnJlc1V0SlI1eXhjLWFQOS1EZTJrTlB6YWpOMUI5bXhMOXZIWkdGcEd4c0k4SXdOeGxLLWNPbFAtM3pxU2ZxLVN6UllVNkNQRlVfRUlmWmtPdVhTMlpuTDBJaHdhdkQyc1JXeG9CLXNvRU9mZWxuMTZLYUl0b3MtbUduS3JROENuYXR1dHZzcnpZbVdpUU9iVFg3RWhVRHByazFDZ1VtbjRwMjY2LUp6ZHpfWEdxV2NfR3BoaC1wd1VhWDJBRVVuNA",
+      "source_name": "Fortune India",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-19T04:41:26+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "RBI approves Kotak Mahindra Bank's proposal to acquire up to 9.99% stake in IndusInd Bank — All about the deal",
+      "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPMjFBbmJjMkRXUjN3WmlDb0pZaWdsLTNVejhQWUUyQVM5WmJwYlBxWkhxMFFlVm5YUUhzUUM1anIzQlQzRDRzZHZ3TnpSRk5jU3Q1YXNKdlNjclg3UzNjSUloRkpKamh2eTctNy04ZnE0LVF0cW5nN1lZVHBDdVROSWJrSFdMNVNNWGYtWTVSYmVWUkV1OE03TFhOWEFOdW54MXktdkQzQkVUQjZXeFRyU3NfcmhaX0ZOclBwTnJkaEF4M3B3eEhRSkIxMzRGZTdmdDhFV1ZaTW5jcDRPLXh0X1RnNGw2R1ZmNHdnUGdJeWxpbUZCcVdvang4TktqSUVsc0NMSUxPckZnakx40gGSAkFVX3lxTE8wLUpFYlhKVk1LQU9nU09Cb2c1d0FheERJSGdzY3NxNHU1b2NpcTZRSUZjU0F2Zl9lMmpqVjF1eGFfUDRRYVV1T1I3SXVDb1pnbEU2enJHV2NZbW9kRHZTSWttd3hUXzNxYzlQMWFkVlFCc0tMOTAyUmNSWXFnVkRfU1lTM0pFdDF1UFlxRF82Ulg1Z2lFVnlSY1o3SjhlTzZ6ZzNONG9GNXRxREk2YzZKTGdyOUFCX0pWeDFKLVNobW11WFRRVG0yQVVJai1GUjhUMVF2a2hpb1gwV1VKckJZMEIycXlHR1ZKSUxLT1FhRUctYmMtRUZvdUZpWHRIbnd5VnUyUVlRTE92UkpYYXNpQXc",
+      "source_name": "Livemint",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-19T06:42:16+00:00",
+      "is_official": false,
+      "quality": 3
     }
   ],
-  "article_count": 6,
-  "source_count": 1,
+  "article_count": 17,
+  "source_count": 2,
   "primary_source": "scanx.trade",
   "cluster_key": "HDFCBANK+TMB|ACQUISITION+REGULATORY|acquire-approve-bank-kotak-mahindra-rbi",
   "is_international": false,
   "tags": [],
   "first_seen": "2026-12-05T21:26:06.659739+00:00",
-  "last_updated": "2026-12-18T18:23:50.141398+00:00",
+  "last_updated": "2026-12-19T12:50:21.814258+00:00",
   "event_history": [
     {
       "timestamp": "2026-12-05T21:26:06.659818+00:00",
@@ -225,6 +367,21 @@
       "timestamp": "2026-12-18T18:23:50.141392+00:00",
       "change": "direction changed",
       "detail": "TMB NEGATIVE -> UNCERTAIN"
+    },
+    {
+      "timestamp": "2026-12-19T12:50:21.814224+00:00",
+      "change": "sources added",
+      "detail": "Business Standard, ET Now, Fortune India, Howl.link"
+    },
+    {
+      "timestamp": "2026-12-19T12:50:21.814242+00:00",
+      "change": "impact raised",
+      "detail": "TMB 1 -> 8"
+    },
+    {
+      "timestamp": "2026-12-19T12:50:21.814252+00:00",
+      "change": "impact raised",
+      "detail": "HDFCBANK 10 -> 12"
     }
   ],
   "price_reaction": {}
