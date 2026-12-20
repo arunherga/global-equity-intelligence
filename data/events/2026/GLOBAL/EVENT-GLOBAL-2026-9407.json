@@ -88,28 +88,20 @@
     "HDFCBANK": {
       "ticker": "HDFCBANK",
       "relationship": "INDIRECT_STRONG",
-      "impact_score": 12,
-      "impact_band": "VERY_HIGH",
-      "direction": "NEGATIVE",
-      "confidence": 0.65,
+      "impact_score": 6,
+      "impact_band": "RELEVANT",
+      "direction": "UNCERTAIN",
+      "confidence": 0.46,
       "business_impacts": [
         "BALANCE_SHEET",
         "REVENUE",
-        "REGULATION",
         "COMPETITION"
       ],
-      "time_horizon": "MEDIUM_TERM",
+      "time_horizon": "LONG_TERM",
       "exposures": [
         {
           "exposure_type": "COMPETITOR",
           "term": "IndusInd Bank",
-          "relationship": "INDIRECT",
-          "weight": 2.5,
-          "detail": "in headline"
-        },
-        {
-          "exposure_type": "COMPETITOR",
-          "term": "Kotak Mahindra Bank",
           "relationship": "INDIRECT",
           "weight": 2.5,
           "detail": "in headline"
@@ -120,45 +112,26 @@
           "relationship": "INDIRECT",
           "weight": 2.3,
           "detail": "in headline"
-        },
-        {
-          "exposure_type": "REGULATION",
-          "term": "Reserve Bank of India",
-          "relationship": "INDIRECT",
-          "weight": 1.8,
-          "detail": ""
-        },
-        {
-          "exposure_type": "GEOGRAPHY",
-          "term": "India",
-          "relationship": "WEAK",
-          "weight": 0.2,
-          "detail": ""
         }
       ],
       "score_reasons": [
         "+3 Close, specific exposure to this company",
-        "+4 Regulatory or legal action",
         "+2 Acquisition, merger or divestiture",
-        "+3 Strategically important competitor development"
+        "+3 Strategically important competitor development",
+        "-2 Single unverified source"
       ],
       "direction_reasons": [
-        "a competitor (IndusInd Bank, Kotak Mahindra Bank) is doing well",
         "ACQUISITION cuts both ways — growth against capital, cost or execution risk"
       ],
       "confidence_reasons": [
-        "best source quality 7/10",
-        "two independent sources",
+        "best source quality 3/10",
         "indirect strong relationship",
         "financial implication is quantified"
       ],
       "watch_next": [
-        "formal order or circular text",
-        "compliance deadline",
-        "company response or clarification",
-        "precedent for peers"
+        "IndusInd Bank's follow-up announcements"
       ],
-      "why_it_matters": "This reaches the company through a close, specific exposure via its competitor exposure to IndusInd Bank, and Kotak Mahindra Bank. The parts of the business most likely touched are balance sheet, revenue, regulation. Classified as acquisition.",
+      "why_it_matters": "This reaches the company through a close, specific exposure via its competitor, regulation exposure to IndusInd Bank, and RBI. The parts of the business most likely touched are balance sheet, revenue, competition. Classified as acquisition.",
       "ai_analysis": null
     }
   },
@@ -332,16 +305,36 @@
       "published": "2026-12-19T06:42:16+00:00",
       "is_official": false,
       "quality": 3
+    },
+    {
+      "title": "RBI Clears Kotak Mahindra Bank to Buy Up to 9.99% Stake in IndusInd Bank",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9OVWhIWlJMX01zU2NTTEhXeVNhdTZNMVpxR2tmbms4XzFCZUtBSGJiUzExSWJ3TTdFNlRIaFlfNmFsRE82SU9kb3dyWU93VjRwaWFZRGkzdjVmOE42Q3gxYTdrTGotN2ZnZEFIVm9RdWJlSHJDc1E",
+      "source_name": "BigGo Finance",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-19T18:15:00+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "RBI allows Kotak Bank to acquire up to 9.99% stake in IndusInd Bank",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPQlZIcHVJVTRpZXViV2ZCR1l3emNLR3VsdFk5dk9jOHU1UlB1Q1l3MzBwSDRZLXhDSkE0dnRCNW9rN1hSRFhTQWhSeVByVlg0emY2c2prODlNdlJlZEZtYTJkWlpjSkFSOFBCeVFuWUo4NHNGZGJDS3pxenBFb2xpNXRnWTRQdjB3NWtiamRmNnZidllYR3A1N0tzQWtpc2hnYjBXajFXaGZuTUlXdkYw",
+      "source_name": "News Karnataka",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-19T15:31:01+00:00",
+      "is_official": false,
+      "quality": 3
     }
   ],
-  "article_count": 17,
+  "article_count": 19,
   "source_count": 2,
   "primary_source": "scanx.trade",
   "cluster_key": "HDFCBANK+TMB|ACQUISITION+REGULATORY|acquire-approve-bank-kotak-mahindra-rbi",
   "is_international": false,
   "tags": [],
   "first_seen": "2026-12-05T21:26:06.659739+00:00",
-  "last_updated": "2026-12-19T12:50:21.814258+00:00",
+  "last_updated": "2026-12-20T12:42:25.786861+00:00",
   "event_history": [
     {
       "timestamp": "2026-12-05T21:26:06.659818+00:00",
@@ -382,6 +375,16 @@
       "timestamp": "2026-12-19T12:50:21.814252+00:00",
       "change": "impact raised",
       "detail": "HDFCBANK 10 -> 12"
+    },
+    {
+      "timestamp": "2026-12-20T12:42:25.786839+00:00",
+      "change": "sources added",
+      "detail": "BigGo Finance, News Karnataka"
+    },
+    {
+      "timestamp": "2026-12-20T12:42:25.786858+00:00",
+      "change": "direction changed",
+      "detail": "HDFCBANK NEGATIVE -> UNCERTAIN"
     }
   ],
   "price_reaction": {}
