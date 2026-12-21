@@ -117,6 +117,45 @@
           "Regulatory filings detailing power usage (captive consumption vs. commercial PPA)"
         ]
       }
+    },
+    "WAAREEENER": {
+      "ticker": "WAAREEENER",
+      "relationship": "INDIRECT",
+      "impact_score": 0,
+      "impact_band": "NOISE",
+      "direction": "UNCERTAIN",
+      "confidence": 0.41,
+      "business_impacts": [
+        "CUSTOMERS"
+      ],
+      "time_horizon": "UNKNOWN",
+      "exposures": [
+        {
+          "exposure_type": "CUSTOMER",
+          "term": "NTPC",
+          "relationship": "INDIRECT",
+          "weight": 2.0,
+          "detail": ""
+        }
+      ],
+      "score_reasons": [
+        "+2 Indirect but real exposure",
+        "-2 Weak indirect connection",
+        "-1 Single source, unconfirmed"
+      ],
+      "direction_reasons": [
+        "No clear directional signal in the available text"
+      ],
+      "confidence_reasons": [
+        "best source quality 6/10",
+        "indirect relationship",
+        "no quantified financial implication"
+      ],
+      "watch_next": [
+        "order flow from NTPC"
+      ],
+      "why_it_matters": "This reaches the company indirectly via its customer exposure to NTPC. The parts of the business most likely touched are customers. Classified as other.",
+      "ai_analysis": null
     }
   },
   "sources": [
@@ -159,16 +198,26 @@
       "published": "2026-12-10T11:15:46+00:00",
       "is_official": false,
       "quality": 3
+    },
+    {
+      "title": "NVVN Invites Bids to Set Up Solar Project in Uttar Pradesh",
+      "url": "https://www.mercomindia.com/nvvn-invites-bids-to-set-up-solar-project-in-uttar-pradesh",
+      "source_name": "Mercom India",
+      "source_domain": "mercomindia.com",
+      "source_type": "specialized_trade_publication",
+      "published": "2026-12-21T19:23:12+00:00",
+      "is_official": false,
+      "quality": 6
     }
   ],
-  "article_count": 4,
+  "article_count": 5,
   "source_count": 2,
   "primary_source": "Mercom India",
   "cluster_key": "COALINDIA+MSTCLTD|TENDER|coal-epc-india-issues-solar-tender",
   "is_international": false,
   "tags": [],
   "first_seen": "2026-12-09T21:22:37.986076+00:00",
-  "last_updated": "2026-12-10T23:22:39.420660+00:00",
+  "last_updated": "2026-12-21T16:00:41.781108+00:00",
   "event_history": [
     {
       "timestamp": "2026-12-09T21:22:37.986136+00:00",
@@ -189,6 +238,16 @@
       "timestamp": "2026-12-10T23:22:39.420652+00:00",
       "change": "categories added",
       "detail": "OTHER"
+    },
+    {
+      "timestamp": "2026-12-21T16:00:41.781084+00:00",
+      "change": "sources added",
+      "detail": "Mercom India"
+    },
+    {
+      "timestamp": "2026-12-21T16:00:41.781102+00:00",
+      "change": "stock added",
+      "detail": "WAAREEENER (INDIRECT)"
     }
   ],
   "price_reaction": {}

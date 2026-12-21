@@ -65,14 +65,13 @@
       "relationship": "DIRECT",
       "impact_score": 9,
       "impact_band": "HIGH",
-      "direction": "UNCERTAIN",
+      "direction": "POSITIVE",
       "confidence": 0.51,
       "business_impacts": [
         "REVENUE",
-        "CAPACITY",
-        "MARGIN"
+        "CAPACITY"
       ],
-      "time_horizon": "SHORT_TERM",
+      "time_horizon": "MEDIUM_TERM",
       "exposures": [
         {
           "exposure_type": "GEOGRAPHY",
@@ -89,7 +88,7 @@
         "-2 Single unverified source"
       ],
       "direction_reasons": [
-        "No clear directional signal in the available text"
+        "ORDER_WIN is favourable for the company"
       ],
       "confidence_reasons": [
         "best source quality 3/10",
@@ -102,26 +101,8 @@
         "realised margin on the order",
         "whether extra capacity is needed"
       ],
-      "why_it_matters": "This is news about the company itself. The parts of the business most likely touched are revenue, capacity, margin. Classified as order win.",
-      "ai_analysis": {
-        "provider": "gemini",
-        "model": "gemini-3.5-flash",
-        "revenue_effect": "Unclear in the short term, as this contract represents a capital expenditure for Coal India rather than a sales order. Over the long term, revenue could be indirectly supported if stored renewable power is monetized or sold back to the grid.",
-        "margin_effect": "Neutral to slightly negative in the near term due to initial capital layout and eventual depreciation expenses, though operational margins could benefit in the long term if the storage system lowers ongoing power consumption costs.",
-        "cost_effect": "Represents a capital expenditure commitment of approximately Rs 10.74 billion for the procurement and installation of the Battery Energy Storage System (BESS) in Telangana.",
-        "competitive_effect": "Enhances Coal India's strategic positioning by accelerating its transition into a broader energy conglomerate and improving its ESG profile compared to traditional coal-focused peers.",
-        "regulatory_effect": "Aids compliance with Indian government mandates regarding Renewable Purchase Obligations (RPOs) and supports national decarbonization goals for state-owned enterprises.",
-        "short_term": "Implications over the next 0-3 months are limited to initial capital deployment and project kickoff, with negligible impact on core coal mining operations and quarterly earnings.",
-        "medium_long_term": "Once completed, the BESS will allow Coal India to store renewable power, reduce grid dependency, stabilize energy supply for local operations, and advance its multi-gigawatt renewable energy expansion goals.",
-        "second_order_effects": "Demonstrated success with BESS deployment could lead to similar capital allocation for battery storage across Coal India's other mining subsidiaries, potentially attracting ESG-focused institutional investors.",
-        "key_uncertainty": "The execution timeline and actual economic yield (ROI) of the storage project relative to the Rs 10.74 billion capital expenditure.",
-        "monitor_next": [
-          "Pace Digitek's progress on execution milestones and project commissioning in Telangana",
-          "Coal India's management commentary on capital expenditure plans for renewable energy and storage",
-          "Integration updates regarding Coal India's solar power generation assets with the new BESS",
-          "Changes in Coal India's ESG ratings or renewable energy compliance metrics"
-        ]
-      }
+      "why_it_matters": "This is news about the company itself. The parts of the business most likely touched are revenue, capacity. Classified as order win.",
+      "ai_analysis": null
     },
     "ASHOKA": {
       "ticker": "ASHOKA",
@@ -283,16 +264,26 @@
       "published": "2026-12-16T06:29:10+00:00",
       "is_official": false,
       "quality": 3
+    },
+    {
+      "title": "Pace Digitek Wins ₹1,074 Crore BESS Order from Coal India",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPUThXOEQwdlhnbUdnQTlkcjRrZW9URDFyak0ya2Z3UlZlQnlreGNhMXEwdHhDSlUzRDAtVENiVWJPMHg3bDA0M0lBLUYyRDl4TUtCWkpfM1F1bXRsNThMbEpiN1lOWnVPbnd4RVNtcjNrbFZtTkZMTmtoeFZxZjR0VHU3SERSOEpxZ1dzZUl4eEt0N0NZNW0xd09nczlJUzg",
+      "source_name": "Machine Maker",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-21T09:55:18+00:00",
+      "is_official": false,
+      "quality": 3
     }
   ],
-  "article_count": 11,
+  "article_count": 12,
   "source_count": 1,
   "primary_source": "SolarQuarter",
   "cluster_key": "ASHOKA+COALINDIA+MSTCLTD|ORDER_WIN|737-coal-digitek-inr-pace-win",
   "is_international": false,
   "tags": [],
   "first_seen": "2026-12-15T10:57:51.907964+00:00",
-  "last_updated": "2026-12-16T22:36:23.429063+00:00",
+  "last_updated": "2026-12-21T16:02:24.777263+00:00",
   "event_history": [
     {
       "timestamp": "2026-12-15T10:57:51.908033+00:00",
@@ -323,6 +314,16 @@
       "timestamp": "2026-12-16T22:36:23.429049+00:00",
       "change": "sources added",
       "detail": "Construction World, Microgrid Media, PSU India"
+    },
+    {
+      "timestamp": "2026-12-21T16:02:24.777240+00:00",
+      "change": "sources added",
+      "detail": "Machine Maker"
+    },
+    {
+      "timestamp": "2026-12-21T16:02:24.777258+00:00",
+      "change": "direction changed",
+      "detail": "COALINDIA UNCERTAIN -> POSITIVE"
     }
   ],
   "price_reaction": {}

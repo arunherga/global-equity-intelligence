@@ -53,8 +53,8 @@
     "WAAREEENER": {
       "ticker": "WAAREEENER",
       "relationship": "INDIRECT",
-      "impact_score": 3,
-      "impact_band": "LOW",
+      "impact_score": 5,
+      "impact_band": "RELEVANT",
       "direction": "UNCERTAIN",
       "confidence": 0.52,
       "business_impacts": [
@@ -66,14 +66,27 @@
           "exposure_type": "REGULATION",
           "term": "BSE",
           "relationship": "INDIRECT",
-          "weight": 2.3,
-          "detail": "in headline"
+          "weight": 1.8,
+          "detail": ""
+        },
+        {
+          "exposure_type": "PRODUCT",
+          "term": "battery energy storage",
+          "relationship": "SECTOR",
+          "weight": 1.2,
+          "detail": ""
+        },
+        {
+          "exposure_type": "TECHNOLOGY",
+          "term": "battery energy storage system",
+          "relationship": "SECTOR",
+          "weight": 1.0,
+          "detail": ""
         }
       ],
       "score_reasons": [
         "+2 Indirect but real exposure",
         "+4 Regulatory or legal action",
-        "-2 Weak indirect connection",
         "-1 Single source, unconfirmed"
       ],
       "direction_reasons": [
@@ -90,7 +103,7 @@
         "company response or clarification",
         "precedent for peers"
       ],
-      "why_it_matters": "This reaches the company indirectly via its regulation exposure to BSE. The parts of the business most likely touched are regulation. Classified as regulatory.",
+      "why_it_matters": "This reaches the company indirectly via its product, regulation exposure to BSE, and battery energy storage. The parts of the business most likely touched are regulation. Classified as regulatory.",
       "ai_analysis": null
     },
     "JKIPL": {
@@ -448,21 +461,41 @@
       "published": "2026-12-01T14:24:05+00:00",
       "is_official": false,
       "quality": 6
+    },
+    {
+      "title": "Delhi Regulator Approves Seasonal Procurement of Solar Power with BESS",
+      "url": "https://www.mercomindia.com/delhi-regulator-approves-seasonal-procurement-of-solar-power-with-bess",
+      "source_name": "Mercom India",
+      "source_domain": "mercomindia.com",
+      "source_type": "specialized_trade_publication",
+      "published": "2026-12-21T17:40:34+00:00",
+      "is_official": false,
+      "quality": 6
     }
   ],
-  "article_count": 1,
+  "article_count": 2,
   "source_count": 1,
   "primary_source": "Mercom India",
   "cluster_key": "ASHOKA+COALINDIA+HDFCBANK+JKIPL+KSOLVES+MSTCLTD+RAVEL+SUPRIYA+TMB+WAAREEENER|REGULATORY|400-approve-bses-india-rajdhani-regulator",
   "is_international": false,
   "tags": [],
   "first_seen": "2026-12-02T02:59:20.828763+00:00",
-  "last_updated": "2026-12-02T02:59:20.828844+00:00",
+  "last_updated": "2026-12-21T16:00:39.330033+00:00",
   "event_history": [
     {
       "timestamp": "2026-12-02T02:59:20.828834+00:00",
       "change": "created",
       "detail": "1 source(s) from 1 domain(s)"
+    },
+    {
+      "timestamp": "2026-12-21T16:00:39.330003+00:00",
+      "change": "sources added",
+      "detail": "Mercom India"
+    },
+    {
+      "timestamp": "2026-12-21T16:00:39.330022+00:00",
+      "change": "impact raised",
+      "detail": "WAAREEENER 3 -> 5"
     }
   ],
   "price_reaction": {}

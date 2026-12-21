@@ -49,10 +49,10 @@
     "TMB": {
       "ticker": "TMB",
       "relationship": "INDIRECT",
-      "impact_score": 2,
-      "impact_band": "NOISE",
+      "impact_score": 6,
+      "impact_band": "RELEVANT",
       "direction": "UNCERTAIN",
-      "confidence": 0.3,
+      "confidence": 0.5,
       "business_impacts": [
         "PRICING",
         "INPUT_COST"
@@ -65,18 +65,26 @@
           "relationship": "INDIRECT",
           "weight": 2.5,
           "detail": "throughput commodity; in headline"
+        },
+        {
+          "exposure_type": "GEOGRAPHY",
+          "term": "India",
+          "relationship": "WEAK",
+          "weight": 0.7,
+          "detail": "in headline"
         }
       ],
       "score_reasons": [
         "+2 Indirect but real exposure",
         "+2 Movement in a relevant commodity",
-        "-2 Single unverified source"
+        "+2 International market development"
       ],
       "direction_reasons": [
         "gold prices is handled rather than bought or sold; volume matters more than price"
       ],
       "confidence_reasons": [
-        "best source quality 3/10",
+        "best source quality 7/10",
+        "two independent sources",
         "indirect relationship",
         "no quantified financial implication"
       ],
@@ -86,7 +94,7 @@
         "inventory position",
         "hedging disclosure"
       ],
-      "why_it_matters": "This reaches the company indirectly via its commodity exposure to gold prices. The parts of the business most likely touched are pricing, input cost. Classified as commodity.",
+      "why_it_matters": "This reaches the company indirectly via its commodity, geography exposure to gold prices, and India. The parts of the business most likely touched are pricing, input cost. Classified as commodity.",
       "ai_analysis": null
     }
   },
@@ -550,16 +558,126 @@
       "published": "2026-12-20T03:52:10+00:00",
       "is_official": false,
       "quality": 3
+    },
+    {
+      "title": "Today’s Gold Rate in India December 21: Gold prices down in Delhi, Mumbai, Kolkata, Chennai, Bengaluru",
+      "url": "https://www.thehindubusinessline.com/gold-rate-today/gold-price-today-in-delhi-mumbai-kolkata-chennai-bengaluru-hyderabad-pune-gold-rates-metro-cities-december-21-2026/article71840418.ece",
+      "source_name": "The Hindu BusinessLine Markets",
+      "source_domain": "thehindubusinessline.com",
+      "source_type": "established_newspaper",
+      "published": "2026-12-21T08:11:41+00:00",
+      "is_official": false,
+      "quality": 7
+    },
+    {
+      "title": "Gold Prices Fall Again! Check Latest 22K and 24K Rates Across India",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1TQVRBdnZDZ0IyRDBtMG94VXVVbkxESFF1RGdZWXFtQUVIM19wNzdtYnlrNUxFRjNpMFhIUktVVXFqd3F2RGhBaWF4amFKQTZib01PLVZ3YklHcmx0Sm1jZ1NoVXgyUlRBZG42LTNlY2Z3ay1yeUFKY0xfbm_SAYIBQVVfeXFMTTdXVTdiYUNjU2huaFYxc1ZCekcyWmhWeUw0SFJzNmdWWXF2aDVqaHNhZS1XYkh1Wk9vSVg2TnA0OHZMcVBSelA5WW5vNmgwREx0SGZ2MnR5a00xQVplOHgzWDZwLWhoWEpaeGZUanQ1ZVVMM2VFbmNpdjdKNm9PQk4zQQ",
+      "source_name": "Dynamite News",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-21T04:32:13+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "Gold Rate Today December 21: Check latest Gold prices in Delhi, Mumbai, Kolkata, Chennai, Bengaluru, Hyderabad, Pune & Other Cities",
+      "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPMUd6WUtZYWJuc1RtOExvSG9EM0ZuTFVtdE50aUdVLWZoUGh4V0ZIS1dxRUNCem5nYnFVT1k5ODhVS0h2d2o5dENVUEpxbGNjdTRyMk5CajA2a3ByRGNkUThyVU9CNnlxM1lkYnFqTktqUWVrZnlLMVlmVnRoOTVnUkx1c2hZZ3A3TUFDSFRwNFNwc09oSFRHb1hDal9nMHNvSndHNmo3WnlTcUY5X0lBdDJEQi0yR2t5S3FwSlZkWU5KTlIxQmxpRklFUUo2VGwwai1neUFuSnZhalpBb3NxNVpHbFNrUmV4QTNXRm80ZWg0RkYza3Zndl85czlReHNoaEh4eVVvbWVHblVtVUNJVExMdlp5d9IBnAJBVV95cUxQbExGQTRQUGNYRndpRlVKb0FKSWNUdHRpMmRDSlNhc1pCTXRNZVdUd0VKZ2Y5Y2hWQmkzLVU1eTh5V1ZubHlyUVdHVkx1eUFVb0FKazJ5NWVRbVF5MzdlZndZbzRBNXZzNnRnX19xVVdQUTQ2YVdFYzcySUVSeXZ2b1JqUS11UmJHQTNpemVUR3VpWWlfd3BWRVk0TnhfZUNvSUNmREhVSE9ySGQ3TTdUUVFLTWlVZ0RZSHN4elViOHIydXZsUDZmNFY4R2d4S2IzQnZwajRhbkxURl9CNTlIU1ZjRXpmNDZZWE42Nl9lVktZdnBTQzJ1OC05ZEV2MS1VSFJoNV9XeHl2TXNMUC1zLU41UEVKOHFISUhBag",
+      "source_name": "BusinessLine",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-21T08:01:32+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "Gold Rate Today In Bhubaneswar, December 21: Check 24K, 22K And 18K Gold Prices In Odisha Cities",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxONEhXZlh6RGpVNU80bnJ2QTNuUm9pdmNZUUh2VU1GM0FULUF5a2dRRnNsNWwtdjFSRGNmSXMyQ0FOZVZMTGZNTi1sZDNZaEFDUDIwM2NzX0h5N0l0SXkxZmNKRlAwT0tmMTdBeEhWYVUwR1prT21XRXNCVlhMRkEzNHNwT0NteWxkbFduRU1fWmpEc0g0UVl4c1d4enpUVzZFTmxJUU5ua1BmMzV5UkQ1X1dIa1BmQnVQcXc5bm1yRl9lbW5PMXhWSDFUX2VWNUt2TGZJ0gHbAUFVX3lxTFBoYUl3eFppaWJZV2pUWUl3WVNDXzNYSTZsNHhqZGp3UnUyMnpENThIdGU2RnR5UXoxUkNuNW90MlN2YUptQll4VEF3VDU0eUlsU2c4WWRPQWlRYlhzUkJjcVFRNHU5RlF3UWFJbWJ5TFNNRjNaQkRpMGcyVVZ1eE15ZVVHd1FQQXhhTVg3WGJmQk1xbzk2TDhpOXVEcmpoeVJPNXh5bEFtbERGWGdmOG5EaDh5Wjk3NzBoRmswOVJpVV80UTFTam9mTW5SRkZGM1AyUENnZVhObWpwbw",
+      "source_name": "NDTV Profit",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-21T05:12:01+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "Gold Rate Today in Bokaro, 21 Dec 2026 - Live 18K, 22K & 24K Gold Prices",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1UYUMtaFRnclFOTF9ENU90SHNDQTd2SjlLeURwZGxOOXJQMnYwekNZT21mTVZVLTBwbTh2ZXlSV1Q2R2J1V0pfZHpJZElQelNmSVFKeWRBcW1Ia1RhMFJZT3ptaG9ob2taSVBESkRIbw",
+      "source_name": "Kotak Neo",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-21T04:26:47+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "Gold Rate Today in Dibrugarh, 21 Dec 2026 - Live 18K, 22K & 24K Gold Prices",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1MeXpUemplY3Y1Wk9XYVUzX1o1ZlBuVXpzQ3dJUmt3WGZqLVUxRFBremJJallFdm44Yl9DQTBTbFQ0bUg1T3Ywb3F3YVhQZTdnaE5qUFZTbWt5ZVVCenZyWEZKZmV6UmdJSnhwMWJveHlaWDA",
+      "source_name": "Kotak Neo",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-21T04:23:04+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "Gold Rate Today, December 21: Check 24K, 18K, 22K Gold Prices In Mumbai, Hyderabad, Chennai, Bengaluru, Kochi And Other Indian Cities",
+      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNdVZCOExrdHpUbXVISnhJbExYclBNT21PRW9NeHMzUno5MnJ4eFJ5aGJ0a0JlMHZqd3dDUWVHV1NNQVQzd1loOHhxNm1mOUpiNkVXOTFQdlFFUkh2M2tWYlVOUzFDR0FUamRhaGE5aXB0S3lNdUowaU1QQlVJYlhlNUtLWE1hdzVRR0k4Wl9EREJrandpMVdIYjZzLTI0ckVPc2h5cGxKcEJ2V1l3OXlHWHN3S3V0bFBLVHgzNUc5WE1EbmNuOGowUm1RMWQwV3pSVVVHVkdBRzR0OVFzUG5OcXFGOXNZMDBjemNQZUFIUng1d0NzZm1MekNVNndXQdIBhgJBVV95cUxPenNFN1pvMlUwbG03MmdWLUd4ZjNNRTd1SldfYjZOLUlQeEVYZUlDdkhhYW8zbGNwVVpNVU8wTV9iQ1BkbmxfNTc5Mnltelkwa01QalpoUXdQcDdLUkFvcF8tZklMWk05aEhJdkF4ay01ZkxJcmFaWjhZckNmWmk5ZlpsZXZCcGdfbWtkRDVnRDhxSGpoM2lUSDZfdTB6SWwtWUZ6M2xFOExIVEtvVUNUcmpQalNsVHBDdTEybHNRZEd6TW5WamY2UDY0SUJWRHZ6d2liVlFEQ21WMnM5cXZTTGg1SC1UbVhjWVEwOUtZVWNMM0x5cVlzeTlXYTJ2NmpBWTI1WnBR",
+      "source_name": "NDTV Profit",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-21T01:42:17+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "Gold Rate Today, December 21: Check Gold Prices In Bengaluru, Chennai, Vizag; City-Wise Rates In Karnataka, Tamil Nadu, Andhra & Kerala",
+      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNMk4wbUE5NGMwS0JkbDUwWl9pRlZxeEJuTnY4YWpTWl9uZGMwY3RKWjZPYVhJaFBZeVVTX0Y2UXJoZmtyemlBUnI5NFc4a25TYkNMZGVzWm5sTDFYbi1qQW9Ydm9XQUY3a3IycWpfRUZ1YktDYWZZVUxSMVR6dDY4Qy1BbGZUQWR4MzNlckZ6UThCUndRMGlJNnE0ZkQ0a0tCNEJxY01tcms2MjFKeUZGZG9SMlBpWFl2TDE5dFoyeDExNUg1bkFlM3drTkNJbFY4OEtsREhiM0NmU3J1XzhXZTlVSzRMZkszbFQwUGZCRE9ZQzRkd2tiVFQyVmZrazTSAYcCQVVfeXFMTU9CRW4xSURyYjJsUGZMZ21TcHZoa2xXZjVMdmVqdC1GOWRaQV9LRE9pLS1DZXB3S1lPaTVvVGNtNDBjZnB1N3RPWjB1R0MwVTFhc0dudkRsVEsxXzlCdnV1YWFzVGdUOU1UVERXSGRwLVRsNHFJa1V6dXE1a0dXS3FieVZUWEFnZ0xOU3R6RUJqQl96MVltWExtU1F5OWw1c0d0aERKS1lzYkRDMkJUWXJQVGJqTWFYN1o5X2JCcUsyQnRZUk84OHhub0wwRVhxZzRxVjBnTU5vd3RvOVNmaFFVRFl1ejYtLUkybEhZd2pUNElyZWRqZ2NLU0FYZUpHa00tV3VPUFU",
+      "source_name": "NDTV Profit",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-21T03:19:58+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "Gold Rate Today, December 21: Will Gold Prices Rise In 2027? Check 24K, 22K And 18K Gold Rates In Chennai, Kerala, Hyderabad And Delhi",
+      "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxNLURJeko4WE56ZGFiX0JEVlM4TWtPQmVPS0c0Vnl1WE9FbG1SZGo2MUUwYVFTLVQ2ZDVmV1ZIMWVSQ29aZEdoVmpNVERTNlNENld3QlZWVERDczFGaVQ0YjFod012eGdydmdBVnY4dGl0N0dEZG54bl9xWXlyRmNWWUx4WHFsVXFWSkxzVGk0Q3Rlb3NHcGprSUw2Qk40V3hlaVFGZE1tVEZvQW9OSTV6eVhaSEllRUFBVVJHTDAwZFgzeEZpMFhCUGF4WXJSU1JjRnpmXzZ0UUczQlFKTGg1dGEzcmRIUkNwSUI3dy0xVGhYUENXcHlqWUFLSlE2QUl6Vjd0Q2ZFWmpfUGVOVGl3OW1mc0nSAZsCQVVfeXFMUFZmaEoxYmhrbzR0Z0NyQmRhXzlIYk15Vm9EeE9VNnUwTjhkaU1ia0pUM3VFcHFzakZGN1U0bE5zMVFvaFBJcWx4bHRienpTMWFOcU13WlUzZXFZdnVqeks5YW9SYUxVRFRMZ0pBak5xMlBkY3B6dEJ3RnpXb2UydEh6SGl1ZEJiRXpObUQzRTZ1NmNURzJPVFB3UGdxSXp2bmM0ek1JUWxVemV5VXZMNXp5SXpYN2drbEpmMUFJaFBRMjU1RGZtMmF3SjhMV3lhekZEWHRUUjlqaFpncy0yNWZRRlNKSEIyWWFScE16WUVkMVNCNVR6R0c4SUNWUEkwcjMtNUVaVlp6NUhWQmVpQmJVMTZ2SXRQanZDOA",
+      "source_name": "Jagran Josh",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-21T01:32:16+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "Gold price in India: Rates on December 21",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNX0RSMjBzMkJqRWRvWGllWjM4UXR4YzJpZnp5Qy1pUjVGRk1HMWNLejBaN2VoTTVJLWoxRS03blNkSDNWTmFYNUFiZHU4N3E1QmZTS3VWWEE5a0lPZS1UY1FzNC1YQ3lTQ2dBeVB5enVPZGJKN1JNSGVxUnRzRGt1YnlVb0VKRG1NalY1RUp0ajNsT1NGa0tuRnlOeGoxUmNQaUVwSXlR",
+      "source_name": "FXStreet",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-21T04:37:05+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "Gold, silver prices today, 21 December: Check retail rates of 24K, 22K, 18K gold, 999 fine silver—Chennai, Mumbai, Delhi",
+      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQeXV2YzN4M3l1b2g2ejNFSjI1QUpCVnZ4RTNkazJRZEc3QnpIbzBoVGI2MHFzSnY1a1NXOTNQZzBBekVoSEI5eWFPZzNRZl9OWXpGMDkyMmNfcmhxaklOd1hYak5GcFl3Ym4tZndCU2hoN011dXNJRklxWHppb0tJNU9ONGJpS0lRc1k3V0Y2enNvREpOdjgwTHpwZDdZc0F6b2k3ZWhaZWttVElhU2txN2N5Y2JLZ1dtYlNLOTNlZlFBRFZHWVc5anZxN1ZXWXphRGJLcHR4RE53YUNNVV9UcUhUcDU5bUJObmdRTFZ3Y0hxeUZYU1VkVUNKSjhNV0XSAYQCQVVfeXFMUGhldndfYmdNaU9ZdVdtN1ZSUWo2Nm9RUHd3LVpTdWY5anFuZVYtRld4S2dEUVhRTDJZMUJUU1RXaU9LSFNYQmxFTGVJLTNQVXVLVkotcWlBTnhubGJBazBiSmlpcW16M3hZQzQtQVhqUmRYWDlVbXpMX3kwd18tM3ZjRVN5eER6dFRxWk5ubTJoVDgxNnpPVzVwRWd4bmloUkR6cGRvZ1R2T0RZR01MMTB0eHVLdjhvX3ZDa3h1UTR3aUxDUXZxamJBZl9BQ2Z0UnFXNkhRYlpvbm1XZnJ5cFdlZjlqbWxmSTJ1YXFET1IybWllNkFSYnAwem1nVGpoWGVPZUg",
+      "source_name": "Livemint",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-21T05:20:35+00:00",
+      "is_official": false,
+      "quality": 3
     }
   ],
-  "article_count": 46,
+  "article_count": 57,
   "source_count": 2,
   "primary_source": "Moneycontrol.com",
   "cluster_key": "WAAREEENER|OTHER|dec-gold-price-silver-today-tuesday",
-  "is_international": false,
+  "is_international": true,
   "tags": [],
   "first_seen": "2026-12-01T04:00:59.567010+00:00",
-  "last_updated": "2026-12-20T17:53:58.364186+00:00",
+  "last_updated": "2026-12-21T16:02:01.019574+00:00",
   "event_history": [
     {
       "timestamp": "2026-12-01T04:00:59.567075+00:00",
@@ -728,6 +846,21 @@
     },
     {
       "timestamp": "2026-12-20T12:42:45.769883+00:00",
+      "change": "sources added",
+      "detail": "Livemint"
+    },
+    {
+      "timestamp": "2026-12-21T16:00:23.099604+00:00",
+      "change": "sources added",
+      "detail": "BusinessLine, Dynamite News, FXStreet, Jagran Josh"
+    },
+    {
+      "timestamp": "2026-12-21T16:00:23.099623+00:00",
+      "change": "impact raised",
+      "detail": "TMB 2 -> 6"
+    },
+    {
+      "timestamp": "2026-12-21T16:01:32.628267+00:00",
       "change": "sources added",
       "detail": "Livemint"
     }

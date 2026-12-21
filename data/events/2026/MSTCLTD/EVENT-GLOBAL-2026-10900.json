@@ -56,7 +56,7 @@
     "WAAREEENER": {
       "ticker": "WAAREEENER",
       "relationship": "INDIRECT",
-      "impact_score": 8,
+      "impact_score": 10,
       "impact_band": "HIGH",
       "direction": "UNCERTAIN",
       "confidence": 0.41,
@@ -69,7 +69,7 @@
       "exposures": [
         {
           "exposure_type": "COMMODITY",
-          "term": "aluminium",
+          "term": "copper",
           "relationship": "INDIRECT",
           "weight": 3.0,
           "detail": "input commodity; in headline"
@@ -79,6 +79,7 @@
         "+2 Indirect but real exposure",
         "+4 Regulatory or legal action",
         "+4 Material international trade or tariff policy",
+        "+2 International market development",
         "-2 Single unverified source"
       ],
       "direction_reasons": [
@@ -95,8 +96,26 @@
         "company response or clarification",
         "precedent for peers"
       ],
-      "why_it_matters": "This reaches the company indirectly via its commodity exposure to aluminium. The parts of the business most likely touched are exports, regulation, input cost. Classified as export restriction.",
-      "ai_analysis": null
+      "why_it_matters": "This reaches the company indirectly via its commodity exposure to copper. The parts of the business most likely touched are exports, regulation, input cost. Classified as export restriction.",
+      "ai_analysis": {
+        "provider": "gemini",
+        "model": "gemini-3.5-flash",
+        "revenue_effect": "Unclear. Revenue impact is likely negligible in the short term, but could be indirectly affected if higher balance-of-system costs slightly delay downstream solar project execution.",
+        "margin_effect": "Margins could face mild downward pressure if increased copper and aluminum raw material costs raise module frame and busbar prices and cannot be immediately passed on to EPC buyers.",
+        "cost_effect": "Input costs for aluminum frames, copper ribbons, and grounding equipment could increase if scrap export restrictions tighten regional Asian metal availability and lift benchmark prices.",
+        "competitive_effect": "Neutral to slightly negative; global module manufacturers face similar commodity price pressures, but peers with long-term fixed-price contracts or integrated frame production may hold a relative advantage.",
+        "regulatory_effect": "No direct regulatory or compliance consequence for Waaree in India, but it highlights broader trade protectionism risks in raw metal supply chains.",
+        "short_term": "Minimal direct operational disruption over 0-3 months, though inventory purchasing costs for metal-based module components may see minor upward price adjustments.",
+        "medium_long_term": "Over 3 months to several years, sustained ASEAN export duties could permanently alter scrap trade flows, moderately elevating baseline procurement costs for copper and aluminum in Asia.",
+        "second_order_effects": "Risk of other regional economies imposing similar metal scrap export tariffs, accelerating domestic Indian metal recycling investments and shifting frame sourcing to primary aluminum extruders.",
+        "key_uncertainty": "The extent to which Thai scrap restrictions actually pass through to global refined metal prices and Waaree's specific component supplier cost structures.",
+        "monitor_next": [
+          "LME and MCX copper and aluminum spot and futures price movements",
+          "Pricing quotes for solar module aluminum frames and copper ribbons from Indian suppliers",
+          "Trade policy announcements regarding metal scrap from other key regional exporters",
+          "Waaree's gross margin trajectory and raw material cost commentary in upcoming earnings"
+        ]
+      }
     }
   },
   "sources": [
@@ -109,21 +128,41 @@
       "published": "2026-12-18T07:03:12+00:00",
       "is_official": false,
       "quality": 3
+    },
+    {
+      "title": "Thailand imposes 50% export duty on iron, copper, and aluminum scrap - Yieh Corp.",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPTkJKS3EtR1FIT3M4V2dfZW52TEtMd2o0ZGRoUjBsaWlmeWxjU1RYZFNyMWlRUWJPZlNGMDBBWno4dDVpbUhmYmYwTXV4OUcwbG11R3NWZjFHbTJBdU9QMmFTb2d0LTQ2MnJrbGhvNmp1am1Lc25qXzFkbF85RGx4TDVkTVFvcGQzVVhsVnp5WWY5UDhtVnA3MTFlQk9VTjYyUXJz",
+      "source_name": "Yieh Corp.",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-21T09:31:47+00:00",
+      "is_official": false,
+      "quality": 3
     }
   ],
-  "article_count": 1,
+  "article_count": 2,
   "source_count": 1,
   "primary_source": "AL Circle",
   "cluster_key": "MSTCLTD+WAAREEENER|EXPORT_RESTRICTION+REGULATORY|50%-aluminium-duty-export-imposes-thailand",
-  "is_international": false,
+  "is_international": true,
   "tags": [],
   "first_seen": "2026-12-18T13:09:50.443286+00:00",
-  "last_updated": "2026-12-18T13:09:50.443361+00:00",
+  "last_updated": "2026-12-21T16:02:20.185396+00:00",
   "event_history": [
     {
       "timestamp": "2026-12-18T13:09:50.443352+00:00",
       "change": "created",
       "detail": "1 source(s) from 1 domain(s)"
+    },
+    {
+      "timestamp": "2026-12-21T16:02:20.185373+00:00",
+      "change": "sources added",
+      "detail": "Yieh Corp."
+    },
+    {
+      "timestamp": "2026-12-21T16:02:20.185391+00:00",
+      "change": "impact raised",
+      "detail": "WAAREEENER 8 -> 10"
     }
   ],
   "price_reaction": {}

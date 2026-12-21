@@ -10,18 +10,17 @@
   "stocks": {
     "WAAREEENER": {
       "ticker": "WAAREEENER",
-      "relationship": "INDIRECT_STRONG",
-      "impact_score": 7,
-      "impact_band": "RELEVANT",
-      "direction": "POSITIVE",
-      "confidence": 0.35,
+      "relationship": "INDIRECT",
+      "impact_score": 4,
+      "impact_band": "LOW",
+      "direction": "NEGATIVE",
+      "confidence": 0.3,
       "business_impacts": [
         "REVENUE",
         "DEMAND",
-        "PRICING",
         "INPUT_COST"
       ],
-      "time_horizon": "SHORT_TERM",
+      "time_horizon": "MEDIUM_TERM",
       "exposures": [
         {
           "exposure_type": "COMMODITY",
@@ -32,27 +31,25 @@
         }
       ],
       "score_reasons": [
-        "+3 Close, specific exposure to this company",
+        "+2 Indirect but real exposure",
         "+2 Earnings or guidance at a related company",
-        "+2 Movement in a relevant commodity",
         "+2 International market development",
         "-2 Single unverified source"
       ],
       "direction_reasons": [
-        "silver is an input cost and is moving down"
+        "silver is an input cost and is moving up"
       ],
       "confidence_reasons": [
         "best source quality 3/10",
-        "indirect strong relationship",
+        "indirect relationship",
         "no quantified financial implication"
       ],
       "watch_next": [
         "assumptions behind the guidance",
         "execution track record",
-        "whether the price move persists",
-        "contract repricing lag"
+        "silver over the next few weeks"
       ],
-      "why_it_matters": "This reaches the company through a close, specific exposure via its commodity exposure to silver. The parts of the business most likely touched are revenue, demand, pricing. Classified as guidance.",
+      "why_it_matters": "This reaches the company indirectly via its commodity exposure to silver. The parts of the business most likely touched are revenue, demand, input cost. Classified as guidance.",
       "ai_analysis": null
     }
   },
@@ -76,21 +73,41 @@
       "published": "2026-12-10T08:34:57+00:00",
       "is_official": false,
       "quality": 3
+    },
+    {
+      "title": "Silver Price Forecast: XAG/USD holds gains around $43.00 despite hawkish Fed outlook",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPUUhobjljalYzX2xROFY1LWN3NGhScEVrVGhaSkdJVmtTcE5GcHViQ0RnQkZPcWdXQXVXbHF0MVRwU1dndkJDQTlacHBvUzBQY0lZMElKVzkwanNtaFZCbk5hOC02Vks5Wm90NlBBSFp3RUpCNHdiNWdMMHJNeGJuLTdJYVRKbkFndVliZ2FsaE5kalA4N3BPVUFYdGJIVXZwTmdTVmR3WTV0WXJ1TzIyTHhxMEhaSTR3blJoOGJhR1ZqUQ",
+      "source_name": "FXStreet",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-21T02:36:37+00:00",
+      "is_official": false,
+      "quality": 3
     }
   ],
-  "article_count": 2,
+  "article_count": 3,
   "source_count": 1,
   "primary_source": "www.tmgm.com",
   "cluster_key": "WAAREEENER|COMMODITY+GUIDANCE|fed-forecast-hawkish-outlook-price-silver",
   "is_international": true,
   "tags": [],
   "first_seen": "2026-12-10T23:10:48.522213+00:00",
-  "last_updated": "2026-12-10T23:10:48.522311+00:00",
+  "last_updated": "2026-12-21T16:01:07.361808+00:00",
   "event_history": [
     {
       "timestamp": "2026-12-10T23:10:48.522300+00:00",
       "change": "created",
       "detail": "2 source(s) from 1 domain(s)"
+    },
+    {
+      "timestamp": "2026-12-21T16:01:07.361784+00:00",
+      "change": "sources added",
+      "detail": "FXStreet"
+    },
+    {
+      "timestamp": "2026-12-21T16:01:07.361802+00:00",
+      "change": "direction changed",
+      "detail": "WAAREEENER POSITIVE -> NEGATIVE"
     }
   ],
   "price_reaction": {}

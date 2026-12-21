@@ -14,13 +14,14 @@
     "RAVEL": {
       "ticker": "RAVEL",
       "relationship": "INDIRECT_STRONG",
-      "impact_score": 5,
+      "impact_score": 7,
       "impact_band": "RELEVANT",
       "direction": "NEGATIVE",
       "confidence": 0.54,
       "business_impacts": [
         "REVENUE",
         "MARGIN",
+        "DEMAND",
         "PRICING",
         "INPUT_COST"
       ],
@@ -36,7 +37,8 @@
       ],
       "score_reasons": [
         "+3 Close, specific exposure to this company",
-        "+2 Movement in a relevant commodity"
+        "+2 Movement in a relevant commodity",
+        "+2 International market development"
       ],
       "direction_reasons": [
         "crude oil is an input cost and is moving up"
@@ -48,24 +50,25 @@
         "no quantified financial implication"
       ],
       "watch_next": [
-        "whether the price move persists",
-        "contract repricing lag",
-        "inventory position",
-        "hedging disclosure"
+        "deposit repricing lag",
+        "loan book mix (fixed versus floating)",
+        "credit demand response",
+        "margin guidance"
       ],
-      "why_it_matters": "This reaches the company through a close, specific exposure via its commodity exposure to crude oil. The parts of the business most likely touched are revenue, margin, pricing. Classified as currency.",
+      "why_it_matters": "This reaches the company through a close, specific exposure via its commodity exposure to crude oil. The parts of the business most likely touched are revenue, margin, demand. Classified as currency.",
       "ai_analysis": null
     },
     "SUPRIYA": {
       "ticker": "SUPRIYA",
       "relationship": "INDIRECT_STRONG",
-      "impact_score": 5,
+      "impact_score": 7,
       "impact_band": "RELEVANT",
       "direction": "NEGATIVE",
       "confidence": 0.54,
       "business_impacts": [
         "REVENUE",
         "MARGIN",
+        "DEMAND",
         "PRICING",
         "INPUT_COST"
       ],
@@ -81,7 +84,8 @@
       ],
       "score_reasons": [
         "+3 Close, specific exposure to this company",
-        "+2 Movement in a relevant commodity"
+        "+2 Movement in a relevant commodity",
+        "+2 International market development"
       ],
       "direction_reasons": [
         "crude oil is an input cost and is moving up"
@@ -93,12 +97,60 @@
         "no quantified financial implication"
       ],
       "watch_next": [
-        "whether the price move persists",
-        "contract repricing lag",
-        "inventory position",
-        "hedging disclosure"
+        "deposit repricing lag",
+        "loan book mix (fixed versus floating)",
+        "credit demand response",
+        "margin guidance"
       ],
-      "why_it_matters": "This reaches the company through a close, specific exposure via its commodity exposure to crude oil. The parts of the business most likely touched are revenue, margin, pricing. Classified as currency.",
+      "why_it_matters": "This reaches the company through a close, specific exposure via its commodity exposure to crude oil. The parts of the business most likely touched are revenue, margin, demand. Classified as currency.",
+      "ai_analysis": null
+    },
+    "TMB": {
+      "ticker": "TMB",
+      "relationship": "SECTOR",
+      "impact_score": 0,
+      "impact_band": "NOISE",
+      "direction": "MIXED",
+      "confidence": 0.47,
+      "business_impacts": [
+        "REVENUE",
+        "MARGIN",
+        "DEMAND",
+        "PRICING",
+        "INPUT_COST",
+        "CUSTOMERS"
+      ],
+      "time_horizon": "SHORT_TERM",
+      "exposures": [
+        {
+          "exposure_type": "CUSTOMER",
+          "term": "traders",
+          "relationship": "SECTOR",
+          "weight": 1.0,
+          "detail": "generic role"
+        }
+      ],
+      "score_reasons": [
+        "+1 Industry-level relevance",
+        "+2 International market development",
+        "-3 Passing mention without a quantified development"
+      ],
+      "direction_reasons": [
+        "rate moves hit margins and credit demand in opposite directions"
+      ],
+      "confidence_reasons": [
+        "best source quality 7/10",
+        "two independent sources",
+        "sector relationship",
+        "no quantified financial implication"
+      ],
+      "watch_next": [
+        "deposit repricing lag",
+        "loan book mix (fixed versus floating)",
+        "credit demand response",
+        "margin guidance"
+      ],
+      "why_it_matters": "This is industry-level news rather than company news via its customer exposure to traders. The parts of the business most likely touched are revenue, margin, demand. Classified as currency.",
       "ai_analysis": null
     }
   },
@@ -152,16 +204,36 @@
       "published": "2026-12-11T22:56:16+00:00",
       "is_official": false,
       "quality": 3
+    },
+    {
+      "title": "Rupee rises 14 paise to 92.24 against US dollar in early trade",
+      "url": "https://www.thehindubusinessline.com/markets/forex/rupee-rises-14-paise-to-9224-against-us-dollar-in-early-trade/article71840072.ece",
+      "source_name": "The Hindu BusinessLine Markets",
+      "source_domain": "thehindubusinessline.com",
+      "source_type": "established_newspaper",
+      "published": "2026-12-21T04:37:34+00:00",
+      "is_official": false,
+      "quality": 7
+    },
+    {
+      "title": "Rupee gains 14 paise against US dollar, but crude oil surge and Fed outlook pose risks",
+      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPUHVkQm40WWhrQ1hDRFhnc0lXN3Z5TE1BVEZ2a3dzbzAwajN6SmV2VFhDZUdoNjFkc2J2MnZ0Ui1iWkJmX0FHN01TTFhSSV9hWGhTcGZPejZrRE1NWl95WDNIeWdqVE9uZUZWOXdlaHJabUFwc0ZDTHRaS01TZnotejZ4NjdfQVIxalVzY01JVk9YbGFWS0pPTlRtSkh6b1ZGeWliX0FPYkVGcEJ3bnQzMnFJWDJyR2lPNkJGMFA4MGRIQUlXa01hQzJnc2RXSzhHTWZ0ZWcyTllvVUxOWS03dFpadjFyeWtDR1FOeGs1bjVGSm9iVW03M1FlUUhwOGVC0gGGAkFVX3lxTE5lRV9Ndmh5VkFYRVprek5DMG9PSHNZUjFmaGVtZXhiNzVRYVlERm5ta2J3SVM4cy1MdnRINnMyREtkZUppamhkcHIyOUt4Nm8wWUlMN1p2TklqSVRiSnU2Z0dIQU96MWZ6VlJGcmZEcHhqRmRDcHFrMHBuR2hJa09ZSG5sOEZLVm8zaXZCOF9DRmxFS3BUd1JBRVlEcHhkZnhHNVd2cDdrVHoxQUM1a0xSOHhkaGV6TnRXT1gwVzV0YklBRnY4VXBBOUhQOHJVNFpSemkxM1VDTXNRbnRkb0NJNkI5YlRrTjRfeDJKNTBISzdGU1lFVjFGQ1RyaU5yZGlFMERYVEE",
+      "source_name": "The Times of India",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-21T04:53:00+00:00",
+      "is_official": false,
+      "quality": 3
     }
   ],
-  "article_count": 5,
+  "article_count": 7,
   "source_count": 2,
   "primary_source": "The Hindu BusinessLine Markets",
   "cluster_key": "RAVEL+SUPRIYA|CURRENCY+REGULATORY|92.89-against-paise-rise-rupee-usa",
-  "is_international": false,
+  "is_international": true,
   "tags": [],
   "first_seen": "2026-12-07T19:57:56.627770+00:00",
-  "last_updated": "2026-12-11T23:58:34.356297+00:00",
+  "last_updated": "2026-12-21T16:00:20.558077+00:00",
   "event_history": [
     {
       "timestamp": "2026-12-07T19:57:56.627842+00:00",
@@ -202,6 +274,26 @@
       "timestamp": "2026-12-11T23:58:34.356280+00:00",
       "change": "sources added",
       "detail": "Daily Excelsior"
+    },
+    {
+      "timestamp": "2026-12-21T16:00:20.558043+00:00",
+      "change": "sources added",
+      "detail": "The Hindu BusinessLine Markets, The Times of India"
+    },
+    {
+      "timestamp": "2026-12-21T16:00:20.558061+00:00",
+      "change": "impact raised",
+      "detail": "RAVEL 5 -> 7"
+    },
+    {
+      "timestamp": "2026-12-21T16:00:20.558068+00:00",
+      "change": "stock added",
+      "detail": "TMB (SECTOR)"
+    },
+    {
+      "timestamp": "2026-12-21T16:00:20.558072+00:00",
+      "change": "impact raised",
+      "detail": "SUPRIYA 5 -> 7"
     }
   ],
   "price_reaction": {}

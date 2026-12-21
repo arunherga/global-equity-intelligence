@@ -120,6 +120,44 @@
       ],
       "why_it_matters": "This reaches the company indirectly via its commodity exposure to diesel prices. The parts of the business most likely touched are input cost. Classified as other.",
       "ai_analysis": null
+    },
+    "MSTCLTD": {
+      "ticker": "MSTCLTD",
+      "relationship": "INDIRECT",
+      "impact_score": 0,
+      "impact_band": "NOISE",
+      "direction": "UNCERTAIN",
+      "confidence": 0.3,
+      "business_impacts": [
+        "PRICING"
+      ],
+      "time_horizon": "UNKNOWN",
+      "exposures": [
+        {
+          "exposure_type": "COMMODITY",
+          "term": "steel prices",
+          "relationship": "INDIRECT",
+          "weight": 2.5,
+          "detail": "throughput commodity; in headline"
+        }
+      ],
+      "score_reasons": [
+        "+2 Indirect but real exposure",
+        "-2 Single unverified source"
+      ],
+      "direction_reasons": [
+        "No clear directional signal in the available text"
+      ],
+      "confidence_reasons": [
+        "best source quality 3/10",
+        "indirect relationship",
+        "no quantified financial implication"
+      ],
+      "watch_next": [
+        "steel prices over the next few weeks"
+      ],
+      "why_it_matters": "This reaches the company indirectly via its commodity exposure to steel prices. The parts of the business most likely touched are pricing. Classified as other.",
+      "ai_analysis": null
     }
   },
   "sources": [
@@ -182,16 +220,26 @@
       "published": "2026-12-20T07:22:23+00:00",
       "is_official": false,
       "quality": 3
+    },
+    {
+      "title": "Cement and Steel Prices in Pakistan Today – December 21, 2026",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPRVY2b2xTdmJMSjV6Wk03Q3ZzWWdCSGc2SGpmMnotNnhfSXRvdThpSVFDLXhkbFo3bmpQXzEtVWJKM1FIWE1XVkY5TFoyS2ZKVUJfVUxid19WQ2xKcF9KVmZkLTJ2cm9tWjd4dXc2UW5LRVhlY3Z1Y3RUSDZ1QXBqdTJBakh1YzUzWTM0OHdKVGxMLXdvcTRKRnd30gGfAUFVX3lxTFBndFJUX3VGVUxyMmQyTkVVcjM1X1U1bVBkMmMtZEpMUjdmQkIxZVQ0T0JrZktVYVhwVGVOTWk0bzJyWWdqaFZpUHFla1hVY0xmdnBVMEVqUGRxd3lvUWFqRHBtZUhBN3B4dnZQa3dmdmM3VDVtMXFLOTBlMzBndm14aE5sZ3pCT1JmTmNadXJFR3Bocnk2VHQ0TnVJRnN1UQ",
+      "source_name": "Daily Ausaf",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-21T06:21:11+00:00",
+      "is_official": false,
+      "quality": 3
     }
   ],
-  "article_count": 6,
+  "article_count": 7,
   "source_count": 1,
   "primary_source": "DT Next",
   "cluster_key": "ASHOKA+COALINDIA+JKIPL|OTHER|diesel-price-puram-sri-today-vijaya",
   "is_international": false,
   "tags": [],
   "first_seen": "2026-12-19T12:34:53.266065+00:00",
-  "last_updated": "2026-12-20T12:42:44.108118+00:00",
+  "last_updated": "2026-12-21T16:01:47.722572+00:00",
   "event_history": [
     {
       "timestamp": "2026-12-19T12:34:53.266159+00:00",
@@ -202,6 +250,16 @@
       "timestamp": "2026-12-20T12:42:44.108101+00:00",
       "change": "sources added",
       "detail": "DT Next, NDTV, The Hans India"
+    },
+    {
+      "timestamp": "2026-12-21T16:01:47.722550+00:00",
+      "change": "sources added",
+      "detail": "Daily Ausaf"
+    },
+    {
+      "timestamp": "2026-12-21T16:01:47.722565+00:00",
+      "change": "stock added",
+      "detail": "MSTCLTD (INDIRECT)"
     }
   ],
   "price_reaction": {}

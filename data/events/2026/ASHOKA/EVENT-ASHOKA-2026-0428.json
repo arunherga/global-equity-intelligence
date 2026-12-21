@@ -9,38 +9,35 @@
   "stocks": {
     "ASHOKA": {
       "ticker": "ASHOKA",
-      "relationship": "INDIRECT_STRONG",
-      "impact_score": 6,
-      "impact_band": "RELEVANT",
-      "direction": "NEGATIVE",
-      "confidence": 0.46,
+      "relationship": "SECTOR",
+      "impact_score": 0,
+      "impact_band": "NOISE",
+      "direction": "NEUTRAL",
+      "confidence": 0.49,
       "business_impacts": [
         "REVENUE",
-        "CAPACITY",
-        "COMPETITION"
+        "CAPACITY"
       ],
       "time_horizon": "MEDIUM_TERM",
       "exposures": [
         {
-          "exposure_type": "COMPETITOR",
-          "term": "Kalpataru Projects",
-          "relationship": "INDIRECT",
-          "weight": 2.5,
-          "detail": "in headline"
+          "exposure_type": "PRODUCT",
+          "term": "power transmission and distribution",
+          "relationship": "SECTOR",
+          "weight": 1.2,
+          "detail": ""
         }
       ],
       "score_reasons": [
-        "+3 Close, specific exposure to this company",
-        "+2 Order activity at a related company",
-        "+3 Strategically important competitor development",
-        "-2 Single unverified source"
+        "+1 Industry-level relevance",
+        "-1 Single source, unconfirmed"
       ],
       "direction_reasons": [
-        "a competitor (Kalpataru Projects) is doing well"
+        "No company-specific directional signal"
       ],
       "confidence_reasons": [
-        "best source quality 3/10",
-        "indirect strong relationship",
+        "best source quality 6/10",
+        "sector relationship",
         "financial implication is quantified"
       ],
       "watch_next": [
@@ -49,7 +46,7 @@
         "realised margin on the order",
         "whether extra capacity is needed"
       ],
-      "why_it_matters": "This reaches the company through a close, specific exposure via its competitor exposure to Kalpataru Projects. The parts of the business most likely touched are revenue, capacity, competition. Classified as order win.",
+      "why_it_matters": "This is industry-level news rather than company news via its product exposure to power transmission and distribution. The parts of the business most likely touched are revenue, capacity. Classified as order win.",
       "ai_analysis": null
     }
   },
@@ -63,21 +60,41 @@
       "published": "2026-12-16T18:30:00+00:00",
       "is_official": false,
       "quality": 3
+    },
+    {
+      "title": "Skipper Bags ₹15.2 Billion Orders for Transmission and Distribution Projects",
+      "url": "https://www.mercomindia.com/skipper-bags-₹15-2-billion-orders-for-transmission-and-distribution-projects",
+      "source_name": "Mercom India",
+      "source_domain": "mercomindia.com",
+      "source_type": "specialized_trade_publication",
+      "published": "2026-12-21T19:37:36+00:00",
+      "is_official": false,
+      "quality": 6
     }
   ],
-  "article_count": 1,
-  "source_count": 1,
+  "article_count": 2,
+  "source_count": 2,
   "primary_source": "PropNewsTime",
   "cluster_key": "ASHOKA|ORDER_WIN|534-inr-kalpataru-order-projects-win",
   "is_international": false,
   "tags": [],
   "first_seen": "2026-12-17T18:35:48.240937+00:00",
-  "last_updated": "2026-12-17T18:35:48.241034+00:00",
+  "last_updated": "2026-12-21T16:00:41.964819+00:00",
   "event_history": [
     {
       "timestamp": "2026-12-17T18:35:48.241024+00:00",
       "change": "created",
       "detail": "1 source(s) from 1 domain(s)"
+    },
+    {
+      "timestamp": "2026-12-21T16:00:41.964791+00:00",
+      "change": "sources added",
+      "detail": "Mercom India"
+    },
+    {
+      "timestamp": "2026-12-21T16:00:41.964812+00:00",
+      "change": "direction changed",
+      "detail": "ASHOKA NEGATIVE -> NEUTRAL"
     }
   ],
   "price_reaction": {}
