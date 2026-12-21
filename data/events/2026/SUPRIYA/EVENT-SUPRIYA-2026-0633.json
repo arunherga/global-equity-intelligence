@@ -9,46 +9,47 @@
   "stocks": {
     "SUPRIYA": {
       "ticker": "SUPRIYA",
-      "relationship": "SECTOR",
+      "relationship": "INDIRECT",
       "impact_score": 0,
       "impact_band": "NOISE",
-      "direction": "NEUTRAL",
-      "confidence": 0.18,
+      "direction": "UNCERTAIN",
+      "confidence": 0.2,
       "business_impacts": [
         "REVENUE",
-        "DEMAND"
+        "DEMAND",
+        "INPUT_COST"
       ],
       "time_horizon": "MEDIUM_TERM",
       "exposures": [
         {
-          "exposure_type": "PRODUCT",
-          "term": "active pharmaceutical ingredients",
-          "relationship": "SECTOR",
-          "weight": 1.7,
-          "detail": "in headline"
+          "exposure_type": "COMMODITY",
+          "term": "solvents",
+          "relationship": "INDIRECT",
+          "weight": 3.0,
+          "detail": "input commodity; in headline"
         }
       ],
       "score_reasons": [
-        "+1 Industry-level relevance",
+        "+2 Indirect but real exposure",
         "+2 Earnings or guidance at a related company",
-        "-3 Passing mention without a quantified development",
         "-4 Opinion, preview or stock-tip piece",
         "-2 Single unverified source"
       ],
       "direction_reasons": [
-        "No company-specific directional signal"
+        "No clear directional signal in the available text"
       ],
       "confidence_reasons": [
         "best source quality 3/10",
-        "sector relationship",
+        "indirect relationship",
         "no quantified financial implication",
         "opinion piece"
       ],
       "watch_next": [
         "assumptions behind the guidance",
-        "execution track record"
+        "execution track record",
+        "solvents over the next few weeks"
       ],
-      "why_it_matters": "This is industry-level news rather than company news via its product exposure to active pharmaceutical ingredients. The parts of the business most likely touched are revenue, demand. Classified as guidance.",
+      "why_it_matters": "This reaches the company indirectly via its commodity exposure to solvents. The parts of the business most likely touched are revenue, demand, input cost. Classified as guidance.",
       "ai_analysis": null
     }
   },
@@ -92,16 +93,26 @@
       "published": "2026-12-18T20:46:11+00:00",
       "is_official": false,
       "quality": 3
+    },
+    {
+      "title": "World Solvent-Based Corrosion Preventives - Market Analysis, Forecast, Size, Trends and Insights",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPcEt0Qy1WMWRaSEptcDB5a1hpYmROeDJaWWJDVzdEOFRZdzVuaXlTckpZNXJPYzBJbU1kcUJ1YXl5djR5YmRWblFYM1RxN2ZyZGJZbFNCNllZb0l5TVoxVnRWdHZ0elJjWFk1U1FtNHJHY2tTVXJkTlA2c1NzOHJ0ajFkY040WXQ4ZHFrd20xV3JuSzRkLW9TQktnWEVTTkRLNk1qSUVjaHdKeGYzX2hQLW1JZ2ZpaTlGSEg4OHlsNnBLdzF2UzRCTQ",
+      "source_name": "IndexBox",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-21T18:07:15+00:00",
+      "is_official": false,
+      "quality": 3
     }
   ],
-  "article_count": 4,
+  "article_count": 5,
   "source_count": 1,
   "primary_source": "IndexBox",
   "cluster_key": "SUPRIYA|GUIDANCE|analysis-forecast-market-neoteric-solvents-world",
   "is_international": false,
   "tags": [],
   "first_seen": "2026-12-17T18:37:02.903059+00:00",
-  "last_updated": "2026-12-19T12:50:56.027456+00:00",
+  "last_updated": "2026-12-21T21:53:09.408511+00:00",
   "event_history": [
     {
       "timestamp": "2026-12-17T18:37:02.903136+00:00",
@@ -122,6 +133,16 @@
       "timestamp": "2026-12-19T12:50:56.027450+00:00",
       "change": "direction changed",
       "detail": "SUPRIYA UNCERTAIN -> NEUTRAL"
+    },
+    {
+      "timestamp": "2026-12-21T21:53:09.408484+00:00",
+      "change": "sources added",
+      "detail": "IndexBox"
+    },
+    {
+      "timestamp": "2026-12-21T21:53:09.408504+00:00",
+      "change": "direction changed",
+      "detail": "SUPRIYA NEUTRAL -> UNCERTAIN"
     }
   ],
   "price_reaction": {}
