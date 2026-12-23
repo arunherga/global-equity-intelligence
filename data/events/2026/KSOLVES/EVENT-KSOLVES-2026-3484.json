@@ -9,47 +9,40 @@
   "stocks": {
     "KSOLVES": {
       "ticker": "KSOLVES",
-      "relationship": "INDIRECT",
+      "relationship": "SECTOR",
       "impact_score": 0,
       "impact_band": "NOISE",
-      "direction": "UNCERTAIN",
-      "confidence": 0.3,
-      "business_impacts": [
-        "SUPPLY"
-      ],
+      "direction": "NEUTRAL",
+      "confidence": 0.29,
+      "business_impacts": [],
       "time_horizon": "UNKNOWN",
       "exposures": [
         {
-          "exposure_type": "SUPPLIER",
-          "term": "Salesforce",
-          "relationship": "INDIRECT",
-          "weight": 2.5,
-          "detail": "in headline"
-        },
-        {
-          "exposure_type": "TECHNOLOGY",
-          "term": "Salesforce",
+          "exposure_type": "PRODUCT",
+          "term": "AI agents",
           "relationship": "SECTOR",
-          "weight": 0.9,
+          "weight": 1.7,
           "detail": "in headline"
         }
       ],
       "score_reasons": [
-        "+2 Indirect but real exposure",
+        "+1 Industry-level relevance",
+        "-4 Opinion, preview or stock-tip piece",
         "-2 Single unverified source"
       ],
       "direction_reasons": [
-        "No clear directional signal in the available text"
+        "No company-specific directional signal"
       ],
       "confidence_reasons": [
         "best source quality 3/10",
-        "indirect relationship",
-        "no quantified financial implication"
+        "sector relationship",
+        "financial implication is quantified",
+        "opinion piece"
       ],
       "watch_next": [
-        "supply terms from Salesforce"
+        "confirmation from an official or company source"
       ],
-      "why_it_matters": "This reaches the company indirectly via its supplier, technology exposure to Salesforce, and Salesforce. The parts of the business most likely touched are supply. Classified as other.",
+      "why_it_matters": "This is industry-level news rather than company news via its product exposure to AI agents. Classified as other.",
       "ai_analysis": null
     }
   },
@@ -63,21 +56,41 @@
       "published": "2026-12-03T04:33:24+00:00",
       "is_official": false,
       "quality": 3
+    },
+    {
+      "title": "Institute Analysis Finds Checking AI Agents' Work Can Cost $1.4 Million a Year for Every 100 Employees",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxORHJsUDZXVDhPU2hBNkZwc3NSMG93VFhLZWZ0T3NKbFpiNjB5SkhyVU9jWmtyVFRKdXpTcXpGTk5IQS1TWXJ1dHhoMi1xaXVLQjN1c3lBWnhkLUhDelJBVGE2SUttV0s5QTlKQl9hWk9BM0hjVFJGblBjRy1TREFUSXNhYjZfd2xPT1U1TV9DNmZ4elgzMHlNc29zNk1GNVVjNXlubjhiSWlpc1lhMEhZWklFQmJlaEY2cVJ3U0xPYXl0SmtpSTNDNzRuVEhpTGF3ajlGRzJ5cGFaOWdqVDBRMnJRSTY",
+      "source_name": "Detroit Free Press",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-22T14:03:24+00:00",
+      "is_official": false,
+      "quality": 3
     }
   ],
-  "article_count": 1,
+  "article_count": 2,
   "source_count": 1,
   "primary_source": "Salesforce",
   "cluster_key": "KSOLVES|OTHER|agents-cost-salesforce-work",
   "is_international": false,
   "tags": [],
   "first_seen": "2026-12-03T07:56:04.098138+00:00",
-  "last_updated": "2026-12-03T07:56:04.098219+00:00",
+  "last_updated": "2026-12-23T14:23:41.618016+00:00",
   "event_history": [
     {
       "timestamp": "2026-12-03T07:56:04.098208+00:00",
       "change": "created",
       "detail": "1 source(s) from 1 domain(s)"
+    },
+    {
+      "timestamp": "2026-12-23T14:23:41.617990+00:00",
+      "change": "sources added",
+      "detail": "Detroit Free Press"
+    },
+    {
+      "timestamp": "2026-12-23T14:23:41.618011+00:00",
+      "change": "direction changed",
+      "detail": "KSOLVES UNCERTAIN -> NEUTRAL"
     }
   ],
   "price_reaction": {}

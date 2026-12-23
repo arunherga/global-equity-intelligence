@@ -11,14 +11,13 @@
     "MSTCLTD": {
       "ticker": "MSTCLTD",
       "relationship": "INDIRECT_STRONG",
-      "impact_score": 3,
-      "impact_band": "LOW",
-      "direction": "POSITIVE",
-      "confidence": 0.46,
+      "impact_score": 1,
+      "impact_band": "NOISE",
+      "direction": "UNCERTAIN",
+      "confidence": 0.35,
       "business_impacts": [
         "REVENUE",
         "MARGIN",
-        "CASH_FLOW",
         "CUSTOMERS"
       ],
       "time_horizon": "IMMEDIATE",
@@ -41,15 +40,16 @@
       "score_reasons": [
         "+3 Close, specific exposure to this company",
         "+2 Earnings or guidance at a related company",
+        "-2 Scheduled disclosure with no surprise",
         "-2 Single unverified source"
       ],
       "direction_reasons": [
-        "a customer's business is strengthening"
+        "No clear directional signal in the available text"
       ],
       "confidence_reasons": [
         "best source quality 3/10",
         "indirect strong relationship",
-        "financial implication is quantified"
+        "no quantified financial implication"
       ],
       "watch_next": [
         "margin trend versus the previous quarter",
@@ -57,20 +57,19 @@
         "order book or loan book disclosure",
         "any guidance change"
       ],
-      "why_it_matters": "This reaches the company through a close, specific exposure via its customer, geography exposure to Coal India, and India. The parts of the business most likely touched are revenue, margin, cash flow. Classified as earnings.",
+      "why_it_matters": "This reaches the company through a close, specific exposure via its customer, geography exposure to Coal India, and India. The parts of the business most likely touched are revenue, margin, customers. Classified as earnings.",
       "ai_analysis": null
     },
     "COALINDIA": {
       "ticker": "COALINDIA",
       "relationship": "DIRECT",
-      "impact_score": 10,
-      "impact_band": "HIGH",
-      "direction": "POSITIVE",
-      "confidence": 0.51,
+      "impact_score": 6,
+      "impact_band": "RELEVANT",
+      "direction": "UNCERTAIN",
+      "confidence": 0.4,
       "business_impacts": [
         "REVENUE",
-        "MARGIN",
-        "CASH_FLOW"
+        "MARGIN"
       ],
       "time_horizon": "IMMEDIATE",
       "exposures": [
@@ -84,18 +83,18 @@
       ],
       "score_reasons": [
         "+5 Direct company event",
-        "+5 Earnings or guidance with a surprise",
+        "+3 Earnings or guidance",
         "+2 Company appears in the headline",
+        "-2 Scheduled disclosure with no surprise",
         "-2 Single unverified source"
       ],
       "direction_reasons": [
-        "DIVIDEND is favourable for the company",
-        "reported results moving up"
+        "No clear directional signal in the available text"
       ],
       "confidence_reasons": [
         "best source quality 3/10",
         "direct relationship",
-        "financial implication is quantified"
+        "no quantified financial implication"
       ],
       "watch_next": [
         "margin trend versus the previous quarter",
@@ -103,7 +102,7 @@
         "order book or loan book disclosure",
         "any guidance change"
       ],
-      "why_it_matters": "This is news about the company itself. The parts of the business most likely touched are revenue, margin, cash flow. Classified as earnings.",
+      "why_it_matters": "This is news about the company itself. The parts of the business most likely touched are revenue, margin. Classified as earnings.",
       "ai_analysis": null
     }
   },
@@ -117,21 +116,46 @@
       "published": "2026-12-21T14:18:18+00:00",
       "is_official": false,
       "quality": 3
+    },
+    {
+      "title": "Coal India Q3 Results Awaited: ₹15.75 Declared This Year",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOcDJ5cF9Kd0toM2RxZlZibW5uNTdicjFGNmhYT1lTVTZQYTF3RE1ZNVpTdWZLcG9nRE9WOGFiYVh4dFMzVklzM1U0dDhVcllkVkJEaTYzSnNDQnpnS2ZZLW1HZEFkS1Y5Rnl2YS1WZm1KdS1NMnNPdnIyTU5oQktmTU5WRU1sRXVNXzdjYnFfajNBOVZMdEtuZFNtWWg",
+      "source_name": "PSU Connect",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-23T09:59:00+00:00",
+      "is_official": false,
+      "quality": 3
     }
   ],
-  "article_count": 1,
+  "article_count": 2,
   "source_count": 1,
   "primary_source": "APAC Media",
   "cluster_key": "COALINDIA+MSTCLTD|DIVIDEND+EARNINGS|coal-india-net-profit-results-rise",
   "is_international": false,
   "tags": [],
   "first_seen": "2026-12-21T15:56:36.193698+00:00",
-  "last_updated": "2026-12-21T15:56:36.193811+00:00",
+  "last_updated": "2026-12-23T14:25:44.726282+00:00",
   "event_history": [
     {
       "timestamp": "2026-12-21T15:56:36.193801+00:00",
       "change": "created",
       "detail": "1 source(s) from 1 domain(s)"
+    },
+    {
+      "timestamp": "2026-12-23T14:25:44.726251+00:00",
+      "change": "sources added",
+      "detail": "PSU Connect"
+    },
+    {
+      "timestamp": "2026-12-23T14:25:44.726272+00:00",
+      "change": "direction changed",
+      "detail": "MSTCLTD POSITIVE -> UNCERTAIN"
+    },
+    {
+      "timestamp": "2026-12-23T14:25:44.726278+00:00",
+      "change": "direction changed",
+      "detail": "COALINDIA POSITIVE -> UNCERTAIN"
     }
   ],
   "price_reaction": {}

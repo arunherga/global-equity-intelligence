@@ -9,30 +9,14 @@
   "stocks": {
     "TMB": {
       "ticker": "TMB",
-      "relationship": "INDIRECT_STRONG",
-      "impact_score": 1,
+      "relationship": "SECTOR",
+      "impact_score": 0,
       "impact_band": "NOISE",
-      "direction": "UNCERTAIN",
-      "confidence": 0.35,
-      "business_impacts": [
-        "COMPETITION"
-      ],
+      "direction": "NEUTRAL",
+      "confidence": 0.39,
+      "business_impacts": [],
       "time_horizon": "UNKNOWN",
       "exposures": [
-        {
-          "exposure_type": "COMPETITOR",
-          "term": "Indian Bank",
-          "relationship": "INDIRECT",
-          "weight": 2.5,
-          "detail": "in headline"
-        },
-        {
-          "exposure_type": "COMPETITOR",
-          "term": "South Indian Bank",
-          "relationship": "INDIRECT",
-          "weight": 2.5,
-          "detail": "in headline"
-        },
         {
           "exposure_type": "INDUSTRY",
           "term": "deposit rates",
@@ -49,22 +33,21 @@
         }
       ],
       "score_reasons": [
-        "+3 Close, specific exposure to this company",
+        "+1 Industry-level relevance",
         "-2 Single unverified source"
       ],
       "direction_reasons": [
-        "No clear directional signal in the available text"
+        "No company-specific directional signal"
       ],
       "confidence_reasons": [
         "best source quality 3/10",
-        "indirect strong relationship",
-        "no quantified financial implication"
+        "sector relationship",
+        "financial implication is quantified"
       ],
       "watch_next": [
-        "Indian Bank's follow-up announcements",
-        "South Indian Bank's follow-up announcements"
+        "confirmation from an official or company source"
       ],
-      "why_it_matters": "This reaches the company through a close, specific exposure via its competitor exposure to Indian Bank, and South Indian Bank. The parts of the business most likely touched are competition. Classified as other.",
+      "why_it_matters": "This is industry-level news rather than company news via its industry, product exposure to deposit rates, and deposits. Classified as other.",
       "ai_analysis": null
     },
     "HDFCBANK": {
@@ -136,16 +119,26 @@
       "published": "2026-12-11T08:39:32+00:00",
       "is_official": false,
       "quality": 3
+    },
+    {
+      "title": "Good news for savers as SFBs hike deposit rates by up to 8.25%",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNd2M0eDJfbjNoR1BoR3g3NGdZTTBtUGJKSFgyakNfOTQ3T2wxVDcxaUtZN3JmVFR3Nzg0S19hczJOc0NEWTNDS3oxUlJfV190WlR4RUJHUkhOY1IwWTBFZTl2WGw5V3gtZVBqTWxIX1ZxRWk4WWpWOG9DVF9CS3ZINGg0eHhtYmV1WWlDQUFvc3hnQkFoeHRkQVFCR05NQi15aGJNaUdjN0Nwd1RWY2dGYkgxNnHSAcIBQVVfeXFMTjJQUjMtZkhKYnZwaUFQTm0zanlZMzZvXzIyMEZyb1NjcFdWRjRmdWo5NGllRkM2a1lUbnlYWFFHYUtKek5kTVYyQVdBMUxkNUFCMjFRdUlXVXNpc1JVOGR2N1FqdWVNSFo0RjFpM1VTTk81emRqNmV2cV9Ja2VpcmU3eXhiSTVSZmlabUV0YUpObjlNOHlpam40d1daekFWcWZWY21Hdi1wdmctS2hkWlhyNUxwdUxrMGI5WnNRa3A5U0E",
+      "source_name": "The New Indian Express",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-23T04:29:19+00:00",
+      "is_official": false,
+      "quality": 3
     }
   ],
-  "article_count": 3,
+  "article_count": 4,
   "source_count": 1,
   "primary_source": "The Economic Times",
   "cluster_key": "TMB|OTHER|federal-funds-india-race-savers-south",
   "is_international": false,
   "tags": [],
   "first_seen": "2026-12-10T23:16:14.483679+00:00",
-  "last_updated": "2026-12-12T00:43:36.322461+00:00",
+  "last_updated": "2026-12-23T14:24:58.208938+00:00",
   "event_history": [
     {
       "timestamp": "2026-12-10T23:16:14.483757+00:00",
@@ -166,6 +159,16 @@
       "timestamp": "2026-12-12T00:43:36.322446+00:00",
       "change": "sources added",
       "detail": "NewsBytes"
+    },
+    {
+      "timestamp": "2026-12-23T14:24:58.208911+00:00",
+      "change": "sources added",
+      "detail": "The New Indian Express"
+    },
+    {
+      "timestamp": "2026-12-23T14:24:58.208933+00:00",
+      "change": "direction changed",
+      "detail": "TMB UNCERTAIN -> NEUTRAL"
     }
   ],
   "price_reaction": {}

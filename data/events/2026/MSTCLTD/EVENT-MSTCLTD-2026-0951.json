@@ -4,20 +4,24 @@
   "summary": "SMM Stainless Steel Scrap Flash | Egypt raises stainless steel scrap export fee and extends measure for another year Shanghai Metals Market",
   "event_date": "2026-12-18",
   "event_types": [
-    "OTHER"
+    "OTHER",
+    "EXPORT_RESTRICTION",
+    "REGULATORY"
   ],
   "stocks": {
     "MSTCLTD": {
       "ticker": "MSTCLTD",
       "relationship": "INDIRECT",
-      "impact_score": 2,
-      "impact_band": "NOISE",
+      "impact_score": 8,
+      "impact_band": "HIGH",
       "direction": "UNCERTAIN",
       "confidence": 0.3,
       "business_impacts": [
+        "EXPORTS",
+        "REGULATION",
         "PRICING"
       ],
-      "time_horizon": "UNKNOWN",
+      "time_horizon": "MEDIUM_TERM",
       "exposures": [
         {
           "exposure_type": "COMMODITY",
@@ -29,6 +33,8 @@
       ],
       "score_reasons": [
         "+2 Indirect but real exposure",
+        "+2 Regulatory or legal action",
+        "+4 Material international trade or tariff policy",
         "+2 International market development",
         "-2 Single unverified source"
       ],
@@ -41,9 +47,12 @@
         "no quantified financial implication"
       ],
       "watch_next": [
-        "steel scrap over the next few weeks"
+        "formal order or circular text",
+        "compliance deadline",
+        "company response or clarification",
+        "precedent for peers"
       ],
-      "why_it_matters": "This reaches the company indirectly via its commodity exposure to steel scrap. The parts of the business most likely touched are pricing. Classified as other.",
+      "why_it_matters": "This reaches the company indirectly via its commodity exposure to steel scrap. The parts of the business most likely touched are exports, regulation, pricing. Classified as export restriction.",
       "ai_analysis": null
     }
   },
@@ -57,21 +66,46 @@
       "published": "2026-12-18T08:29:00+00:00",
       "is_official": false,
       "quality": 3
+    },
+    {
+      "title": "Egypt raises stainless steel scrap export duty, extends it for another year",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQaENmcVlFbTEtdkhKRE40VVNRbmVPMjdDY3hRWlc0cE94SHB0TzJiU3BUa1ZFLTZlLWo3ajBWc0VpSWxqZjhZTUwtTE9McHAtcnh3anFCNndCcE00d2JhbW5GbDFyTmJnTVN4QWpNWjVheDFHTFVpYXV2U2ZpaWV5a2lkRE12aHJDeDlHYnRZNEtCZ0stUmtVUVc0MkVoaXBQVmJKTGlJa2NDRHhVV0hjNVlYMXZNb2NubVlQRG0weDhCNF9fZ0pWT3dCbS0wQ1ZVekE",
+      "source_name": "SteelOrbis",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-23T07:38:33+00:00",
+      "is_official": false,
+      "quality": 3
     }
   ],
-  "article_count": 1,
+  "article_count": 2,
   "source_count": 1,
   "primary_source": "Shanghai Metals Market",
   "cluster_key": "MSTCLTD|OTHER|egypt-flash-scrap-smm-stainless-steel",
   "is_international": true,
   "tags": [],
   "first_seen": "2026-12-18T13:10:28.341113+00:00",
-  "last_updated": "2026-12-18T13:10:28.341197+00:00",
+  "last_updated": "2026-12-23T14:25:24.254030+00:00",
   "event_history": [
     {
       "timestamp": "2026-12-18T13:10:28.341188+00:00",
       "change": "created",
       "detail": "1 source(s) from 1 domain(s)"
+    },
+    {
+      "timestamp": "2026-12-23T14:25:24.254002+00:00",
+      "change": "sources added",
+      "detail": "SteelOrbis"
+    },
+    {
+      "timestamp": "2026-12-23T14:25:24.254019+00:00",
+      "change": "categories added",
+      "detail": "EXPORT_RESTRICTION, REGULATORY"
+    },
+    {
+      "timestamp": "2026-12-23T14:25:24.254026+00:00",
+      "change": "impact raised",
+      "detail": "MSTCLTD 2 -> 8"
     }
   ],
   "price_reaction": {}

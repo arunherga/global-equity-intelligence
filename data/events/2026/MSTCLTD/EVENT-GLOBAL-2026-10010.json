@@ -11,7 +11,7 @@
     "MSTCLTD": {
       "ticker": "MSTCLTD",
       "relationship": "INDIRECT",
-      "impact_score": 8,
+      "impact_score": 10,
       "impact_band": "HIGH",
       "direction": "UNCERTAIN",
       "confidence": 0.41,
@@ -28,19 +28,13 @@
           "relationship": "INDIRECT",
           "weight": 2.5,
           "detail": "throughput commodity; in headline"
-        },
-        {
-          "exposure_type": "INDUSTRY",
-          "term": "circular economy",
-          "relationship": "SECTOR",
-          "weight": 2.0,
-          "detail": "in headline"
         }
       ],
       "score_reasons": [
         "+2 Indirect but real exposure",
         "+4 Regulatory or legal action",
         "+4 Material international trade or tariff policy",
+        "+2 International market development",
         "-2 Single unverified source"
       ],
       "direction_reasons": [
@@ -57,13 +51,31 @@
         "company response or clarification",
         "precedent for peers"
       ],
-      "why_it_matters": "This reaches the company indirectly via its commodity, industry exposure to aluminium scrap, and circular economy. The parts of the business most likely touched are exports, regulation, pricing. Classified as export restriction.",
-      "ai_analysis": null
+      "why_it_matters": "This reaches the company indirectly via its commodity exposure to aluminium scrap. The parts of the business most likely touched are exports, regulation, pricing. Classified as export restriction.",
+      "ai_analysis": {
+        "provider": "gemini",
+        "model": "gemini-3.5-flash",
+        "revenue_effect": "Unclear to potentially positive. MSTC earns commission and service fees based on the Gross Transaction Value (GTV) and volume of scrap e-auctions. A 15% EU export duty could restrict global supply, driving up domestic Indian scrap prices. Higher prices per ton would increase auction realization values, potentially lifting MSTC's revenue if auction volumes remain steady.",
+        "margin_effect": "Unclear. As a marketplace platform and fee-for-service provider, MSTC's fee margins are largely insulated from direct commodity input costs, though higher realization values could provide modest positive operating leverage.",
+        "cost_effect": "Direct operating costs for MSTC are expected to be unaffected, as the company operates predominantly as an e-commerce auction platform rather than a capital-intensive physical buyer of scrap.",
+        "competitive_effect": "Neutral to slightly positive. Tighter international scrap supply could compel Indian secondary aluminium smelters to rely more heavily on domestic scrap procurement, reinforcing MSTC's position as the leading domestic platform for public sector and corporate scrap auctions.",
+        "regulatory_effect": "No direct regulatory compliance burden on MSTC, as the export duty is imposed by the EU. However, it may prompt Indian trade bodies to review domestic scrap import rules or recycling norms.",
+        "short_term": "Over the next 0-3 months, market anticipation of the duty could drive front-loaded scrap imports and price volatility, leading to temporary surges in auction activity and price realizations on MSTC's platform.",
+        "medium_long_term": "Over 3 months to several years, sustained EU export restrictions could permanently tighten global scrap markets, encouraging domestic scrap recovery in India and expanding business for MSTC's e-auctions and auto-shredding joint venture (CERO).",
+        "second_order_effects": "Higher global scrap prices could squeeze margins for Indian secondary aluminium producers, potentially impacting their solvency or bidding capacity in MSTC auctions if finished metal prices do not rise proportionally.",
+        "key_uncertainty": "Whether the EU officially enacts the proposed 15% duty without product exemptions, and whether Indian buyers can easily substitute EU scrap with supplies from the US or Middle East.",
+        "monitor_next": [
+          "Official EU legislative timeline and final rate determination for the aluminium scrap export duty",
+          "Trends in domestic aluminium scrap auction prices and GTV on MSTC's platform",
+          "Scrap import volume data into India from non-EU countries",
+          "Throughput and growth metrics of MSTC's vehicle shredding joint venture (CERO)"
+        ]
+      }
     },
     "WAAREEENER": {
       "ticker": "WAAREEENER",
       "relationship": "INDIRECT",
-      "impact_score": 8,
+      "impact_score": 10,
       "impact_band": "HIGH",
       "direction": "UNCERTAIN",
       "confidence": 0.41,
@@ -86,6 +98,7 @@
         "+2 Indirect but real exposure",
         "+4 Regulatory or legal action",
         "+4 Material international trade or tariff policy",
+        "+2 International market development",
         "-2 Single unverified source"
       ],
       "direction_reasons": [
@@ -103,7 +116,25 @@
         "precedent for peers"
       ],
       "why_it_matters": "This reaches the company indirectly via its commodity exposure to aluminium. The parts of the business most likely touched are exports, regulation, input cost. Classified as export restriction.",
-      "ai_analysis": null
+      "ai_analysis": {
+        "provider": "gemini",
+        "model": "gemini-3.5-flash",
+        "revenue_effect": "Unclear. Revenues could marginally increase if module average selling prices (ASPs) are raised to pass on higher raw material costs, or remain flat if pricing power is constrained by fixed power purchase agreements.",
+        "margin_effect": "Potentially negative. Gross margins could face compression if rising raw material costs for aluminium frames cannot be fully or immediately passed through to solar project developers.",
+        "cost_effect": "Input costs for solar PV module frames—which represent a notable portion of module bill of materials—could increase due to tighter global scrap supply driving up primary and secondary aluminium prices outside the EU.",
+        "competitive_effect": "Broadly neutral relative to domestic Indian peers who face identical input cost pressures, but EU-based solar manufacturers could gain a slight regional input cost advantage due to lower domestic scrap prices within Europe.",
+        "regulatory_effect": "Direct compliance impact on Waaree is non-existent as the duty applies to EU exporters, but it reflects growing global trade interventions in scrap and critical raw materials.",
+        "short_term": "Minimal immediate impact during initial proposal phase, but market speculation could drive early price increases for secondary aluminium and frames ahead of the Jan/Feb implementation.",
+        "medium_long_term": "Sustained tightness in global aluminium scrap supply could elevate structural framing costs, encouraging manufacturers to explore domestic scrap sourcing or alternative frame materials like galvanised steel.",
+        "second_order_effects": "Increased R&D and adoption of alternative module frame materials (e.g., composite or steel frames) and potentially higher demand for Indian domestic scrap metal recycling.",
+        "key_uncertainty": "The degree to which the EU scrap export restriction actually tightens non-EU scrap availability and translates into price increases for finished aluminium frames in India.",
+        "monitor_next": [
+          "Final policy text and official implementation date of the EU 15% scrap export duty",
+          "Benchmark LME primary aluminium and regional scrap price movements",
+          "Prices of aluminium solar frames in the Indian domestic market",
+          "Waaree Energies' quarterly gross margin trends and raw material cost commentary"
+        ]
+      }
     }
   },
   "sources": [
@@ -126,16 +157,26 @@
       "published": "2026-12-11T09:52:49+00:00",
       "is_official": false,
       "quality": 3
+    },
+    {
+      "title": "EU is expected to propose a 15% export duty on aluminium scrap, set to return in January or February, Politico reports citing industry sources",
+      "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNcTVMUW1DU0JzLUk0Q2xFTWRyY2Z3LWZ6SU4zOHBhQ1JCTWp2V2E1aUFMMkw3b1M1Si0yMFEydzgtNHdCQUhuTS01UTh5YVRhdU9TS2x5aTRxWE93VUZCUm9zeTNSR1dWMS1Tei1LUHBrM0dzYl9rX1hzemppUk16TmFfek02M1MtWktmVGNSRW82WkhRbl9pQmdwWVcyLUdkazk5MXhaM0ZhRkh3cVl3UFJLdDllM1dUQ09veG0zeVlzSl9ta1JXN2d2ZG0yVUxlczBoNWE3YzRBblpka2RfY1RrNk5NajZuZlNlUXNleG1XMFhzVzNhUFZocjFWcXZmN0dlb0tn",
+      "source_name": "Newsquawk",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-22T14:18:58+00:00",
+      "is_official": false,
+      "quality": 3
     }
   ],
-  "article_count": 2,
+  "article_count": 3,
   "source_count": 1,
   "primary_source": "foundry-planet.com",
   "cluster_key": "MSTCLTD+WAAREEENER|EXPORT_RESTRICTION|15%-commission-considers-duty-europe-export",
-  "is_international": false,
+  "is_international": true,
   "tags": [],
   "first_seen": "2026-12-10T23:16:25.953864+00:00",
-  "last_updated": "2026-12-11T23:57:17.881268+00:00",
+  "last_updated": "2026-12-23T14:23:47.865089+00:00",
   "event_history": [
     {
       "timestamp": "2026-12-10T23:16:25.953939+00:00",
@@ -161,6 +202,21 @@
       "timestamp": "2026-12-11T23:57:17.881265+00:00",
       "change": "impact raised",
       "detail": "WAAREEENER 4 -> 8"
+    },
+    {
+      "timestamp": "2026-12-23T14:23:47.865060+00:00",
+      "change": "sources added",
+      "detail": "Newsquawk"
+    },
+    {
+      "timestamp": "2026-12-23T14:23:47.865080+00:00",
+      "change": "impact raised",
+      "detail": "MSTCLTD 8 -> 10"
+    },
+    {
+      "timestamp": "2026-12-23T14:23:47.865085+00:00",
+      "change": "impact raised",
+      "detail": "WAAREEENER 8 -> 10"
     }
   ],
   "price_reaction": {}

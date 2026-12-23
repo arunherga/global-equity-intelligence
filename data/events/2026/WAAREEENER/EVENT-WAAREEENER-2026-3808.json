@@ -6,19 +6,21 @@
   "event_types": [
     "TENDER",
     "CONTRACT_WIN",
-    "EARNINGS"
+    "EARNINGS",
+    "COMMODITY"
   ],
   "stocks": {
     "WAAREEENER": {
       "ticker": "WAAREEENER",
       "relationship": "SECTOR",
-      "impact_score": 4,
-      "impact_band": "LOW",
+      "impact_score": 5,
+      "impact_band": "RELEVANT",
       "direction": "NEUTRAL",
       "confidence": 0.49,
       "business_impacts": [
         "REVENUE",
-        "MARGIN"
+        "PRICING",
+        "INPUT_COST"
       ],
       "time_horizon": "SHORT_TERM",
       "exposures": [
@@ -39,7 +41,7 @@
       ],
       "score_reasons": [
         "+1 Industry-level relevance",
-        "+2 Earnings or guidance at a related company",
+        "+3 Government policy or tender development",
         "+2 International market development",
         "-1 Single source, unconfirmed"
       ],
@@ -55,9 +57,9 @@
         "bid outcome",
         "order value",
         "competing bidders",
-        "margin trend versus the previous quarter"
+        "whether the price move persists"
       ],
-      "why_it_matters": "This is industry-level news rather than company news via its product, technology exposure to battery energy storage, and battery energy storage system. The parts of the business most likely touched are revenue, margin. Classified as tender.",
+      "why_it_matters": "This is industry-level news rather than company news via its product, technology exposure to battery energy storage, and battery energy storage system. The parts of the business most likely touched are revenue, pricing, input cost. Classified as tender.",
       "ai_analysis": null
     }
   },
@@ -71,21 +73,46 @@
       "published": "2026-12-03T09:46:01+00:00",
       "is_official": false,
       "quality": 6
+    },
+    {
+      "title": "Italy awards 12 GW of battery storage in record capacity auction",
+      "url": "https://www.pv-magazine.com/2026/12/23/italys-capacity-auction-awards-record-new-supply-led-by-batteries",
+      "source_name": "PV Magazine",
+      "source_domain": "pv-magazine.com",
+      "source_type": "specialized_trade_publication",
+      "published": "2026-12-23T13:00:00+00:00",
+      "is_official": false,
+      "quality": 6
     }
   ],
-  "article_count": 1,
+  "article_count": 2,
   "source_count": 1,
   "primary_source": "PV Magazine",
   "cluster_key": "WAAREEENER|CONTRACT_WIN+TENDER|auction-battery-brazil-capacity-first-win",
   "is_international": true,
   "tags": [],
   "first_seen": "2026-12-03T16:02:25.941579+00:00",
-  "last_updated": "2026-12-03T16:02:25.941670+00:00",
+  "last_updated": "2026-12-23T14:23:39.096057+00:00",
   "event_history": [
     {
       "timestamp": "2026-12-03T16:02:25.941661+00:00",
       "change": "created",
       "detail": "1 source(s) from 1 domain(s)"
+    },
+    {
+      "timestamp": "2026-12-23T14:23:39.096025+00:00",
+      "change": "sources added",
+      "detail": "PV Magazine"
+    },
+    {
+      "timestamp": "2026-12-23T14:23:39.096046+00:00",
+      "change": "categories added",
+      "detail": "COMMODITY"
+    },
+    {
+      "timestamp": "2026-12-23T14:23:39.096053+00:00",
+      "change": "impact raised",
+      "detail": "WAAREEENER 4 -> 5"
     }
   ],
   "price_reaction": {}

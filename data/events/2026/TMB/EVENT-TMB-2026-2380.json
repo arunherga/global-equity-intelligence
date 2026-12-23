@@ -4,45 +4,50 @@
   "summary": "Falling gold prices trigger over 50,000 notices from banks to borrowers The Indian Express",
   "event_date": "2026-12-21",
   "event_types": [
-    "OTHER"
+    "OTHER",
+    "TENDER"
   ],
   "stocks": {
     "TMB": {
       "ticker": "TMB",
-      "relationship": "INDIRECT",
+      "relationship": "SECTOR",
       "impact_score": 0,
       "impact_band": "NOISE",
-      "direction": "UNCERTAIN",
-      "confidence": 0.3,
+      "direction": "NEUTRAL",
+      "confidence": 0.28,
       "business_impacts": [
-        "PRICING"
+        "REVENUE"
       ],
       "time_horizon": "UNKNOWN",
       "exposures": [
         {
-          "exposure_type": "COMMODITY",
-          "term": "gold prices",
-          "relationship": "INDIRECT",
-          "weight": 2.5,
-          "detail": "throughput commodity; in headline"
+          "exposure_type": "PRODUCT",
+          "term": "gold loans",
+          "relationship": "SECTOR",
+          "weight": 1.7,
+          "detail": "in headline"
         }
       ],
       "score_reasons": [
-        "+2 Indirect but real exposure",
+        "+1 Industry-level relevance",
+        "+3 Government policy or tender development",
+        "-3 Passing mention without a quantified development",
         "-2 Single unverified source"
       ],
       "direction_reasons": [
-        "No clear directional signal in the available text"
+        "No company-specific directional signal"
       ],
       "confidence_reasons": [
         "best source quality 3/10",
-        "indirect relationship",
+        "sector relationship",
         "no quantified financial implication"
       ],
       "watch_next": [
-        "gold prices over the next few weeks"
+        "bid outcome",
+        "order value",
+        "competing bidders"
       ],
-      "why_it_matters": "This reaches the company indirectly via its commodity exposure to gold prices. The parts of the business most likely touched are pricing. Classified as other.",
+      "why_it_matters": "This is industry-level news rather than company news via its product exposure to gold loans. The parts of the business most likely touched are revenue. Classified as tender.",
       "ai_analysis": null
     }
   },
@@ -56,21 +61,46 @@
       "published": "2026-12-21T13:56:39+00:00",
       "is_official": false,
       "quality": 3
+    },
+    {
+      "title": "Gold loan borrowers alert: 12,111 auction notices issued by PSU banks in six months as falling prices raise risks",
+      "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQVEQ3U0hKQnNHd2lBNUtZeVZFWGZfelVHZ0VRZU5wcUVHYU9QWXlpUUVwQWtfOWFlb184Y29TU2VUTTZScUVwdE9uQzB3eG9EdTJyTGN1N0xZVnVNMnU0Q0tZRWRrbm1YRVU4QnVoUzdDYkxqUXdKV1ctVnVYRXB0QVJYU1VVaGpVQnhuVXh1ajVwRUZfRGl3UTVFWHhENllldVpWcGtLeFNrTjJTblNPQmhxM0pCSEhuMXctdHFPQjRHZUJJRTRlSFE4TUgzdDBmYWY4TDNiT204Y0xmekNhUmpLZGl3V0ZEMVBLcHVUSW9PTEpaSUNmWml0dHA3ZVNnaGo3azdqdVdlWFNW0gGSAkFVX3lxTFA0bmpzenFxblNBdDZwOEp2YUI2a0JIMHFpeWp4ZEg3QTNYMFRHZG80ZzROaFN5enVLVlhZejg3VWxsdk9XSnoyWkhPcGd3YXhiRFdpWloyYUlXb1ZMcU1jNWRIXzAyWUo5MlRINkc5c1NCM243MDBaRy01TW1WejFiWHJOMkhXNFdxSmppbkFBb1RKVEpmbVNtQkFiaHNnei00QTlEUS0xb2ZFU294YkJxOFhmbEFLeE1jZUlDRGlHclRWMjloa3FrZXpvQkZmblV0RWNZcDJ3NmpWTDZXV1M5X1RRM2czRXJudVRJLW4zblRRQ1ZTUHA0NlhySklRdGF3OURkU3M4WkZCc2pTSkMzenc",
+      "source_name": "Livemint",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-22T14:04:02+00:00",
+      "is_official": false,
+      "quality": 3
     }
   ],
-  "article_count": 1,
+  "article_count": 2,
   "source_count": 1,
   "primary_source": "The Indian Express",
   "cluster_key": "TMB|OTHER|000-falling-gold-notices-price-trigger",
   "is_international": false,
   "tags": [],
   "first_seen": "2026-12-21T15:56:23.083009+00:00",
-  "last_updated": "2026-12-21T15:56:23.083087+00:00",
+  "last_updated": "2026-12-23T14:23:42.597865+00:00",
   "event_history": [
     {
       "timestamp": "2026-12-21T15:56:23.083077+00:00",
       "change": "created",
       "detail": "1 source(s) from 1 domain(s)"
+    },
+    {
+      "timestamp": "2026-12-23T14:23:42.597833+00:00",
+      "change": "sources added",
+      "detail": "Livemint"
+    },
+    {
+      "timestamp": "2026-12-23T14:23:42.597852+00:00",
+      "change": "categories added",
+      "detail": "TENDER"
+    },
+    {
+      "timestamp": "2026-12-23T14:23:42.597860+00:00",
+      "change": "direction changed",
+      "detail": "TMB UNCERTAIN -> NEUTRAL"
     }
   ],
   "price_reaction": {}

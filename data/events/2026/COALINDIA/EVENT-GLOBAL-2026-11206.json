@@ -102,36 +102,43 @@
       "relationship": "INDIRECT_STRONG",
       "impact_score": 6,
       "impact_band": "RELEVANT",
-      "direction": "POSITIVE",
-      "confidence": 0.35,
+      "direction": "NEGATIVE",
+      "confidence": 0.46,
       "business_impacts": [
         "REVENUE",
         "CAPACITY",
-        "CUSTOMERS"
+        "COMPETITION"
       ],
       "time_horizon": "MEDIUM_TERM",
       "exposures": [
         {
-          "exposure_type": "CUSTOMER",
-          "term": "NTPC",
+          "exposure_type": "COMPETITOR",
+          "term": "NLC India",
           "relationship": "INDIRECT",
           "weight": 2.5,
+          "detail": "in headline"
+        },
+        {
+          "exposure_type": "GEOGRAPHY",
+          "term": "India",
+          "relationship": "WEAK",
+          "weight": 0.7,
           "detail": "in headline"
         }
       ],
       "score_reasons": [
         "+3 Close, specific exposure to this company",
         "+2 Order activity at a related company",
-        "+3 Development at a known counterparty (NTPC)",
+        "+3 Strategically important competitor development",
         "-2 Single unverified source"
       ],
       "direction_reasons": [
-        "a customer's business is strengthening"
+        "a competitor (NLC India) is doing well"
       ],
       "confidence_reasons": [
         "best source quality 3/10",
         "indirect strong relationship",
-        "no quantified financial implication"
+        "financial implication is quantified"
       ],
       "watch_next": [
         "order execution schedule",
@@ -139,7 +146,7 @@
         "realised margin on the order",
         "whether extra capacity is needed"
       ],
-      "why_it_matters": "This reaches the company through a close, specific exposure via its customer exposure to NTPC. The parts of the business most likely touched are revenue, capacity, customers. Classified as order win.",
+      "why_it_matters": "This reaches the company through a close, specific exposure via its competitor, geography exposure to NLC India, and India. The parts of the business most likely touched are revenue, capacity, competition. Classified as order win.",
       "ai_analysis": null
     }
   },
@@ -153,21 +160,41 @@
       "published": "2026-12-20T10:41:53+00:00",
       "is_official": false,
       "quality": 3
+    },
+    {
+      "title": "Inox Green Energy Services wins Rs 40 crore work order from NLC India for Wind Turbine Maintenance",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOYW53RXNLZFhManlZbnNCZVNLRzNISXZNQkd5ZFhUNzlQTHRlTG9GNVRqUGFwTmQzZ1otcU9ZNmpJVndYYW5TcXEwX3ItTDZIZUtuTFRyOXZxRWY1N0kzbGFTME1nTHQ0NjFuVi1hZVAtdFZnaWpIUVo2cmJOZXM3TVpQM0luWVlmVG9UeHdaNlBuSDhTbUZsMDZMUW1GWDl1THFvdlV1UEpoUWY3cHFJeG5obHVsM0Q0aWExdGxUOUV1UzBF",
+      "source_name": "scanx.trade",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-23T01:10:15+00:00",
+      "is_official": false,
+      "quality": 3
     }
   ],
-  "article_count": 1,
+  "article_count": 2,
   "source_count": 1,
   "primary_source": "scanx.trade",
   "cluster_key": "COALINDIA+MSTCLTD+WAAREEENER|ORDER_WIN|150-inox-ntpc-order-win-wind",
   "is_international": false,
   "tags": [],
   "first_seen": "2026-12-20T12:40:04.148081+00:00",
-  "last_updated": "2026-12-20T12:40:04.148139+00:00",
+  "last_updated": "2026-12-23T14:24:37.567130+00:00",
   "event_history": [
     {
       "timestamp": "2026-12-20T12:40:04.148130+00:00",
       "change": "created",
       "detail": "1 source(s) from 1 domain(s)"
+    },
+    {
+      "timestamp": "2026-12-23T14:24:37.567102+00:00",
+      "change": "sources added",
+      "detail": "scanx.trade"
+    },
+    {
+      "timestamp": "2026-12-23T14:24:37.567125+00:00",
+      "change": "direction changed",
+      "detail": "COALINDIA POSITIVE -> NEGATIVE"
     }
   ],
   "price_reaction": {}
