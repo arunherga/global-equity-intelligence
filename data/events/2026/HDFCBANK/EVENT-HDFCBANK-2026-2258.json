@@ -234,7 +234,7 @@
       "relationship": "INDIRECT",
       "impact_score": 0,
       "impact_band": "NOISE",
-      "direction": "UNCERTAIN",
+      "direction": "NEGATIVE",
       "confidence": 0.3,
       "business_impacts": [
         "COMPETITION"
@@ -243,7 +243,7 @@
       "exposures": [
         {
           "exposure_type": "COMPETITOR",
-          "term": "HDFC Bank",
+          "term": "Axis Bank",
           "relationship": "INDIRECT",
           "weight": 2.5,
           "detail": "in headline"
@@ -254,7 +254,7 @@
         "-2 Single unverified source"
       ],
       "direction_reasons": [
-        "No clear directional signal in the available text"
+        "a competitor (Axis Bank) is doing well"
       ],
       "confidence_reasons": [
         "best source quality 3/10",
@@ -262,9 +262,9 @@
         "no quantified financial implication"
       ],
       "watch_next": [
-        "HDFC Bank's follow-up announcements"
+        "Axis Bank's follow-up announcements"
       ],
-      "why_it_matters": "This reaches the company indirectly via its competitor exposure to HDFC Bank. The parts of the business most likely touched are competition. Classified as other.",
+      "why_it_matters": "This reaches the company indirectly via its competitor exposure to Axis Bank. The parts of the business most likely touched are competition. Classified as other.",
       "ai_analysis": null
     },
     "SUPRIYA": {
@@ -306,39 +306,40 @@
     },
     "HDFCBANK": {
       "ticker": "HDFCBANK",
-      "relationship": "DIRECT",
-      "impact_score": 5,
-      "impact_band": "RELEVANT",
-      "direction": "UNCERTAIN",
-      "confidence": 0.4,
-      "business_impacts": [],
+      "relationship": "INDIRECT",
+      "impact_score": 0,
+      "impact_band": "NOISE",
+      "direction": "NEGATIVE",
+      "confidence": 0.3,
+      "business_impacts": [
+        "COMPETITION"
+      ],
       "time_horizon": "UNKNOWN",
       "exposures": [
         {
-          "exposure_type": "REGULATION",
-          "term": "NSE",
+          "exposure_type": "COMPETITOR",
+          "term": "Axis Bank",
           "relationship": "INDIRECT",
-          "weight": 2.3,
+          "weight": 2.5,
           "detail": "in headline"
         }
       ],
       "score_reasons": [
-        "+5 Direct company event",
-        "+2 Company appears in the headline",
+        "+2 Indirect but real exposure",
         "-2 Single unverified source"
       ],
       "direction_reasons": [
-        "No clear directional signal in the available text"
+        "a competitor (Axis Bank) is doing well"
       ],
       "confidence_reasons": [
         "best source quality 3/10",
-        "direct relationship",
+        "indirect relationship",
         "no quantified financial implication"
       ],
       "watch_next": [
-        "confirmation from an official or company source"
+        "Axis Bank's follow-up announcements"
       ],
-      "why_it_matters": "This is news about the company itself. Classified as other.",
+      "why_it_matters": "This reaches the company indirectly via its competitor exposure to Axis Bank. The parts of the business most likely touched are competition. Classified as other.",
       "ai_analysis": null
     },
     "ASHOKA": {
@@ -409,16 +410,26 @@
       "published": "2026-12-11T02:14:42+00:00",
       "is_official": false,
       "quality": 3
+    },
+    {
+      "title": "Axis Bank Limited Shareholders Approve Independent Director Appointment and Axis Finance Related Party Transactions via Postal Ballot",
+      "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOTUNHWTczWXFkZ2NpajFOUGx3ZFg5VV9fTG54ajRZQjRUQzdZekQzR0lvT2V0NE9iM1ktN0VpZTUtZXY3YlltbzJhYTR0SW5oNmNDRUlyMU4xcEdOTU5IYmJaOFRralplcnBWMEpqTW1YQUNaNUd5QlplajhBMTFWcFI3M1JpNUxBcklseWljV2w3elF0LVVvR29KZmg3bEFDNlB1MERBUHZ0UEFMX2dCM3JOUnJyeXY1MzNFRVkzanpuWWJzc1g5TnRBZUwwMU16Q19oMUdocG9hRmhTMnNJZE9rcjQ4dHpYMF9HUnhNS010bkotX2RqZEE2QkFxZWJRd19uaw",
+      "source_name": "kalkine.co.uk",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-23T14:20:00+00:00",
+      "is_official": false,
+      "quality": 3
     }
   ],
-  "article_count": 3,
+  "article_count": 4,
   "source_count": 1,
   "primary_source": "Kalkine Media",
   "cluster_key": "ASHOKA+COALINDIA+FRESHARA+HDFCBANK+JKIPL+KSOLVES+MSTCLTD+SUPRIYA+TMB+WAAREEENER|OTHER|bank-hdfc-hdfcbank-nse-seeks-shareholder",
   "is_international": false,
   "tags": [],
   "first_seen": "2026-12-09T21:25:46.246612+00:00",
-  "last_updated": "2026-12-11T23:56:38.883835+00:00",
+  "last_updated": "2026-12-23T19:49:58.658217+00:00",
   "event_history": [
     {
       "timestamp": "2026-12-09T21:25:46.246674+00:00",
@@ -439,6 +450,21 @@
       "timestamp": "2026-12-11T23:56:38.883817+00:00",
       "change": "sources added",
       "detail": "TipRanks"
+    },
+    {
+      "timestamp": "2026-12-23T19:49:58.658194+00:00",
+      "change": "sources added",
+      "detail": "kalkine.co.uk"
+    },
+    {
+      "timestamp": "2026-12-23T19:49:58.658210+00:00",
+      "change": "direction changed",
+      "detail": "TMB UNCERTAIN -> NEGATIVE"
+    },
+    {
+      "timestamp": "2026-12-23T19:49:58.658214+00:00",
+      "change": "direction changed",
+      "detail": "HDFCBANK UNCERTAIN -> NEGATIVE"
     }
   ],
   "price_reaction": {}

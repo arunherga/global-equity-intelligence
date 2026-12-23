@@ -10,10 +10,10 @@
     "WAAREEENER": {
       "ticker": "WAAREEENER",
       "relationship": "INDIRECT",
-      "impact_score": 1,
+      "impact_score": 0,
       "impact_band": "NOISE",
-      "direction": "POSITIVE",
-      "confidence": 0.44,
+      "direction": "UNCERTAIN",
+      "confidence": 0.3,
       "business_impacts": [
         "INPUT_COST"
       ],
@@ -23,19 +23,19 @@
           "exposure_type": "COMMODITY",
           "term": "copper",
           "relationship": "INDIRECT",
-          "weight": 2.5,
-          "detail": "input commodity"
+          "weight": 3.0,
+          "detail": "input commodity; in headline"
         }
       ],
       "score_reasons": [
         "+2 Indirect but real exposure",
-        "-1 Single source, unconfirmed"
+        "-2 Single unverified source"
       ],
       "direction_reasons": [
-        "copper is an input cost and is moving down"
+        "No clear directional signal in the available text"
       ],
       "confidence_reasons": [
-        "best source quality 7/10",
+        "best source quality 3/10",
         "indirect relationship",
         "no quantified financial implication"
       ],
@@ -66,16 +66,26 @@
       "published": "2026-12-19T18:38:05+00:00",
       "is_official": false,
       "quality": 7
+    },
+    {
+      "title": "Chile charges Anglo American execs, summons CEO over copper mine spill",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPY2E4UXVuT3JwV0NxVVJnSmotX3A3c1A0TEVOTkN1ZDlqOThaVW5XMEZrSF9WREMxN2ZaZTdMeGgwNUlxT3hKQXpJQzI0d0xyR0dxQmN5VkEzRjctZ3U2LUx0X0t6TlNGaE16TkRqa1JFUHloLS1YMzhXdXVzanZyWEZ3d2c0R0JlSklRVlM3Wm1mMnlwYzk0",
+      "source_name": "AFP.com",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-23T00:02:35+00:00",
+      "is_official": false,
+      "quality": 3
     }
   ],
-  "article_count": 2,
+  "article_count": 3,
   "source_count": 2,
   "primary_source": "Citizen Digital",
   "cluster_key": "WAAREEENER|OTHER|anglo-chile-copper-mine-operations-usa",
   "is_international": false,
   "tags": [],
   "first_seen": "2026-12-19T17:47:18.380952+00:00",
-  "last_updated": "2026-12-20T12:42:19.204864+00:00",
+  "last_updated": "2026-12-23T19:49:32.466449+00:00",
   "event_history": [
     {
       "timestamp": "2026-12-19T17:47:18.381009+00:00",
@@ -91,6 +101,16 @@
       "timestamp": "2026-12-20T12:42:19.204859+00:00",
       "change": "impact raised",
       "detail": "WAAREEENER 0 -> 1"
+    },
+    {
+      "timestamp": "2026-12-23T19:49:32.466422+00:00",
+      "change": "sources added",
+      "detail": "AFP.com"
+    },
+    {
+      "timestamp": "2026-12-23T19:49:32.466444+00:00",
+      "change": "direction changed",
+      "detail": "WAAREEENER POSITIVE -> UNCERTAIN"
     }
   ],
   "price_reaction": {}

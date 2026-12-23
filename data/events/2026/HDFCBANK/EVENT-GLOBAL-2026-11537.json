@@ -4,17 +4,20 @@
   "summary": "RBI rejects bids for two T-bills as liquidity crunch pushes yields higher Business Standard",
   "event_date": "2026-12-23",
   "event_types": [
-    "OTHER"
+    "OTHER",
+    "TENDER"
   ],
   "stocks": {
     "TMB": {
       "ticker": "TMB",
       "relationship": "INDIRECT",
-      "impact_score": 0,
+      "impact_score": 1,
       "impact_band": "NOISE",
       "direction": "UNCERTAIN",
       "confidence": 0.3,
-      "business_impacts": [],
+      "business_impacts": [
+        "REVENUE"
+      ],
       "time_horizon": "UNKNOWN",
       "exposures": [
         {
@@ -27,6 +30,7 @@
       ],
       "score_reasons": [
         "+2 Indirect but real exposure",
+        "+3 Government policy or tender development",
         "-2 Weak indirect connection",
         "-2 Single unverified source"
       ],
@@ -39,19 +43,23 @@
         "no quantified financial implication"
       ],
       "watch_next": [
-        "confirmation from an official or company source"
+        "bid outcome",
+        "order value",
+        "competing bidders"
       ],
-      "why_it_matters": "This reaches the company indirectly via its regulation exposure to RBI. Classified as other.",
+      "why_it_matters": "This reaches the company indirectly via its regulation exposure to RBI. The parts of the business most likely touched are revenue. Classified as tender.",
       "ai_analysis": null
     },
     "HDFCBANK": {
       "ticker": "HDFCBANK",
       "relationship": "INDIRECT",
-      "impact_score": 0,
+      "impact_score": 1,
       "impact_band": "NOISE",
       "direction": "UNCERTAIN",
       "confidence": 0.3,
-      "business_impacts": [],
+      "business_impacts": [
+        "REVENUE"
+      ],
       "time_horizon": "UNKNOWN",
       "exposures": [
         {
@@ -64,6 +72,7 @@
       ],
       "score_reasons": [
         "+2 Indirect but real exposure",
+        "+3 Government policy or tender development",
         "-2 Weak indirect connection",
         "-2 Single unverified source"
       ],
@@ -76,9 +85,11 @@
         "no quantified financial implication"
       ],
       "watch_next": [
-        "confirmation from an official or company source"
+        "bid outcome",
+        "order value",
+        "competing bidders"
       ],
-      "why_it_matters": "This reaches the company indirectly via its regulation exposure to RBI. Classified as other.",
+      "why_it_matters": "This reaches the company indirectly via its regulation exposure to RBI. The parts of the business most likely touched are revenue. Classified as tender.",
       "ai_analysis": null
     }
   },
@@ -92,21 +103,61 @@
       "published": "2026-12-23T13:46:44+00:00",
       "is_official": false,
       "quality": 3
+    },
+    {
+      "title": "RBI rejects 182-day, 364-day T-bill bids as investors seek higher yields amid liquidity crunch",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNQmdZQ0xnVHowX2tRaHBvRXVTaFhlZTFNN0d1Ujd0Z0x5dnEzLWlSOElHN1ZhLVpLUDBrLXZUY19OTFBVbnVkM1JtS3BSdUpzLUVqOGJja2lfZTloYTZ2RjA1dllJSXRoM3QtZjU1VVV1bjUtM3J5ZFFXMS0xYVdUMXJlUUQ4eGVsZWxnai1YWW5zTmR2R0ZtcTY2c0dCQWt3ekxqZDhrTFB6NUM5SEMxOEpXZ0hsaFlqbjM5N2JwZU9zanVSd3RBckhUZElLMG13blBNMnhZUDdSZ0xUSF85SnVraGdONW1EbnFTatIB8gFBVV95cUxPV3RrWVJKOXl5d0FYV29FRGcyVFlpT2pHckl5WE5fQnNfTVpfTUVIWVRoZFRzQk1zOTU1bVphSEQxdmN3b2lIUkdRNjQyb2k3dVV1Vjg0QVFLNEx1a2Y2bktrQjMtcFIybXMtMXVCd1NMSHlkSmNnZkhNVGpYTUY1akg0MWZOS2Q1S2IwRC15WnRXM2NIbmR4dUVNdkFPQUtUS1NuUUFOZWN6aW9qS3NxUUNWdmhMNFFCd0ZNRkZNTjAwLWljR3diSXJZWVUyX0pZdnV1d1dYdE91dERYZG1YQkR2aFB3M2VTU1FMQ21BSE9WUQ",
+      "source_name": "Moneycontrol.com",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-23T16:25:47+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "RBI rejects cancels 182-day, 364-day T-bill auction amid liquidity crunch",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOMjFwNkRHaEFCY05lS3JTV2c4RnZBLUI0NmdVUkc3ZDFhdWV2WGxBbDRBcE1TOFczTFRwWlhUR0l0TEwwakFDa0h4ekVpZExKaFRkR1NKSG1VOThFYUpVYjVfdGtmTkZNZUJfdE1iWDJfOEQ4N09WWjJTbDRnYl8xYWlPVmZDSy1VY0d3M0RfNVRtTDRJWlYyNW9TTEVMRV9Od1hSUWpTUlhCWWZBZnd5T05kdkhHb1B6YUc4Q1NZcTBGMk50aDBmWlZFTUFnUDBzcDRBOEdn0gHcAUFVX3lxTE9jOTJuemJvZHNlQ21GWEkzTm01RElRc3duTDB2UGJhUk9ZRTRmZzl0eVdkVThmcE1XbmpZcUkxZGRiUGU4aUcxQ3ZhU2hwQ2NFTGdrSUVfWVhPamhtVk5ZYmJWNURhaVhXcWhRcHFLSzdnYzZlb3U3VVF3ZVlsWkNMUUhGaHIwdDZPN0VsTXYtTXUtbmEwaUdDWVRBYzFiNG1LOGxlaU5UNVVlT0l1eExQNTJybG5JNFlvQTVhajNCNTN0ZXZZd2xBc3VlbU1VVGcyTENOdUxIdlhLTFY",
+      "source_name": "The Financial Express",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-23T15:19:11+00:00",
+      "is_official": false,
+      "quality": 3
     }
   ],
-  "article_count": 1,
+  "article_count": 3,
   "source_count": 1,
   "primary_source": "Business Standard",
   "cluster_key": "HDFCBANK+TMB|OTHER|bids-liquidity-rbi-rejects-t-bills-two",
   "is_international": false,
   "tags": [],
   "first_seen": "2026-12-23T14:17:12.298900+00:00",
-  "last_updated": "2026-12-23T14:17:12.298988+00:00",
+  "last_updated": "2026-12-23T19:50:05.087146+00:00",
   "event_history": [
     {
       "timestamp": "2026-12-23T14:17:12.298975+00:00",
       "change": "created",
       "detail": "1 source(s) from 1 domain(s)"
+    },
+    {
+      "timestamp": "2026-12-23T19:50:05.087118+00:00",
+      "change": "sources added",
+      "detail": "Moneycontrol.com, The Financial Express"
+    },
+    {
+      "timestamp": "2026-12-23T19:50:05.087133+00:00",
+      "change": "categories added",
+      "detail": "TENDER"
+    },
+    {
+      "timestamp": "2026-12-23T19:50:05.087139+00:00",
+      "change": "impact raised",
+      "detail": "TMB 0 -> 1"
+    },
+    {
+      "timestamp": "2026-12-23T19:50:05.087143+00:00",
+      "change": "impact raised",
+      "detail": "HDFCBANK 0 -> 1"
     }
   ],
   "price_reaction": {}

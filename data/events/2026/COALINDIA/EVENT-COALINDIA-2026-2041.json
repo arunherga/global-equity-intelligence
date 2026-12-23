@@ -9,52 +9,44 @@
   "stocks": {
     "MSTCLTD": {
       "ticker": "MSTCLTD",
-      "relationship": "INDIRECT",
-      "impact_score": 3,
-      "impact_band": "LOW",
-      "direction": "UNCERTAIN",
-      "confidence": 0.3,
+      "relationship": "SECTOR",
+      "impact_score": 0,
+      "impact_band": "NOISE",
+      "direction": "NEUTRAL",
+      "confidence": 0.38,
       "business_impacts": [
-        "REVENUE",
-        "CUSTOMERS"
+        "REVENUE"
       ],
       "time_horizon": "UNKNOWN",
       "exposures": [
         {
-          "exposure_type": "CUSTOMER",
-          "term": "Coal India",
-          "relationship": "INDIRECT",
-          "weight": 2.5,
-          "detail": "in headline"
-        },
-        {
-          "exposure_type": "GEOGRAPHY",
-          "term": "India",
-          "relationship": "WEAK",
-          "weight": 0.7,
-          "detail": "in headline"
+          "exposure_type": "PRODUCT",
+          "term": "tender management",
+          "relationship": "SECTOR",
+          "weight": 1.2,
+          "detail": ""
         }
       ],
       "score_reasons": [
-        "+2 Indirect but real exposure",
+        "+1 Industry-level relevance",
         "+3 Government policy or tender development",
-        "-2 Single unverified source"
+        "-3 Passing mention without a quantified development",
+        "-1 Single source, unconfirmed"
       ],
       "direction_reasons": [
-        "No clear directional signal in the available text"
+        "No company-specific directional signal"
       ],
       "confidence_reasons": [
-        "best source quality 3/10",
-        "indirect relationship",
+        "best source quality 6/10",
+        "sector relationship",
         "no quantified financial implication"
       ],
       "watch_next": [
         "bid outcome",
         "order value",
-        "competing bidders",
-        "order flow from Coal India"
+        "competing bidders"
       ],
-      "why_it_matters": "This reaches the company indirectly via its customer, geography exposure to Coal India, and India. The parts of the business most likely touched are revenue, customers. Classified as tender.",
+      "why_it_matters": "This is industry-level news rather than company news via its product exposure to tender management. The parts of the business most likely touched are revenue. Classified as tender.",
       "ai_analysis": null
     },
     "COALINDIA": {
@@ -98,6 +90,55 @@
       ],
       "why_it_matters": "This is news about the company itself. The parts of the business most likely touched are revenue. Classified as tender.",
       "ai_analysis": null
+    },
+    "WAAREEENER": {
+      "ticker": "WAAREEENER",
+      "relationship": "SECTOR",
+      "impact_score": 0,
+      "impact_band": "NOISE",
+      "direction": "NEUTRAL",
+      "confidence": 0.38,
+      "business_impacts": [
+        "REVENUE"
+      ],
+      "time_horizon": "UNKNOWN",
+      "exposures": [
+        {
+          "exposure_type": "PRODUCT",
+          "term": "battery energy storage",
+          "relationship": "SECTOR",
+          "weight": 1.2,
+          "detail": ""
+        },
+        {
+          "exposure_type": "TECHNOLOGY",
+          "term": "battery energy storage system",
+          "relationship": "SECTOR",
+          "weight": 1.0,
+          "detail": ""
+        }
+      ],
+      "score_reasons": [
+        "+1 Industry-level relevance",
+        "+3 Government policy or tender development",
+        "-3 Passing mention without a quantified development",
+        "-1 Single source, unconfirmed"
+      ],
+      "direction_reasons": [
+        "No company-specific directional signal"
+      ],
+      "confidence_reasons": [
+        "best source quality 6/10",
+        "sector relationship",
+        "no quantified financial implication"
+      ],
+      "watch_next": [
+        "bid outcome",
+        "order value",
+        "competing bidders"
+      ],
+      "why_it_matters": "This is industry-level news rather than company news via its product, technology exposure to battery energy storage, and battery energy storage system. The parts of the business most likely touched are revenue. Classified as tender.",
+      "ai_analysis": null
     }
   },
   "sources": [
@@ -120,21 +161,46 @@
       "published": "2026-12-23T06:07:45+00:00",
       "is_official": false,
       "quality": 3
+    },
+    {
+      "title": "Karnataka Floats Consultancy Tender for Solar, Battery Storage Projects",
+      "url": "https://www.mercomindia.com/karnataka-floats-consultancy-tender-for-solar-battery-storage-projects",
+      "source_name": "Mercom India",
+      "source_domain": "mercomindia.com",
+      "source_type": "specialized_trade_publication",
+      "published": "2026-12-23T19:14:24+00:00",
+      "is_official": false,
+      "quality": 6
     }
   ],
-  "article_count": 2,
-  "source_count": 1,
+  "article_count": 3,
+  "source_count": 2,
   "primary_source": "Energetica India Magazine",
   "cluster_key": "COALINDIA+MSTCLTD|TENDER|battery-coal-floats-india-storage-tender",
   "is_international": false,
   "tags": [],
   "first_seen": "2026-12-23T14:14:25.371243+00:00",
-  "last_updated": "2026-12-23T14:14:25.371334+00:00",
+  "last_updated": "2026-12-23T19:49:30.027931+00:00",
   "event_history": [
     {
       "timestamp": "2026-12-23T14:14:25.371322+00:00",
       "change": "created",
       "detail": "2 source(s) from 1 domain(s)"
+    },
+    {
+      "timestamp": "2026-12-23T19:49:30.027905+00:00",
+      "change": "sources added",
+      "detail": "Mercom India"
+    },
+    {
+      "timestamp": "2026-12-23T19:49:30.027923+00:00",
+      "change": "direction changed",
+      "detail": "MSTCLTD UNCERTAIN -> NEUTRAL"
+    },
+    {
+      "timestamp": "2026-12-23T19:49:30.027928+00:00",
+      "change": "stock added",
+      "detail": "WAAREEENER (SECTOR)"
     }
   ],
   "price_reaction": {}

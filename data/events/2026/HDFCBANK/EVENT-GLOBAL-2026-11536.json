@@ -4,7 +4,8 @@
   "summary": "RBI New Rules from January 1, 2027: From Rs 25,000 Compensation to Costly Loans, Check Key Banking and Finance Changes Jagran Josh",
   "event_date": "2026-12-23",
   "event_types": [
-    "REGULATORY"
+    "REGULATORY",
+    "INTEREST_RATE"
   ],
   "stocks": {
     "TMB": {
@@ -12,12 +13,14 @@
       "relationship": "INDIRECT",
       "impact_score": 0,
       "impact_band": "NOISE",
-      "direction": "UNCERTAIN",
+      "direction": "MIXED",
       "confidence": 0.3,
       "business_impacts": [
-        "REGULATION"
+        "REGULATION",
+        "MARGIN",
+        "DEMAND"
       ],
-      "time_horizon": "MEDIUM_TERM",
+      "time_horizon": "SHORT_TERM",
       "exposures": [
         {
           "exposure_type": "REGULATION",
@@ -34,7 +37,7 @@
         "-2 Single unverified source"
       ],
       "direction_reasons": [
-        "No clear directional signal in the available text"
+        "rate moves hit margins and credit demand in opposite directions"
       ],
       "confidence_reasons": [
         "best source quality 3/10",
@@ -47,7 +50,7 @@
         "company response or clarification",
         "precedent for peers"
       ],
-      "why_it_matters": "This reaches the company indirectly via its regulation exposure to RBI. The parts of the business most likely touched are regulation. Classified as regulatory.",
+      "why_it_matters": "This reaches the company indirectly via its regulation exposure to RBI. The parts of the business most likely touched are regulation, margin, demand. Classified as regulatory.",
       "ai_analysis": null
     },
     "HDFCBANK": {
@@ -55,12 +58,14 @@
       "relationship": "INDIRECT",
       "impact_score": 0,
       "impact_band": "NOISE",
-      "direction": "UNCERTAIN",
+      "direction": "MIXED",
       "confidence": 0.3,
       "business_impacts": [
-        "REGULATION"
+        "REGULATION",
+        "MARGIN",
+        "DEMAND"
       ],
-      "time_horizon": "MEDIUM_TERM",
+      "time_horizon": "SHORT_TERM",
       "exposures": [
         {
           "exposure_type": "REGULATION",
@@ -77,7 +82,7 @@
         "-2 Single unverified source"
       ],
       "direction_reasons": [
-        "No clear directional signal in the available text"
+        "rate moves hit margins and credit demand in opposite directions"
       ],
       "confidence_reasons": [
         "best source quality 3/10",
@@ -90,7 +95,7 @@
         "company response or clarification",
         "precedent for peers"
       ],
-      "why_it_matters": "This reaches the company indirectly via its regulation exposure to RBI. The parts of the business most likely touched are regulation. Classified as regulatory.",
+      "why_it_matters": "This reaches the company indirectly via its regulation exposure to RBI. The parts of the business most likely touched are regulation, margin, demand. Classified as regulatory.",
       "ai_analysis": null
     }
   },
@@ -113,12 +118,27 @@
   "is_international": false,
   "tags": [],
   "first_seen": "2026-12-23T14:17:06.909805+00:00",
-  "last_updated": "2026-12-23T14:17:06.909900+00:00",
+  "last_updated": "2026-12-23T19:49:55.872142+00:00",
   "event_history": [
     {
       "timestamp": "2026-12-23T14:17:06.909888+00:00",
       "change": "created",
       "detail": "1 source(s) from 1 domain(s)"
+    },
+    {
+      "timestamp": "2026-12-23T19:49:55.872116+00:00",
+      "change": "categories added",
+      "detail": "INTEREST_RATE"
+    },
+    {
+      "timestamp": "2026-12-23T19:49:55.872133+00:00",
+      "change": "direction changed",
+      "detail": "TMB UNCERTAIN -> MIXED"
+    },
+    {
+      "timestamp": "2026-12-23T19:49:55.872138+00:00",
+      "change": "direction changed",
+      "detail": "HDFCBANK UNCERTAIN -> MIXED"
     }
   ],
   "price_reaction": {}
