@@ -9,26 +9,25 @@
   "stocks": {
     "MSTCLTD": {
       "ticker": "MSTCLTD",
-      "relationship": "INDIRECT",
-      "impact_score": 0,
-      "impact_band": "NOISE",
+      "relationship": "DIRECT",
+      "impact_score": 5,
+      "impact_band": "RELEVANT",
       "direction": "UNCERTAIN",
-      "confidence": 0.2,
+      "confidence": 0.4,
       "business_impacts": [],
       "time_horizon": "UNKNOWN",
       "exposures": [
         {
-          "exposure_type": "REGULATION",
-          "term": "NSE",
-          "relationship": "INDIRECT",
-          "weight": 2.3,
-          "detail": "in headline"
+          "exposure_type": "GEOGRAPHY",
+          "term": "India",
+          "relationship": "WEAK",
+          "weight": 0.2,
+          "detail": ""
         }
       ],
       "score_reasons": [
-        "+2 Indirect but real exposure",
-        "-2 Weak indirect connection",
-        "-4 Opinion, preview or stock-tip piece",
+        "+5 Direct company event",
+        "+2 Company appears in the headline",
         "-2 Single unverified source"
       ],
       "direction_reasons": [
@@ -36,14 +35,13 @@
       ],
       "confidence_reasons": [
         "best source quality 3/10",
-        "indirect relationship",
-        "no quantified financial implication",
-        "opinion piece"
+        "direct relationship",
+        "no quantified financial implication"
       ],
       "watch_next": [
         "confirmation from an official or company source"
       ],
-      "why_it_matters": "This reaches the company indirectly via its regulation exposure to NSE. Classified as other.",
+      "why_it_matters": "This is news about the company itself. Classified as other.",
       "ai_analysis": null
     },
     "WAAREEENER": {
@@ -426,16 +424,26 @@
       "published": "2026-12-24T06:53:00+00:00",
       "is_official": false,
       "quality": 3
+    },
+    {
+      "title": "MSTC MSTCLTD Trading Window Closure January 2027",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPMnl0R3ZMREZWWmNaRmI2ellqdXFGUzJVY1dweS1KYmw5UExHd3Z5WVJzbFhMU2Fhc0JMaUFMczBYLWtTdFFUajF0UGN5UURfbVo2aURQNFlJZDlJTmRVNmRiNGRScTViLTF5UktuUjJYdkRkekMxSjZteW1MYnBhZzdiZ3ZYMWV0N0NTUHBHQXVRQTF6Mmp2TTNWQzN5V29Udjc4ZDBxcGlWVmFTTmN2bF9MdUFleFlYY2c",
+      "source_name": "Kalkine India",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-24T12:07:00+00:00",
+      "is_official": false,
+      "quality": 3
     }
   ],
-  "article_count": 2,
+  "article_count": 3,
   "source_count": 1,
   "primary_source": "Kalkine Media",
   "cluster_key": "ASHOKA+COALINDIA+FRESHARA+HDFCBANK+JKIPL+KSOLVES+MSTCLTD+SUPRIYA+TMB+WAAREEENER|OTHER|announce-bank-city-cub-nse-union",
   "is_international": false,
   "tags": [],
   "first_seen": "2026-12-18T18:15:16.590073+00:00",
-  "last_updated": "2026-12-24T14:19:34.859316+00:00",
+  "last_updated": "2026-12-24T19:51:15.482733+00:00",
   "event_history": [
     {
       "timestamp": "2026-12-18T18:15:16.590126+00:00",
@@ -446,6 +454,16 @@
       "timestamp": "2026-12-24T14:19:34.859298+00:00",
       "change": "sources added",
       "detail": "Kalkine India"
+    },
+    {
+      "timestamp": "2026-12-24T19:51:15.482710+00:00",
+      "change": "sources added",
+      "detail": "Kalkine India"
+    },
+    {
+      "timestamp": "2026-12-24T19:51:15.482727+00:00",
+      "change": "impact raised",
+      "detail": "MSTCLTD 0 -> 5"
     }
   ],
   "price_reaction": {}

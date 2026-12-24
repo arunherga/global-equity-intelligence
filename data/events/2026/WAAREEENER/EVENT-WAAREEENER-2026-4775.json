@@ -10,35 +10,19 @@
   "stocks": {
     "WAAREEENER": {
       "ticker": "WAAREEENER",
-      "relationship": "INDIRECT_STRONG",
-      "impact_score": 9,
-      "impact_band": "HIGH",
-      "direction": "UNCERTAIN",
-      "confidence": 0.62,
-      "business_impacts": [
-        "REGULATION"
-      ],
-      "time_horizon": "MEDIUM_TERM",
+      "relationship": "SECTOR",
+      "impact_score": 0,
+      "impact_band": "NOISE",
+      "direction": "NEUTRAL",
+      "confidence": 0.39,
+      "business_impacts": [],
+      "time_horizon": "UNKNOWN",
       "exposures": [
-        {
-          "exposure_type": "REGULATION",
-          "term": "ALMM",
-          "relationship": "INDIRECT",
-          "weight": 2.3,
-          "detail": "in headline"
-        },
         {
           "exposure_type": "PRODUCT",
           "term": "solar modules",
           "relationship": "SECTOR",
           "weight": 1.7,
-          "detail": "in headline"
-        },
-        {
-          "exposure_type": "INDUSTRY",
-          "term": "ALMM",
-          "relationship": "SECTOR",
-          "weight": 0.9,
           "detail": "in headline"
         },
         {
@@ -50,46 +34,22 @@
         }
       ],
       "score_reasons": [
-        "+3 Close, specific exposure to this company",
-        "+4 Regulatory or legal action",
-        "+2 International market development"
+        "+1 Industry-level relevance",
+        "-2 Single unverified source"
       ],
       "direction_reasons": [
-        "No clear directional signal in the available text"
+        "No company-specific directional signal"
       ],
       "confidence_reasons": [
-        "best source quality 6/10",
-        "two independent sources",
-        "indirect strong relationship",
+        "best source quality 3/10",
+        "sector relationship",
         "financial implication is quantified"
       ],
       "watch_next": [
-        "formal order or circular text",
-        "compliance deadline",
-        "company response or clarification",
-        "precedent for peers"
+        "confirmation from an official or company source"
       ],
-      "why_it_matters": "This reaches the company through a close, specific exposure via its product, regulation exposure to ALMM, and solar modules. The parts of the business most likely touched are regulation. Classified as regulatory.",
-      "ai_analysis": {
-        "provider": "gemini",
-        "model": "gemini-3.5-flash",
-        "revenue_effect": "Revenue growth could face headwinds from potential domestic oversupply and pricing pressure given total module capacity (231 GW) far exceeds annual domestic installation demand, though strong export channels and order books may partially offset local domestic price competition.",
-        "margin_effect": "Margins could face squeeze due to intense competition among module assemblers combined with high input costs for imported solar cells, given domestic cell capacity (49 GW) covers less than a quarter of total module capacity.",
-        "cost_effect": "Input cell costs will remain reliant on global supply chains and foreign exchange fluctuations or tariffs (such as Basic Customs Duty), as domestic cell capacity remains constrained relative to module manufacturing capacity.",
-        "competitive_effect": "Intensified competition among ALMM-registered domestic module manufacturers. Waaree's competitive position will increasingly depend on its speed of backward integration into cell and wafer manufacturing compared to standalone module packagers.",
-        "regulatory_effect": "Reinforces ALMM compliance obligations for domestic solar installations, while increasing policy pressure on MNRE to introduce or enforce cell-level domestic content requirements (DCR) and cell-ALMM lists.",
-        "short_term": "Minimal immediate disruption, but module selling prices in the domestic market may stay subdued due to high total registered capacity, forcing reliance on existing order books and export shipments.",
-        "medium_long_term": "Over the next 1-3 years, market leadership will shift toward fully integrated manufacturers. Players that successfully commercialize captive cell manufacturing will capture higher value spreads, while unintegrated module assemblers may suffer margin compression or consolidation.",
-        "second_order_effects": "The cell-module capacity mismatch could trigger policy interventions such as targeted subsidies or PLI incentives for upstream cell/ingot manufacturing, while pushing smaller unintegrated module assemblers out of the market.",
-        "key_uncertainty": "The timing and strictness of regulatory enforcement regarding ALMM mandates for solar cells and the pace at which domestic cell capacity expands.",
-        "monitor_next": [
-          "MNRE announcements regarding cell-level ALMM implementation timelines",
-          "Waaree Energies' commissioning progress for its captive solar cell manufacturing plants",
-          "Price trends for imported solar cells versus domestic cell procurement costs",
-          "Annual domestic solar installation volume relative to total ALMM-listed module capacity",
-          "Waaree's export order book growth and US/global market shipment volumes"
-        ]
-      }
+      "why_it_matters": "This is industry-level news rather than company news via its geography, product exposure to solar modules, and India. Classified as other.",
+      "ai_analysis": null
     }
   },
   "sources": [
@@ -172,16 +132,26 @@
       "published": "2026-12-24T05:52:00+00:00",
       "is_official": false,
       "quality": 3
+    },
+    {
+      "title": "India’s Solar Module Manufacturing Capacity Reaches 231 GW",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPSlFxZ0JBdFA4STF5TjNBdVk0WFZ5VGgzR2dWU0dDZkJQUUtmenA1aHJvN1JzRTV3ME8zWjBPbDNNaU8zM3g2cWtkVG9sX2JsQ0x0NzgySFpqVjl4dkpOa2VnLWM2UlRoOGFCZVBNa01iYmp3RHRQT1hJWktQeG5xbThHaU9aZ3dSRS1PdW1ENHJFRV9WZ0FjRVRPVQ",
+      "source_name": "Energetica India Magazine",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-24T17:40:39+00:00",
+      "is_official": false,
+      "quality": 3
     }
   ],
-  "article_count": 8,
+  "article_count": 9,
   "source_count": 2,
   "primary_source": "IANS LIVE",
   "cluster_key": "WAAREEENER|OTHER|capacity-india-manufacturing-module-reaches-solar",
   "is_international": true,
   "tags": [],
   "first_seen": "2026-12-23T14:16:30.881165+00:00",
-  "last_updated": "2026-12-24T14:18:53.927187+00:00",
+  "last_updated": "2026-12-24T19:51:47.714717+00:00",
   "event_history": [
     {
       "timestamp": "2026-12-23T14:16:30.881237+00:00",
@@ -202,6 +172,16 @@
       "timestamp": "2026-12-24T14:18:53.927183+00:00",
       "change": "impact raised",
       "detail": "WAAREEENER 0 -> 9"
+    },
+    {
+      "timestamp": "2026-12-24T19:51:47.714691+00:00",
+      "change": "sources added",
+      "detail": "Energetica India Magazine"
+    },
+    {
+      "timestamp": "2026-12-24T19:51:47.714711+00:00",
+      "change": "direction changed",
+      "detail": "WAAREEENER UNCERTAIN -> NEUTRAL"
     }
   ],
   "price_reaction": {}

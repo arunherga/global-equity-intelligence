@@ -1,6 +1,6 @@
 {
   "event_id": "EVENT-GLOBAL-2026-11510",
-  "title": "Year-End Review 2026 of the Ministry of Commerce and Industry, the Department of Commerce",
+  "title": "APEDA: Government of India Ministry of Commerce and Industry DEPARTMENT OF COMMERCE",
   "summary": "Year-End Review 2026 of the Ministry of Commerce and Industry, the Department of Commerce Press Information Bureau",
   "event_date": "2026-12-23",
   "event_types": [
@@ -10,10 +10,10 @@
     "WAAREEENER": {
       "ticker": "WAAREEENER",
       "relationship": "INDIRECT",
-      "impact_score": 0,
-      "impact_band": "NOISE",
+      "impact_score": 5,
+      "impact_band": "RELEVANT",
       "direction": "UNCERTAIN",
-      "confidence": 0.3,
+      "confidence": 0.73,
       "business_impacts": [],
       "time_horizon": "UNKNOWN",
       "exposures": [
@@ -23,62 +23,85 @@
           "relationship": "INDIRECT",
           "weight": 2.3,
           "detail": "in headline"
+        },
+        {
+          "exposure_type": "GEOGRAPHY",
+          "term": "India",
+          "relationship": "WEAK",
+          "weight": 0.7,
+          "detail": "in headline"
         }
       ],
       "score_reasons": [
         "+2 Indirect but real exposure",
-        "-2 Weak indirect connection",
-        "-2 Single unverified source"
+        "+3 Original regulator announcement"
       ],
       "direction_reasons": [
         "No clear directional signal in the available text"
       ],
       "confidence_reasons": [
-        "best source quality 3/10",
+        "best source quality 10/10",
+        "two independent sources",
+        "official confirmation available",
         "indirect relationship",
         "no quantified financial implication"
       ],
       "watch_next": [
         "confirmation from an official or company source"
       ],
-      "why_it_matters": "This reaches the company indirectly via its regulation exposure to Ministry of Commerce. Classified as other.",
+      "why_it_matters": "This reaches the company indirectly via its geography, regulation exposure to Ministry of Commerce, and India. Classified as other.",
       "ai_analysis": null
     },
     "FRESHARA": {
       "ticker": "FRESHARA",
       "relationship": "INDIRECT",
-      "impact_score": 0,
-      "impact_band": "NOISE",
+      "impact_score": 5,
+      "impact_band": "RELEVANT",
       "direction": "UNCERTAIN",
-      "confidence": 0.3,
+      "confidence": 0.73,
       "business_impacts": [],
       "time_horizon": "UNKNOWN",
       "exposures": [
+        {
+          "exposure_type": "REGULATION",
+          "term": "APEDA",
+          "relationship": "INDIRECT",
+          "weight": 2.3,
+          "detail": "in headline"
+        },
         {
           "exposure_type": "REGULATION",
           "term": "Ministry of Commerce",
           "relationship": "INDIRECT",
           "weight": 2.3,
           "detail": "in headline"
+        },
+        {
+          "exposure_type": "GEOGRAPHY",
+          "term": "India",
+          "relationship": "WEAK",
+          "weight": 0.7,
+          "detail": "in headline"
         }
       ],
       "score_reasons": [
         "+2 Indirect but real exposure",
-        "-2 Weak indirect connection",
-        "-2 Single unverified source"
+        "+3 Original regulator announcement"
       ],
       "direction_reasons": [
         "No clear directional signal in the available text"
       ],
       "confidence_reasons": [
-        "best source quality 3/10",
+        "best source quality 10/10",
+        "two independent sources",
+        "official confirmation available",
         "indirect relationship",
         "no quantified financial implication"
       ],
       "watch_next": [
         "confirmation from an official or company source"
       ],
-      "why_it_matters": "This reaches the company indirectly via its regulation exposure to Ministry of Commerce. Classified as other.",
+      "why_it_matters": "This reaches the company indirectly via its regulation exposure to APEDA, and Ministry of Commerce. Classified as other.",
       "ai_analysis": null
     }
   },
@@ -92,21 +115,61 @@
       "published": "2026-12-23T08:31:00+00:00",
       "is_official": false,
       "quality": 3
+    },
+    {
+      "title": "APEDA: Government of India Ministry of Commerce and Industry DEPARTMENT OF COMMERCE",
+      "url": "https://www.commerce.gov.in/",
+      "source_name": "APEDA",
+      "source_domain": "commerce.gov.in",
+      "source_type": "regulator",
+      "published": null,
+      "is_official": true,
+      "quality": 10
+    },
+    {
+      "title": "APEDA: Other Government Department Schemes",
+      "url": "https://apeda.gov.in/other-govt-schemes",
+      "source_name": "APEDA",
+      "source_domain": "apeda.gov.in",
+      "source_type": "regulator",
+      "published": null,
+      "is_official": true,
+      "quality": 10
     }
   ],
-  "article_count": 1,
-  "source_count": 1,
-  "primary_source": "Press Information Bureau",
+  "article_count": 3,
+  "source_count": 3,
+  "primary_source": "APEDA",
   "cluster_key": "FRESHARA+WAAREEENER|OTHER|2026-commerce-industry-ministry-review-year-end",
   "is_international": false,
   "tags": [],
   "first_seen": "2026-12-23T14:15:26.884742+00:00",
-  "last_updated": "2026-12-23T14:15:26.884835+00:00",
+  "last_updated": "2026-12-24T19:50:43.222885+00:00",
   "event_history": [
     {
       "timestamp": "2026-12-23T14:15:26.884824+00:00",
       "change": "created",
       "detail": "1 source(s) from 1 domain(s)"
+    },
+    {
+      "timestamp": "2026-12-24T19:50:43.222846+00:00",
+      "change": "sources added",
+      "detail": "APEDA"
+    },
+    {
+      "timestamp": "2026-12-24T19:50:43.222865+00:00",
+      "change": "official confirmation",
+      "detail": "APEDA"
+    },
+    {
+      "timestamp": "2026-12-24T19:50:43.222872+00:00",
+      "change": "impact raised",
+      "detail": "WAAREEENER 0 -> 5"
+    },
+    {
+      "timestamp": "2026-12-24T19:50:43.222878+00:00",
+      "change": "impact raised",
+      "detail": "FRESHARA 0 -> 5"
     }
   ],
   "price_reaction": {}

@@ -1,6 +1,6 @@
 {
   "event_id": "EVENT-GLOBAL-2026-9921",
-  "title": "BSE suspends trading in SpiceJet, 7 other companies over non-filing of financial results",
+  "title": "Ravelcare Limited: Financial Results",
   "summary": "BSE suspends trading in SpiceJet, 7 other companies over non-filing of financial results ANI News",
   "event_date": "2026-12-10",
   "event_types": [
@@ -144,11 +144,11 @@
     },
     "RAVEL": {
       "ticker": "RAVEL",
-      "relationship": "INDIRECT",
-      "impact_score": 0,
-      "impact_band": "NOISE",
+      "relationship": "DIRECT",
+      "impact_score": 10,
+      "impact_band": "HIGH",
       "direction": "UNCERTAIN",
-      "confidence": 0.3,
+      "confidence": 0.61,
       "business_impacts": [
         "REVENUE",
         "MARGIN"
@@ -156,26 +156,26 @@
       "time_horizon": "IMMEDIATE",
       "exposures": [
         {
-          "exposure_type": "REGULATION",
-          "term": "BSE",
-          "relationship": "INDIRECT",
-          "weight": 2.3,
+          "exposure_type": "PRODUCT",
+          "term": "Ravelcare",
+          "relationship": "SECTOR",
+          "weight": 0.9,
           "detail": "in headline"
         }
       ],
       "score_reasons": [
-        "+2 Indirect but real exposure",
-        "+2 Earnings or guidance at a related company",
-        "-2 Weak indirect connection",
-        "-2 Scheduled disclosure with no surprise",
-        "-2 Single unverified source"
+        "+5 Direct company event",
+        "+3 Earnings or guidance",
+        "+2 Company investor-relations release",
+        "+2 Company appears in the headline",
+        "-2 Scheduled disclosure with no surprise"
       ],
       "direction_reasons": [
         "No clear directional signal in the available text"
       ],
       "confidence_reasons": [
-        "best source quality 3/10",
-        "indirect relationship",
+        "best source quality 9/10",
+        "direct relationship",
         "no quantified financial implication"
       ],
       "watch_next": [
@@ -184,8 +184,27 @@
         "order book or loan book disclosure",
         "any guidance change"
       ],
-      "why_it_matters": "This reaches the company indirectly via its regulation exposure to BSE. The parts of the business most likely touched are revenue, margin. Classified as earnings.",
-      "ai_analysis": null
+      "why_it_matters": "This is news about the company itself. The parts of the business most likely touched are revenue, margin. Classified as earnings.",
+      "ai_analysis": {
+        "provider": "gemini",
+        "model": "gemini-3.5-flash",
+        "revenue_effect": "Unclear based on the limited event summary; the financial results will reveal actual top-line growth, sales volume, and demand dynamics across personal care product lines.",
+        "margin_effect": "Unclear; margin performance will depend on gross margins achieved, input cost management, and the level of promotional discounting in the personal care segment.",
+        "cost_effect": "The earnings release will detail operating costs, raw material expenses (such as packaging and cosmetic ingredients), and marketing expenses essential for brand promotion.",
+        "competitive_effect": "Results will show whether Ravelcare is maintaining or expanding its market position relative to peers in the personal care and beauty sector.",
+        "regulatory_effect": "Fulfills standard financial disclosure requirements under SEBI listing regulations; no immediate regulatory issues noted.",
+        "short_term": "Stock price sentiment over the next 0-3 months will be driven by how the actual revenue and profit figures compare against market expectations.",
+        "medium_long_term": "Determines the multi-year trajectory of brand equity, distribution reach, premiumization strategies, and capital allocation capabilities.",
+        "second_order_effects": "Performance metrics could trigger earnings estimate revisions by research analysts, affect supplier credit terms, or dictate future marketing spending budgets.",
+        "key_uncertainty": "The specific financial metrics (revenue, profit after tax, EBITDA margins) are unknown as detailed results were not provided in the summary.",
+        "monitor_next": [
+          "Year-over-year revenue and volume growth rates",
+          "EBITDA margin and gross margin performance",
+          "Advertising and sales promotion expenses as a percentage of sales",
+          "Management commentary on consumer demand trends and raw material cost outlook",
+          "Working capital cycle and inventory levels"
+        ]
+      }
     },
     "COALINDIA": {
       "ticker": "COALINDIA",
@@ -468,21 +487,46 @@
       "published": "2026-12-10T06:26:00+00:00",
       "is_official": false,
       "quality": 3
+    },
+    {
+      "title": "Ravelcare Limited: Financial Results",
+      "url": "https://cdn.shopify.com/s/files/1/0554/6108/5286/files/Financial_Results.pdf?v=1784712278",
+      "source_name": "Ravelcare Limited investor relations",
+      "source_domain": "cdn.shopify.com",
+      "source_type": "company_ir",
+      "published": null,
+      "is_official": true,
+      "quality": 9
     }
   ],
-  "article_count": 1,
-  "source_count": 1,
-  "primary_source": "ANI News",
+  "article_count": 2,
+  "source_count": 2,
+  "primary_source": "Ravelcare Limited investor relations",
   "cluster_key": "ASHOKA+COALINDIA+HDFCBANK+JKIPL+KSOLVES+MSTCLTD+RAVEL+SUPRIYA+TMB+WAAREEENER|EARNINGS|bse-companies-other-spicejet-suspends-trading",
   "is_international": false,
   "tags": [],
   "first_seen": "2026-12-10T23:09:55.092456+00:00",
-  "last_updated": "2026-12-10T23:09:55.092550+00:00",
+  "last_updated": "2026-12-24T19:50:48.154781+00:00",
   "event_history": [
     {
       "timestamp": "2026-12-10T23:09:55.092539+00:00",
       "change": "created",
       "detail": "1 source(s) from 1 domain(s)"
+    },
+    {
+      "timestamp": "2026-12-24T19:50:48.154749+00:00",
+      "change": "sources added",
+      "detail": "Ravelcare Limited investor relations"
+    },
+    {
+      "timestamp": "2026-12-24T19:50:48.154767+00:00",
+      "change": "official confirmation",
+      "detail": "Ravelcare Limited investor relations"
+    },
+    {
+      "timestamp": "2026-12-24T19:50:48.154775+00:00",
+      "change": "impact raised",
+      "detail": "RAVEL 0 -> 10"
     }
   ],
   "price_reaction": {}
