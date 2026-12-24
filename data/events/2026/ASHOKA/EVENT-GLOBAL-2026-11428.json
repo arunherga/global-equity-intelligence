@@ -10,18 +10,26 @@
     "MSTCLTD": {
       "ticker": "MSTCLTD",
       "relationship": "INDIRECT",
-      "impact_score": 2,
-      "impact_band": "NOISE",
+      "impact_score": 5,
+      "impact_band": "RELEVANT",
       "direction": "UNCERTAIN",
       "confidence": 0.3,
       "business_impacts": [
-        "REGULATION"
+        "REGULATION",
+        "CUSTOMERS"
       ],
       "time_horizon": "MEDIUM_TERM",
       "exposures": [
         {
+          "exposure_type": "CUSTOMER",
+          "term": "Coal India",
+          "relationship": "INDIRECT",
+          "weight": 2.5,
+          "detail": "in headline"
+        },
+        {
           "exposure_type": "REGULATION",
-          "term": "BSE",
+          "term": "NSE",
           "relationship": "INDIRECT",
           "weight": 2.3,
           "detail": "in headline"
@@ -37,6 +45,7 @@
       "score_reasons": [
         "+2 Indirect but real exposure",
         "+2 Regulatory or legal action",
+        "+3 Development at a known counterparty (Coal India)",
         "-2 Single unverified source"
       ],
       "direction_reasons": [
@@ -53,7 +62,7 @@
         "company response or clarification",
         "precedent for peers"
       ],
-      "why_it_matters": "This reaches the company indirectly via its geography, regulation exposure to BSE, and India. The parts of the business most likely touched are regulation. Classified as regulatory.",
+      "why_it_matters": "This reaches the company indirectly via its customer, regulation exposure to Coal India, and NSE. The parts of the business most likely touched are regulation, customers. Classified as regulatory.",
       "ai_analysis": null
     },
     "WAAREEENER": {
@@ -205,11 +214,11 @@
     },
     "COALINDIA": {
       "ticker": "COALINDIA",
-      "relationship": "INDIRECT",
-      "impact_score": 2,
-      "impact_band": "NOISE",
+      "relationship": "DIRECT",
+      "impact_score": 9,
+      "impact_band": "HIGH",
       "direction": "UNCERTAIN",
-      "confidence": 0.3,
+      "confidence": 0.4,
       "business_impacts": [
         "REGULATION"
       ],
@@ -217,7 +226,7 @@
       "exposures": [
         {
           "exposure_type": "REGULATION",
-          "term": "BSE",
+          "term": "NSE",
           "relationship": "INDIRECT",
           "weight": 2.3,
           "detail": "in headline"
@@ -231,8 +240,9 @@
         }
       ],
       "score_reasons": [
-        "+2 Indirect but real exposure",
-        "+2 Regulatory or legal action",
+        "+5 Direct company event",
+        "+4 Regulatory or legal action",
+        "+2 Company appears in the headline",
         "-2 Single unverified source"
       ],
       "direction_reasons": [
@@ -240,7 +250,7 @@
       ],
       "confidence_reasons": [
         "best source quality 3/10",
-        "indirect relationship",
+        "direct relationship",
         "no quantified financial implication"
       ],
       "watch_next": [
@@ -249,8 +259,26 @@
         "company response or clarification",
         "precedent for peers"
       ],
-      "why_it_matters": "This reaches the company indirectly via its geography, regulation exposure to BSE, and India. The parts of the business most likely touched are regulation. Classified as regulatory.",
-      "ai_analysis": null
+      "why_it_matters": "This is news about the company itself. The parts of the business most likely touched are regulation. Classified as regulatory.",
+      "ai_analysis": {
+        "provider": "gemini",
+        "model": "gemini-3.5-flash",
+        "revenue_effect": "Unclear. A routine market capitalization record or data update on the exchange does not alter coal production volumes, off-take rates, or blended realizations.",
+        "margin_effect": "Unclear. Equity market valuation metrics have no direct transmission mechanism to mining operating margins or fuel supply agreement (FSA) realizations.",
+        "cost_effect": "No direct impact on operating costs, equipment lease expenses, labor contracts, or overburden removal expenditures.",
+        "competitive_effect": "No change to Coal India's near-monopoly position in Indian domestic coal production.",
+        "regulatory_effect": "Unclear. The headline indicates a market capitalization data entry on the NSE; unless linked to specific exchange reclassification mandates or government divestment rules, direct regulatory implications remain unstated.",
+        "short_term": "Minimal to no operational impact over 0-3 months. Trading liquidity or index weightings may fluctuate based on prevailing stock valuation.",
+        "medium_long_term": "Long-term operational performance will remain driven by power sector demand, renewable energy transition policies, and commercial coal block auctions rather than stock tracking updates.",
+        "second_order_effects": "Significant shifts in market capitalization can trigger adjustments in passive fund holdings (e.g., index ETFs matching NSE indices), leading to liquidity inflows or outflows.",
+        "key_uncertainty": "Whether this event reflects a formal regulatory policy change/index rebalancing or simply a routine stock exchange data point update.",
+        "monitor_next": [
+          "Official regulatory filings on NSE and BSE for any material corporate announcements.",
+          "Monthly coal off-take and production figures released by Coal India Limited.",
+          "Quarterly changes in institutional shareholding and passive index weighting reviews.",
+          "Policy updates from the Ministry of Coal regarding pricing power and commercial mining allocations."
+        ]
+      }
     },
     "KSOLVES": {
       "ticker": "KSOLVES",
@@ -498,6 +526,55 @@
       ],
       "why_it_matters": "This reaches the company indirectly via its geography, regulation exposure to BSE, and India. The parts of the business most likely touched are regulation. Classified as regulatory.",
       "ai_analysis": null
+    },
+    "FRESHARA": {
+      "ticker": "FRESHARA",
+      "relationship": "INDIRECT",
+      "impact_score": 2,
+      "impact_band": "NOISE",
+      "direction": "UNCERTAIN",
+      "confidence": 0.3,
+      "business_impacts": [
+        "REGULATION"
+      ],
+      "time_horizon": "MEDIUM_TERM",
+      "exposures": [
+        {
+          "exposure_type": "REGULATION",
+          "term": "NSE",
+          "relationship": "INDIRECT",
+          "weight": 2.3,
+          "detail": "in headline"
+        },
+        {
+          "exposure_type": "GEOGRAPHY",
+          "term": "India",
+          "relationship": "WEAK",
+          "weight": 0.7,
+          "detail": "in headline"
+        }
+      ],
+      "score_reasons": [
+        "+2 Indirect but real exposure",
+        "+2 Regulatory or legal action",
+        "-2 Single unverified source"
+      ],
+      "direction_reasons": [
+        "No clear directional signal in the available text"
+      ],
+      "confidence_reasons": [
+        "best source quality 3/10",
+        "indirect relationship",
+        "no quantified financial implication"
+      ],
+      "watch_next": [
+        "formal order or circular text",
+        "compliance deadline",
+        "company response or clarification",
+        "precedent for peers"
+      ],
+      "why_it_matters": "This reaches the company indirectly via its geography, regulation exposure to NSE, and India. The parts of the business most likely touched are regulation. Classified as regulatory.",
+      "ai_analysis": null
     }
   },
   "sources": [
@@ -530,16 +607,26 @@
       "published": "2026-12-23T00:09:51+00:00",
       "is_official": false,
       "quality": 3
+    },
+    {
+      "title": "Coal India Ltd. Market Cap – NSE:COALINDIA",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1ncmttQWVnd1hBSGtuYjYxTEVweVdEeGVUc2Z6a3lnaG90V3hMQUdPWm9MaGJmZEExX2YxUjhaOHZCMWdlRFJRb05jOFJmdTNxREJxNWN3STBNYkhDbkNMYVg4VW9ndjNiLTV2akl2Y0RFMjVkNktBY194NEM",
+      "source_name": "TradingView",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-23T18:20:59+00:00",
+      "is_official": false,
+      "quality": 3
     }
   ],
-  "article_count": 3,
+  "article_count": 4,
   "source_count": 1,
   "primary_source": "TradingView",
   "cluster_key": "ASHOKA+COALINDIA+HDFCBANK+JKIPL+KSOLVES+MSTCLTD+RAVEL+SUPRIYA+TMB+WAAREEENER|REGULATORY|bank-cap-federal-india-ltd.-market",
   "is_international": false,
   "tags": [],
   "first_seen": "2026-12-23T14:09:42.716156+00:00",
-  "last_updated": "2026-12-23T14:24:33.631391+00:00",
+  "last_updated": "2026-12-24T14:19:02.025375+00:00",
   "event_history": [
     {
       "timestamp": "2026-12-23T14:09:42.716232+00:00",
@@ -555,6 +642,26 @@
       "timestamp": "2026-12-23T14:24:33.631384+00:00",
       "change": "impact raised",
       "detail": "TMB 2 -> 9"
+    },
+    {
+      "timestamp": "2026-12-24T14:19:02.025343+00:00",
+      "change": "sources added",
+      "detail": "TradingView"
+    },
+    {
+      "timestamp": "2026-12-24T14:19:02.025360+00:00",
+      "change": "impact raised",
+      "detail": "MSTCLTD 2 -> 5"
+    },
+    {
+      "timestamp": "2026-12-24T14:19:02.025366+00:00",
+      "change": "stock added",
+      "detail": "FRESHARA (INDIRECT)"
+    },
+    {
+      "timestamp": "2026-12-24T14:19:02.025369+00:00",
+      "change": "impact raised",
+      "detail": "COALINDIA 2 -> 9"
     }
   ],
   "price_reaction": {}

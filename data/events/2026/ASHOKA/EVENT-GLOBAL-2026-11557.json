@@ -9,11 +9,11 @@
   "stocks": {
     "MSTCLTD": {
       "ticker": "MSTCLTD",
-      "relationship": "INDIRECT",
-      "impact_score": 0,
-      "impact_band": "NOISE",
+      "relationship": "DIRECT",
+      "impact_score": 9,
+      "impact_band": "HIGH",
       "direction": "UNCERTAIN",
-      "confidence": 0.3,
+      "confidence": 0.4,
       "business_impacts": [
         "REGULATION"
       ],
@@ -28,9 +28,9 @@
         }
       ],
       "score_reasons": [
-        "+2 Indirect but real exposure",
-        "+2 Regulatory or legal action",
-        "-2 Weak indirect connection",
+        "+5 Direct company event",
+        "+4 Regulatory or legal action",
+        "+2 Company appears in the headline",
         "-2 Single unverified source"
       ],
       "direction_reasons": [
@@ -38,7 +38,7 @@
       ],
       "confidence_reasons": [
         "best source quality 3/10",
-        "indirect relationship",
+        "direct relationship",
         "no quantified financial implication"
       ],
       "watch_next": [
@@ -47,8 +47,26 @@
         "company response or clarification",
         "precedent for peers"
       ],
-      "why_it_matters": "This reaches the company indirectly via its regulation exposure to NSE. The parts of the business most likely touched are regulation. Classified as regulatory.",
-      "ai_analysis": null
+      "why_it_matters": "This is news about the company itself. The parts of the business most likely touched are regulation. Classified as regulatory.",
+      "ai_analysis": {
+        "provider": "gemini",
+        "model": "gemini-3.5-flash",
+        "revenue_effect": "unclear",
+        "margin_effect": "unclear",
+        "cost_effect": "No direct impact on operating or input costs.",
+        "competitive_effect": "No direct impact on the company's competitive standing in scrap trading or e-auction services.",
+        "regulatory_effect": "Standard market capitalization reporting or index classification updates from exchanges do not inherently signal regulatory non-compliance or new policy mandates, though specific regulatory consequences remain unclear without further details.",
+        "short_term": "Operational implications are neutral to unclear over the next 0-3 months, as market cap data updates primarily reflect market pricing rather than underlying business execution.",
+        "medium_long_term": "Long-term fundamentals will remain driven by transaction volumes on MSTC's e-auction platforms and government scrap recycling mandates rather than market capitalization tracking updates.",
+        "second_order_effects": "Changes in market capitalization classifications could potentially influence institutional investor eligibility mandates or index fund rebalancing flows.",
+        "key_uncertainty": "The specific context of the market cap event (e.g., routine data update versus index reclassification or equity structure change) is unknown.",
+        "monitor_next": [
+          "Official exchange filings from NSE and BSE regarding index rebalancing or capital adjustments",
+          "Quarterly financial results and gross merchandise value (GMV) of e-auctions",
+          "Institutional shareholding changes (FII and DII holdings)",
+          "Regulatory updates from SEBI or the Ministry of Steel regarding PSU e-procurement guidelines"
+        ]
+      }
     },
     "WAAREEENER": {
       "ticker": "WAAREEENER",
@@ -458,21 +476,41 @@
       "published": "2026-12-23T12:24:29+00:00",
       "is_official": false,
       "quality": 3
+    },
+    {
+      "title": "MSTC Ltd. Market Cap – NSE:MSTCLTD",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1DWXhiN3ZWblZmeEk1bzhndzFsd3g4d0pONU5RNWhrZnotZ2VNa0puNU1kLVBXWjdHMVAzQ0V5dEVldFFVSnJXUUN5ZWxod0ptdzZIakJ2RVpsbXg4V3NsOEItY3JXcm5uZFlxV2pqLW13bnhRWGlIYUlR",
+      "source_name": "TradingView",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-23T17:00:26+00:00",
+      "is_official": false,
+      "quality": 3
     }
   ],
-  "article_count": 2,
+  "article_count": 3,
   "source_count": 1,
   "primary_source": "TradingView",
   "cluster_key": "ASHOKA+COALINDIA+FRESHARA+HDFCBANK+JKIPL+KSOLVES+MSTCLTD+SUPRIYA+TMB+WAAREEENER|REGULATORY|chemicals-fertilizers-gujarat-ltd.-narmada-valley",
   "is_international": false,
   "tags": [],
   "first_seen": "2026-12-23T19:44:58.219341+00:00",
-  "last_updated": "2026-12-23T19:44:58.219416+00:00",
+  "last_updated": "2026-12-24T14:18:59.702700+00:00",
   "event_history": [
     {
       "timestamp": "2026-12-23T19:44:58.219408+00:00",
       "change": "created",
       "detail": "2 source(s) from 1 domain(s)"
+    },
+    {
+      "timestamp": "2026-12-24T14:18:59.702673+00:00",
+      "change": "sources added",
+      "detail": "TradingView"
+    },
+    {
+      "timestamp": "2026-12-24T14:18:59.702691+00:00",
+      "change": "impact raised",
+      "detail": "MSTCLTD 0 -> 9"
     }
   ],
   "price_reaction": {}

@@ -49,6 +49,50 @@
       ],
       "why_it_matters": "This reaches the company through a close, specific exposure via its commodity exposure to vegetable prices. The parts of the business most likely touched are pricing, input cost. Classified as commodity.",
       "ai_analysis": null
+    },
+    "TMB": {
+      "ticker": "TMB",
+      "relationship": "SECTOR",
+      "impact_score": 0,
+      "impact_band": "NOISE",
+      "direction": "NEUTRAL",
+      "confidence": 0.28,
+      "business_impacts": [
+        "PRICING",
+        "INPUT_COST",
+        "CUSTOMERS"
+      ],
+      "time_horizon": "SHORT_TERM",
+      "exposures": [
+        {
+          "exposure_type": "CUSTOMER",
+          "term": "traders",
+          "relationship": "SECTOR",
+          "weight": 1.0,
+          "detail": "generic role; in headline"
+        }
+      ],
+      "score_reasons": [
+        "+1 Industry-level relevance",
+        "-3 Passing mention without a quantified development",
+        "-2 Single unverified source"
+      ],
+      "direction_reasons": [
+        "No company-specific directional signal"
+      ],
+      "confidence_reasons": [
+        "best source quality 3/10",
+        "sector relationship",
+        "no quantified financial implication"
+      ],
+      "watch_next": [
+        "whether the price move persists",
+        "contract repricing lag",
+        "inventory position",
+        "hedging disclosure"
+      ],
+      "why_it_matters": "This is industry-level news rather than company news via its customer exposure to traders. The parts of the business most likely touched are pricing, input cost, customers. Classified as commodity.",
+      "ai_analysis": null
     }
   },
   "sources": [
@@ -71,16 +115,26 @@
       "published": "2026-12-20T18:00:00+00:00",
       "is_official": false,
       "quality": 3
+    },
+    {
+      "title": "Vegetable prices to remain high until early next year: Traders - Daily Mirror",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPMGFlU0NQS1FSUUlNR2duejZGOXpjckk3UDZlSS13S2t4bXNQRGFTcW1lRkROejBnR2gwcC1GazF1dXk2QUMxNURZY29DOHEwUmg2c2F0ME84TTM3QTNrcnVTVi1jUF8xNlpsZDlJbFAwMVNNV0hyVGN6T2VNekdYU0ZHMXozYUdHMnZ5S04tUnduUURNVVRTaUhPb0tLcE5jVlExOXZfakx0c3BaV3o4WjR5Zw",
+      "source_name": "Daily Mirror - Sri Lanka",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-24T04:36:00+00:00",
+      "is_official": false,
+      "quality": 3
     }
   ],
-  "article_count": 2,
+  "article_count": 3,
   "source_count": 1,
   "primary_source": "The Report",
   "cluster_key": "FRESHARA|COMMODITY|chicken-egg-high-price-remain-vegetable",
   "is_international": false,
   "tags": [],
   "first_seen": "2026-12-18T13:10:38.537191+00:00",
-  "last_updated": "2026-12-21T16:00:45.258606+00:00",
+  "last_updated": "2026-12-24T14:19:23.311856+00:00",
   "event_history": [
     {
       "timestamp": "2026-12-18T13:10:38.537250+00:00",
@@ -96,6 +150,16 @@
       "timestamp": "2026-12-21T16:00:45.258601+00:00",
       "change": "direction changed",
       "detail": "FRESHARA NEGATIVE -> UNCERTAIN"
+    },
+    {
+      "timestamp": "2026-12-24T14:19:23.311835+00:00",
+      "change": "sources added",
+      "detail": "Daily Mirror - Sri Lanka"
+    },
+    {
+      "timestamp": "2026-12-24T14:19:23.311852+00:00",
+      "change": "stock added",
+      "detail": "TMB (SECTOR)"
     }
   ],
   "price_reaction": {}

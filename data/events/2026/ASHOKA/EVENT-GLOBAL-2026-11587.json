@@ -10,10 +10,10 @@
     "WAAREEENER": {
       "ticker": "WAAREEENER",
       "relationship": "INDIRECT",
-      "impact_score": 2,
-      "impact_band": "NOISE",
+      "impact_score": 5,
+      "impact_band": "RELEVANT",
       "direction": "NEGATIVE",
-      "confidence": 0.3,
+      "confidence": 0.52,
       "business_impacts": [
         "REGULATION",
         "REPUTATION",
@@ -27,41 +27,34 @@
           "relationship": "INDIRECT",
           "weight": 2.5,
           "detail": "in headline"
-        },
-        {
-          "exposure_type": "GEOGRAPHY",
-          "term": "India",
-          "relationship": "WEAK",
-          "weight": 0.2,
-          "detail": ""
         }
       ],
       "score_reasons": [
         "+2 Indirect but real exposure",
-        "+2 Regulatory or legal action",
-        "-2 Single unverified source"
+        "+4 Regulatory or legal action",
+        "-1 Single source, unconfirmed"
       ],
       "direction_reasons": [
         "a customer is under pressure"
       ],
       "confidence_reasons": [
-        "best source quality 3/10",
+        "best source quality 6/10",
         "indirect relationship",
-        "no quantified financial implication"
+        "financial implication is quantified"
       ],
       "watch_next": [
         "order flow from Adani"
       ],
-      "why_it_matters": "This reaches the company indirectly via its customer, geography exposure to Adani, and India. The parts of the business most likely touched are regulation, reputation, customers. Classified as litigation.",
+      "why_it_matters": "This reaches the company indirectly via its customer exposure to Adani. The parts of the business most likely touched are regulation, reputation, customers. Classified as litigation.",
       "ai_analysis": null
     },
     "JKIPL": {
       "ticker": "JKIPL",
       "relationship": "INDIRECT",
-      "impact_score": 2,
-      "impact_band": "NOISE",
+      "impact_score": 3,
+      "impact_band": "LOW",
       "direction": "UNCERTAIN",
-      "confidence": 0.3,
+      "confidence": 0.52,
       "business_impacts": [
         "REGULATION",
         "REPUTATION"
@@ -74,41 +67,35 @@
           "relationship": "INDIRECT",
           "weight": 2.3,
           "detail": "in headline"
-        },
-        {
-          "exposure_type": "GEOGRAPHY",
-          "term": "India",
-          "relationship": "WEAK",
-          "weight": 0.2,
-          "detail": ""
         }
       ],
       "score_reasons": [
         "+2 Indirect but real exposure",
-        "+2 Regulatory or legal action",
-        "-2 Single unverified source"
+        "+4 Regulatory or legal action",
+        "-2 Weak indirect connection",
+        "-1 Single source, unconfirmed"
       ],
       "direction_reasons": [
         "No clear directional signal in the available text"
       ],
       "confidence_reasons": [
-        "best source quality 3/10",
+        "best source quality 6/10",
         "indirect relationship",
-        "no quantified financial implication"
+        "financial implication is quantified"
       ],
       "watch_next": [
         "confirmation from an official or company source"
       ],
-      "why_it_matters": "This reaches the company indirectly via its geography, regulation exposure to NHAI, and India. The parts of the business most likely touched are regulation, reputation. Classified as litigation.",
+      "why_it_matters": "This reaches the company indirectly via its regulation exposure to NHAI. The parts of the business most likely touched are regulation, reputation. Classified as litigation.",
       "ai_analysis": null
     },
     "ASHOKA": {
       "ticker": "ASHOKA",
       "relationship": "INDIRECT",
-      "impact_score": 2,
-      "impact_band": "NOISE",
+      "impact_score": 5,
+      "impact_band": "RELEVANT",
       "direction": "NEGATIVE",
-      "confidence": 0.3,
+      "confidence": 0.52,
       "business_impacts": [
         "REGULATION",
         "REPUTATION",
@@ -129,27 +116,20 @@
           "relationship": "INDIRECT",
           "weight": 2.3,
           "detail": "in headline"
-        },
-        {
-          "exposure_type": "GEOGRAPHY",
-          "term": "India",
-          "relationship": "WEAK",
-          "weight": 0.2,
-          "detail": ""
         }
       ],
       "score_reasons": [
         "+2 Indirect but real exposure",
-        "+2 Regulatory or legal action",
-        "-2 Single unverified source"
+        "+4 Regulatory or legal action",
+        "-1 Single source, unconfirmed"
       ],
       "direction_reasons": [
         "a customer is under pressure"
       ],
       "confidence_reasons": [
-        "best source quality 3/10",
+        "best source quality 6/10",
         "indirect relationship",
-        "no quantified financial implication"
+        "financial implication is quantified"
       ],
       "watch_next": [
         "order flow from NHAI"
@@ -168,21 +148,51 @@
       "published": "2026-12-23T17:10:00+00:00",
       "is_official": false,
       "quality": 3
+    },
+    {
+      "title": "Arbitral tribunal rejects Adani-backed firm's ₹165 crore claim against NHAI",
+      "url": "https://infra.economictimes.indiatimes.com/news/roads-highways/arbitral-tribunal-rejects-adani-backed-firms-165-crore-claim-against-nhai/137000938",
+      "source_name": "ETInfra",
+      "source_domain": "infra.economictimes.indiatimes.com",
+      "source_type": "specialized_trade_publication",
+      "published": "2026-12-24T02:49:26+00:00",
+      "is_official": false,
+      "quality": 6
     }
   ],
-  "article_count": 1,
-  "source_count": 1,
+  "article_count": 2,
+  "source_count": 2,
   "primary_source": "The Times of India",
   "cluster_key": "ASHOKA+JKIPL+WAAREEENER|LITIGATION|165-adani-backed-arbitration-firm-rejects-tribunal",
   "is_international": false,
   "tags": [],
   "first_seen": "2026-12-23T19:46:43.707632+00:00",
-  "last_updated": "2026-12-23T19:46:43.707699+00:00",
+  "last_updated": "2026-12-24T14:18:53.556702+00:00",
   "event_history": [
     {
       "timestamp": "2026-12-23T19:46:43.707690+00:00",
       "change": "created",
       "detail": "1 source(s) from 1 domain(s)"
+    },
+    {
+      "timestamp": "2026-12-24T14:18:53.556674+00:00",
+      "change": "sources added",
+      "detail": "ETInfra"
+    },
+    {
+      "timestamp": "2026-12-24T14:18:53.556691+00:00",
+      "change": "impact raised",
+      "detail": "WAAREEENER 2 -> 5"
+    },
+    {
+      "timestamp": "2026-12-24T14:18:53.556696+00:00",
+      "change": "impact raised",
+      "detail": "JKIPL 2 -> 3"
+    },
+    {
+      "timestamp": "2026-12-24T14:18:53.556699+00:00",
+      "change": "impact raised",
+      "detail": "ASHOKA 2 -> 5"
     }
   ],
   "price_reaction": {}

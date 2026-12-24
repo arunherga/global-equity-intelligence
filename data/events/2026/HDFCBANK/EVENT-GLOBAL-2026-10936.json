@@ -5,7 +5,8 @@
   "event_date": "2026-12-18",
   "event_types": [
     "INTEREST_RATE",
-    "MACRO"
+    "MACRO",
+    "OTHER"
   ],
   "stocks": {
     "TMB": {
@@ -13,13 +14,10 @@
       "relationship": "INDIRECT",
       "impact_score": 0,
       "impact_band": "NOISE",
-      "direction": "MIXED",
+      "direction": "UNCERTAIN",
       "confidence": 0.3,
-      "business_impacts": [
-        "MARGIN",
-        "DEMAND"
-      ],
-      "time_horizon": "SHORT_TERM",
+      "business_impacts": [],
+      "time_horizon": "UNKNOWN",
       "exposures": [
         {
           "exposure_type": "REGULATION",
@@ -35,7 +33,7 @@
         "-2 Single unverified source"
       ],
       "direction_reasons": [
-        "rate moves hit margins and credit demand in opposite directions"
+        "No clear directional signal in the available text"
       ],
       "confidence_reasons": [
         "best source quality 3/10",
@@ -43,12 +41,9 @@
         "no quantified financial implication"
       ],
       "watch_next": [
-        "deposit repricing lag",
-        "loan book mix (fixed versus floating)",
-        "credit demand response",
-        "margin guidance"
+        "confirmation from an official or company source"
       ],
-      "why_it_matters": "This reaches the company indirectly via its regulation exposure to RBI. The parts of the business most likely touched are margin, demand. Classified as interest rate.",
+      "why_it_matters": "This reaches the company indirectly via its regulation exposure to RBI. Classified as other.",
       "ai_analysis": null
     },
     "HDFCBANK": {
@@ -56,13 +51,10 @@
       "relationship": "INDIRECT",
       "impact_score": 0,
       "impact_band": "NOISE",
-      "direction": "MIXED",
+      "direction": "UNCERTAIN",
       "confidence": 0.3,
-      "business_impacts": [
-        "MARGIN",
-        "DEMAND"
-      ],
-      "time_horizon": "SHORT_TERM",
+      "business_impacts": [],
+      "time_horizon": "UNKNOWN",
       "exposures": [
         {
           "exposure_type": "REGULATION",
@@ -78,7 +70,7 @@
         "-2 Single unverified source"
       ],
       "direction_reasons": [
-        "rate moves hit margins and credit demand in opposite directions"
+        "No clear directional signal in the available text"
       ],
       "confidence_reasons": [
         "best source quality 3/10",
@@ -86,12 +78,9 @@
         "no quantified financial implication"
       ],
       "watch_next": [
-        "deposit repricing lag",
-        "loan book mix (fixed versus floating)",
-        "credit demand response",
-        "margin guidance"
+        "confirmation from an official or company source"
       ],
-      "why_it_matters": "This reaches the company indirectly via its regulation exposure to RBI. The parts of the business most likely touched are margin, demand. Classified as interest rate.",
+      "why_it_matters": "This reaches the company indirectly via its regulation exposure to RBI. Classified as other.",
       "ai_analysis": null
     }
   },
@@ -145,16 +134,26 @@
       "published": "2026-12-18T19:07:08+00:00",
       "is_official": false,
       "quality": 3
+    },
+    {
+      "title": "RBI MPC Minutes: Why 5 of 6 Members Backed a 50 bps Hike",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQY09BSjY2TzNFb2N3d0gweXd6eE1VYkZfajhXUVlVMlA2dHNCTndTNmlxYXl2OHJFX090WkNzaTZVeHhPSG9Xa0ZCTzlpXzhGamt2dG9vaThTcjIwTVR1cUFScHU1VUhwRVBJQ2hYWkRzYmFvUVA2UUJiUENiZTdPTXBYWTJRaHFGaG5zMVAteWVjV01KemNrQmJHZ0N4QQ",
+      "source_name": "PSU Connect",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-24T07:07:00+00:00",
+      "is_official": false,
+      "quality": 3
     }
   ],
-  "article_count": 5,
+  "article_count": 6,
   "source_count": 1,
   "primary_source": "Sahi",
   "cluster_key": "HDFCBANK+TMB|INTEREST_RATE+MACRO|broadening-flag-members-minutes-mpc-rbi",
   "is_international": false,
   "tags": [],
   "first_seen": "2026-12-18T13:11:49.854181+00:00",
-  "last_updated": "2026-12-19T17:56:20.955824+00:00",
+  "last_updated": "2026-12-24T14:19:36.556931+00:00",
   "event_history": [
     {
       "timestamp": "2026-12-18T13:11:49.854261+00:00",
@@ -175,6 +174,26 @@
       "timestamp": "2026-12-19T17:56:20.955805+00:00",
       "change": "sources added",
       "detail": "MillenniumPost"
+    },
+    {
+      "timestamp": "2026-12-24T14:19:36.556902+00:00",
+      "change": "sources added",
+      "detail": "PSU Connect"
+    },
+    {
+      "timestamp": "2026-12-24T14:19:36.556918+00:00",
+      "change": "categories added",
+      "detail": "OTHER"
+    },
+    {
+      "timestamp": "2026-12-24T14:19:36.556924+00:00",
+      "change": "direction changed",
+      "detail": "TMB MIXED -> UNCERTAIN"
+    },
+    {
+      "timestamp": "2026-12-24T14:19:36.556928+00:00",
+      "change": "direction changed",
+      "detail": "HDFCBANK MIXED -> UNCERTAIN"
     }
   ],
   "price_reaction": {}

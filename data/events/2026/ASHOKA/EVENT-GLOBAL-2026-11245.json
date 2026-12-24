@@ -4,7 +4,8 @@
   "summary": "These shares will debut on BSE and NSE on December 24",
   "event_date": "2026-12-21",
   "event_types": [
-    "FUNDRAISING"
+    "FUNDRAISING",
+    "COMMODITY"
   ],
   "stocks": {
     "MSTCLTD": {
@@ -184,14 +185,16 @@
     "RAVEL": {
       "ticker": "RAVEL",
       "relationship": "INDIRECT",
-      "impact_score": 0,
+      "impact_score": 1,
       "impact_band": "NOISE",
       "direction": "UNCERTAIN",
-      "confidence": 0.44,
+      "confidence": 0.55,
       "business_impacts": [
-        "BALANCE_SHEET"
+        "BALANCE_SHEET",
+        "PRICING",
+        "INPUT_COST"
       ],
-      "time_horizon": "UNKNOWN",
+      "time_horizon": "SHORT_TERM",
       "exposures": [
         {
           "exposure_type": "REGULATION",
@@ -199,11 +202,17 @@
           "relationship": "INDIRECT",
           "weight": 1.8,
           "detail": ""
+        },
+        {
+          "exposure_type": "GEOGRAPHY",
+          "term": "India",
+          "relationship": "WEAK",
+          "weight": 0.7,
+          "detail": "in headline"
         }
       ],
       "score_reasons": [
         "+2 Indirect but real exposure",
-        "-2 Weak indirect connection",
         "-1 Single source, unconfirmed"
       ],
       "direction_reasons": [
@@ -212,12 +221,15 @@
       "confidence_reasons": [
         "best source quality 7/10",
         "indirect relationship",
-        "no quantified financial implication"
+        "financial implication is quantified"
       ],
       "watch_next": [
-        "confirmation from an official or company source"
+        "whether the price move persists",
+        "contract repricing lag",
+        "inventory position",
+        "hedging disclosure"
       ],
-      "why_it_matters": "This reaches the company indirectly via its regulation exposure to BSE. The parts of the business most likely touched are balance sheet. Classified as fundraising.",
+      "why_it_matters": "This reaches the company indirectly via its geography, regulation exposure to BSE, and India. The parts of the business most likely touched are balance sheet, pricing, input cost. Classified as fundraising.",
       "ai_analysis": null
     },
     "COALINDIA": {
@@ -501,21 +513,46 @@
       "published": "2026-12-21T13:22:47+00:00",
       "is_official": false,
       "quality": 7
+    },
+    {
+      "title": "Four IPOs list today: Carlsberg India jumps 20%, Ujin Pharma and APPL Containers gain, Hotel Polo falls 10%",
+      "url": "https://www.thehindubusinessline.com/markets/stock-markets/four-ipos-list-today-carlsberg-india-jumps-20-ujin-pharma-and-appl-containers-gain-hotel-polo-falls-10/article71851515.ece",
+      "source_name": "The Hindu BusinessLine Markets",
+      "source_domain": "thehindubusinessline.com",
+      "source_type": "established_newspaper",
+      "published": "2026-12-24T07:56:28+00:00",
+      "is_official": false,
+      "quality": 7
     }
   ],
-  "article_count": 1,
+  "article_count": 2,
   "source_count": 1,
   "primary_source": "The Hindu BusinessLine Markets",
   "cluster_key": "ASHOKA+COALINDIA+FRESHARA+HDFCBANK+JKIPL+KSOLVES+MSTCLTD+RAVEL+SUPRIYA+TMB+WAAREEENER|FUNDRAISING|65x-bids-carlsberg-ipo-ujin-win",
   "is_international": false,
   "tags": [],
   "first_seen": "2026-12-21T15:48:03.469847+00:00",
-  "last_updated": "2026-12-21T15:48:03.469938+00:00",
+  "last_updated": "2026-12-24T14:18:48.626932+00:00",
   "event_history": [
     {
       "timestamp": "2026-12-21T15:48:03.469927+00:00",
       "change": "created",
       "detail": "1 source(s) from 1 domain(s)"
+    },
+    {
+      "timestamp": "2026-12-24T14:18:48.626897+00:00",
+      "change": "sources added",
+      "detail": "The Hindu BusinessLine Markets"
+    },
+    {
+      "timestamp": "2026-12-24T14:18:48.626915+00:00",
+      "change": "categories added",
+      "detail": "COMMODITY"
+    },
+    {
+      "timestamp": "2026-12-24T14:18:48.626924+00:00",
+      "change": "impact raised",
+      "detail": "RAVEL 0 -> 1"
     }
   ],
   "price_reaction": {}

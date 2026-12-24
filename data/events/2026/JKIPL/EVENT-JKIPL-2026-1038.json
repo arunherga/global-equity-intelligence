@@ -363,15 +363,23 @@
     "SUPRIYA": {
       "ticker": "SUPRIYA",
       "relationship": "INDIRECT",
-      "impact_score": 0,
+      "impact_score": 2,
       "impact_band": "NOISE",
       "direction": "UNCERTAIN",
       "confidence": 0.3,
       "business_impacts": [
-        "REGULATION"
+        "REGULATION",
+        "COMPETITION"
       ],
       "time_horizon": "MEDIUM_TERM",
       "exposures": [
+        {
+          "exposure_type": "COMPETITOR",
+          "term": "Aarti Drugs",
+          "relationship": "INDIRECT",
+          "weight": 2.5,
+          "detail": "in headline"
+        },
         {
           "exposure_type": "REGULATION",
           "term": "NSE",
@@ -383,7 +391,6 @@
       "score_reasons": [
         "+2 Indirect but real exposure",
         "+2 Regulatory or legal action",
-        "-2 Weak indirect connection",
         "-2 Single unverified source"
       ],
       "direction_reasons": [
@@ -400,7 +407,7 @@
         "company response or clarification",
         "precedent for peers"
       ],
-      "why_it_matters": "This reaches the company indirectly via its regulation exposure to NSE. The parts of the business most likely touched are regulation. Classified as regulatory.",
+      "why_it_matters": "This reaches the company indirectly via its competitor, regulation exposure to Aarti Drugs, and NSE. The parts of the business most likely touched are regulation, competition. Classified as regulatory.",
       "ai_analysis": null
     },
     "HDFCBANK": {
@@ -448,36 +455,89 @@
     },
     "ASHOKA": {
       "ticker": "ASHOKA",
-      "relationship": "INDIRECT",
-      "impact_score": 5,
-      "impact_band": "RELEVANT",
+      "relationship": "DIRECT",
+      "impact_score": 9,
+      "impact_band": "HIGH",
       "direction": "UNCERTAIN",
-      "confidence": 0.3,
+      "confidence": 0.4,
       "business_impacts": [
-        "REGULATION",
-        "SUPPLY"
+        "REGULATION"
       ],
       "time_horizon": "MEDIUM_TERM",
       "exposures": [
         {
-          "exposure_type": "SUPPLIER",
-          "term": "Jinkushal Industries",
-          "relationship": "INDIRECT",
-          "weight": 2.5,
-          "detail": "in headline"
-        },
-        {
           "exposure_type": "REGULATION",
-          "term": "NSE",
+          "term": "BSE",
           "relationship": "INDIRECT",
           "weight": 2.3,
           "detail": "in headline"
         }
       ],
       "score_reasons": [
+        "+5 Direct company event",
+        "+4 Regulatory or legal action",
+        "+2 Company appears in the headline",
+        "-2 Single unverified source"
+      ],
+      "direction_reasons": [
+        "No clear directional signal in the available text"
+      ],
+      "confidence_reasons": [
+        "best source quality 3/10",
+        "direct relationship",
+        "no quantified financial implication"
+      ],
+      "watch_next": [
+        "formal order or circular text",
+        "compliance deadline",
+        "company response or clarification",
+        "precedent for peers"
+      ],
+      "why_it_matters": "This is news about the company itself. The parts of the business most likely touched are regulation. Classified as regulatory.",
+      "ai_analysis": {
+        "provider": "gemini",
+        "model": "gemini-3.5-flash",
+        "revenue_effect": "Unclear or no direct impact; Aarti Drugs operates in pharmaceuticals while Ashoka Buildcon operates in civil construction and highway development, so market cap updates or events at Aarti Drugs do not affect Ashoka Buildcon's revenue streams.",
+        "margin_effect": "Unclear or no impact; events concerning Aarti Drugs' market capitalization or regulatory status have no bearing on Ashoka Buildcon's project execution or operating margins.",
+        "cost_effect": "No direct impact on Ashoka Buildcon's raw material, labor, equipment, or financing costs.",
+        "competitive_effect": "No change to Ashoka Buildcon's competitive positioning, as the two companies operate in entirely unrelated industries.",
+        "regulatory_effect": "No direct regulatory or compliance consequences for Ashoka Buildcon stemming from updates involving Aarti Drugs Limited.",
+        "short_term": "No financial or operational implications expected for Ashoka Buildcon over the next 0-3 months.",
+        "medium_long_term": "No long-term strategic or structural implications due to the lack of operational overlap between Ashoka Buildcon and Aarti Drugs.",
+        "second_order_effects": "Negligible broad market index rebalancing effects if general exchange-wide market cap classifications shift on NSE/BSE, though Ashoka Buildcon specifically remains unaffected fundamentally.",
+        "key_uncertainty": "Whether there is any actual company-specific regulatory event for Ashoka Buildcon, given that the event context references market cap listings of unrelated entities.",
+        "monitor_next": [
+          "Ashoka Buildcon's direct regulatory disclosures and filings on NSE and BSE",
+          "New order wins and NHAI project awards for Ashoka Buildcon",
+          "Quarterly financial performance and order book execution updates from Ashoka Buildcon",
+          "Infrastructure sector capital expenditure policies and regulatory updates"
+        ]
+      }
+    },
+    "RAVEL": {
+      "ticker": "RAVEL",
+      "relationship": "INDIRECT",
+      "impact_score": 2,
+      "impact_band": "NOISE",
+      "direction": "UNCERTAIN",
+      "confidence": 0.3,
+      "business_impacts": [
+        "REGULATION",
+        "COMPETITION"
+      ],
+      "time_horizon": "MEDIUM_TERM",
+      "exposures": [
+        {
+          "exposure_type": "COMPETITOR",
+          "term": "Honasa Consumer",
+          "relationship": "INDIRECT",
+          "weight": 2.5,
+          "detail": "in headline"
+        }
+      ],
+      "score_reasons": [
         "+2 Indirect but real exposure",
         "+2 Regulatory or legal action",
-        "+3 Development at a known counterparty (Jinkushal Industries)",
         "-2 Single unverified source"
       ],
       "direction_reasons": [
@@ -494,7 +554,7 @@
         "company response or clarification",
         "precedent for peers"
       ],
-      "why_it_matters": "This reaches the company indirectly via its regulation, supplier exposure to Jinkushal Industries, and NSE. The parts of the business most likely touched are regulation, supply. Classified as regulatory.",
+      "why_it_matters": "This reaches the company indirectly via its competitor exposure to Honasa Consumer. The parts of the business most likely touched are regulation, competition. Classified as regulatory.",
       "ai_analysis": null
     }
   },
@@ -528,16 +588,56 @@
       "published": "2026-12-22T18:31:19+00:00",
       "is_official": false,
       "quality": 3
+    },
+    {
+      "title": "Aarti Drugs Limited Market Cap – NSE:AARTIDRUGS",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE83RVBUYlZ6WW1peXpfT3VjdzJMQjJvUmpuUTZHdVJBOHgyWURCVGV1OG5RdXJtV0Y0djQ5N2Zoam4wZWNjOTBzb2NrSFY0VmgwLU01VXczM1hSNWdLTTNZV3M0bm0za0lCNlI4ajlrWDFYelJnZGowQkdIUmV2QQ",
+      "source_name": "TradingView",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-24T10:01:49+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "Ashoka Buildcon Limited Market Cap – BSE:ASHOKA",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9rMW1mZU5QVUJva05iUGVTS1l6Z1ltR0oxX29BQzFMNHNzd0NhYTBsdjFUVWpTRGpIMUJtbDRyNkRDb3JjMVNuSF9tMjRqa0VZcFp3b1hNRE5Nd0hvVzdFTTN0S19waGlCZmlKYXZ1b3UzaGVfLWxCSg",
+      "source_name": "TradingView",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-24T10:28:30+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "Ashoka Buildcon Limited Market Cap – NSE:ASHOKA",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE94aE1JYzBINDJ0T0hJUFpYSWN6S2RYUEZNZEk3d0g1Xzc4TzdwUjNNNHB2aVE0ZmJ1ZUF5YTV3U1p5U1pYellIQWtkMFRNdzFMa0pDYV9YVkhQcGVXVkZMNlAtajdhdXBBdFBUN1VzMVhsWVE0WEtPVA",
+      "source_name": "TradingView",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-24T12:11:31+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "Honasa Consumer Limited Market Cap – NSE:HONASA",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE90VmRLVEszaHVHblRZT2hGWGpLVlYxQm1XOHQycnhtdGpZakprUDQ5UFdsOC03ck5TS3gxY0lsSlZTbmJwbnItQlhnU0o1Sm95emxxRDV2Uy0tQ3plblZkUlNSVFBrTmh4aXJMQVAwUmgyZE5udTBwYg",
+      "source_name": "TradingView",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-24T10:17:11+00:00",
+      "is_official": false,
+      "quality": 3
     }
   ],
-  "article_count": 3,
+  "article_count": 7,
   "source_count": 1,
   "primary_source": "TradingView",
   "cluster_key": "ASHOKA+COALINDIA+FRESHARA+HDFCBANK+JKIPL+KSOLVES+MSTCLTD+SUPRIYA+TMB+WAAREEENER|REGULATORY|adani-cap-energy-green-market-nse",
   "is_international": false,
   "tags": [],
   "first_seen": "2026-12-23T14:10:40.144687+00:00",
-  "last_updated": "2026-12-23T14:23:11.497105+00:00",
+  "last_updated": "2026-12-24T14:19:52.407688+00:00",
   "event_history": [
     {
       "timestamp": "2026-12-23T14:10:40.144788+00:00",
@@ -553,6 +653,26 @@
       "timestamp": "2026-12-23T14:23:11.497082+00:00",
       "change": "ai analysis",
       "detail": "WAAREEENER via gemini"
+    },
+    {
+      "timestamp": "2026-12-24T14:19:52.407656+00:00",
+      "change": "sources added",
+      "detail": "TradingView"
+    },
+    {
+      "timestamp": "2026-12-24T14:19:52.407677+00:00",
+      "change": "impact raised",
+      "detail": "SUPRIYA 0 -> 2"
+    },
+    {
+      "timestamp": "2026-12-24T14:19:52.407681+00:00",
+      "change": "impact raised",
+      "detail": "ASHOKA 5 -> 9"
+    },
+    {
+      "timestamp": "2026-12-24T14:19:52.407685+00:00",
+      "change": "stock added",
+      "detail": "RAVEL (INDIRECT)"
     }
   ],
   "price_reaction": {}

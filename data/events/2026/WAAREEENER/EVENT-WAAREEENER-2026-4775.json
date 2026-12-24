@@ -4,24 +4,41 @@
   "summary": "India's solar module manufacturing capacity reaches 231 GW: Govt IANS LIVE",
   "event_date": "2026-12-23",
   "event_types": [
-    "OTHER"
+    "OTHER",
+    "REGULATORY"
   ],
   "stocks": {
     "WAAREEENER": {
       "ticker": "WAAREEENER",
-      "relationship": "SECTOR",
-      "impact_score": 0,
-      "impact_band": "NOISE",
-      "direction": "NEUTRAL",
-      "confidence": 0.39,
-      "business_impacts": [],
-      "time_horizon": "UNKNOWN",
+      "relationship": "INDIRECT_STRONG",
+      "impact_score": 9,
+      "impact_band": "HIGH",
+      "direction": "UNCERTAIN",
+      "confidence": 0.62,
+      "business_impacts": [
+        "REGULATION"
+      ],
+      "time_horizon": "MEDIUM_TERM",
       "exposures": [
+        {
+          "exposure_type": "REGULATION",
+          "term": "ALMM",
+          "relationship": "INDIRECT",
+          "weight": 2.3,
+          "detail": "in headline"
+        },
         {
           "exposure_type": "PRODUCT",
           "term": "solar modules",
           "relationship": "SECTOR",
           "weight": 1.7,
+          "detail": "in headline"
+        },
+        {
+          "exposure_type": "INDUSTRY",
+          "term": "ALMM",
+          "relationship": "SECTOR",
+          "weight": 0.9,
           "detail": "in headline"
         },
         {
@@ -33,22 +50,46 @@
         }
       ],
       "score_reasons": [
-        "+1 Industry-level relevance",
-        "-2 Single unverified source"
+        "+3 Close, specific exposure to this company",
+        "+4 Regulatory or legal action",
+        "+2 International market development"
       ],
       "direction_reasons": [
-        "No company-specific directional signal"
+        "No clear directional signal in the available text"
       ],
       "confidence_reasons": [
-        "best source quality 3/10",
-        "sector relationship",
+        "best source quality 6/10",
+        "two independent sources",
+        "indirect strong relationship",
         "financial implication is quantified"
       ],
       "watch_next": [
-        "confirmation from an official or company source"
+        "formal order or circular text",
+        "compliance deadline",
+        "company response or clarification",
+        "precedent for peers"
       ],
-      "why_it_matters": "This is industry-level news rather than company news via its geography, product exposure to solar modules, and India. Classified as other.",
-      "ai_analysis": null
+      "why_it_matters": "This reaches the company through a close, specific exposure via its product, regulation exposure to ALMM, and solar modules. The parts of the business most likely touched are regulation. Classified as regulatory.",
+      "ai_analysis": {
+        "provider": "gemini",
+        "model": "gemini-3.5-flash",
+        "revenue_effect": "Revenue growth could face headwinds from potential domestic oversupply and pricing pressure given total module capacity (231 GW) far exceeds annual domestic installation demand, though strong export channels and order books may partially offset local domestic price competition.",
+        "margin_effect": "Margins could face squeeze due to intense competition among module assemblers combined with high input costs for imported solar cells, given domestic cell capacity (49 GW) covers less than a quarter of total module capacity.",
+        "cost_effect": "Input cell costs will remain reliant on global supply chains and foreign exchange fluctuations or tariffs (such as Basic Customs Duty), as domestic cell capacity remains constrained relative to module manufacturing capacity.",
+        "competitive_effect": "Intensified competition among ALMM-registered domestic module manufacturers. Waaree's competitive position will increasingly depend on its speed of backward integration into cell and wafer manufacturing compared to standalone module packagers.",
+        "regulatory_effect": "Reinforces ALMM compliance obligations for domestic solar installations, while increasing policy pressure on MNRE to introduce or enforce cell-level domestic content requirements (DCR) and cell-ALMM lists.",
+        "short_term": "Minimal immediate disruption, but module selling prices in the domestic market may stay subdued due to high total registered capacity, forcing reliance on existing order books and export shipments.",
+        "medium_long_term": "Over the next 1-3 years, market leadership will shift toward fully integrated manufacturers. Players that successfully commercialize captive cell manufacturing will capture higher value spreads, while unintegrated module assemblers may suffer margin compression or consolidation.",
+        "second_order_effects": "The cell-module capacity mismatch could trigger policy interventions such as targeted subsidies or PLI incentives for upstream cell/ingot manufacturing, while pushing smaller unintegrated module assemblers out of the market.",
+        "key_uncertainty": "The timing and strictness of regulatory enforcement regarding ALMM mandates for solar cells and the pace at which domestic cell capacity expands.",
+        "monitor_next": [
+          "MNRE announcements regarding cell-level ALMM implementation timelines",
+          "Waaree Energies' commissioning progress for its captive solar cell manufacturing plants",
+          "Price trends for imported solar cells versus domestic cell procurement costs",
+          "Annual domestic solar installation volume relative to total ALMM-listed module capacity",
+          "Waaree's export order book growth and US/global market shipment volumes"
+        ]
+      }
     }
   },
   "sources": [
@@ -61,21 +102,106 @@
       "published": "2026-12-23T11:09:00+00:00",
       "is_official": false,
       "quality": 3
+    },
+    {
+      "title": "India’s solar module manufacturing capacity reaches 231 GW, cell capacity at 49 GW: MNRE",
+      "url": "https://energy.economictimes.indiatimes.com/news/renewable/indias-solar-module-manufacturing-capacity-reaches-231-gw-cell-capacity-at-49-gw-mnre/137004552",
+      "source_name": "ETEnergyWorld",
+      "source_domain": "energy.economictimes.indiatimes.com",
+      "source_type": "specialized_trade_publication",
+      "published": "2026-12-24T05:52:40+00:00",
+      "is_official": false,
+      "quality": 6
+    },
+    {
+      "title": "India Builds 231 GW of Solar Module Capacity",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5yX2d3Tl92TmdXNGRabnZMX2VSUERoOEcteDdmOS1Uc2VjSEVkZEtBQlJRcjBjcTZsdEIxMnktLVRpa3ZqbkJHVHpqd3FrX0FDMlBNQzQ2U05KdzNWZ3duYV9YNGx3NktQYmM5YUpDbw",
+      "source_name": "ESG News",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-23T22:15:46+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "India’s ALMM-Listed Solar Module Capacity Reaches 231 GW",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPTDVVXzZEbVpzN1VBMDRqVklldGtHWnVWaXd2N0owdWJJbWtvWEpjV1RCRWtqSjhaVHEwYTBmNXZUWGJMMHFyaC1nd2hIS1NoOWtFVEx3ZU4yeTI3UjRId2FjTk0zZXZ3UWF6S1JRazhHd3pqMDQ2QTRzUzNzVE9ldVpJUUJ0VDY3",
+      "source_name": "TaiyangNews",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-24T10:57:30+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "India’s Solar Module Capacity Reaches 231 GW as Wind Rules Tighten",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE8tcGV6bmZNVThhblY5WmJMSkE1MjlJWkpxc3ZKNkVPYlF6cktST3huYm1qTHo5YnhRNGNkcTVIZ3ctWEgzN0NIdkk0ZGJLbUVtM1JVRFAxdnFSTjY5ZlhjM09tUUw3WFZrV0lKQUF6NXIyZlFCRUJLLWpB",
+      "source_name": "Urban Acres",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-24T09:04:41+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "India’s Solar Module Capacity Reaches 231 GW, but Cell Capacity Stands at 49 GW",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQNVloVkFKUnFMeXFVeC1oSlVLMEVqc0pkdUpCVnF5M3Jzc01xWFVjZURfU24xckVBRzdQdmpMQ00ycW84cXJmTjJSMjFueEJhMWJyLU5XbEVNNFFhMVZrNW5VckZ4a2lieEN5ZFNaZnMtejBfWllkYndVYmRDMmQ4cVVjM050a3k2RHR1eHFxOVc1WTBwSXZqSGV5WFprZWYyZThrMDJzMzM",
+      "source_name": "The Policy Edge",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-24T04:28:24+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "India’s Solar Module Manufacturing Capacity Hits 231 GW, Cell Capacity at 49 GW: MNRE",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOd1JHenFpWmVHU3RuMWFjQ3RQd0VHNjlIUGdVc1NEbUYzdzhobmtfV1g5bnZYWjBrWmh1bzZmVldKTE40NlZkdjl4cWRFWFR0TmZRSTZqeWZwM1duajgtMnRSd3Z0Rmhiem9xNW9HdWxhVVEzNGlGdmxxcnBVbFpBYnNEY1NhWkh1czMyY09yTHNRcW5LNzBfLXRPMllOU1dneHdzcktaVWVUS0doSUR1QWN3MzhiOXVUS3o1VkZCdzh4aXh0M0t6VWYxVmfSAdIBQVVfeXFMTUlmQ0Q1dEJDVHM1UWljWVVxbjJBVVh6VV9ka3ZaZ0VhZU1NQzY5TjNBTENmcjNZQXhRQnhUU0pqN1dfNFEwamJjN3JMYXNET0w0X1JwaEQ1V2Q0TWVqX0hkUXBiOU9LU2xqcF9IbllDSm5mUVhPY01oOWNId1diM3pUZExYdGZGQ0hxZzhUVm8wRkFucjROVFVpenBwZlBqb1ltcS1PdnRTTURLTDZlYTBfblZwaElNV0ZYSWdhTFFOTTIwM0lJY2ZDMUg1MWV1Y3dB",
+      "source_name": "PSU India",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-24T08:09:40+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "India’s solar module manufacturing capacity reaches 231 GW, cell capacity at 49 GW: MNRE",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPcFBkWmxka0c4WHZWaDZUeERNenNFaGg0b0NmcmNMRlk1Wi1Ka1N5RWVQVmNybWpUcjdWOWFfcWJ1TmVYLUNSdmpEMzhnSUx4UHhtUFFxdDV2aW1xalB2cy1zNHZ2alF5cWpibUY1UXR1cUFJcFlMdWlSQU95d19fbm1Zc01FMUR3OVprVWtOb2tUN2NUVEhPaktnM3RhdTlHbE9nUVZqN2s5UnFQdm5UNkJEeW5tVjNfWUNtNUl6N3pqRFo0eFZDSVNhM1paZ2xXWFlDclBsaEJHc0ZKcGxyRUdpX3luVkQ1TWfSAe8BQVVfeXFMTndvcTFEM0NBZjV3U2JHb2p5RE1NaE9JSmJPODhiRTdJRUg0WmJPbXVvempZY3dCU1FXT1NhYzc1ZEU3OWRibzhNSjJoT3dfcjlYZ3FlMFF2c0llVlVldThBaW1lWFhLS0JMdlJPendkYWp3RU9nVGhZYlNTQW5ub1JyV29RLU5ib2sxMUl4TmJIdzl2OXU2MEVCeWxORm9kR1lBY3BiUk5TQjR4NDRCWVY5RW0zQkVIMjJZVXNRUlpPSzJQc1VySmZWSno3d3hvSF8wWGs1VFhJUXpoUG1tajdDcEdtaWxEYkFFMDB0bE0",
+      "source_name": "ET EnergyWorld",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-24T05:52:00+00:00",
+      "is_official": false,
+      "quality": 3
     }
   ],
-  "article_count": 1,
-  "source_count": 1,
+  "article_count": 8,
+  "source_count": 2,
   "primary_source": "IANS LIVE",
   "cluster_key": "WAAREEENER|OTHER|capacity-india-manufacturing-module-reaches-solar",
-  "is_international": false,
+  "is_international": true,
   "tags": [],
   "first_seen": "2026-12-23T14:16:30.881165+00:00",
-  "last_updated": "2026-12-23T14:16:30.881249+00:00",
+  "last_updated": "2026-12-24T14:18:53.927187+00:00",
   "event_history": [
     {
       "timestamp": "2026-12-23T14:16:30.881237+00:00",
       "change": "created",
       "detail": "1 source(s) from 1 domain(s)"
+    },
+    {
+      "timestamp": "2026-12-24T14:18:53.927162+00:00",
+      "change": "sources added",
+      "detail": "ESG News, ET EnergyWorld, ETEnergyWorld, PSU India"
+    },
+    {
+      "timestamp": "2026-12-24T14:18:53.927177+00:00",
+      "change": "categories added",
+      "detail": "REGULATORY"
+    },
+    {
+      "timestamp": "2026-12-24T14:18:53.927183+00:00",
+      "change": "impact raised",
+      "detail": "WAAREEENER 0 -> 9"
     }
   ],
   "price_reaction": {}

@@ -14,12 +14,16 @@
       "relationship": "INDIRECT",
       "impact_score": 0,
       "impact_band": "NOISE",
-      "direction": "UNCERTAIN",
+      "direction": "MIXED",
       "confidence": 0.78,
       "business_impacts": [
-        "REVENUE"
+        "REVENUE",
+        "DEBT",
+        "BALANCE_SHEET",
+        "MARGIN",
+        "DEMAND"
       ],
-      "time_horizon": "UNKNOWN",
+      "time_horizon": "SHORT_TERM",
       "exposures": [
         {
           "exposure_type": "REGULATION",
@@ -29,17 +33,10 @@
           "detail": ""
         },
         {
-          "exposure_type": "REGULATION",
-          "term": "Reserve Bank of India",
-          "relationship": "INDIRECT",
-          "weight": 1.8,
-          "detail": ""
-        },
-        {
-          "exposure_type": "GEOGRAPHY",
-          "term": "India",
-          "relationship": "WEAK",
-          "weight": 0.2,
+          "exposure_type": "PRODUCT",
+          "term": "deposits",
+          "relationship": "SECTOR",
+          "weight": 0.9,
           "detail": ""
         }
       ],
@@ -51,7 +48,7 @@
         "-7 Share-price listing or roundup page, not a development"
       ],
       "direction_reasons": [
-        "No clear directional signal in the available text"
+        "rate moves hit margins and credit demand in opposite directions"
       ],
       "confidence_reasons": [
         "best source quality 10/10",
@@ -62,9 +59,10 @@
       "watch_next": [
         "bid outcome",
         "order value",
-        "competing bidders"
+        "competing bidders",
+        "deposit repricing lag"
       ],
-      "why_it_matters": "This reaches the company indirectly via its regulation exposure to RBI, and Reserve Bank of India. The parts of the business most likely touched are revenue. Classified as tender.",
+      "why_it_matters": "This reaches the company indirectly via its product, regulation exposure to RBI, and deposits. The parts of the business most likely touched are revenue, debt, balance sheet. Classified as tender.",
       "ai_analysis": null
     },
     "HDFCBANK": {
@@ -72,12 +70,16 @@
       "relationship": "INDIRECT",
       "impact_score": 0,
       "impact_band": "NOISE",
-      "direction": "UNCERTAIN",
+      "direction": "MIXED",
       "confidence": 0.78,
       "business_impacts": [
-        "REVENUE"
+        "REVENUE",
+        "DEBT",
+        "BALANCE_SHEET",
+        "MARGIN",
+        "DEMAND"
       ],
-      "time_horizon": "UNKNOWN",
+      "time_horizon": "SHORT_TERM",
       "exposures": [
         {
           "exposure_type": "REGULATION",
@@ -87,17 +89,10 @@
           "detail": ""
         },
         {
-          "exposure_type": "REGULATION",
-          "term": "Reserve Bank of India",
-          "relationship": "INDIRECT",
-          "weight": 1.8,
-          "detail": ""
-        },
-        {
-          "exposure_type": "GEOGRAPHY",
-          "term": "India",
-          "relationship": "WEAK",
-          "weight": 0.2,
+          "exposure_type": "PRODUCT",
+          "term": "deposits",
+          "relationship": "SECTOR",
+          "weight": 0.9,
           "detail": ""
         }
       ],
@@ -109,7 +104,7 @@
         "-7 Share-price listing or roundup page, not a development"
       ],
       "direction_reasons": [
-        "No clear directional signal in the available text"
+        "rate moves hit margins and credit demand in opposite directions"
       ],
       "confidence_reasons": [
         "best source quality 10/10",
@@ -120,9 +115,10 @@
       "watch_next": [
         "bid outcome",
         "order value",
-        "competing bidders"
+        "competing bidders",
+        "deposit repricing lag"
       ],
-      "why_it_matters": "This reaches the company indirectly via its regulation exposure to RBI, and Reserve Bank of India. The parts of the business most likely touched are revenue. Classified as tender.",
+      "why_it_matters": "This reaches the company indirectly via its product, regulation exposure to RBI, and deposits. The parts of the business most likely touched are revenue, debt, balance sheet. Classified as tender.",
       "ai_analysis": null
     }
   },
@@ -216,16 +212,36 @@
       "published": "2026-12-23T11:25:00+00:00",
       "is_official": true,
       "quality": 10
+    },
+    {
+      "title": "Money Market Operations as on December 23, 2026",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64247",
+      "source_name": "Reserve Bank of India",
+      "source_domain": "rbi.org.in",
+      "source_type": "regulator",
+      "published": "2026-12-24T09:00:00+00:00",
+      "is_official": true,
+      "quality": 10
+    },
+    {
+      "title": "Result of Underwriting Auction conducted on December 24, 2026",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64248",
+      "source_name": "Reserve Bank of India",
+      "source_domain": "rbi.org.in",
+      "source_type": "regulator",
+      "published": "2026-12-24T10:00:00+00:00",
+      "is_official": true,
+      "quality": 10
     }
   ],
-  "article_count": 9,
+  "article_count": 11,
   "source_count": 2,
   "primary_source": "Reserve Bank of India",
   "cluster_key": "HDFCBANK+TMB|TENDER|000-auction-government-sale-securities-underwriting",
   "is_international": false,
   "tags": [],
   "first_seen": "2026-12-03T07:46:56.372869+00:00",
-  "last_updated": "2026-12-23T14:23:16.470904+00:00",
+  "last_updated": "2026-12-24T14:18:45.175615+00:00",
   "event_history": [
     {
       "timestamp": "2026-12-03T07:46:56.372951+00:00",
@@ -301,6 +317,21 @@
       "timestamp": "2026-12-23T14:23:16.470900+00:00",
       "change": "direction changed",
       "detail": "HDFCBANK MIXED -> UNCERTAIN"
+    },
+    {
+      "timestamp": "2026-12-24T14:18:45.175587+00:00",
+      "change": "sources added",
+      "detail": "Reserve Bank of India"
+    },
+    {
+      "timestamp": "2026-12-24T14:18:45.175605+00:00",
+      "change": "direction changed",
+      "detail": "TMB UNCERTAIN -> MIXED"
+    },
+    {
+      "timestamp": "2026-12-24T14:18:45.175610+00:00",
+      "change": "direction changed",
+      "detail": "HDFCBANK UNCERTAIN -> MIXED"
     }
   ],
   "price_reaction": {}

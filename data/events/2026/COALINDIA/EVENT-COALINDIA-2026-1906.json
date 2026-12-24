@@ -10,7 +10,7 @@
     "COALINDIA": {
       "ticker": "COALINDIA",
       "relationship": "INDIRECT",
-      "impact_score": 0,
+      "impact_score": 1,
       "impact_band": "NOISE",
       "direction": "UNCERTAIN",
       "confidence": 0.41,
@@ -36,20 +36,71 @@
       ],
       "score_reasons": [
         "+2 Indirect but real exposure",
-        "-2 Single unverified source"
+        "-1 Single source, unconfirmed"
       ],
       "direction_reasons": [
         "No clear directional signal in the available text"
       ],
       "confidence_reasons": [
-        "best source quality 3/10",
+        "best source quality 6/10",
         "indirect relationship",
-        "financial implication is quantified"
+        "no quantified financial implication"
       ],
       "watch_next": [
         "NLC India's follow-up announcements"
       ],
       "why_it_matters": "This reaches the company indirectly via its competitor, geography exposure to NLC India, and India. The parts of the business most likely touched are competition. Classified as other.",
+      "ai_analysis": null
+    },
+    "WAAREEENER": {
+      "ticker": "WAAREEENER",
+      "relationship": "SECTOR",
+      "impact_score": 0,
+      "impact_band": "NOISE",
+      "direction": "NEUTRAL",
+      "confidence": 0.38,
+      "business_impacts": [],
+      "time_horizon": "UNKNOWN",
+      "exposures": [
+        {
+          "exposure_type": "PRODUCT",
+          "term": "battery energy storage",
+          "relationship": "SECTOR",
+          "weight": 1.2,
+          "detail": ""
+        },
+        {
+          "exposure_type": "TECHNOLOGY",
+          "term": "battery energy storage system",
+          "relationship": "SECTOR",
+          "weight": 1.0,
+          "detail": ""
+        },
+        {
+          "exposure_type": "GEOGRAPHY",
+          "term": "India",
+          "relationship": "WEAK",
+          "weight": 0.7,
+          "detail": "in headline"
+        }
+      ],
+      "score_reasons": [
+        "+1 Industry-level relevance",
+        "-3 Passing mention without a quantified development",
+        "-1 Single source, unconfirmed"
+      ],
+      "direction_reasons": [
+        "No company-specific directional signal"
+      ],
+      "confidence_reasons": [
+        "best source quality 6/10",
+        "sector relationship",
+        "no quantified financial implication"
+      ],
+      "watch_next": [
+        "confirmation from an official or company source"
+      ],
+      "why_it_matters": "This is industry-level news rather than company news via its product, technology exposure to battery energy storage, and battery energy storage system. Classified as other.",
       "ai_analysis": null
     }
   },
@@ -63,21 +114,46 @@
       "published": "2026-12-12T12:02:08+00:00",
       "is_official": false,
       "quality": 3
+    },
+    {
+      "title": "NLC India Invites Bids for Battery Storage Project in Haryana",
+      "url": "https://www.mercomindia.com/nlc-india-invites-bids-for-battery-storage-project-in-haryana",
+      "source_name": "Mercom India",
+      "source_domain": "mercomindia.com",
+      "source_type": "specialized_trade_publication",
+      "published": "2026-12-24T16:41:36+00:00",
+      "is_official": false,
+      "quality": 6
     }
   ],
-  "article_count": 1,
-  "source_count": 1,
+  "article_count": 2,
+  "source_count": 2,
   "primary_source": "Indian Masterminds",
   "cluster_key": "COALINDIA|OTHER|12-year-agreement-india-nlc-renewables-sign",
   "is_international": false,
   "tags": [],
   "first_seen": "2026-12-13T05:21:05.228718+00:00",
-  "last_updated": "2026-12-13T05:21:05.228804+00:00",
+  "last_updated": "2026-12-24T14:18:55.941777+00:00",
   "event_history": [
     {
       "timestamp": "2026-12-13T05:21:05.228793+00:00",
       "change": "created",
       "detail": "1 source(s) from 1 domain(s)"
+    },
+    {
+      "timestamp": "2026-12-24T14:18:55.941742+00:00",
+      "change": "sources added",
+      "detail": "Mercom India"
+    },
+    {
+      "timestamp": "2026-12-24T14:18:55.941769+00:00",
+      "change": "stock added",
+      "detail": "WAAREEENER (SECTOR)"
+    },
+    {
+      "timestamp": "2026-12-24T14:18:55.941774+00:00",
+      "change": "impact raised",
+      "detail": "COALINDIA 0 -> 1"
     }
   ],
   "price_reaction": {}

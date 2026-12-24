@@ -4,18 +4,22 @@
   "summary": "SunWize reshores rugged small-format solar modules for off-grid industrial applications pv magazine USA",
   "event_date": "2026-12-21",
   "event_types": [
-    "OTHER"
+    "OTHER",
+    "TARIFF"
   ],
   "stocks": {
     "WAAREEENER": {
       "ticker": "WAAREEENER",
       "relationship": "SECTOR",
-      "impact_score": 0,
-      "impact_band": "NOISE",
-      "direction": "NEUTRAL",
-      "confidence": 0.28,
-      "business_impacts": [],
-      "time_horizon": "UNKNOWN",
+      "impact_score": 6,
+      "impact_band": "RELEVANT",
+      "direction": "UNCERTAIN",
+      "confidence": 0.49,
+      "business_impacts": [
+        "EXPORTS",
+        "PRICING"
+      ],
+      "time_horizon": "MEDIUM_TERM",
       "exposures": [
         {
           "exposure_type": "PRODUCT",
@@ -23,26 +27,37 @@
           "relationship": "SECTOR",
           "weight": 1.7,
           "detail": "in headline"
+        },
+        {
+          "exposure_type": "GEOGRAPHY",
+          "term": "United States",
+          "relationship": "WEAK",
+          "weight": 0.8,
+          "detail": "export market"
         }
       ],
       "score_reasons": [
         "+1 Industry-level relevance",
+        "+2 Trade policy development",
         "+2 International market development",
-        "-3 Passing mention without a quantified development",
-        "-2 Single unverified source"
+        "+2 Names a key geography for this company",
+        "-1 Single source, unconfirmed"
       ],
       "direction_reasons": [
-        "No company-specific directional signal"
+        "TARIFF cuts both ways — growth against capital, cost or execution risk"
       ],
       "confidence_reasons": [
-        "best source quality 3/10",
+        "best source quality 6/10",
         "sector relationship",
-        "no quantified financial implication"
+        "financial implication is quantified"
       ],
       "watch_next": [
-        "confirmation from an official or company source"
+        "duty rate and effective date",
+        "exemptions and carve-outs",
+        "competitor exposure to the same duty",
+        "pass-through to customers"
       ],
-      "why_it_matters": "This is industry-level news rather than company news via its product exposure to solar modules. Classified as other.",
+      "why_it_matters": "This is industry-level news rather than company news via its geography, product exposure to solar modules, and United States. The parts of the business most likely touched are exports, pricing. Classified as tariff.",
       "ai_analysis": null
     }
   },
@@ -56,21 +71,46 @@
       "published": "2026-12-21T13:53:13+00:00",
       "is_official": false,
       "quality": 3
+    },
+    {
+      "title": "SunWize reshores rugged small-format solar modules for off-grid industrial applications",
+      "url": "https://www.pv-magazine.com/2026/12/24/sunwize-reshores-rugged-small-format-solar-modules-for-off-grid-industrial-applications",
+      "source_name": "PV Magazine",
+      "source_domain": "pv-magazine.com",
+      "source_type": "specialized_trade_publication",
+      "published": "2026-12-24T08:19:12+00:00",
+      "is_official": false,
+      "quality": 6
     }
   ],
-  "article_count": 1,
-  "source_count": 1,
+  "article_count": 2,
+  "source_count": 2,
   "primary_source": "pv magazine USA",
   "cluster_key": "WAAREEENER|OTHER|module-reshores-rugged-small-format-solar-sunwize",
   "is_international": true,
   "tags": [],
   "first_seen": "2026-12-21T15:56:19.969490+00:00",
-  "last_updated": "2026-12-21T15:56:19.969573+00:00",
+  "last_updated": "2026-12-24T14:18:54.306236+00:00",
   "event_history": [
     {
       "timestamp": "2026-12-21T15:56:19.969563+00:00",
       "change": "created",
       "detail": "1 source(s) from 1 domain(s)"
+    },
+    {
+      "timestamp": "2026-12-24T14:18:54.306210+00:00",
+      "change": "sources added",
+      "detail": "PV Magazine"
+    },
+    {
+      "timestamp": "2026-12-24T14:18:54.306226+00:00",
+      "change": "categories added",
+      "detail": "TARIFF"
+    },
+    {
+      "timestamp": "2026-12-24T14:18:54.306232+00:00",
+      "change": "impact raised",
+      "detail": "WAAREEENER 0 -> 6"
     }
   ],
   "price_reaction": {}

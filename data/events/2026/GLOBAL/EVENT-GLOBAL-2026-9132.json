@@ -4,21 +4,21 @@
   "summary": "South African thermal coal offers to India fall as portside prices soften The Coal Trader",
   "event_date": "2026-12-03",
   "event_types": [
-    "COMMODITY"
+    "COMMODITY",
+    "OTHER"
   ],
   "stocks": {
     "COALINDIA": {
       "ticker": "COALINDIA",
-      "relationship": "INDIRECT_STRONG",
-      "impact_score": 5,
-      "impact_band": "RELEVANT",
-      "direction": "POSITIVE",
-      "confidence": 0.35,
+      "relationship": "INDIRECT",
+      "impact_score": 0,
+      "impact_band": "NOISE",
+      "direction": "UNCERTAIN",
+      "confidence": 0.3,
       "business_impacts": [
-        "PRICING",
-        "INPUT_COST"
+        "PRICING"
       ],
-      "time_horizon": "SHORT_TERM",
+      "time_horizon": "UNKNOWN",
       "exposures": [
         {
           "exposure_type": "COMMODITY",
@@ -43,26 +43,21 @@
         }
       ],
       "score_reasons": [
-        "+3 Close, specific exposure to this company",
-        "+2 Movement in a relevant commodity",
-        "+2 International market development",
+        "+2 Indirect but real exposure",
         "-2 Single unverified source"
       ],
       "direction_reasons": [
-        "thermal coal prices is a selling price and is moving up"
+        "No clear directional signal in the available text"
       ],
       "confidence_reasons": [
         "best source quality 3/10",
-        "indirect strong relationship",
+        "indirect relationship",
         "no quantified financial implication"
       ],
       "watch_next": [
-        "whether the price move persists",
-        "contract repricing lag",
-        "inventory position",
-        "hedging disclosure"
+        "thermal coal prices over the next few weeks"
       ],
-      "why_it_matters": "This reaches the company through a close, specific exposure via its commodity, product exposure to thermal coal prices, and thermal coal. The parts of the business most likely touched are pricing, input cost. Classified as commodity.",
+      "why_it_matters": "This reaches the company indirectly via its commodity, product exposure to thermal coal prices, and thermal coal. The parts of the business most likely touched are pricing. Classified as other.",
       "ai_analysis": null
     },
     "TMB": {
@@ -147,16 +142,26 @@
       "published": "2026-12-17T23:05:32+00:00",
       "is_official": false,
       "quality": 3
+    },
+    {
+      "title": "India: Portside South African thermal coal prices remain largely stable w-o-w amid limited trades",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOMmxLSGhydGI0WGdaTUJ1aGV6Rkx5T21TUFpfWXhfZENocGhOdm5vYUhWcUNPMUsyUkdyTVJmZFhqNV8xM3JOOG56STIxeWVJVFNzR0RucnRObWtNakNJMjBsXzU5T3hTUU4wVjN5WVNrZDZPdTZSWkhzc09ha3Q4QXpka1M3azhPN2FQLVNMTG9nUnBkdzNpWEVNYlhFS3NJRmhMTTRiNkNRdnBlTFQyTVh1X3FKX25aUEV3X084RlJQdzgtdnpmMjV6UE8tZXQ3dkxEZ29TRUFXQQ",
+      "source_name": "BigMint",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-24T13:33:09+00:00",
+      "is_official": false,
+      "quality": 3
     }
   ],
-  "article_count": 3,
+  "article_count": 4,
   "source_count": 1,
   "primary_source": "The Coal Trader",
   "cluster_key": "COALINDIA+TMB|COMMODITY|african-coal-india-offers-south-thermal",
   "is_international": true,
   "tags": [],
   "first_seen": "2026-12-04T15:10:19.197846+00:00",
-  "last_updated": "2026-12-18T13:20:09.877234+00:00",
+  "last_updated": "2026-12-24T14:20:08.924526+00:00",
   "event_history": [
     {
       "timestamp": "2026-12-04T15:10:19.197924+00:00",
@@ -177,6 +182,21 @@
       "timestamp": "2026-12-18T13:20:09.877216+00:00",
       "change": "sources added",
       "detail": "The Coal Trader"
+    },
+    {
+      "timestamp": "2026-12-24T14:20:08.924502+00:00",
+      "change": "sources added",
+      "detail": "BigMint"
+    },
+    {
+      "timestamp": "2026-12-24T14:20:08.924518+00:00",
+      "change": "categories added",
+      "detail": "OTHER"
+    },
+    {
+      "timestamp": "2026-12-24T14:20:08.924523+00:00",
+      "change": "direction changed",
+      "detail": "COALINDIA POSITIVE -> UNCERTAIN"
     }
   ],
   "price_reaction": {}

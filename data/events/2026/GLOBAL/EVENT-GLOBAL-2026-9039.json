@@ -5,7 +5,8 @@
   "event_date": "2026-12-03",
   "event_types": [
     "MERGER",
-    "OTHER"
+    "OTHER",
+    "ACQUISITION"
   ],
   "stocks": {
     "KSOLVES": {
@@ -13,10 +14,11 @@
       "relationship": "INDIRECT_STRONG",
       "impact_score": 6,
       "impact_band": "RELEVANT",
-      "direction": "NEGATIVE",
+      "direction": "UNCERTAIN",
       "confidence": 0.35,
       "business_impacts": [
         "BALANCE_SHEET",
+        "REVENUE",
         "COMPETITION"
       ],
       "time_horizon": "LONG_TERM",
@@ -36,8 +38,7 @@
         "-2 Single unverified source"
       ],
       "direction_reasons": [
-        "a competitor (Happiest Minds) is doing well",
-        "MERGER cuts both ways — growth against capital, cost or execution risk"
+        "ACQUISITION cuts both ways — growth against capital, cost or execution risk"
       ],
       "confidence_reasons": [
         "best source quality 3/10",
@@ -47,7 +48,7 @@
       "watch_next": [
         "Happiest Minds's follow-up announcements"
       ],
-      "why_it_matters": "This reaches the company through a close, specific exposure via its competitor exposure to Happiest Minds. The parts of the business most likely touched are balance sheet, competition. Classified as merger.",
+      "why_it_matters": "This reaches the company through a close, specific exposure via its competitor exposure to Happiest Minds. The parts of the business most likely touched are balance sheet, revenue, competition. Classified as acquisition.",
       "ai_analysis": null
     },
     "ASHOKA": {
@@ -161,16 +162,26 @@
       "published": "2026-12-07T07:20:44+00:00",
       "is_official": false,
       "quality": 3
+    },
+    {
+      "title": "CCI Clears ITC Infotech’s Happiest Minds Acquisition",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOREFRNWhxYy1XTHVhRXQ3NlhSUWhoNkR4b3hiaS1lTG1rNXZ2WGxjazNrU0t5eXptbFFnaEhxMEVfMjlDSXdJWGwtTTVsOFlQNGlRektqbHVKY2xwVmpQZzBOSkFEcFEtOGx6MWhRbUJYTzFTT242RDVBLWdmTFcyMVJB",
+      "source_name": "TechnoSports Media Group",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-24T12:34:25+00:00",
+      "is_official": false,
+      "quality": 3
     }
   ],
-  "article_count": 7,
+  "article_count": 8,
   "source_count": 1,
   "primary_source": "CXO Digitalpulse",
   "cluster_key": "ASHOKA+KSOLVES|MERGER|cci-happiest-happstmnds-minds-technologies-win",
   "is_international": false,
   "tags": [],
   "first_seen": "2026-12-03T16:04:11.950702+00:00",
-  "last_updated": "2026-12-07T20:16:49.464229+00:00",
+  "last_updated": "2026-12-24T14:20:04.921526+00:00",
   "event_history": [
     {
       "timestamp": "2026-12-03T16:04:11.950817+00:00",
@@ -191,6 +202,21 @@
       "timestamp": "2026-12-07T20:16:49.464222+00:00",
       "change": "categories added",
       "detail": "OTHER"
+    },
+    {
+      "timestamp": "2026-12-24T14:20:04.921500+00:00",
+      "change": "sources added",
+      "detail": "TechnoSports Media Group"
+    },
+    {
+      "timestamp": "2026-12-24T14:20:04.921516+00:00",
+      "change": "categories added",
+      "detail": "ACQUISITION"
+    },
+    {
+      "timestamp": "2026-12-24T14:20:04.921522+00:00",
+      "change": "direction changed",
+      "detail": "KSOLVES NEGATIVE -> UNCERTAIN"
     }
   ],
   "price_reaction": {}

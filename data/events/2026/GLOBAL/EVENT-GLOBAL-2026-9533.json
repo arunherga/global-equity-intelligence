@@ -8,7 +8,8 @@
     "REGULATORY",
     "COMMODITY",
     "INTEREST_RATE",
-    "INDUSTRY_DEMAND"
+    "INDUSTRY_DEMAND",
+    "GEOPOLITICAL"
   ],
   "stocks": {
     "RAVEL": {
@@ -110,15 +111,15 @@
       "relationship": "SECTOR",
       "impact_score": 0,
       "impact_band": "NOISE",
-      "direction": "MIXED",
-      "confidence": 0.47,
+      "direction": "UNCERTAIN",
+      "confidence": 0.41,
       "business_impacts": [
         "REVENUE",
         "MARGIN",
-        "DEMAND",
+        "SUPPLY",
+        "GEOGRAPHY",
         "PRICING",
-        "INPUT_COST",
-        "CUSTOMERS"
+        "INPUT_COST"
       ],
       "time_horizon": "SHORT_TERM",
       "exposures": [
@@ -132,25 +133,24 @@
       ],
       "score_reasons": [
         "+1 Industry-level relevance",
-        "+2 International market development",
-        "-3 Passing mention without a quantified development"
+        "-3 Passing mention without a quantified development",
+        "-1 Single source, unconfirmed"
       ],
       "direction_reasons": [
-        "rate moves hit margins and credit demand in opposite directions"
+        "GEOPOLITICAL cuts both ways — growth against capital, cost or execution risk"
       ],
       "confidence_reasons": [
         "best source quality 7/10",
-        "two independent sources",
         "sector relationship",
         "no quantified financial implication"
       ],
       "watch_next": [
-        "deposit repricing lag",
-        "loan book mix (fixed versus floating)",
-        "credit demand response",
-        "margin guidance"
+        "whether the price move persists",
+        "contract repricing lag",
+        "inventory position",
+        "hedging disclosure"
       ],
-      "why_it_matters": "This is industry-level news rather than company news via its customer exposure to traders. The parts of the business most likely touched are revenue, margin, demand. Classified as currency.",
+      "why_it_matters": "This is industry-level news rather than company news via its customer exposure to traders. The parts of the business most likely touched are revenue, margin, supply. Classified as currency.",
       "ai_analysis": null
     }
   },
@@ -224,16 +224,26 @@
       "published": "2026-12-21T04:53:00+00:00",
       "is_official": false,
       "quality": 3
+    },
+    {
+      "title": "Rupee rises 8 paise to 92.71 against US dollar in early trade",
+      "url": "https://www.thehindubusinessline.com/markets/forex/rupee-rises-8-paise-to-9271-against-us-dollar-in-early-trade/article71851511.ece",
+      "source_name": "The Hindu BusinessLine Markets",
+      "source_domain": "thehindubusinessline.com",
+      "source_type": "established_newspaper",
+      "published": "2026-12-24T04:43:26+00:00",
+      "is_official": false,
+      "quality": 7
     }
   ],
-  "article_count": 7,
+  "article_count": 8,
   "source_count": 2,
   "primary_source": "The Hindu BusinessLine Markets",
   "cluster_key": "RAVEL+SUPRIYA|CURRENCY+REGULATORY|92.89-against-paise-rise-rupee-usa",
   "is_international": true,
   "tags": [],
   "first_seen": "2026-12-07T19:57:56.627770+00:00",
-  "last_updated": "2026-12-21T16:00:20.558077+00:00",
+  "last_updated": "2026-12-24T14:18:46.684675+00:00",
   "event_history": [
     {
       "timestamp": "2026-12-07T19:57:56.627842+00:00",
@@ -294,6 +304,21 @@
       "timestamp": "2026-12-21T16:00:20.558072+00:00",
       "change": "impact raised",
       "detail": "SUPRIYA 5 -> 7"
+    },
+    {
+      "timestamp": "2026-12-24T14:18:46.684646+00:00",
+      "change": "sources added",
+      "detail": "The Hindu BusinessLine Markets"
+    },
+    {
+      "timestamp": "2026-12-24T14:18:46.684662+00:00",
+      "change": "categories added",
+      "detail": "GEOPOLITICAL"
+    },
+    {
+      "timestamp": "2026-12-24T14:18:46.684667+00:00",
+      "change": "direction changed",
+      "detail": "TMB MIXED -> UNCERTAIN"
     }
   ],
   "price_reaction": {}
