@@ -50,20 +50,13 @@
       "relationship": "INDIRECT",
       "impact_score": 0,
       "impact_band": "NOISE",
-      "direction": "POSITIVE",
-      "confidence": 0.41,
+      "direction": "NEGATIVE",
+      "confidence": 0.3,
       "business_impacts": [
         "INPUT_COST"
       ],
       "time_horizon": "UNKNOWN",
       "exposures": [
-        {
-          "exposure_type": "COMMODITY",
-          "term": "copper",
-          "relationship": "INDIRECT",
-          "weight": 3.0,
-          "detail": "input commodity; in headline"
-        },
         {
           "exposure_type": "COMMODITY",
           "term": "silver",
@@ -77,18 +70,17 @@
         "-2 Single unverified source"
       ],
       "direction_reasons": [
-        "copper is an input cost and is moving down"
+        "silver is an input cost and is moving up"
       ],
       "confidence_reasons": [
         "best source quality 3/10",
         "indirect relationship",
-        "financial implication is quantified"
+        "no quantified financial implication"
       ],
       "watch_next": [
-        "copper over the next few weeks",
         "silver over the next few weeks"
       ],
-      "why_it_matters": "This reaches the company indirectly via its commodity exposure to copper, and silver. The parts of the business most likely touched are input cost. Classified as other.",
+      "why_it_matters": "This reaches the company indirectly via its commodity exposure to silver. The parts of the business most likely touched are input cost. Classified as other.",
       "ai_analysis": null
     },
     "RAVEL": {
@@ -178,21 +170,41 @@
       "published": "2026-12-08T00:25:00+00:00",
       "is_official": false,
       "quality": 3
+    },
+    {
+      "title": "Dollar falls, metals broadly rise; LME tin and SHFE silver lead the gains, LME zinc and SHFE tin follow, ferrous metals in the doldrums [Overnight market]",
+      "url": "https://news.google.com/rss/articles/CBMixgJBVV95cUxNcGdlNUM5bHpyTXlQMEhGenRkQTFsODF2OG9QQk5xbDA4UW96X2g0VXAyR1R3dFVlNGxEVU5EQnpJVUNsSXptQkd4RGZFS3pRZWVpcDhwT3JrS0wzWmJkbm9LTzQ4VFZmWU9pUVlLRlQ3cWk5TThSb1cxV1lzcld1VWoxMXNraE9idklSb3F4SXVOYmZQWEw1MHhmT25jX2xRanh0eXBXSEFWWWNSYU9QLURYYVBSLU9icFBDZGpIdEV0X3NPaWxSYmFSZnN3dmdSbDBUWThKVnZja0JwVHFnbkVQbnNhRG4yV2RWR2o4MEdoVy1PbXRsdTdEcjFwSF9rb2R3cFAxUmZkX0VpZU1MWTJ5OHJ0aWcwTEhWV3NSOEFSbXhaSlh3Mm01d0FzZVFKN0NETXFUZkxJeG9OZFBMSEg0N0I4QQ",
+      "source_name": "Shanghai Metals Market",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-25T00:38:00+00:00",
+      "is_official": false,
+      "quality": 3
     }
   ],
-  "article_count": 1,
+  "article_count": 2,
   "source_count": 1,
   "primary_source": "Shanghai Metals Market",
   "cluster_key": "MSTCLTD+RAVEL+SUPRIYA+WAAREEENER|OTHER|crude-dollar-fall-lme-oil-usa",
   "is_international": false,
   "tags": [],
   "first_seen": "2026-12-08T03:10:22.532390+00:00",
-  "last_updated": "2026-12-08T03:10:22.532509+00:00",
+  "last_updated": "2026-12-25T14:13:00.520026+00:00",
   "event_history": [
     {
       "timestamp": "2026-12-08T03:10:22.532497+00:00",
       "change": "created",
       "detail": "1 source(s) from 1 domain(s)"
+    },
+    {
+      "timestamp": "2026-12-25T14:13:00.520003+00:00",
+      "change": "sources added",
+      "detail": "Shanghai Metals Market"
+    },
+    {
+      "timestamp": "2026-12-25T14:13:00.520021+00:00",
+      "change": "direction changed",
+      "detail": "WAAREEENER POSITIVE -> NEGATIVE"
     }
   ],
   "price_reaction": {}

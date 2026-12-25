@@ -42,6 +42,44 @@
       ],
       "why_it_matters": "This is industry-level news rather than company news via its product exposure to home loans. Classified as other.",
       "ai_analysis": null
+    },
+    "TMB": {
+      "ticker": "TMB",
+      "relationship": "INDIRECT",
+      "impact_score": 0,
+      "impact_band": "NOISE",
+      "direction": "UNCERTAIN",
+      "confidence": 0.3,
+      "business_impacts": [
+        "COMPETITION"
+      ],
+      "time_horizon": "UNKNOWN",
+      "exposures": [
+        {
+          "exposure_type": "COMPETITOR",
+          "term": "Indian Bank",
+          "relationship": "INDIRECT",
+          "weight": 2.5,
+          "detail": "in headline"
+        }
+      ],
+      "score_reasons": [
+        "+2 Indirect but real exposure",
+        "-2 Single unverified source"
+      ],
+      "direction_reasons": [
+        "No clear directional signal in the available text"
+      ],
+      "confidence_reasons": [
+        "best source quality 3/10",
+        "indirect relationship",
+        "no quantified financial implication"
+      ],
+      "watch_next": [
+        "Indian Bank's follow-up announcements"
+      ],
+      "why_it_matters": "This reaches the company indirectly via its competitor exposure to Indian Bank. The parts of the business most likely touched are competition. Classified as other.",
+      "ai_analysis": null
     }
   },
   "sources": [
@@ -54,21 +92,41 @@
       "published": "2026-12-20T06:49:17+00:00",
       "is_official": false,
       "quality": 3
+    },
+    {
+      "title": "Major Indian banks list wide range of home loan rates",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQbW5WYVY4RDVIdW5wLWVGSU1nTFRIUk5uUlZUS3V2dE1LelVlRnloM19hVmhLRTVOSTlGLTFRV0hyVnJUazdyMjExbjFDTVlONW9GNmJfSEpoUlNiaUtZWkIyQi16dWthNzYwNzlZT05FTXZHRDJTbUx5TXFHaHBWZWg1YXc5aUJBVGFmaEdwTGZsSUJEbnNaY0lXX2RNQlJsRmRr",
+      "source_name": "NewsBytes",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-25T13:44:40+00:00",
+      "is_official": false,
+      "quality": 3
     }
   ],
-  "article_count": 1,
+  "article_count": 2,
   "source_count": 1,
   "primary_source": "Livemint",
   "cluster_key": "HDFCBANK|OTHER|2026-compare-december-home-loan-rate",
   "is_international": false,
   "tags": [],
   "first_seen": "2026-12-20T12:39:25.945737+00:00",
-  "last_updated": "2026-12-20T12:39:25.945815+00:00",
+  "last_updated": "2026-12-25T14:13:40.549802+00:00",
   "event_history": [
     {
       "timestamp": "2026-12-20T12:39:25.945804+00:00",
       "change": "created",
       "detail": "1 source(s) from 1 domain(s)"
+    },
+    {
+      "timestamp": "2026-12-25T14:13:40.549780+00:00",
+      "change": "sources added",
+      "detail": "NewsBytes"
+    },
+    {
+      "timestamp": "2026-12-25T14:13:40.549797+00:00",
+      "change": "stock added",
+      "detail": "TMB (INDIRECT)"
     }
   ],
   "price_reaction": {}

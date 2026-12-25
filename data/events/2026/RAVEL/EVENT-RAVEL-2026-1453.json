@@ -4,17 +4,20 @@
   "summary": "Nykaa records over 200 million beauty product sales in 2026, Tier II and III cities drive 70 pc of new custo.. ET Retail",
   "event_date": "2026-12-24",
   "event_types": [
-    "OTHER"
+    "OTHER",
+    "NEW_CUSTOMER"
   ],
   "stocks": {
     "RAVEL": {
       "ticker": "RAVEL",
       "relationship": "INDIRECT",
-      "impact_score": 0,
-      "impact_band": "NOISE",
-      "direction": "UNCERTAIN",
-      "confidence": 0.41,
+      "impact_score": 4,
+      "impact_band": "LOW",
+      "direction": "NEGATIVE",
+      "confidence": 0.52,
       "business_impacts": [
+        "CUSTOMERS",
+        "REVENUE",
         "COMPETITION"
       ],
       "time_horizon": "UNKNOWN",
@@ -36,20 +39,21 @@
       ],
       "score_reasons": [
         "+2 Indirect but real exposure",
-        "-2 Single unverified source"
+        "+3 Customer gained or lost",
+        "-1 Single source, unconfirmed"
       ],
       "direction_reasons": [
-        "No clear directional signal in the available text"
+        "a competitor (Nykaa) is doing well"
       ],
       "confidence_reasons": [
-        "best source quality 3/10",
+        "best source quality 6/10",
         "indirect relationship",
         "financial implication is quantified"
       ],
       "watch_next": [
         "Nykaa's follow-up announcements"
       ],
-      "why_it_matters": "This reaches the company indirectly via its competitor, product exposure to Nykaa, and beauty products. The parts of the business most likely touched are competition. Classified as other.",
+      "why_it_matters": "This reaches the company indirectly via its competitor, product exposure to Nykaa, and beauty products. The parts of the business most likely touched are customers, revenue, competition. Classified as new customer.",
       "ai_analysis": null
     }
   },
@@ -63,21 +67,46 @@
       "published": "2026-12-24T11:15:43+00:00",
       "is_official": false,
       "quality": 3
+    },
+    {
+      "title": "Nykaa records over 200 million beauty product sales in 2026, Tier II and III cities drive 70 pc of new customers",
+      "url": "https://retail.economictimes.indiatimes.com/news/health-and-beauty/nykaa-records-over-200-million-beauty-product-sales-in-2026-tier-ii-and-iii-cities-drive-70-pc-of-new-customers/137013268",
+      "source_name": "ETRetail",
+      "source_domain": "retail.economictimes.indiatimes.com",
+      "source_type": "specialized_trade_publication",
+      "published": "2026-12-24T11:15:43+00:00",
+      "is_official": false,
+      "quality": 6
     }
   ],
-  "article_count": 1,
-  "source_count": 1,
+  "article_count": 2,
+  "source_count": 2,
   "primary_source": "ET Retail",
   "cluster_key": "RAVEL|OTHER|200-beauty-nykaa-product-records-sale",
   "is_international": false,
   "tags": [],
   "first_seen": "2026-12-24T14:12:29.198726+00:00",
-  "last_updated": "2026-12-24T14:12:29.198808+00:00",
+  "last_updated": "2026-12-25T14:12:35.733800+00:00",
   "event_history": [
     {
       "timestamp": "2026-12-24T14:12:29.198798+00:00",
       "change": "created",
       "detail": "1 source(s) from 1 domain(s)"
+    },
+    {
+      "timestamp": "2026-12-25T14:12:35.733772+00:00",
+      "change": "sources added",
+      "detail": "ETRetail"
+    },
+    {
+      "timestamp": "2026-12-25T14:12:35.733789+00:00",
+      "change": "categories added",
+      "detail": "NEW_CUSTOMER"
+    },
+    {
+      "timestamp": "2026-12-25T14:12:35.733796+00:00",
+      "change": "impact raised",
+      "detail": "RAVEL 0 -> 4"
     }
   ],
   "price_reaction": {}

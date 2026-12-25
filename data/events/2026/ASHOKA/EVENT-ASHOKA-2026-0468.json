@@ -4,19 +4,21 @@
   "summary": "Cement prices up 21.6% as fuel shortages hit Malawi Nyasa Times",
   "event_date": "2026-12-24",
   "event_types": [
-    "SUPPLY_CHAIN"
+    "SUPPLY_CHAIN",
+    "COMMODITY"
   ],
   "stocks": {
     "ASHOKA": {
       "ticker": "ASHOKA",
       "relationship": "INDIRECT_STRONG",
-      "impact_score": 5,
-      "impact_band": "RELEVANT",
+      "impact_score": 9,
+      "impact_band": "HIGH",
       "direction": "NEGATIVE",
       "confidence": 0.46,
       "business_impacts": [
         "SUPPLY",
-        "INPUT_COST"
+        "INPUT_COST",
+        "PRICING"
       ],
       "time_horizon": "SHORT_TERM",
       "exposures": [
@@ -31,6 +33,8 @@
       "score_reasons": [
         "+3 Close, specific exposure to this company",
         "+4 Severe supply-chain or raw-material disruption",
+        "+3 Price shock in a commodity this company is exposed to",
+        "+1 The commodity (cement prices) is the subject of the headline",
         "-2 Single unverified source"
       ],
       "direction_reasons": [
@@ -47,8 +51,26 @@
         "inventory cover",
         "cost pass-through"
       ],
-      "why_it_matters": "This reaches the company through a close, specific exposure via its commodity exposure to cement prices. The parts of the business most likely touched are supply, input cost. Classified as supply chain.",
-      "ai_analysis": null
+      "why_it_matters": "This reaches the company through a close, specific exposure via its commodity exposure to cement prices. The parts of the business most likely touched are supply, input cost, pricing. Classified as supply chain.",
+      "ai_analysis": {
+        "provider": "gemini",
+        "model": "gemini-3.5-flash",
+        "revenue_effect": "Unclear. Direct revenue impact is likely minimal unless Ashoka has active EPC projects in Malawi or neighboring regions affected by cement supply disruptions and project slowdowns.",
+        "margin_effect": "Unclear to slightly negative. If regional cement price inflation spreads to markets where Ashoka operates, rising input costs could compress operating margins on fixed-price construction contracts.",
+        "cost_effect": "Cement is a key raw material for Ashoka's civil and highway construction projects. A 20.7% price jump in cement inputs increases construction costs wherever such inflation is realized.",
+        "competitive_effect": "Neutral. Input cost spikes driven by regional fuel shortages affect all civil construction peers in the region equally, offering no distinct competitive advantage or disadvantage.",
+        "regulatory_effect": "None identified.",
+        "short_term": "Negligible immediate impact on domestic Indian operations. Potential minor cost monitoring required if Ashoka has any active international contracts in sub-Saharan Africa.",
+        "medium_long_term": "Minimal impact expected unless fuel supply constraints and resulting cement price hikes spread to India or other core markets, leading to broader cost overruns on highway EPC projects.",
+        "second_order_effects": "Broader fuel shortages could increase logistics and freight costs for heavy building materials, potentially leading contractors to seek price-escalation clause activations in government contracts.",
+        "key_uncertainty": "Whether this cement price spike is strictly localized to Malawi due to domestic fuel shortages or signals broader regional/global cement supply chain pressures.",
+        "monitor_next": [
+          "Domestic Indian cement price trends and freight rate movements",
+          "Ashoka Buildcon's geographical revenue breakdown and exposure to African international projects",
+          "Global crude oil and fuel price trends impacting cement manufacturing and transportation costs",
+          "Management commentary regarding input cost inflation and price escalation clauses in active EPC contracts"
+        ]
+      }
     }
   },
   "sources": [
@@ -61,21 +83,46 @@
       "published": "2026-12-24T06:33:52+00:00",
       "is_official": false,
       "quality": 3
+    },
+    {
+      "title": "Nigerian billionaire Aliko Dangote's cement price in Malawi jumps 20.7% on fuel shortages",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPOGFxTmtob3lLRnpWUDZ2S2N6NGd2YUdOcVlMQ1VtYnBla19CMUZjS1cxT2h0WHBxQ1k5RXlMTUg1US1BdEVMSU9iUXR1ZEFZME40S1Mzd0pvSV84WGszQV9UWml0QXR6S2Z1RThRcXVzWUpyLVdEU1hrdFhfMV9OcUNyNjVoMUlGcklqRVltTmJiYzJsOVltRks3QllqYVA0MVhqQmxhOVYxUTA2V3F6TGd6WkxkeEFZTTdrVGJHUXNuQ3pEOXVlbzI3cw",
+      "source_name": "Billionaires.Africa",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-24T23:42:11+00:00",
+      "is_official": false,
+      "quality": 3
     }
   ],
-  "article_count": 1,
+  "article_count": 2,
   "source_count": 1,
   "primary_source": "Nyasa Times",
   "cluster_key": "ASHOKA|SUPPLY_CHAIN|21.6%-cement-fuel-hit-price-shortages",
   "is_international": false,
   "tags": [],
   "first_seen": "2026-12-24T14:11:04.980421+00:00",
-  "last_updated": "2026-12-24T14:11:04.980486+00:00",
+  "last_updated": "2026-12-25T14:12:58.912417+00:00",
   "event_history": [
     {
       "timestamp": "2026-12-24T14:11:04.980475+00:00",
       "change": "created",
       "detail": "1 source(s) from 1 domain(s)"
+    },
+    {
+      "timestamp": "2026-12-25T14:12:58.912392+00:00",
+      "change": "sources added",
+      "detail": "Billionaires.Africa"
+    },
+    {
+      "timestamp": "2026-12-25T14:12:58.912407+00:00",
+      "change": "categories added",
+      "detail": "COMMODITY"
+    },
+    {
+      "timestamp": "2026-12-25T14:12:58.912413+00:00",
+      "change": "impact raised",
+      "detail": "ASHOKA 5 -> 9"
     }
   ],
   "price_reaction": {}

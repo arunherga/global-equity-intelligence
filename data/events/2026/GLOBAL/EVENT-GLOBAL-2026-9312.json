@@ -4,45 +4,58 @@
   "summary": "Indonesian coal prices at Indian ports mixed as tight supply meets weak buying The Coal Trader",
   "event_date": "2026-12-04",
   "event_types": [
-    "OTHER"
+    "OTHER",
+    "COMMODITY"
   ],
   "stocks": {
     "COALINDIA": {
       "ticker": "COALINDIA",
-      "relationship": "INDIRECT",
-      "impact_score": 0,
-      "impact_band": "NOISE",
-      "direction": "UNCERTAIN",
-      "confidence": 0.3,
+      "relationship": "INDIRECT_STRONG",
+      "impact_score": 3,
+      "impact_band": "LOW",
+      "direction": "POSITIVE",
+      "confidence": 0.35,
       "business_impacts": [
-        "PRICING"
+        "PRICING",
+        "INPUT_COST"
       ],
-      "time_horizon": "UNKNOWN",
+      "time_horizon": "SHORT_TERM",
       "exposures": [
         {
           "exposure_type": "COMMODITY",
-          "term": "Indonesian coal prices",
+          "term": "thermal coal prices",
           "relationship": "INDIRECT",
           "weight": 3.0,
           "detail": "output commodity; in headline"
+        },
+        {
+          "exposure_type": "PRODUCT",
+          "term": "thermal coal",
+          "relationship": "SECTOR",
+          "weight": 1.7,
+          "detail": "in headline"
         }
       ],
       "score_reasons": [
-        "+2 Indirect but real exposure",
+        "+3 Close, specific exposure to this company",
+        "+2 Movement in a relevant commodity",
         "-2 Single unverified source"
       ],
       "direction_reasons": [
-        "No clear directional signal in the available text"
+        "thermal coal prices is a selling price and is moving up"
       ],
       "confidence_reasons": [
         "best source quality 3/10",
-        "indirect relationship",
+        "indirect strong relationship",
         "no quantified financial implication"
       ],
       "watch_next": [
-        "Indonesian coal prices over the next few weeks"
+        "whether the price move persists",
+        "contract repricing lag",
+        "inventory position",
+        "hedging disclosure"
       ],
-      "why_it_matters": "This reaches the company indirectly via its commodity exposure to Indonesian coal prices. The parts of the business most likely touched are pricing. Classified as other.",
+      "why_it_matters": "This reaches the company through a close, specific exposure via its commodity, product exposure to thermal coal prices, and thermal coal. The parts of the business most likely touched are pricing, input cost. Classified as commodity.",
       "ai_analysis": null
     },
     "TMB": {
@@ -95,21 +108,46 @@
       "published": "2026-12-04T19:10:51+00:00",
       "is_official": false,
       "quality": 3
+    },
+    {
+      "title": "Indonesian thermal coal prices at Indian ports rise again on tight supply, higher freight",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNTWlUXzRTdFFmUWhEc2x4cEFiTG1rSnZzRHhEeTlkcmp2R1pseGJKMHM1OHpuOTZkQWgyWHZYOU40cG11d2k2TmpYMFBvSHpMZDd4d0txcDNjXzk1UW8yTmVvSWlyODNZbHcyU1FKSHozS19ka0RmVS01UGlSSjAzamc4VUdkNXFaSmpmMHN4ZGdUV2g0amQ5UUViWGJwTU5rNk01R0FyUXpQMDhqdlQ1S3NlbGJLdw",
+      "source_name": "The Coal Trader",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-24T22:09:05+00:00",
+      "is_official": false,
+      "quality": 3
     }
   ],
-  "article_count": 1,
+  "article_count": 2,
   "source_count": 1,
   "primary_source": "The Coal Trader",
   "cluster_key": "COALINDIA+TMB|OTHER|coal-india-indonesian-mixed-ports-price",
   "is_international": false,
   "tags": [],
   "first_seen": "2026-12-05T15:55:52.108814+00:00",
-  "last_updated": "2026-12-05T15:55:52.108896+00:00",
+  "last_updated": "2026-12-25T14:12:54.467172+00:00",
   "event_history": [
     {
       "timestamp": "2026-12-05T15:55:52.108886+00:00",
       "change": "created",
       "detail": "1 source(s) from 1 domain(s)"
+    },
+    {
+      "timestamp": "2026-12-25T14:12:54.467144+00:00",
+      "change": "sources added",
+      "detail": "The Coal Trader"
+    },
+    {
+      "timestamp": "2026-12-25T14:12:54.467161+00:00",
+      "change": "categories added",
+      "detail": "COMMODITY"
+    },
+    {
+      "timestamp": "2026-12-25T14:12:54.467166+00:00",
+      "change": "impact raised",
+      "detail": "COALINDIA 0 -> 3"
     }
   ],
   "price_reaction": {}
