@@ -11,7 +11,7 @@
     "WAAREEENER": {
       "ticker": "WAAREEENER",
       "relationship": "INDIRECT",
-      "impact_score": 0,
+      "impact_score": 2,
       "impact_band": "NOISE",
       "direction": "UNCERTAIN",
       "confidence": 0.3,
@@ -28,10 +28,18 @@
           "relationship": "INDIRECT",
           "weight": 3.0,
           "detail": "input commodity; in headline"
+        },
+        {
+          "exposure_type": "GEOGRAPHY",
+          "term": "India",
+          "relationship": "WEAK",
+          "weight": 0.7,
+          "detail": "in headline"
         }
       ],
       "score_reasons": [
         "+2 Indirect but real exposure",
+        "+2 International market development",
         "-2 Single unverified source"
       ],
       "direction_reasons": [
@@ -48,7 +56,58 @@
         "credit demand response",
         "margin guidance"
       ],
-      "why_it_matters": "This reaches the company indirectly via its commodity exposure to silver. The parts of the business most likely touched are margin, demand, input cost. Classified as interest rate.",
+      "why_it_matters": "This reaches the company indirectly via its commodity, geography exposure to silver, and India. The parts of the business most likely touched are margin, demand, input cost. Classified as interest rate.",
+      "ai_analysis": null
+    },
+    "TMB": {
+      "ticker": "TMB",
+      "relationship": "INDIRECT",
+      "impact_score": 2,
+      "impact_band": "NOISE",
+      "direction": "MIXED",
+      "confidence": 0.3,
+      "business_impacts": [
+        "MARGIN",
+        "DEMAND",
+        "PRICING"
+      ],
+      "time_horizon": "SHORT_TERM",
+      "exposures": [
+        {
+          "exposure_type": "COMMODITY",
+          "term": "gold prices",
+          "relationship": "INDIRECT",
+          "weight": 2.5,
+          "detail": "throughput commodity; in headline"
+        },
+        {
+          "exposure_type": "GEOGRAPHY",
+          "term": "India",
+          "relationship": "WEAK",
+          "weight": 0.7,
+          "detail": "in headline"
+        }
+      ],
+      "score_reasons": [
+        "+2 Indirect but real exposure",
+        "+2 International market development",
+        "-2 Single unverified source"
+      ],
+      "direction_reasons": [
+        "rate moves hit margins and credit demand in opposite directions"
+      ],
+      "confidence_reasons": [
+        "best source quality 3/10",
+        "indirect relationship",
+        "no quantified financial implication"
+      ],
+      "watch_next": [
+        "deposit repricing lag",
+        "loan book mix (fixed versus floating)",
+        "credit demand response",
+        "margin guidance"
+      ],
+      "why_it_matters": "This reaches the company indirectly via its commodity, geography exposure to gold prices, and India. The parts of the business most likely touched are margin, demand, pricing. Classified as interest rate.",
       "ai_analysis": null
     }
   },
@@ -82,16 +141,26 @@
       "published": "2026-12-11T03:36:01+00:00",
       "is_official": false,
       "quality": 3
+    },
+    {
+      "title": "Silver, gold prices dip in India as markets expect further Fed rate hikes",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQbzFDNTNBcnVkWUxBRS1iZldOYmxfbFpWSTFYSlNBLTlQbXNBQWZlYTdENGxURXN3NURvQUJ6dVN5ZjRKM0t2dnE1QmYyV2ZmSkkyQzlhMVQ2bFBPczFoenNtV0ZfS3RfUlZPekZ0aDQtd1V4WUVwRjFSaTVzRmstNmVGaU5KendtbVl4LXgwNTBra1FTdU4xdTJocTBNT1c1",
+      "source_name": "FlipItMoney",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-25T14:03:20+00:00",
+      "is_official": false,
+      "quality": 3
     }
   ],
-  "article_count": 3,
+  "article_count": 4,
   "source_count": 1,
   "primary_source": "Livemint",
   "cluster_key": "WAAREEENER|INTEREST_RATE|december-gold-price-silver-today-usa",
-  "is_international": false,
+  "is_international": true,
   "tags": [],
   "first_seen": "2026-12-07T19:59:33.042872+00:00",
-  "last_updated": "2026-12-11T06:50:23.131230+00:00",
+  "last_updated": "2026-12-25T19:31:19.943740+00:00",
   "event_history": [
     {
       "timestamp": "2026-12-07T19:59:33.042958+00:00",
@@ -107,6 +176,21 @@
       "timestamp": "2026-12-11T06:50:23.131222+00:00",
       "change": "categories added",
       "detail": "MACRO"
+    },
+    {
+      "timestamp": "2026-12-25T19:31:19.943711+00:00",
+      "change": "sources added",
+      "detail": "FlipItMoney"
+    },
+    {
+      "timestamp": "2026-12-25T19:31:19.943728+00:00",
+      "change": "impact raised",
+      "detail": "WAAREEENER 0 -> 2"
+    },
+    {
+      "timestamp": "2026-12-25T19:31:19.943736+00:00",
+      "change": "stock added",
+      "detail": "TMB (INDIRECT)"
     }
   ],
   "price_reaction": {}

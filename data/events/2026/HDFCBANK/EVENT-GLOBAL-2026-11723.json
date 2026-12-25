@@ -10,10 +10,10 @@
     "TMB": {
       "ticker": "TMB",
       "relationship": "INDIRECT",
-      "impact_score": 2,
+      "impact_score": 0,
       "impact_band": "NOISE",
-      "direction": "UNCERTAIN",
-      "confidence": 0.47,
+      "direction": "POSITIVE",
+      "confidence": 0.3,
       "business_impacts": [
         "COMPETITION"
       ],
@@ -27,13 +27,6 @@
           "detail": "in headline"
         },
         {
-          "exposure_type": "PRODUCT",
-          "term": "digital banking",
-          "relationship": "SECTOR",
-          "weight": 1.7,
-          "detail": "in headline"
-        },
-        {
           "exposure_type": "GEOGRAPHY",
           "term": "India",
           "relationship": "WEAK",
@@ -42,21 +35,21 @@
         }
       ],
       "score_reasons": [
-        "+2 Indirect but real exposure"
+        "+2 Indirect but real exposure",
+        "-2 Single unverified source"
       ],
       "direction_reasons": [
-        "No clear directional signal in the available text"
+        "a competitor (CSB Bank) is under pressure"
       ],
       "confidence_reasons": [
-        "best source quality 6/10",
-        "two independent sources",
+        "best source quality 3/10",
         "indirect relationship",
         "no quantified financial implication"
       ],
       "watch_next": [
         "CSB Bank's follow-up announcements"
       ],
-      "why_it_matters": "This reaches the company indirectly via its competitor, product exposure to CSB Bank, and digital banking. The parts of the business most likely touched are competition. Classified as other.",
+      "why_it_matters": "This reaches the company indirectly via its competitor, geography exposure to CSB Bank, and India. The parts of the business most likely touched are competition. Classified as other.",
       "ai_analysis": null
     },
     "HDFCBANK": {
@@ -154,16 +147,26 @@
       "published": "2026-12-24T17:38:54+00:00",
       "is_official": false,
       "quality": 3
+    },
+    {
+      "title": "Bank Of India Suspends Digital Services After Suspect Cyber Breach; CSB Bank Reports Unauthorised Transacti",
+      "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQc21fSFJveEFfaEhnMFdFUHA1eTFWeWtPRWVpcEdoYjNnYXBRdzFXeTBZcXh0bG1temJqbDdBMFNUVnBDRm1sNFFfTzdIbEFxME01WGhTYzRFOXF6QWNvZ3A3MWZXZ1NGVmVRX0V1RTBJeXFaNWZ4MWswTExhVlpNZURONVN6UTZneWtwQTNBN0J6clAteGR6RkJtN25WLVZkbE8wQUZJT3RqWjhNUDVjbFF6cHNVbzA0S0N6UUNfWDZ1R05Hd0xPdUhVRjdsNTM1dmcyNl92Z1gxdldxWmNKWmhUSGp0b3A5bFVhbkhoOHBVanNvaXVsc2x1bE96c2xBX1pMdHZaRdIBjAJBVV95cUxPUk9SVjc5bk9ISnJ0aXk0Y1h5WUJzSFlsaGtqd2w3OTRneWNmWUdYYVRfX1RlZU4zLWZMWWhKVTQzLTdtZ2dVWnZRM3F4bmF1T1phdlJLTThwek11bVpHa0x3R3pCdkN1VUhLbmxOejlSVnRLbVFRNWxVZVdUc1gzMWFRZkVUX1Q0MkZjN2h2Y082clRWdFJmSURId2FqWFBURlU1QTdUbnk2RExLS1NIYUpfTTRSRXRJYUpOUVkwS0d3OXQ1c2JOLTIwZG1qMURGVlVqWUh5QnhmRi1LS1Y5aWd1aHBCNGstNGZ0ZUp4M1hiZXNaRzIzbDRaUnkweFpWZ05pWngyQlRXX2pL",
+      "source_name": "News18",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-25T03:22:49+00:00",
+      "is_official": false,
+      "quality": 3
     }
   ],
-  "article_count": 5,
+  "article_count": 6,
   "source_count": 2,
   "primary_source": "ETBFSI",
   "cluster_key": "HDFCBANK+TMB|OTHER|bank-banking-digital-india-services-suspends",
   "is_international": false,
   "tags": [],
   "first_seen": "2026-12-24T19:41:45.542930+00:00",
-  "last_updated": "2026-12-25T14:12:45.133792+00:00",
+  "last_updated": "2026-12-25T19:31:03.069373+00:00",
   "event_history": [
     {
       "timestamp": "2026-12-24T19:41:45.543015+00:00",
@@ -179,6 +182,16 @@
       "timestamp": "2026-12-25T14:12:45.133775+00:00",
       "change": "sources added",
       "detail": "CyberSecurityNews"
+    },
+    {
+      "timestamp": "2026-12-25T19:31:03.069346+00:00",
+      "change": "sources added",
+      "detail": "News18"
+    },
+    {
+      "timestamp": "2026-12-25T19:31:03.069367+00:00",
+      "change": "direction changed",
+      "detail": "TMB UNCERTAIN -> POSITIVE"
     }
   ],
   "price_reaction": {}
