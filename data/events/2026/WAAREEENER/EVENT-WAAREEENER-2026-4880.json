@@ -138,11 +138,11 @@
     },
     "RAVEL": {
       "ticker": "RAVEL",
-      "relationship": "INDIRECT",
-      "impact_score": 0,
-      "impact_band": "NOISE",
+      "relationship": "DIRECT",
+      "impact_score": 9,
+      "impact_band": "HIGH",
       "direction": "UNCERTAIN",
-      "confidence": 0.3,
+      "confidence": 0.4,
       "business_impacts": [
         "REGULATION"
       ],
@@ -154,12 +154,19 @@
           "relationship": "INDIRECT",
           "weight": 2.3,
           "detail": "in headline"
+        },
+        {
+          "exposure_type": "PRODUCT",
+          "term": "Ravelcare",
+          "relationship": "SECTOR",
+          "weight": 0.9,
+          "detail": "in headline"
         }
       ],
       "score_reasons": [
-        "+2 Indirect but real exposure",
-        "+2 Regulatory or legal action",
-        "-2 Weak indirect connection",
+        "+5 Direct company event",
+        "+4 Regulatory or legal action",
+        "+2 Company appears in the headline",
         "-2 Single unverified source"
       ],
       "direction_reasons": [
@@ -167,7 +174,7 @@
       ],
       "confidence_reasons": [
         "best source quality 3/10",
-        "indirect relationship",
+        "direct relationship",
         "no quantified financial implication"
       ],
       "watch_next": [
@@ -176,8 +183,26 @@
         "company response or clarification",
         "precedent for peers"
       ],
-      "why_it_matters": "This reaches the company indirectly via its regulation exposure to BSE. The parts of the business most likely touched are regulation. Classified as regulatory.",
-      "ai_analysis": null
+      "why_it_matters": "This is news about the company itself. The parts of the business most likely touched are regulation. Classified as regulatory.",
+      "ai_analysis": {
+        "provider": "gemini",
+        "model": "gemini-3.5-flash",
+        "revenue_effect": "unclear. A routine market capitalization update or exchange listing metric does not directly impact sales volumes or pricing for personal care and beauty products.",
+        "margin_effect": "unclear. Operational gross and operating margins depend on raw material pricing, manufacturing efficiency, and retail channel dynamics rather than market valuation metrics.",
+        "cost_effect": "No direct impact on operating or input costs, though valuation changes can indirectly affect future cost of equity capital.",
+        "competitive_effect": "Minimal direct competitive impact, though market capitalization visibility on BSE can influence institutional perception and commercial negotiating leverage.",
+        "regulatory_effect": "Market capitalization thresholds on BSE dictate regulatory classifications (e.g., small-cap versus mid-cap), governance norms, and specific disclosure compliance obligations.",
+        "short_term": "Immediate implications are limited to market visibility, trading sentiment, and potential short-term liquidity adjustments on the BSE.",
+        "medium_long_term": "Sustained shifts in market capitalization influence the company's cost of capital, ability to raise equity financing, and eligibility for institutional mandate inclusion.",
+        "second_order_effects": "Crossing market cap thresholds may trigger rebalancing by passive index funds, changes in sell-side analyst coverage, or altered BSE compliance reporting obligations.",
+        "key_uncertainty": "The specific market capitalization figure and whether the update reflects share price movements, share issuances, or administrative exchange updates.",
+        "monitor_next": [
+          "Official BSE disclosures for underlying material corporate actions or capital restructuring",
+          "Quarterly financial results to assess underlying sales and operational momentum",
+          "Changes in institutional and mutual fund shareholding percentages",
+          "SEBI and BSE annual market cap categorization announcements"
+        ]
+      }
     },
     "COALINDIA": {
       "ticker": "COALINDIA",
@@ -448,21 +473,41 @@
       "published": "2026-12-24T15:50:48+00:00",
       "is_official": false,
       "quality": 3
+    },
+    {
+      "title": "Ravelcare Limited Market Cap – BSE:RAVEL",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1kN2JTRHJrWm9LOG1Ka0ZJSkVJU1hTbTdaQW1KemFrblNvN1ZTWUpNMWd4YndJd0ZwazcxLUlxeHdUNE5yd0NSOEV2Tm1DR0MzYXB2cURzdUUzMG1xUHozMmcyVkoySlYyXzdjRThWLU1tME5uaG1J",
+      "source_name": "TradingView",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-25T20:35:33+00:00",
+      "is_official": false,
+      "quality": 3
     }
   ],
-  "article_count": 1,
+  "article_count": 2,
   "source_count": 1,
   "primary_source": "TradingView",
   "cluster_key": "ASHOKA+COALINDIA+HDFCBANK+JKIPL+KSOLVES+MSTCLTD+RAVEL+SUPRIYA+TMB+WAAREEENER|REGULATORY|bse-cap-energies-market-waaree-waareeener",
   "is_international": false,
   "tags": [],
   "first_seen": "2026-12-24T19:43:40.043962+00:00",
-  "last_updated": "2026-12-24T19:43:40.044033+00:00",
+  "last_updated": "2026-12-26T14:26:37.686190+00:00",
   "event_history": [
     {
       "timestamp": "2026-12-24T19:43:40.044026+00:00",
       "change": "created",
       "detail": "1 source(s) from 1 domain(s)"
+    },
+    {
+      "timestamp": "2026-12-26T14:26:37.686160+00:00",
+      "change": "sources added",
+      "detail": "TradingView"
+    },
+    {
+      "timestamp": "2026-12-26T14:26:37.686181+00:00",
+      "change": "impact raised",
+      "detail": "RAVEL 0 -> 9"
     }
   ],
   "price_reaction": {}
