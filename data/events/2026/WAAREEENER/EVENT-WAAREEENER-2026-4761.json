@@ -9,21 +9,14 @@
   "stocks": {
     "WAAREEENER": {
       "ticker": "WAAREEENER",
-      "relationship": "INDIRECT",
+      "relationship": "SECTOR",
       "impact_score": 0,
       "impact_band": "NOISE",
-      "direction": "UNCERTAIN",
-      "confidence": 0.3,
+      "direction": "NEUTRAL",
+      "confidence": 0.28,
       "business_impacts": [],
       "time_horizon": "UNKNOWN",
       "exposures": [
-        {
-          "exposure_type": "REGULATION",
-          "term": "MNRE",
-          "relationship": "INDIRECT",
-          "weight": 2.3,
-          "detail": "in headline"
-        },
         {
           "exposure_type": "INDUSTRY",
           "term": "PM Surya Ghar",
@@ -33,21 +26,22 @@
         }
       ],
       "score_reasons": [
-        "+2 Indirect but real exposure",
+        "+1 Industry-level relevance",
+        "-3 Passing mention without a quantified development",
         "-2 Single unverified source"
       ],
       "direction_reasons": [
-        "No clear directional signal in the available text"
+        "No company-specific directional signal"
       ],
       "confidence_reasons": [
         "best source quality 3/10",
-        "indirect relationship",
+        "sector relationship",
         "no quantified financial implication"
       ],
       "watch_next": [
         "confirmation from an official or company source"
       ],
-      "why_it_matters": "This reaches the company indirectly via its industry, regulation exposure to MNRE, and PM Surya Ghar. Classified as other.",
+      "why_it_matters": "This is industry-level news rather than company news via its industry exposure to PM Surya Ghar. Classified as other.",
       "ai_analysis": null
     }
   },
@@ -81,16 +75,26 @@
       "published": "2026-12-25T09:25:10+00:00",
       "is_official": false,
       "quality": 3
+    },
+    {
+      "title": "PM Surya Ghar scheme update: Portal to reopen on January 4, here's what beneficiaries should know",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOaFZhdzdQb25wOUNsbzVJeXc2eHV6cUZMS2FxN0gwTDVEMEVXMS1LLU83Ty1UN1lPWmJ1d1pnVVRfaXhDSU9DcXhXWngzU05nZ01wbEdUZXRTTEhxZTlRZ2kteEg2MjdMVW5meElkZElPV0I3cm4wOXRqNW1CbEhRclBTWVgtYmw2WEprSTF3VXlqcC1PNmx4OVNVeDMzRjNqbnU1NEhDUS10WXdRM2FCel9Zdw",
+      "source_name": "Zee Business",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-27T05:56:57+00:00",
+      "is_official": false,
+      "quality": 3
     }
   ],
-  "article_count": 3,
+  "article_count": 4,
   "source_count": 1,
   "primary_source": "ET Now",
   "cluster_key": "WAAREEENER|OTHER|electricity-free-ghar-returns-scheme-surya",
   "is_international": false,
   "tags": [],
   "first_seen": "2026-12-23T14:14:58.973047+00:00",
-  "last_updated": "2026-12-25T14:12:55.432347+00:00",
+  "last_updated": "2026-12-27T13:40:17.961765+00:00",
   "event_history": [
     {
       "timestamp": "2026-12-23T14:14:58.973117+00:00",
@@ -106,6 +110,16 @@
       "timestamp": "2026-12-25T14:12:55.432342+00:00",
       "change": "direction changed",
       "detail": "WAAREEENER NEUTRAL -> UNCERTAIN"
+    },
+    {
+      "timestamp": "2026-12-27T13:40:17.961743+00:00",
+      "change": "sources added",
+      "detail": "Zee Business"
+    },
+    {
+      "timestamp": "2026-12-27T13:40:17.961761+00:00",
+      "change": "direction changed",
+      "detail": "WAAREEENER UNCERTAIN -> NEUTRAL"
     }
   ],
   "price_reaction": {}

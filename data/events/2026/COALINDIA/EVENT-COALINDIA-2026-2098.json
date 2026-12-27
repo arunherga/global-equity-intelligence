@@ -9,14 +9,23 @@
   "stocks": {
     "COALINDIA": {
       "ticker": "COALINDIA",
-      "relationship": "SECTOR",
+      "relationship": "INDIRECT",
       "impact_score": 0,
       "impact_band": "NOISE",
-      "direction": "NEUTRAL",
-      "confidence": 0.28,
-      "business_impacts": [],
+      "direction": "UNCERTAIN",
+      "confidence": 0.3,
+      "business_impacts": [
+        "COMPETITION"
+      ],
       "time_horizon": "UNKNOWN",
       "exposures": [
+        {
+          "exposure_type": "COMPETITOR",
+          "term": "SCCL",
+          "relationship": "INDIRECT",
+          "weight": 2.5,
+          "detail": "in headline"
+        },
         {
           "exposure_type": "PRODUCT",
           "term": "critical minerals",
@@ -26,22 +35,21 @@
         }
       ],
       "score_reasons": [
-        "+1 Industry-level relevance",
-        "-3 Passing mention without a quantified development",
+        "+2 Indirect but real exposure",
         "-2 Single unverified source"
       ],
       "direction_reasons": [
-        "No company-specific directional signal"
+        "No clear directional signal in the available text"
       ],
       "confidence_reasons": [
         "best source quality 3/10",
-        "sector relationship",
+        "indirect relationship",
         "no quantified financial implication"
       ],
       "watch_next": [
-        "confirmation from an official or company source"
+        "SCCL's follow-up announcements"
       ],
-      "why_it_matters": "This is industry-level news rather than company news via its product exposure to critical minerals. Classified as other.",
+      "why_it_matters": "This reaches the company indirectly via its competitor, product exposure to SCCL, and critical minerals. The parts of the business most likely touched are competition. Classified as other.",
       "ai_analysis": null
     }
   },
@@ -55,21 +63,56 @@
       "published": "2026-12-26T13:39:34+00:00",
       "is_official": false,
       "quality": 3
+    },
+    {
+      "title": "Singaram Must Tap Critical Minerals, Says Bhatti",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOUUVfV1Y4T29NWElJNjgyTkZlVHNYV2RNaFExMmlYYjRIcTRGbFZETGxjbzJQdWhQOEZHUzI5by1VRmZxUU9pME1DU1hOLWJJc0tjV3VPZl9ycEs3QWN5Um4yVU5yaExXNXpsTk5EZTQ0aTFHY1hFNUR5MnhjNDFNZUNuM3p2SVAyTFZ5RHZjbWJCVWdmN0VtZlNsQzFhaFZMZFVyb0UzX2owbk5xaVZINndFb9IBuAFBVV95cUxOaXRSeFB1YzljUVdPY3huZUgwZFhQaVpiR2ZXMk1kMnc5Nk51cDd5ZGZQVnFmeWQwUXZWVzJpcHhWU0RKdUpzVVdoT21jRDUzRnhfa0JzSWpvM1otU1JJUHZpdnM3akJMZHY4Y294SUZFZXRPUGVkY1ZYMk1pOVQ0RWdkRlJsT3ctaGNSUkhfNnEweF85ZklHNW9lNWhSTXFqMGVVUGpSTXVvcWpSckphbnpoeWQ2N1gx",
+      "source_name": "Deccan Chronicle",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-26T18:09:30+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "Expand into critical minerals mining: Dy CM Bhatti to SCCL",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQejJpdlF6YjdGNldMdW1MWS1uOHcwMjhtdTNoVm9UeUVORTRub0kwaXFEc1VYR05Vam1WdzNhZ1ZTRWlYV2pwTFFocjZIb0JWM3ZLWjJfN1YxQU55SktXT01TbWxHVVM1TlZBRDJzaGZkZS1zVVJPYldiZDhQeU1SUTFMVjYwLWtEbXNyckx2Qlpud2I3SlZYVTYwUGxoRmthLVFtN3Y5dW84RXpCYTJKMnc4ZGJKRHhRZHdn0gHIAUFVX3lxTFB6dHZPbXM4ZUduRllNMG93YTQ0SjZKaFdNOFROSlQ4aC1xZXVQN1dxTklDZUhvOVgtQWRIcXVZVUg2X2VxM1UtbTBJRFR2aDkwOUdpaGR5cGZTMS0zR0FGcThtaDNDRUVuREN6NWMzX2dYUUo4bld0TmE2X2FSSlVlaXIzZDJTcVZjdGRiZnl5UmhWVEx6SE8xLTdFQ1RQRE1BZktjQURjQk5uZWVIc0RWS0dUYlMwS0tacmxOR3lhWXNEZ0t1V0lr",
+      "source_name": "The New Indian Express",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-27T04:29:03+00:00",
+      "is_official": false,
+      "quality": 3
     }
   ],
-  "article_count": 1,
+  "article_count": 3,
   "source_count": 1,
   "primary_source": "The Hindu",
   "cluster_key": "COALINDIA|OTHER|emerge-expand-must-singareni-source-wings",
   "is_international": false,
   "tags": [],
   "first_seen": "2026-12-26T14:25:45.004747+00:00",
-  "last_updated": "2026-12-26T14:25:45.004834+00:00",
+  "last_updated": "2026-12-27T13:40:14.066339+00:00",
   "event_history": [
     {
       "timestamp": "2026-12-26T14:25:45.004822+00:00",
       "change": "created",
       "detail": "1 source(s) from 1 domain(s)"
+    },
+    {
+      "timestamp": "2026-12-27T13:39:54.968966+00:00",
+      "change": "sources added",
+      "detail": "Deccan Chronicle"
+    },
+    {
+      "timestamp": "2026-12-27T13:40:14.066319+00:00",
+      "change": "sources added",
+      "detail": "The New Indian Express"
+    },
+    {
+      "timestamp": "2026-12-27T13:40:14.066335+00:00",
+      "change": "direction changed",
+      "detail": "COALINDIA NEUTRAL -> UNCERTAIN"
     }
   ],
   "price_reaction": {}

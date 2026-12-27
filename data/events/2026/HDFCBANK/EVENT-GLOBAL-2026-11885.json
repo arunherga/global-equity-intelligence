@@ -11,10 +11,10 @@
     "TMB": {
       "ticker": "TMB",
       "relationship": "INDIRECT",
-      "impact_score": 4,
-      "impact_band": "LOW",
+      "impact_score": 6,
+      "impact_band": "RELEVANT",
       "direction": "UNCERTAIN",
-      "confidence": 0.41,
+      "confidence": 0.61,
       "business_impacts": [
         "BALANCE_SHEET",
         "REVENUE",
@@ -34,14 +34,14 @@
         "+2 Indirect but real exposure",
         "+4 Regulatory or legal action",
         "+2 Acquisition, merger or divestiture",
-        "-2 Weak indirect connection",
-        "-2 Single unverified source"
+        "-2 Weak indirect connection"
       ],
       "direction_reasons": [
         "ACQUISITION cuts both ways — growth against capital, cost or execution risk"
       ],
       "confidence_reasons": [
-        "best source quality 3/10",
+        "best source quality 7/10",
+        "two independent sources",
         "indirect relationship",
         "financial implication is quantified"
       ],
@@ -57,10 +57,10 @@
     "HDFCBANK": {
       "ticker": "HDFCBANK",
       "relationship": "INDIRECT",
-      "impact_score": 4,
-      "impact_band": "LOW",
+      "impact_score": 6,
+      "impact_band": "RELEVANT",
       "direction": "UNCERTAIN",
-      "confidence": 0.41,
+      "confidence": 0.61,
       "business_impacts": [
         "BALANCE_SHEET",
         "REVENUE",
@@ -80,14 +80,14 @@
         "+2 Indirect but real exposure",
         "+4 Regulatory or legal action",
         "+2 Acquisition, merger or divestiture",
-        "-2 Weak indirect connection",
-        "-2 Single unverified source"
+        "-2 Weak indirect connection"
       ],
       "direction_reasons": [
         "ACQUISITION cuts both ways — growth against capital, cost or execution risk"
       ],
       "confidence_reasons": [
-        "best source quality 3/10",
+        "best source quality 7/10",
+        "two independent sources",
         "indirect relationship",
         "financial implication is quantified"
       ],
@@ -111,21 +111,56 @@
       "published": "2026-12-26T07:38:01+00:00",
       "is_official": false,
       "quality": 3
+    },
+    {
+      "title": "Cred gets RBI approval to acquire 100% stake in NBFC Newtap Finance; here's what it means",
+      "url": "https://www.livemint.com/companies/news/cred-gets-rbi-approval-to-acquire-100-stake-in-nbfc-newtap-finance-heres-what-it-means-11798338211842.html",
+      "source_name": "Livemint Companies",
+      "source_domain": "livemint.com",
+      "source_type": "established_newspaper",
+      "published": "2026-12-27T02:41:22+00:00",
+      "is_official": false,
+      "quality": 7
+    },
+    {
+      "title": "Cred gets RBI approval to acquire 100% stake in NBFC Newtap Finance; here's what it means",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQdXlCUmNHNkM3NlNLWDd3TVR1NjhjendMa2hSSHlhMUF4VkF5YUI4dTNxU0RORmlzbHpsZVJhOVBpeU9tRWNtZDJMdzcwR0gzVlZKVExRMXdncWlOUUw2NEdrbVRmUk95cjJXS1d5eTRWb0xZVW90dlRZY1o3ZEFmbllNV1dnd3B6MVhLV1BpOHZxSlh6bkt0eWFJYkVBMTZKX0lfTHptRDdWTXZWZHI0a3FHNloxVWFtWEEzcE44UF9WeThpSlNoU2s4REF0bHp4emlwbnU1WFUzLVpyR0tr0gHkAUFVX3lxTFBDYVB3R2xCV1I3dXN2LU9mV1JfRFpENGktbGp2LVpoYWlxZGk5SnFscjVKSmkwY1o1S2dYMWNLZDZtM3R2MHRFTl9rRnNHcjRuT0ZZNXB5aWhZVW1TM3ZROWJialFHQUxNUXhvQkJ2TzFBdG03SGx6RmwtbDhpNnlsUElsclEtZkp4Nkp2MnJOT0c3VFhuYzVzX2pYbEF6U3NpOW9YSFYxMWVzTzZVYlZlWTUzNFVESkhRaXFXdjNmVUhNd2dnTkR4U1hmSWJyR1BUTktUcVB6WlV5QUFnMTlFNTBacQ",
+      "source_name": "Livemint",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-27T02:41:22+00:00",
+      "is_official": false,
+      "quality": 3
     }
   ],
-  "article_count": 1,
-  "source_count": 1,
+  "article_count": 3,
+  "source_count": 2,
   "primary_source": "CNBC TV18",
   "cluster_key": "HDFCBANK+TMB|ACQUISITION+REGULATORY|approve-cred-dreamplug-operator-rbi-tech",
   "is_international": false,
   "tags": [],
   "first_seen": "2026-12-26T14:24:26.306307+00:00",
-  "last_updated": "2026-12-26T14:24:26.306402+00:00",
+  "last_updated": "2026-12-27T13:39:49.102246+00:00",
   "event_history": [
     {
       "timestamp": "2026-12-26T14:24:26.306389+00:00",
       "change": "created",
       "detail": "1 source(s) from 1 domain(s)"
+    },
+    {
+      "timestamp": "2026-12-27T13:39:49.102217+00:00",
+      "change": "sources added",
+      "detail": "Livemint, Livemint Companies"
+    },
+    {
+      "timestamp": "2026-12-27T13:39:49.102236+00:00",
+      "change": "impact raised",
+      "detail": "TMB 4 -> 6"
+    },
+    {
+      "timestamp": "2026-12-27T13:39:49.102241+00:00",
+      "change": "impact raised",
+      "detail": "HDFCBANK 4 -> 6"
     }
   ],
   "price_reaction": {}

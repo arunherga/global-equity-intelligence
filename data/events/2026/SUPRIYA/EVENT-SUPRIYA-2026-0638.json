@@ -10,14 +10,13 @@
     "SUPRIYA": {
       "ticker": "SUPRIYA",
       "relationship": "INDIRECT_STRONG",
-      "impact_score": 3,
-      "impact_band": "LOW",
-      "direction": "UNCERTAIN",
+      "impact_score": 1,
+      "impact_band": "NOISE",
+      "direction": "NEGATIVE",
       "confidence": 0.35,
       "business_impacts": [
         "DEMAND",
-        "INPUT_COST",
-        "EXPORTS"
+        "INPUT_COST"
       ],
       "time_horizon": "MEDIUM_TERM",
       "exposures": [
@@ -27,22 +26,14 @@
           "relationship": "INDIRECT",
           "weight": 3.0,
           "detail": "input commodity; in headline"
-        },
-        {
-          "exposure_type": "GEOGRAPHY",
-          "term": "Asia",
-          "relationship": "WEAK",
-          "weight": 0.7,
-          "detail": "in headline"
         }
       ],
       "score_reasons": [
         "+3 Close, specific exposure to this company",
-        "+2 Names a key geography for this company",
         "-2 Single unverified source"
       ],
       "direction_reasons": [
-        "No clear directional signal in the available text"
+        "solvents is an input cost and is moving up"
       ],
       "confidence_reasons": [
         "best source quality 3/10",
@@ -52,7 +43,7 @@
       "watch_next": [
         "solvents over the next few weeks"
       ],
-      "why_it_matters": "This reaches the company through a close, specific exposure via its commodity, geography exposure to solvents, and Asia. The parts of the business most likely touched are demand, input cost, exports. Classified as industry demand.",
+      "why_it_matters": "This reaches the company through a close, specific exposure via its commodity exposure to solvents. The parts of the business most likely touched are demand, input cost. Classified as industry demand.",
       "ai_analysis": null
     }
   },
@@ -66,21 +57,41 @@
       "published": "2026-12-17T06:41:10+00:00",
       "is_official": false,
       "quality": 3
+    },
+    {
+      "title": "Methyl Isopropyl Ketone Market Outlook: Industrial Solvent Demand Points Higher Toward 2035 - News and Statistics",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxORUkzaHhZaWdsUVFXOE9KRUp0aW84UkxkT3ZOeGxxekZzUFJpYUNFN1lLN1FNRHNJQlh3ZW5kTVV1RUtxYkFmR0p3Ync0X0E0b3AwYWplUjBjcEZlbFZYdm94VjU4eF8zTUo2d2JmcFJVcmRnd2tvU0trdDlqYVlPejJKeUh5QWczaE9IVHQ3aUk2SUprUDVGellpeFg3X1JvV3k3V1BZOUFIOURjWkhlX0VmajJXR3p5eHgzbGlCd2xrVG9kYWtR",
+      "source_name": "IndexBox",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-26T21:46:21+00:00",
+      "is_official": false,
+      "quality": 3
     }
   ],
-  "article_count": 1,
+  "article_count": 2,
   "source_count": 1,
   "primary_source": "IndexBox",
   "cluster_key": "SUPRIYA|INDUSTRY_DEMAND|2035-market-outlook-solvent-tanks-through",
   "is_international": false,
   "tags": [],
   "first_seen": "2026-12-17T18:39:35.050380+00:00",
-  "last_updated": "2026-12-17T18:39:35.050497+00:00",
+  "last_updated": "2026-12-27T13:40:05.143328+00:00",
   "event_history": [
     {
       "timestamp": "2026-12-17T18:39:35.050483+00:00",
       "change": "created",
       "detail": "1 source(s) from 1 domain(s)"
+    },
+    {
+      "timestamp": "2026-12-27T13:40:05.143307+00:00",
+      "change": "sources added",
+      "detail": "IndexBox"
+    },
+    {
+      "timestamp": "2026-12-27T13:40:05.143324+00:00",
+      "change": "direction changed",
+      "detail": "SUPRIYA UNCERTAIN -> NEGATIVE"
     }
   ],
   "price_reaction": {}
