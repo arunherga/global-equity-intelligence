@@ -9,39 +9,40 @@
   "stocks": {
     "TMB": {
       "ticker": "TMB",
-      "relationship": "SECTOR",
+      "relationship": "INDIRECT",
       "impact_score": 0,
       "impact_band": "NOISE",
-      "direction": "NEUTRAL",
-      "confidence": 0.28,
-      "business_impacts": [],
+      "direction": "UNCERTAIN",
+      "confidence": 0.3,
+      "business_impacts": [
+        "COMPETITION"
+      ],
       "time_horizon": "UNKNOWN",
       "exposures": [
         {
-          "exposure_type": "PRODUCT",
-          "term": "digital banking",
-          "relationship": "SECTOR",
-          "weight": 1.7,
+          "exposure_type": "COMPETITOR",
+          "term": "Indian Bank",
+          "relationship": "INDIRECT",
+          "weight": 2.5,
           "detail": "in headline"
         }
       ],
       "score_reasons": [
-        "+1 Industry-level relevance",
-        "-3 Passing mention without a quantified development",
+        "+2 Indirect but real exposure",
         "-2 Single unverified source"
       ],
       "direction_reasons": [
-        "No company-specific directional signal"
+        "No clear directional signal in the available text"
       ],
       "confidence_reasons": [
         "best source quality 3/10",
-        "sector relationship",
+        "indirect relationship",
         "no quantified financial implication"
       ],
       "watch_next": [
-        "confirmation from an official or company source"
+        "Indian Bank's follow-up announcements"
       ],
-      "why_it_matters": "This is industry-level news rather than company news via its product exposure to digital banking. Classified as other.",
+      "why_it_matters": "This reaches the company indirectly via its competitor exposure to Indian Bank. The parts of the business most likely touched are competition. Classified as other.",
       "ai_analysis": null
     },
     "HDFCBANK": {
@@ -169,16 +170,26 @@
       "published": "2026-12-27T11:56:35+00:00",
       "is_official": false,
       "quality": 3
+    },
+    {
+      "title": "Saraswat Bank suspends digital services as cyber incidents hit seven Indian banks in December",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPVkgzRUYwd1dEWjFwQjhZbWQxSmhzWm1xbVhBaHoxenMzMUktZmhHTHpCRFVDRTFIeGFpYVJ6S3MwaXZXc0R5anQzb2xJdF82RFBDdjhtTmVtSnlQT2dKdmpjbWcxSmZXbmhuM0IzNm5CaUNnX3ZXYjZyNkN6S09hbGlGODI",
+      "source_name": "https://www.newsage.in/",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-27T14:05:59+00:00",
+      "is_official": false,
+      "quality": 3
     }
   ],
-  "article_count": 8,
+  "article_count": 9,
   "source_count": 2,
   "primary_source": "ETBFSI",
   "cluster_key": "HDFCBANK+TMB|OTHER|bank-banking-digital-india-services-suspends",
   "is_international": false,
   "tags": [],
   "first_seen": "2026-12-24T19:41:45.542930+00:00",
-  "last_updated": "2026-12-27T13:40:32.415227+00:00",
+  "last_updated": "2026-12-27T18:37:10.336541+00:00",
   "event_history": [
     {
       "timestamp": "2026-12-24T19:41:45.543015+00:00",
@@ -219,6 +230,16 @@
       "timestamp": "2026-12-27T13:40:32.415207+00:00",
       "change": "sources added",
       "detail": "Gujarat Samachar"
+    },
+    {
+      "timestamp": "2026-12-27T18:37:10.336522+00:00",
+      "change": "sources added",
+      "detail": "https://www.newsage.in/"
+    },
+    {
+      "timestamp": "2026-12-27T18:37:10.336538+00:00",
+      "change": "direction changed",
+      "detail": "TMB NEUTRAL -> UNCERTAIN"
     }
   ],
   "price_reaction": {}
