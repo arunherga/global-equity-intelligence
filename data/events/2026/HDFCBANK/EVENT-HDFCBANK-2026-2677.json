@@ -10,16 +10,15 @@
   "stocks": {
     "TMB": {
       "ticker": "TMB",
-      "relationship": "INDIRECT_STRONG",
-      "impact_score": 1,
+      "relationship": "INDIRECT",
+      "impact_score": 0,
       "impact_band": "NOISE",
-      "direction": "POSITIVE",
-      "confidence": 0.35,
+      "direction": "UNCERTAIN",
+      "confidence": 0.3,
       "business_impacts": [
-        "REPUTATION",
         "COMPETITION"
       ],
-      "time_horizon": "IMMEDIATE",
+      "time_horizon": "UNKNOWN",
       "exposures": [
         {
           "exposure_type": "COMPETITOR",
@@ -27,34 +26,24 @@
           "relationship": "INDIRECT",
           "weight": 2.5,
           "detail": "in headline"
-        },
-        {
-          "exposure_type": "GEOGRAPHY",
-          "term": "India",
-          "relationship": "WEAK",
-          "weight": 0.2,
-          "detail": ""
         }
       ],
       "score_reasons": [
-        "+3 Close, specific exposure to this company",
+        "+2 Indirect but real exposure",
         "-2 Single unverified source"
       ],
       "direction_reasons": [
-        "a competitor (HDFC Bank) is under pressure"
+        "No clear directional signal in the available text"
       ],
       "confidence_reasons": [
         "best source quality 3/10",
-        "indirect strong relationship",
+        "indirect relationship",
         "no quantified financial implication"
       ],
       "watch_next": [
-        "data affected",
-        "regulatory notification",
-        "service restoration",
         "HDFC Bank's follow-up announcements"
       ],
-      "why_it_matters": "This reaches the company through a close, specific exposure via its competitor, geography exposure to HDFC Bank, and India. The parts of the business most likely touched are reputation, competition. Classified as cybersecurity.",
+      "why_it_matters": "This reaches the company indirectly via its competitor exposure to HDFC Bank. The parts of the business most likely touched are competition. Classified as other.",
       "ai_analysis": null
     },
     "HDFCBANK": {
@@ -182,16 +171,26 @@
       "published": "2026-12-28T13:08:25+00:00",
       "is_official": false,
       "quality": 3
+    },
+    {
+      "title": "HDFC Bank faces technical glitch, soundbox services hit",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOenQtVUluRHF1QjBzU0s4T3FyaU53QXlEc3Jtb0dPR2VlU3JKRTh0dUFqSVRCaGhNUzJVWTQycXRwMXZMcDNaa1E3cGFsWmh5SlIydGhDdXlBWFlST29DeURBdmhJWDhfc09vRlJQdGFPWlVDUlVGZFVXXzJuaGhLblpKLUhBRjd4bFFPLUlCdm1YV0pHckJYaC15eFlpdkRwUGfSAacBQVVfeXFMT29WQTZ3b1UyQ2RtUjFqYTlmM3o2ZkJaWUo4VFNZVEdOMnZBWFBHeHFReUR3OEkxbDU2MVFhN2JNSk8zWTQ2QTlMQlhOa3IzZ1ZRY1JFZWdOQUxCR1F6QXZMTUdrcXM3SDZlQzYwUlVyWHNIclctUU55bzdmekw2S1lva1pTZFhIYkcyS3ZEOHU2TmJIWFdUQnJfWEVWUkkwUmRETTJDenc",
+      "source_name": "MillenniumPost",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-28T19:14:57+00:00",
+      "is_official": false,
+      "quality": 3
     }
   ],
-  "article_count": 9,
+  "article_count": 10,
   "source_count": 1,
   "primary_source": "NDTV Profit",
   "cluster_key": "HDFCBANK+TMB|CYBERSECURITY|app-bank-hdfc-merchant-services-soundbox",
   "is_international": false,
   "tags": [],
   "first_seen": "2026-12-28T17:04:58.382713+00:00",
-  "last_updated": "2026-12-28T17:14:10.555203+00:00",
+  "last_updated": "2026-12-28T23:30:42.537060+00:00",
   "event_history": [
     {
       "timestamp": "2026-12-28T17:04:58.382816+00:00",
@@ -207,6 +206,16 @@
       "timestamp": "2026-12-28T17:14:10.555196+00:00",
       "change": "categories added",
       "detail": "OTHER"
+    },
+    {
+      "timestamp": "2026-12-28T23:30:42.537043+00:00",
+      "change": "sources added",
+      "detail": "MillenniumPost"
+    },
+    {
+      "timestamp": "2026-12-28T23:30:42.537055+00:00",
+      "change": "direction changed",
+      "detail": "TMB POSITIVE -> UNCERTAIN"
     }
   ],
   "price_reaction": {}

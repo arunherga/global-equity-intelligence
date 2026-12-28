@@ -9,23 +9,14 @@
   "stocks": {
     "COALINDIA": {
       "ticker": "COALINDIA",
-      "relationship": "INDIRECT",
+      "relationship": "SECTOR",
       "impact_score": 0,
       "impact_band": "NOISE",
-      "direction": "POSITIVE",
-      "confidence": 0.3,
-      "business_impacts": [
-        "PRICING"
-      ],
+      "direction": "NEUTRAL",
+      "confidence": 0.28,
+      "business_impacts": [],
       "time_horizon": "UNKNOWN",
       "exposures": [
-        {
-          "exposure_type": "COMMODITY",
-          "term": "thermal coal prices",
-          "relationship": "INDIRECT",
-          "weight": 3.0,
-          "detail": "output commodity; in headline"
-        },
         {
           "exposure_type": "PRODUCT",
           "term": "thermal coal",
@@ -35,21 +26,61 @@
         }
       ],
       "score_reasons": [
-        "+2 Indirect but real exposure",
+        "+1 Industry-level relevance",
+        "-3 Passing mention without a quantified development",
         "-2 Single unverified source"
       ],
       "direction_reasons": [
-        "thermal coal prices is a selling price and is moving up"
+        "No company-specific directional signal"
       ],
       "confidence_reasons": [
         "best source quality 3/10",
-        "indirect relationship",
+        "sector relationship",
         "no quantified financial implication"
       ],
       "watch_next": [
-        "thermal coal prices over the next few weeks"
+        "confirmation from an official or company source"
       ],
-      "why_it_matters": "This reaches the company indirectly via its commodity, product exposure to thermal coal prices, and thermal coal. The parts of the business most likely touched are pricing. Classified as other.",
+      "why_it_matters": "This is industry-level news rather than company news via its product exposure to thermal coal. Classified as other.",
+      "ai_analysis": null
+    },
+    "TMB": {
+      "ticker": "TMB",
+      "relationship": "SECTOR",
+      "impact_score": 0,
+      "impact_band": "NOISE",
+      "direction": "NEUTRAL",
+      "confidence": 0.28,
+      "business_impacts": [
+        "CUSTOMERS"
+      ],
+      "time_horizon": "UNKNOWN",
+      "exposures": [
+        {
+          "exposure_type": "CUSTOMER",
+          "term": "traders",
+          "relationship": "SECTOR",
+          "weight": 1.0,
+          "detail": "generic role"
+        }
+      ],
+      "score_reasons": [
+        "+1 Industry-level relevance",
+        "-3 Passing mention without a quantified development",
+        "-2 Single unverified source"
+      ],
+      "direction_reasons": [
+        "No company-specific directional signal"
+      ],
+      "confidence_reasons": [
+        "best source quality 3/10",
+        "sector relationship",
+        "no quantified financial implication"
+      ],
+      "watch_next": [
+        "order flow from traders"
+      ],
+      "why_it_matters": "This is industry-level news rather than company news via its customer exposure to traders. The parts of the business most likely touched are customers. Classified as other.",
       "ai_analysis": null
     }
   },
@@ -63,21 +94,46 @@
       "published": "2026-12-28T06:57:31+00:00",
       "is_official": false,
       "quality": 3
+    },
+    {
+      "title": "Chinese winter demand backs Asian thermal coal; buyers resist further gains",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOemh2akwyMmtaODM0QkE0NUlTZW9yQnVzVnVjQTkxR1JWZkI3NzZtTHJ1RGhHR2RVZXFXZXNLZGlteERvV1lobE04VzhjNnZINm5WMUFvNjZMSzQ0ZS1zQmlYc2t1endEbDUyQ2hEdnVFRFdhT0wwLW5PV3pVWkVrX3FVQmZUT1M4TFdsNUpwc0Fmc0FpSXhqdlVnS2pISTZkNzBV",
+      "source_name": "The Coal Trader",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-28T23:06:18+00:00",
+      "is_official": false,
+      "quality": 3
     }
   ],
-  "article_count": 1,
+  "article_count": 2,
   "source_count": 1,
   "primary_source": "BigMint",
   "cluster_key": "COALINDIA|OTHER|asian-china-demand-supports-thermal-winter",
   "is_international": false,
   "tags": [],
   "first_seen": "2026-12-28T17:04:47.199499+00:00",
-  "last_updated": "2026-12-28T17:04:47.199600+00:00",
+  "last_updated": "2026-12-28T23:30:44.204005+00:00",
   "event_history": [
     {
       "timestamp": "2026-12-28T17:04:47.199586+00:00",
       "change": "created",
       "detail": "1 source(s) from 1 domain(s)"
+    },
+    {
+      "timestamp": "2026-12-28T23:30:44.203985+00:00",
+      "change": "sources added",
+      "detail": "The Coal Trader"
+    },
+    {
+      "timestamp": "2026-12-28T23:30:44.203996+00:00",
+      "change": "direction changed",
+      "detail": "COALINDIA POSITIVE -> NEUTRAL"
+    },
+    {
+      "timestamp": "2026-12-28T23:30:44.204002+00:00",
+      "change": "stock added",
+      "detail": "TMB (SECTOR)"
     }
   ],
   "price_reaction": {}
