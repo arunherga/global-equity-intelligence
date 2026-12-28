@@ -90,6 +90,45 @@
       ],
       "why_it_matters": "This is news about the company itself. Classified as other.",
       "ai_analysis": null
+    },
+    "KSOLVES": {
+      "ticker": "KSOLVES",
+      "relationship": "INDIRECT",
+      "impact_score": 0,
+      "impact_band": "NOISE",
+      "direction": "UNCERTAIN",
+      "confidence": 0.3,
+      "business_impacts": [
+        "COMPETITION"
+      ],
+      "time_horizon": "UNKNOWN",
+      "exposures": [
+        {
+          "exposure_type": "COMPETITOR",
+          "term": "TCS",
+          "relationship": "INDIRECT",
+          "weight": 2.5,
+          "detail": "in headline"
+        }
+      ],
+      "score_reasons": [
+        "+2 Indirect but real exposure",
+        "-5 Market commentary rather than a company development",
+        "-2 Single unverified source"
+      ],
+      "direction_reasons": [
+        "No clear directional signal in the available text"
+      ],
+      "confidence_reasons": [
+        "best source quality 3/10",
+        "indirect relationship",
+        "no quantified financial implication"
+      ],
+      "watch_next": [
+        "TCS's follow-up announcements"
+      ],
+      "why_it_matters": "This reaches the company indirectly via its competitor exposure to TCS. The parts of the business most likely touched are competition. Classified as other.",
+      "ai_analysis": null
     }
   },
   "sources": [
@@ -122,21 +161,41 @@
       "published": "2026-12-24T03:50:28+00:00",
       "is_official": false,
       "quality": 3
+    },
+    {
+      "title": "Sensex Today Trades Lower; HDFC Bank & TCS Top Losers - TalkMarkets",
+      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE54bldGSnhhcnh6VnV4cUNUMjVLWDVMNmVvTGN4cmYwekpqbl96dnVCS041ekpDcDIzWXJj",
+      "source_name": "Howl.Link",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-28T10:00:00+00:00",
+      "is_official": false,
+      "quality": 3
     }
   ],
-  "article_count": 3,
+  "article_count": 4,
   "source_count": 1,
   "primary_source": "Howl.link",
   "cluster_key": "HDFCBANK+TMB|OTHER|below-fall-nifty-sensex-today-trades",
   "is_international": false,
   "tags": [],
   "first_seen": "2026-12-24T14:10:25.972700+00:00",
-  "last_updated": "2026-12-24T14:10:25.972785+00:00",
+  "last_updated": "2026-12-28T17:14:24.554697+00:00",
   "event_history": [
     {
       "timestamp": "2026-12-24T14:10:25.972775+00:00",
       "change": "created",
       "detail": "3 source(s) from 1 domain(s)"
+    },
+    {
+      "timestamp": "2026-12-28T17:14:24.554673+00:00",
+      "change": "sources added",
+      "detail": "Howl.Link"
+    },
+    {
+      "timestamp": "2026-12-28T17:14:24.554691+00:00",
+      "change": "stock added",
+      "detail": "KSOLVES (INDIRECT)"
     }
   ],
   "price_reaction": {}

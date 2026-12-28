@@ -111,15 +111,12 @@
       "relationship": "SECTOR",
       "impact_score": 0,
       "impact_band": "NOISE",
-      "direction": "UNCERTAIN",
+      "direction": "NEUTRAL",
       "confidence": 0.41,
       "business_impacts": [
         "REVENUE",
         "MARGIN",
-        "SUPPLY",
-        "GEOGRAPHY",
-        "PRICING",
-        "INPUT_COST"
+        "CUSTOMERS"
       ],
       "time_horizon": "SHORT_TERM",
       "exposures": [
@@ -137,7 +134,7 @@
         "-1 Single source, unconfirmed"
       ],
       "direction_reasons": [
-        "GEOPOLITICAL cuts both ways — growth against capital, cost or execution risk"
+        "No company-specific directional signal"
       ],
       "confidence_reasons": [
         "best source quality 7/10",
@@ -145,12 +142,9 @@
         "no quantified financial implication"
       ],
       "watch_next": [
-        "whether the price move persists",
-        "contract repricing lag",
-        "inventory position",
-        "hedging disclosure"
+        "order flow from traders"
       ],
-      "why_it_matters": "This is industry-level news rather than company news via its customer exposure to traders. The parts of the business most likely touched are revenue, margin, supply. Classified as currency.",
+      "why_it_matters": "This is industry-level news rather than company news via its customer exposure to traders. The parts of the business most likely touched are revenue, margin, customers. Classified as currency.",
       "ai_analysis": null
     }
   },
@@ -234,16 +228,26 @@
       "published": "2026-12-24T04:43:26+00:00",
       "is_official": false,
       "quality": 7
+    },
+    {
+      "title": "Rupee falls 9 paise to 93.10 against US dollar in early trade",
+      "url": "https://www.thehindubusinessline.com/markets/forex/rupee-falls-9-paise-to-9310-against-us-dollar-in-early-trade/article71863945.ece",
+      "source_name": "The Hindu BusinessLine Markets",
+      "source_domain": "thehindubusinessline.com",
+      "source_type": "established_newspaper",
+      "published": "2026-12-28T04:42:29+00:00",
+      "is_official": false,
+      "quality": 7
     }
   ],
-  "article_count": 8,
+  "article_count": 9,
   "source_count": 2,
   "primary_source": "The Hindu BusinessLine Markets",
   "cluster_key": "RAVEL+SUPRIYA|CURRENCY+REGULATORY|92.89-against-paise-rise-rupee-usa",
   "is_international": true,
   "tags": [],
   "first_seen": "2026-12-07T19:57:56.627770+00:00",
-  "last_updated": "2026-12-24T14:18:46.684675+00:00",
+  "last_updated": "2026-12-28T17:12:49.958603+00:00",
   "event_history": [
     {
       "timestamp": "2026-12-07T19:57:56.627842+00:00",
@@ -319,6 +323,16 @@
       "timestamp": "2026-12-24T14:18:46.684667+00:00",
       "change": "direction changed",
       "detail": "TMB MIXED -> UNCERTAIN"
+    },
+    {
+      "timestamp": "2026-12-28T17:12:49.958574+00:00",
+      "change": "sources added",
+      "detail": "The Hindu BusinessLine Markets"
+    },
+    {
+      "timestamp": "2026-12-28T17:12:49.958597+00:00",
+      "change": "direction changed",
+      "detail": "TMB UNCERTAIN -> NEUTRAL"
     }
   ],
   "price_reaction": {}

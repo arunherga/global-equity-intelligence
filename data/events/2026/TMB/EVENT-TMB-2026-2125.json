@@ -5,21 +5,23 @@
   "event_date": "2026-12-11",
   "event_types": [
     "COMMODITY",
-    "INTEREST_RATE"
+    "INTEREST_RATE",
+    "GUIDANCE"
   ],
   "stocks": {
     "TMB": {
       "ticker": "TMB",
       "relationship": "INDIRECT",
-      "impact_score": 3,
-      "impact_band": "LOW",
+      "impact_score": 6,
+      "impact_band": "RELEVANT",
       "direction": "MIXED",
-      "confidence": 0.41,
+      "confidence": 0.3,
       "business_impacts": [
-        "PRICING",
-        "INPUT_COST",
+        "REVENUE",
+        "DEMAND",
         "MARGIN",
-        "DEMAND"
+        "PRICING",
+        "INPUT_COST"
       ],
       "time_horizon": "SHORT_TERM",
       "exposures": [
@@ -33,7 +35,9 @@
       ],
       "score_reasons": [
         "+2 Indirect but real exposure",
-        "+3 Price shock in a commodity this company is exposed to",
+        "+2 Earnings or guidance at a related company",
+        "+2 Movement in a relevant commodity",
+        "+2 International market development",
         "-2 Single unverified source"
       ],
       "direction_reasons": [
@@ -43,15 +47,15 @@
       "confidence_reasons": [
         "best source quality 3/10",
         "indirect relationship",
-        "financial implication is quantified"
+        "no quantified financial implication"
       ],
       "watch_next": [
-        "whether the price move persists",
-        "contract repricing lag",
-        "inventory position",
-        "hedging disclosure"
+        "assumptions behind the guidance",
+        "execution track record",
+        "deposit repricing lag",
+        "loan book mix (fixed versus floating)"
       ],
-      "why_it_matters": "This reaches the company indirectly via its commodity exposure to gold prices. The parts of the business most likely touched are pricing, input cost, margin. Classified as commodity.",
+      "why_it_matters": "This reaches the company indirectly via its commodity exposure to gold prices. The parts of the business most likely touched are revenue, demand, margin. Classified as guidance.",
       "ai_analysis": null
     }
   },
@@ -65,21 +69,56 @@
       "published": "2026-12-11T05:17:07+00:00",
       "is_official": false,
       "quality": 3
+    },
+    {
+      "title": "Firm dollar and Fed rate hike bets pressure gold prices",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQcHVZanRMa0tlUC1xZ2ItU3Y3R2tXSXhPcHIzM255a2NHaW4wbFNBQkUyVTc4cXIzNnBHRVBPSEJwa1RES2pWU0V5SkhjanhRNFBlakFsLWhET19ab3lXUWNtSlJrNmFyMXJuczdQRUJ2eWpaam9XTzNjaGF4ek1KS01DSVNFdE1jY18w",
+      "source_name": "Mining.com",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-28T13:24:49+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "Gold price forecast: Why gold falls below $3,600 as January Fed rate hike bets rise, with $3,426 emerging",
+      "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxNYTNaLVd2RDVjYmFFNTVHRVhpa2RQX0txSnRuWEpvcDZDV3VGeGhvRzBoMFB0ZW54NVZ4eEpBRVBnNUtkN1VEdHEweHpLYXROX09tZjRyVFZ2VzF0cjMwc2pFOEp5SUVwWXBraXcwX3lTNG5GRmVfeFdDSXJnSGVuVUxlVFpwVmtyZDE5LUtiQ1RJSFQ5LXZ1UXNkZVptR3FfRnI2OUloMHV5NG9rLU5qbkZLYV85MGVHcTR6Nm8wM1ctS29VQ3M0ZldOZmZKMTBsUG9Wc0l4V0VVdEI0QV83UklScW9RZEw4RWJzMWpGV1ZvVlAtY3EtcFNrN2pfWWJaQUxsa0lYXzlGbUxXSU5jR3V0SVl1RXpZdUJ4WEZB0gGjAkFVX3lxTE0ycnpiMHNsX2NXaDBjbzFrc1BjWi1jV2hQWF81bjBZN3ZjTnBjY1AzMENBLWp3Y0NaV3l6blEySl9uUTZQYXRWcGh0Z3VZRTdzdm1rMFhkVVI5NThYU0lGd3ZzRlcyQ1dxcVpSaUdONWJDd0pGc0NEZGNDQzI4M0o4LVg1S2xhZ3VFUXpDTVBkeGdVZzRRSHBPcnhMZFFMeFN0QzliMmhKSU1kVGtrcDhmVEZFSmh2NzBmdzhhX0wtaF9qX0N0TFVnRWgxN1FCczBoZl9EbTRpN0Z4SFFla2ZMM3lqS0kwdksyQ19rREFaMldvWUpkV3RBVlVXZ1k5V0VvcnROczRBQUNURnJSNHJMWDVQM1hXZmJFMTgwTHBud2xRdw",
+      "source_name": "The Economic Times",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-28T12:30:16+00:00",
+      "is_official": false,
+      "quality": 3
     }
   ],
-  "article_count": 1,
+  "article_count": 3,
   "source_count": 1,
   "primary_source": "Kotak Neo",
   "cluster_key": "TMB|COMMODITY+INTEREST_RATE|700-below-biggest-fall-gold-price",
-  "is_international": false,
+  "is_international": true,
   "tags": [],
   "first_seen": "2026-12-11T06:48:15.169323+00:00",
-  "last_updated": "2026-12-11T06:48:15.169420+00:00",
+  "last_updated": "2026-12-28T17:14:42.243548+00:00",
   "event_history": [
     {
       "timestamp": "2026-12-11T06:48:15.169409+00:00",
       "change": "created",
       "detail": "1 source(s) from 1 domain(s)"
+    },
+    {
+      "timestamp": "2026-12-28T17:14:42.243497+00:00",
+      "change": "sources added",
+      "detail": "Mining.com, The Economic Times"
+    },
+    {
+      "timestamp": "2026-12-28T17:14:42.243515+00:00",
+      "change": "categories added",
+      "detail": "GUIDANCE"
+    },
+    {
+      "timestamp": "2026-12-28T17:14:42.243521+00:00",
+      "change": "impact raised",
+      "detail": "TMB 3 -> 6"
     }
   ],
   "price_reaction": {}

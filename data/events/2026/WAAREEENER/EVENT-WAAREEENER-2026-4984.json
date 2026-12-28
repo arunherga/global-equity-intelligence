@@ -9,26 +9,18 @@
   "stocks": {
     "WAAREEENER": {
       "ticker": "WAAREEENER",
-      "relationship": "INDIRECT",
-      "impact_score": 0,
+      "relationship": "DIRECT",
+      "impact_score": 2,
       "impact_band": "NOISE",
       "direction": "UNCERTAIN",
-      "confidence": 0.3,
-      "business_impacts": [
-        "CUSTOMERS"
-      ],
+      "confidence": 0.26,
+      "business_impacts": [],
       "time_horizon": "UNKNOWN",
-      "exposures": [
-        {
-          "exposure_type": "CUSTOMER",
-          "term": "Tata Power",
-          "relationship": "INDIRECT",
-          "weight": 2.5,
-          "detail": "in headline"
-        }
-      ],
+      "exposures": [],
       "score_reasons": [
-        "+2 Indirect but real exposure",
+        "+5 Direct company event",
+        "+2 Company appears in the headline",
+        "-3 Speculative or unconfirmed report",
         "-2 Single unverified source"
       ],
       "direction_reasons": [
@@ -36,13 +28,14 @@
       ],
       "confidence_reasons": [
         "best source quality 3/10",
-        "indirect relationship",
-        "no quantified financial implication"
+        "direct relationship",
+        "no quantified financial implication",
+        "speculative language"
       ],
       "watch_next": [
-        "order flow from Tata Power"
+        "confirmation from an official or company source"
       ],
-      "why_it_matters": "This reaches the company indirectly via its customer exposure to Tata Power. The parts of the business most likely touched are customers. Classified as other.",
+      "why_it_matters": "This is news about the company itself. Classified as other.",
       "ai_analysis": null
     }
   },
@@ -56,21 +49,41 @@
       "published": "2026-12-27T00:30:00+00:00",
       "is_official": false,
       "quality": 3
+    },
+    {
+      "title": "Where Could Waaree Energies Share Price be in the Next 5 Years?",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNTVNUeWwtaHBIZkZVT1FxTmo2RGV6bGgySGRmU2xhd1NRbGdRNFE2SkNRamg0WWdSS3UyV3duM0RKYmhGR2VSOVNiWFdCZkl4Vm8wbThyWXM5UGxxb25DOUJrdnJSRFNzQlNvaEstMndPTmlUTlJWVU1zak1iV211LWNhV1Nrb1NOSXY1SDRqM042U19TUzNiQm1Ld1h3cUhodXBGcmxQdVNZOHVXb0M3enlYUGJOS3ZlQmRpYzh0MF9qWFd1RFNvRFVOaUI",
+      "source_name": "Equitymaster",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-28T10:02:11+00:00",
+      "is_official": false,
+      "quality": 3
     }
   ],
-  "article_count": 1,
+  "article_count": 2,
   "source_count": 1,
   "primary_source": "Equitymaster",
   "cluster_key": "WAAREEENER|OTHER|next-power-price-share-tata-where",
   "is_international": false,
   "tags": [],
   "first_seen": "2026-12-27T13:38:24.764251+00:00",
-  "last_updated": "2026-12-27T13:38:24.764352+00:00",
+  "last_updated": "2026-12-28T17:14:24.954654+00:00",
   "event_history": [
     {
       "timestamp": "2026-12-27T13:38:24.764341+00:00",
       "change": "created",
       "detail": "1 source(s) from 1 domain(s)"
+    },
+    {
+      "timestamp": "2026-12-28T17:14:24.954630+00:00",
+      "change": "sources added",
+      "detail": "Equitymaster"
+    },
+    {
+      "timestamp": "2026-12-28T17:14:24.954650+00:00",
+      "change": "impact raised",
+      "detail": "WAAREEENER 0 -> 2"
     }
   ],
   "price_reaction": {}

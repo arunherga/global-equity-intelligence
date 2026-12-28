@@ -10,17 +10,15 @@
   "stocks": {
     "TMB": {
       "ticker": "TMB",
-      "relationship": "INDIRECT_STRONG",
-      "impact_score": 6,
-      "impact_band": "RELEVANT",
-      "direction": "NEGATIVE",
-      "confidence": 0.46,
+      "relationship": "INDIRECT",
+      "impact_score": 0,
+      "impact_band": "NOISE",
+      "direction": "UNCERTAIN",
+      "confidence": 0.41,
       "business_impacts": [
-        "REVENUE",
-        "CAPACITY",
         "COMPETITION"
       ],
-      "time_horizon": "MEDIUM_TERM",
+      "time_horizon": "UNKNOWN",
       "exposures": [
         {
           "exposure_type": "COMPETITOR",
@@ -28,76 +26,37 @@
           "relationship": "INDIRECT",
           "weight": 2.5,
           "detail": "in headline"
-        },
-        {
-          "exposure_type": "REGULATION",
-          "term": "NSE",
-          "relationship": "INDIRECT",
-          "weight": 2.3,
-          "detail": "in headline"
-        },
-        {
-          "exposure_type": "GEOGRAPHY",
-          "term": "India",
-          "relationship": "WEAK",
-          "weight": 0.2,
-          "detail": ""
         }
       ],
       "score_reasons": [
-        "+3 Close, specific exposure to this company",
-        "+2 Order activity at a related company",
-        "+3 Strategically important competitor development",
+        "+2 Indirect but real exposure",
         "-2 Single unverified source"
       ],
       "direction_reasons": [
-        "a competitor (ICICI Bank) is doing well"
+        "No clear directional signal in the available text"
       ],
       "confidence_reasons": [
         "best source quality 3/10",
-        "indirect strong relationship",
+        "indirect relationship",
         "financial implication is quantified"
       ],
       "watch_next": [
-        "order execution schedule",
-        "customer identity and concentration",
-        "realised margin on the order",
-        "whether extra capacity is needed"
+        "ICICI Bank's follow-up announcements"
       ],
-      "why_it_matters": "This reaches the company through a close, specific exposure via its competitor, regulation exposure to ICICI Bank, and NSE. The parts of the business most likely touched are revenue, capacity, competition. Classified as order win.",
-      "ai_analysis": {
-        "provider": "gemini",
-        "model": "gemini-3.5-flash",
-        "revenue_effect": "unclear",
-        "margin_effect": "unclear",
-        "cost_effect": "TMB faces potential indirect cost increases related to compliance, tax advisory, or potential tax provisions if GST authorities extend similar audit interpretations across Indian private banks.",
-        "competitive_effect": "Neutral. A ₹17.16 crore GST order against ICICI Bank is unlikely to alter the competitive landscape or shift market share toward TMB.",
-        "regulatory_effect": "Indicates active tax enforcement by GST authorities against commercial banks in India, raising the probability of similar tax audits or notices for TMB regarding GST on financial services or input tax credit treatment.",
-        "short_term": "No immediate operational impact expected for TMB over the next 0-3 months, though TMB's internal tax and compliance teams may proactively review GST disclosures and exposure.",
-        "medium_long_term": "Over 3+ months, widespread tax authority scrutiny could result in additional tax demands, increased administrative overhead, or expanded contingent tax liabilities for TMB.",
-        "second_order_effects": "Industry-wide legal challenges or tax clarifications could lead to standardized GST procedures across private banks, potentially restricting certain tax credits or raising operating compliance costs.",
-        "key_uncertainty": "Whether the GST demand order against ICICI Bank stems from a bank-specific issue or an industry-wide tax interpretation that GST authorities will enforce against TMB.",
-        "monitor_next": [
-          "Direct GST demand notices or tax audit communications received by Tamilnad Mercantile Bank",
-          "Disclosures regarding contingent liabilities and tax disputes in TMB's upcoming quarterly financial results",
-          "Official circulars or clarifications from the Central Board of Indirect Taxes and Customs (CBIC) regarding banking services",
-          "Appellate proceedings or legal challenges filed by ICICI Bank against the West Bengal GST order"
-        ]
-      }
+      "why_it_matters": "This reaches the company indirectly via its competitor exposure to ICICI Bank. The parts of the business most likely touched are competition. Classified as other.",
+      "ai_analysis": null
     },
     "HDFCBANK": {
       "ticker": "HDFCBANK",
-      "relationship": "INDIRECT_STRONG",
-      "impact_score": 6,
-      "impact_band": "RELEVANT",
-      "direction": "NEGATIVE",
-      "confidence": 0.46,
+      "relationship": "INDIRECT",
+      "impact_score": 0,
+      "impact_band": "NOISE",
+      "direction": "UNCERTAIN",
+      "confidence": 0.41,
       "business_impacts": [
-        "REVENUE",
-        "CAPACITY",
         "COMPETITION"
       ],
-      "time_horizon": "MEDIUM_TERM",
+      "time_horizon": "UNKNOWN",
       "exposures": [
         {
           "exposure_type": "COMPETITOR",
@@ -105,62 +64,25 @@
           "relationship": "INDIRECT",
           "weight": 2.5,
           "detail": "in headline"
-        },
-        {
-          "exposure_type": "REGULATION",
-          "term": "NSE",
-          "relationship": "INDIRECT",
-          "weight": 2.3,
-          "detail": "in headline"
-        },
-        {
-          "exposure_type": "GEOGRAPHY",
-          "term": "India",
-          "relationship": "WEAK",
-          "weight": 0.2,
-          "detail": ""
         }
       ],
       "score_reasons": [
-        "+3 Close, specific exposure to this company",
-        "+2 Order activity at a related company",
-        "+3 Strategically important competitor development",
+        "+2 Indirect but real exposure",
         "-2 Single unverified source"
       ],
       "direction_reasons": [
-        "a competitor (ICICI Bank) is doing well"
+        "No clear directional signal in the available text"
       ],
       "confidence_reasons": [
         "best source quality 3/10",
-        "indirect strong relationship",
+        "indirect relationship",
         "financial implication is quantified"
       ],
       "watch_next": [
-        "order execution schedule",
-        "customer identity and concentration",
-        "realised margin on the order",
-        "whether extra capacity is needed"
+        "ICICI Bank's follow-up announcements"
       ],
-      "why_it_matters": "This reaches the company through a close, specific exposure via its competitor, regulation exposure to ICICI Bank, and NSE. The parts of the business most likely touched are revenue, capacity, competition. Classified as order win.",
-      "ai_analysis": {
-        "provider": "gemini",
-        "model": "gemini-3.5-flash",
-        "revenue_effect": "Unclear. The tax demand on a competitor is unlikely to directly impact HDFC Bank's top-line revenue streams.",
-        "margin_effect": "Unclear. Net margins would only be impacted if tax authorities issue similar GST demands to HDFC Bank, requiring tax provisions or payments.",
-        "cost_effect": "Operating and compliance costs could increase slightly if tax authorities initiate broader GST audits across major private lenders, requiring higher legal and tax advisory expenses.",
-        "competitive_effect": "Neutral. A ₹17.16 crore tax demand is immaterial relative to ICICI Bank's capital base and will not alter competitive dynamics or market share between HDFC Bank and ICICI Bank.",
-        "regulatory_effect": "Heightened risk of industry-wide tax scrutiny from state and central GST authorities regarding input tax credit claims or taxability of specific banking fees and service charges.",
-        "short_term": "Over the next 0-3 months, the focus will be on assessing whether state GST departments issue similar tax demand notices to HDFC Bank and other private banks.",
-        "medium_long_term": "Over the medium to long term, legal interpretations and court rulings on this tax demand could establish a precedent for how GST laws are applied across the entire Indian banking sector.",
-        "second_order_effects": "Potential sector-wide efforts through the Indian Banks' Association (IBA) to seek formal clarification from tax authorities, or adjustments to customer fee disclosures to account for GST liabilities.",
-        "key_uncertainty": "Whether the GST order relies on ICICI Bank-specific operational discrepancies or an industry-wide tax interpretation that applies equally to HDFC Bank.",
-        "monitor_next": [
-          "Issuance of similar GST show-cause notices or orders to HDFC Bank by state or central tax authorities.",
-          "Legal appeals or updates from ICICI Bank regarding the West Bengal GST order.",
-          "Clarifications or circulars issued by the Central Board of Indirect Taxes and Customs (CBIC) on GST applicability to banking operations.",
-          "Disclosures regarding contingent tax liabilities in HDFC Bank's upcoming quarterly financial statements."
-        ]
-      }
+      "why_it_matters": "This reaches the company indirectly via its competitor exposure to ICICI Bank. The parts of the business most likely touched are competition. Classified as other.",
+      "ai_analysis": null
     },
     "MSTCLTD": {
       "ticker": "MSTCLTD",
@@ -593,16 +515,26 @@
       "published": "2026-12-24T09:55:00+00:00",
       "is_official": false,
       "quality": 3
+    },
+    {
+      "title": "ICICI Bank gets INR 17.16 crore GST demand from West Bengal tax authority over services to customers keeping minimum balance",
+      "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQOWMzNFFrdl82aGZlWTRDTnp6c01DdnZUWDlsZmFuY1RMMWQxTlUtNTAycS00aDYyMzZEUVluYlZ1bjd4UXpMWlhCYS1GZGVkZmNJZ0huWUcwUEx3ZjNsTTQxZGtzUFQ1ZHhJeWxtU2RyRkJDaGJCcGxJOUk3dlNYMklZV01kb2FSX0xqbUNNazBuMGpwenpzMjNnZndrSkppVXdIcThnUm9MUmZaZmVOYTNXcUtBVGlXVnpOTnU0ZzVycDh2QTlnaXJ2Z2dEZVF1QUlITTlhd3VVQWRkOVJHRlBHS1FLQXlEYlo3TWRqc1FqcG0wc1lLcDNHSVdRZ3N3R3c2ZzVucw",
+      "source_name": "PropNewsTime",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-27T18:30:00+00:00",
+      "is_official": false,
+      "quality": 3
     }
   ],
-  "article_count": 3,
+  "article_count": 4,
   "source_count": 1,
   "primary_source": "Business Upturn",
   "cluster_key": "HDFCBANK+TMB|OTHER|17.16-bank-demand-faced-gst-icici",
   "is_international": false,
   "tags": [],
   "first_seen": "2026-12-23T19:45:12.575329+00:00",
-  "last_updated": "2026-12-24T14:19:50.947820+00:00",
+  "last_updated": "2026-12-28T17:13:09.564031+00:00",
   "event_history": [
     {
       "timestamp": "2026-12-23T19:45:12.575381+00:00",
@@ -673,6 +605,21 @@
       "timestamp": "2026-12-24T14:19:50.947817+00:00",
       "change": "stock added",
       "detail": "ASHOKA (INDIRECT)"
+    },
+    {
+      "timestamp": "2026-12-28T17:13:09.563998+00:00",
+      "change": "sources added",
+      "detail": "PropNewsTime"
+    },
+    {
+      "timestamp": "2026-12-28T17:13:09.564020+00:00",
+      "change": "direction changed",
+      "detail": "TMB NEGATIVE -> UNCERTAIN"
+    },
+    {
+      "timestamp": "2026-12-28T17:13:09.564027+00:00",
+      "change": "direction changed",
+      "detail": "HDFCBANK NEGATIVE -> UNCERTAIN"
     }
   ],
   "price_reaction": {}

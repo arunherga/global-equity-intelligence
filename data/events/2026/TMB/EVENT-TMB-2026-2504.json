@@ -10,10 +10,10 @@
     "TMB": {
       "ticker": "TMB",
       "relationship": "INDIRECT",
-      "impact_score": 2,
+      "impact_score": 0,
       "impact_band": "NOISE",
-      "direction": "UNCERTAIN",
-      "confidence": 0.5,
+      "direction": "POSITIVE",
+      "confidence": 0.3,
       "business_impacts": [
         "COMPETITION"
       ],
@@ -28,14 +28,14 @@
         }
       ],
       "score_reasons": [
-        "+2 Indirect but real exposure"
+        "+2 Indirect but real exposure",
+        "-2 Single unverified source"
       ],
       "direction_reasons": [
-        "No clear directional signal in the available text"
+        "a competitor (Karur Vysya Bank) is under pressure"
       ],
       "confidence_reasons": [
-        "best source quality 7/10",
-        "two independent sources",
+        "best source quality 3/10",
         "indirect relationship",
         "no quantified financial implication"
       ],
@@ -86,16 +86,26 @@
       "published": "2026-12-27T10:08:10+00:00",
       "is_official": false,
       "quality": 3
+    },
+    {
+      "title": "Karur Vysya Bank restores DLite mobile banking after precautionary shutdown",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9aM0pCR3RoTjMtNzIwVm05VHJCSnk5WUdxSE9kSlFhV0xnSXFLR2p3VEFKS2RjUTdKZ2FvZXJjcjFVQnlBampwVW1DSnJjN0dyR3RlbDdxMzN5Y3lSR25fQlM1NUNiWm9EZTkyTEtlREhKVlAzdXpyRW5ZS2Itdw",
+      "source_name": "Gizmo Times",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-28T05:58:33+00:00",
+      "is_official": false,
+      "quality": 3
     }
   ],
-  "article_count": 4,
+  "article_count": 5,
   "source_count": 2,
   "primary_source": "Livemint Companies",
   "cluster_key": "TMB|OTHER|bank-briefly-karur-services-suspends-vysya",
   "is_international": false,
   "tags": [],
   "first_seen": "2026-12-26T14:22:07.789332+00:00",
-  "last_updated": "2026-12-27T13:40:26.870066+00:00",
+  "last_updated": "2026-12-28T17:13:47.470664+00:00",
   "event_history": [
     {
       "timestamp": "2026-12-26T14:22:07.789440+00:00",
@@ -106,6 +116,16 @@
       "timestamp": "2026-12-27T13:40:26.870048+00:00",
       "change": "sources added",
       "detail": "Dailyhunt"
+    },
+    {
+      "timestamp": "2026-12-28T17:13:47.470640+00:00",
+      "change": "sources added",
+      "detail": "Gizmo Times"
+    },
+    {
+      "timestamp": "2026-12-28T17:13:47.470659+00:00",
+      "change": "direction changed",
+      "detail": "TMB UNCERTAIN -> POSITIVE"
     }
   ],
   "price_reaction": {}

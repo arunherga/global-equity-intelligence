@@ -4,20 +4,25 @@
   "summary": "Gold and Silver Fall as Dollar Strength and Fed Hike Bets Weigh GoldSilver",
   "event_date": "2026-12-16",
   "event_types": [
-    "OTHER"
+    "OTHER",
+    "GUIDANCE",
+    "INTEREST_RATE"
   ],
   "stocks": {
     "WAAREEENER": {
       "ticker": "WAAREEENER",
       "relationship": "INDIRECT",
-      "impact_score": 0,
-      "impact_band": "NOISE",
-      "direction": "POSITIVE",
+      "impact_score": 4,
+      "impact_band": "LOW",
+      "direction": "NEGATIVE",
       "confidence": 0.3,
       "business_impacts": [
+        "REVENUE",
+        "DEMAND",
+        "MARGIN",
         "INPUT_COST"
       ],
-      "time_horizon": "UNKNOWN",
+      "time_horizon": "SHORT_TERM",
       "exposures": [
         {
           "exposure_type": "COMMODITY",
@@ -29,10 +34,12 @@
       ],
       "score_reasons": [
         "+2 Indirect but real exposure",
+        "+2 Earnings or guidance at a related company",
+        "+2 International market development",
         "-2 Single unverified source"
       ],
       "direction_reasons": [
-        "silver is an input cost and is moving down"
+        "silver is an input cost and is moving up"
       ],
       "confidence_reasons": [
         "best source quality 3/10",
@@ -40,9 +47,12 @@
         "no quantified financial implication"
       ],
       "watch_next": [
-        "silver over the next few weeks"
+        "assumptions behind the guidance",
+        "execution track record",
+        "deposit repricing lag",
+        "loan book mix (fixed versus floating)"
       ],
-      "why_it_matters": "This reaches the company indirectly via its commodity exposure to silver. The parts of the business most likely touched are input cost. Classified as other.",
+      "why_it_matters": "This reaches the company indirectly via its commodity exposure to silver. The parts of the business most likely touched are revenue, demand, margin. Classified as guidance.",
       "ai_analysis": null
     }
   },
@@ -56,21 +66,46 @@
       "published": "2026-12-16T17:42:33+00:00",
       "is_official": false,
       "quality": 3
+    },
+    {
+      "title": "Gold, Silver prices forecast 2027: Dollar strength, Fed rate hike bets cloud recovery prospects | Experts shares rates",
+      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNNFJUakxCTE5NQW9kZ2hLcDl0QjNBX0tmdW1GYU9KNkNpMEdxWWVKc1k3MEFCVWFmMzN0Q0NISnRieGRRRDhxNERxdFduWXRiZDZjUEFzQmVfbzFOY2NTSmpzMjRLaU04VDdCZ21WdjZfaUpSc25FN3Z0b0p6UF90Mlk0Z080WmhLcU1NQlgzWnlUdVRrNW0wRWoweXpzT1JheEc5QlFrODlEaTY4VVRBSklqLTRMOUxZT3FSZUhLa1RmZHdzZWxTOFlCbVFKQ3RDZGR0VDBlTTdrYUh5U3NzUGZXUnY4eE1ZSjV6VnBkamc3Z2M3dG5ReNIB_gFBVV95cUxNRHhmaU5zYnQxbkZxdnJRSE1kUkNhWkE5SXd5NzVMSmJ0bk5IZUluN2NuSmN3a3I2WW1aTGY5TGktTTlpUHNtLTBqaXJhOHp0SzFjcU9BMXhfOHZlOGZFTzNaaGF5Nld0M0V3dW1KOUdPWkgwZjZ5TEZQMFQ0MGVnbElic1lDX0szV3VTMk5CY0t6dExZS2dnSkUzZi1ld2ZXdmE0WEhmQ3VLVEo5ZGwwejRJOHFKbzRCQklDOTEybDJqZWdKOWFDWXFzOU15VzlzWlBoWS01S0xTcmlQaVB4M3B1T1J4czhkTGx2c2t1ZVVLRm1WZ01LdnNrTTdYZw",
+      "source_name": "Livemint",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-28T12:29:24+00:00",
+      "is_official": false,
+      "quality": 3
     }
   ],
-  "article_count": 1,
+  "article_count": 2,
   "source_count": 1,
   "primary_source": "GoldSilver",
   "cluster_key": "WAAREEENER|OTHER|dollar-fall-fed-gold-silver-strength",
-  "is_international": false,
+  "is_international": true,
   "tags": [],
   "first_seen": "2026-12-16T22:25:55.264335+00:00",
-  "last_updated": "2026-12-16T22:25:55.264394+00:00",
+  "last_updated": "2026-12-28T17:14:40.987926+00:00",
   "event_history": [
     {
       "timestamp": "2026-12-16T22:25:55.264385+00:00",
       "change": "created",
       "detail": "1 source(s) from 1 domain(s)"
+    },
+    {
+      "timestamp": "2026-12-28T17:14:40.987897+00:00",
+      "change": "sources added",
+      "detail": "Livemint"
+    },
+    {
+      "timestamp": "2026-12-28T17:14:40.987915+00:00",
+      "change": "categories added",
+      "detail": "GUIDANCE, INTEREST_RATE"
+    },
+    {
+      "timestamp": "2026-12-28T17:14:40.987922+00:00",
+      "change": "impact raised",
+      "detail": "WAAREEENER 0 -> 4"
     }
   ],
   "price_reaction": {}
