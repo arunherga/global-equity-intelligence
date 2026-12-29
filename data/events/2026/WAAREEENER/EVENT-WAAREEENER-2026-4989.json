@@ -10,18 +10,17 @@
   "stocks": {
     "WAAREEENER": {
       "ticker": "WAAREEENER",
-      "relationship": "INDIRECT_STRONG",
-      "impact_score": 0,
+      "relationship": "INDIRECT",
+      "impact_score": 2,
       "impact_band": "NOISE",
       "direction": "NEGATIVE",
-      "confidence": 0.35,
+      "confidence": 0.3,
       "business_impacts": [
         "REVENUE",
         "DEMAND",
-        "PRICING",
         "INPUT_COST"
       ],
-      "time_horizon": "SHORT_TERM",
+      "time_horizon": "MEDIUM_TERM",
       "exposures": [
         {
           "exposure_type": "COMMODITY",
@@ -32,10 +31,8 @@
         }
       ],
       "score_reasons": [
-        "+3 Close, specific exposure to this company",
+        "+2 Indirect but real exposure",
         "+2 Earnings or guidance at a related company",
-        "+2 Movement in a relevant commodity",
-        "-7 Share-price listing or roundup page, not a development",
         "-2 Single unverified source"
       ],
       "direction_reasons": [
@@ -43,16 +40,15 @@
       ],
       "confidence_reasons": [
         "best source quality 3/10",
-        "indirect strong relationship",
+        "indirect relationship",
         "no quantified financial implication"
       ],
       "watch_next": [
         "assumptions behind the guidance",
         "execution track record",
-        "whether the price move persists",
-        "contract repricing lag"
+        "silver over the next few weeks"
       ],
-      "why_it_matters": "This reaches the company through a close, specific exposure via its commodity exposure to silver. The parts of the business most likely touched are revenue, demand, pricing. Classified as guidance.",
+      "why_it_matters": "This reaches the company indirectly via its commodity exposure to silver. The parts of the business most likely touched are revenue, demand, input cost. Classified as guidance.",
       "ai_analysis": null
     }
   },
@@ -66,21 +62,41 @@
       "published": "2026-12-27T05:01:47+00:00",
       "is_official": false,
       "quality": 3
+    },
+    {
+      "title": "Gold vs silver price prediction 2027: Which precious metal to buy for higher returns? Rate forecast by experts",
+      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNRFRGVWs4WGFpMVdyRWFyenlhSzcxb1ZWVk8ySlJ6eWNDVHFJTDNJM3BBeXFvQ2NKb1MyVU96YlZrMWdENFgyd3NCTGwyRmFaaDZmRGFEcC1pNEZuUk5xdHIwUExKaXNYbHRVTUxsejdNby0zVUdzLXJFM3VPWncxT1BvTWdRYUlBQ1JRZmFZSXpvMEVnaVRyN1g0cF9uWlRiaGYyWUpFb2JBXzRDMVpaYVF6SXNfeU1zV1VUVXdvcFpIdWVsQkwwLVI5RGlHRzZ3ZDlOeTRyU1p4VjltZkhKRC1Ud2htX1NJRkFEeXp5X1ExLU1VWmxCWS1VUXJGR0xpWmfSAYcCQVVfeXFMUG5UWGlMalFnd3QtTHhUTk1FeE9QcnB0RWJuM3RObVJJUXd5TVNhTHRaWjBOVDJCYmpIaDRreU1rc0kxRmhqeXNCVjAzaHNGN0t0a29MUkViWTI4UWNyMlJQWm1FNTFacjRLc0pUT25HejQzamhLNlh4VXB5UVVvZ093WDhyLVdTcloyRzVIaWo0YnMzSWo3T2RHcVJsUzE3bTU3RzctRWE0dzJtSndsbktXcU51M293LXJUR2x6RmtaQnJlTktZc2NpVENlLXJNT3A5WVFadURBV0VXV0l1Z003amdJR0l5US1xTzdpTm9xbE8xUHBJQlg0djdMbXJIWlI1Y0ljcHc",
+      "source_name": "Livemint",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-29T06:37:37+00:00",
+      "is_official": false,
+      "quality": 3
     }
   ],
-  "article_count": 1,
+  "article_count": 2,
   "source_count": 1,
   "primary_source": "Livemint",
   "cluster_key": "WAAREEENER|COMMODITY+GUIDANCE|2027-forecast-gold-prediction-price-silver",
   "is_international": false,
   "tags": [],
   "first_seen": "2026-12-27T13:38:46.667122+00:00",
-  "last_updated": "2026-12-27T13:38:46.667194+00:00",
+  "last_updated": "2026-12-29T15:39:14.533551+00:00",
   "event_history": [
     {
       "timestamp": "2026-12-27T13:38:46.667185+00:00",
       "change": "created",
       "detail": "1 source(s) from 1 domain(s)"
+    },
+    {
+      "timestamp": "2026-12-29T15:39:14.533528+00:00",
+      "change": "sources added",
+      "detail": "Livemint"
+    },
+    {
+      "timestamp": "2026-12-29T15:39:14.533545+00:00",
+      "change": "impact raised",
+      "detail": "WAAREEENER 0 -> 2"
     }
   ],
   "price_reaction": {}

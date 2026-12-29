@@ -10,15 +10,22 @@
     "KSOLVES": {
       "ticker": "KSOLVES",
       "relationship": "INDIRECT",
-      "impact_score": 0,
+      "impact_score": 2,
       "impact_band": "NOISE",
       "direction": "UNCERTAIN",
-      "confidence": 0.15,
+      "confidence": 0.41,
       "business_impacts": [
         "SUPPLY"
       ],
       "time_horizon": "UNKNOWN",
       "exposures": [
+        {
+          "exposure_type": "SUPPLIER",
+          "term": "AWS",
+          "relationship": "INDIRECT",
+          "weight": 2.5,
+          "detail": "in headline"
+        },
         {
           "exposure_type": "SUPPLIER",
           "term": "Google Cloud",
@@ -30,7 +37,6 @@
       "score_reasons": [
         "+2 Indirect but real exposure",
         "+2 International market development",
-        "-3 Speculative or unconfirmed report",
         "-2 Single unverified source"
       ],
       "direction_reasons": [
@@ -39,13 +45,13 @@
       "confidence_reasons": [
         "best source quality 3/10",
         "indirect relationship",
-        "no quantified financial implication",
-        "speculative language"
+        "financial implication is quantified"
       ],
       "watch_next": [
+        "supply terms from AWS",
         "supply terms from Google Cloud"
       ],
-      "why_it_matters": "This reaches the company indirectly via its supplier exposure to Google Cloud. The parts of the business most likely touched are supply. Classified as other.",
+      "why_it_matters": "This reaches the company indirectly via its supplier exposure to AWS, and Google Cloud. The parts of the business most likely touched are supply. Classified as other.",
       "ai_analysis": null
     }
   },
@@ -59,21 +65,41 @@
       "published": "2026-12-28T11:11:54+00:00",
       "is_official": false,
       "quality": 3
+    },
+    {
+      "title": "Q3 2026 Cloud Results: AWS Leads Revenue, Google Cloud Grows 103% and Azure Rises 48%",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQRHVkRWpKYk1oOWVJTmRnTUFudXd2SUplal9BUG12ek5IcG93ZEZ5ZGtTZ0o3M3hfbnNoVzQxVFJJbFlTUnF5VmRnbU00UlhRRDNnVVJybDdTWTVjRnpFZTN3SWNZYVFkZFc4c2NRQTQ0OXJxQWdzYXdvUlcybEk1WlZvdzZlRzJjc0M3bVhkX21mNHRyb2NfOFdjY0xRRDB3aGpMN09NUFAyQWdzZmRzSmg1elJaMGlDdUVF",
+      "source_name": "Windows Forum",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-29T12:16:09+00:00",
+      "is_official": false,
+      "quality": 3
     }
   ],
-  "article_count": 1,
+  "article_count": 2,
   "source_count": 1,
   "primary_source": "Dealroom",
   "cluster_key": "KSOLVES|OTHER|2026-azure-cloud-could-google-pass",
   "is_international": true,
   "tags": [],
   "first_seen": "2026-12-28T17:06:44.258602+00:00",
-  "last_updated": "2026-12-28T17:06:44.258683+00:00",
+  "last_updated": "2026-12-29T15:40:04.460870+00:00",
   "event_history": [
     {
       "timestamp": "2026-12-28T17:06:44.258671+00:00",
       "change": "created",
       "detail": "1 source(s) from 1 domain(s)"
+    },
+    {
+      "timestamp": "2026-12-29T15:40:04.460847+00:00",
+      "change": "sources added",
+      "detail": "Windows Forum"
+    },
+    {
+      "timestamp": "2026-12-29T15:40:04.460864+00:00",
+      "change": "impact raised",
+      "detail": "KSOLVES 0 -> 2"
     }
   ],
   "price_reaction": {}

@@ -57,10 +57,9 @@
       "relationship": "INDIRECT",
       "impact_score": 2,
       "impact_band": "NOISE",
-      "direction": "UNCERTAIN",
+      "direction": "NEGATIVE",
       "confidence": 0.3,
       "business_impacts": [
-        "MANAGEMENT",
         "REGULATION",
         "COMPETITION"
       ],
@@ -72,6 +71,13 @@
           "relationship": "INDIRECT",
           "weight": 2.5,
           "detail": "in headline"
+        },
+        {
+          "exposure_type": "REGULATION",
+          "term": "RBI",
+          "relationship": "INDIRECT",
+          "weight": 2.3,
+          "detail": "in headline"
         }
       ],
       "score_reasons": [
@@ -80,7 +86,7 @@
         "-2 Single unverified source"
       ],
       "direction_reasons": [
-        "No clear directional signal in the available text"
+        "a competitor (Kotak Mahindra Bank) is doing well"
       ],
       "confidence_reasons": [
         "best source quality 3/10",
@@ -88,12 +94,12 @@
         "no quantified financial implication"
       ],
       "watch_next": [
-        "reason for the change",
-        "successor's background",
-        "further exits",
-        "formal order or circular text"
+        "formal order or circular text",
+        "compliance deadline",
+        "company response or clarification",
+        "precedent for peers"
       ],
-      "why_it_matters": "This reaches the company indirectly via its competitor exposure to Kotak Mahindra Bank. The parts of the business most likely touched are management, regulation, competition. Classified as management change.",
+      "why_it_matters": "This reaches the company indirectly via its competitor, regulation exposure to Kotak Mahindra Bank, and RBI. The parts of the business most likely touched are regulation, competition. Classified as regulatory.",
       "ai_analysis": null
     }
   },
@@ -157,16 +163,26 @@
       "published": "2026-12-28T18:24:39+00:00",
       "is_official": false,
       "quality": 3
+    },
+    {
+      "title": "Kotak Mahindra Bank Gets RBI Nod For Two Joint MDs, Reshapes Senior Leadership",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOODVoX0praGhQdVBMd3hjUnBXRjg2NXZKaG9mUUQ1RURrcDNKZUdoODl1RExoYld2WS1RajVNWmRJZ2xYMVhpbE50dHZMRnRuSXRsempmTlVFcktJTlV6S1BUaVJUV3lwaUlzSzRINkdnTXhTakZRaGVRWkEydGJ5TDhmM3BpbkxwcTRaUHJlN3c4U1J5WHgtSGJyNzQ2VnU1WG8yUVVqT01zUFBzSDNpT1BETEprOEt0YUHSAb8BQVVfeXFMTjhYNlBzV3FXMGluZWlnN3dIb3AtRGtSbWVfX3VhUVBzY3J6SWJtWDJOSU5CVkpDaC1CM3g5VmhTYUFnaDR3TGpqY1N0Qnk2Nzc1dWNPd1d1VjhsTGpOUmZHeW9kX21qeDlmTkRlWTI3N1FENUdScVUzcXBUa2QwWlpURGcxRFhiQjJ3cmpoNS1hNlBEV3oxekVEWDRhZFh5aDVxTS1IRGF3YU55ZVZzaVd1MnUzcVBaMllCdVgwYlU",
+      "source_name": "Free Press Journal",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-29T06:16:50+00:00",
+      "is_official": false,
+      "quality": 3
     }
   ],
-  "article_count": 6,
+  "article_count": 7,
   "source_count": 1,
   "primary_source": "scanx.trade",
   "cluster_key": "HDFCBANK+TMB|MANAGEMENT_CHANGE+REGULATORY|bank-kotak-mahindra-nod-rbi-win",
   "is_international": false,
   "tags": [],
   "first_seen": "2026-12-28T17:07:57.357696+00:00",
-  "last_updated": "2026-12-28T23:30:36.671436+00:00",
+  "last_updated": "2026-12-29T15:39:12.061525+00:00",
   "event_history": [
     {
       "timestamp": "2026-12-28T17:07:57.357788+00:00",
@@ -182,6 +198,16 @@
       "timestamp": "2026-12-28T23:30:36.671431+00:00",
       "change": "impact raised",
       "detail": "HDFCBANK 0 -> 2"
+    },
+    {
+      "timestamp": "2026-12-29T15:39:12.061499+00:00",
+      "change": "sources added",
+      "detail": "Free Press Journal"
+    },
+    {
+      "timestamp": "2026-12-29T15:39:12.061519+00:00",
+      "change": "direction changed",
+      "detail": "HDFCBANK UNCERTAIN -> NEGATIVE"
     }
   ],
   "price_reaction": {}

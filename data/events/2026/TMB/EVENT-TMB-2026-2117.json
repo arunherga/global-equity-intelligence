@@ -4,43 +4,44 @@
   "summary": "Tamilnad Mercantile Bank Q2FY27 Results: Net profit up 42% YoY to ₹451.1 crore scanx.trade",
   "event_date": "2026-12-10",
   "event_types": [
-    "EARNINGS"
+    "EARNINGS",
+    "GUIDANCE"
   ],
   "stocks": {
     "TMB": {
       "ticker": "TMB",
-      "relationship": "INDIRECT_STRONG",
-      "impact_score": 1,
-      "impact_band": "NOISE",
-      "direction": "UNCERTAIN",
-      "confidence": 0.46,
+      "relationship": "DIRECT",
+      "impact_score": 8,
+      "impact_band": "HIGH",
+      "direction": "POSITIVE",
+      "confidence": 0.51,
       "business_impacts": [
         "REVENUE",
         "MARGIN",
-        "COMPETITION"
+        "DEMAND"
       ],
       "time_horizon": "IMMEDIATE",
       "exposures": [
         {
-          "exposure_type": "COMPETITOR",
-          "term": "Axis Bank",
-          "relationship": "INDIRECT",
-          "weight": 2.5,
+          "exposure_type": "PRODUCT",
+          "term": "deposits",
+          "relationship": "SECTOR",
+          "weight": 0.9,
           "detail": "in headline"
         }
       ],
       "score_reasons": [
-        "+3 Close, specific exposure to this company",
-        "+2 Earnings or guidance at a related company",
-        "-2 Scheduled disclosure with no surprise",
+        "+5 Direct company event",
+        "+3 Earnings or guidance",
+        "+2 Company appears in the headline",
         "-2 Single unverified source"
       ],
       "direction_reasons": [
-        "No clear directional signal in the available text"
+        "reported results moving up"
       ],
       "confidence_reasons": [
         "best source quality 3/10",
-        "indirect strong relationship",
+        "direct relationship",
         "financial implication is quantified"
       ],
       "watch_next": [
@@ -49,7 +50,7 @@
         "order book or loan book disclosure",
         "any guidance change"
       ],
-      "why_it_matters": "This reaches the company through a close, specific exposure via its competitor exposure to Axis Bank. The parts of the business most likely touched are revenue, margin, competition. Classified as earnings.",
+      "why_it_matters": "This is news about the company itself. The parts of the business most likely touched are revenue, margin, demand. Classified as earnings.",
       "ai_analysis": null
     },
     "HDFCBANK": {
@@ -118,16 +119,26 @@
       "published": "2026-12-14T16:19:32+00:00",
       "is_official": false,
       "quality": 3
+    },
+    {
+      "title": "TMB Q2FY27 results: Net profit up 42% YoY to ₹451 crore; raises FY27 deposit guidance",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQcHR3ck0ydG5mZGlLOFotdWJSVTU1TTFwVWYzQ2FnU2NmNlJNaWVwVG8waXdDOUdMZEtVTzhXT1hOamY3UXh5UEpRb3NYVzdCcG45bGNDd2VncjhiQzYxOVNBRUFYSVRnVzZiREh4NDI4UTB1bGtlYVNucmlpOFc2T2lVNXRFMi16S2VtTWx3cm0yblQteWxqRlpTRkpoaE5WakhlSl8tUUNGUQ",
+      "source_name": "scanx.trade",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-29T01:01:59+00:00",
+      "is_official": false,
+      "quality": 3
     }
   ],
-  "article_count": 2,
+  "article_count": 3,
   "source_count": 1,
   "primary_source": "scanx.trade",
   "cluster_key": "TMB|EARNINGS|bank-mercantile-net-q2fy27-results-tamilnad",
   "is_international": false,
   "tags": [],
   "first_seen": "2026-12-10T23:16:13.005884+00:00",
-  "last_updated": "2026-12-15T11:15:22.342193+00:00",
+  "last_updated": "2026-12-29T15:38:33.747229+00:00",
   "event_history": [
     {
       "timestamp": "2026-12-10T23:16:13.005964+00:00",
@@ -148,6 +159,21 @@
       "timestamp": "2026-12-15T11:15:22.342190+00:00",
       "change": "stock added",
       "detail": "HDFCBANK (INDIRECT_STRONG)"
+    },
+    {
+      "timestamp": "2026-12-29T15:38:33.747199+00:00",
+      "change": "sources added",
+      "detail": "scanx.trade"
+    },
+    {
+      "timestamp": "2026-12-29T15:38:33.747215+00:00",
+      "change": "categories added",
+      "detail": "GUIDANCE"
+    },
+    {
+      "timestamp": "2026-12-29T15:38:33.747223+00:00",
+      "change": "impact raised",
+      "detail": "TMB 1 -> 8"
     }
   ],
   "price_reaction": {}

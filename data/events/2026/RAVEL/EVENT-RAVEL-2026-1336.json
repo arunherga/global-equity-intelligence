@@ -6,29 +6,31 @@
   "event_types": [
     "COMMODITY",
     "MACRO",
-    "INDUSTRY_DEMAND"
+    "INDUSTRY_DEMAND",
+    "EARNINGS"
   ],
   "stocks": {
     "RAVEL": {
       "ticker": "RAVEL",
-      "relationship": "MACRO",
-      "impact_score": 0,
-      "impact_band": "NOISE",
-      "direction": "NEUTRAL",
-      "confidence": 0.21,
+      "relationship": "INDIRECT_STRONG",
+      "impact_score": 5,
+      "impact_band": "RELEVANT",
+      "direction": "POSITIVE",
+      "confidence": 0.35,
       "business_impacts": [
+        "REVENUE",
+        "MARGIN",
         "PRICING",
-        "INPUT_COST",
-        "DEMAND"
+        "INPUT_COST"
       ],
-      "time_horizon": "SHORT_TERM",
+      "time_horizon": "IMMEDIATE",
       "exposures": [
         {
-          "exposure_type": "MACRO",
-          "term": "rural demand",
-          "relationship": "MACRO",
-          "weight": 1.0,
-          "detail": ""
+          "exposure_type": "COMMODITY",
+          "term": "crude oil",
+          "relationship": "INDIRECT",
+          "weight": 3.0,
+          "detail": "input commodity; in headline"
         },
         {
           "exposure_type": "GEOGRAPHY",
@@ -39,27 +41,79 @@
         }
       ],
       "score_reasons": [
-        "+1 Economy-wide relevance",
-        "-3 Passing mention without a quantified development",
-        "-3 Speculative or unconfirmed report",
-        "-1 Single source, unconfirmed"
+        "+3 Close, specific exposure to this company",
+        "+2 Earnings or guidance at a related company",
+        "+2 Movement in a relevant commodity",
+        "-2 Single unverified source"
       ],
       "direction_reasons": [
-        "No company-specific directional signal"
+        "crude oil is an input cost and is moving down"
       ],
       "confidence_reasons": [
-        "best source quality 6/10",
-        "macro relationship",
-        "no quantified financial implication",
-        "speculative language"
+        "best source quality 3/10",
+        "indirect strong relationship",
+        "no quantified financial implication"
       ],
       "watch_next": [
-        "whether the price move persists",
-        "contract repricing lag",
-        "inventory position",
-        "hedging disclosure"
+        "margin trend versus the previous quarter",
+        "management commentary on demand",
+        "order book or loan book disclosure",
+        "any guidance change"
       ],
-      "why_it_matters": "This is an economy-wide development the company shares with others via its geography, macro exposure to rural demand, and India. The parts of the business most likely touched are pricing, input cost, demand. Classified as commodity.",
+      "why_it_matters": "This reaches the company through a close, specific exposure via its commodity, geography exposure to crude oil, and India. The parts of the business most likely touched are revenue, margin, pricing. Classified as earnings.",
+      "ai_analysis": null
+    },
+    "SUPRIYA": {
+      "ticker": "SUPRIYA",
+      "relationship": "INDIRECT_STRONG",
+      "impact_score": 5,
+      "impact_band": "RELEVANT",
+      "direction": "POSITIVE",
+      "confidence": 0.35,
+      "business_impacts": [
+        "REVENUE",
+        "MARGIN",
+        "PRICING",
+        "INPUT_COST"
+      ],
+      "time_horizon": "IMMEDIATE",
+      "exposures": [
+        {
+          "exposure_type": "COMMODITY",
+          "term": "crude oil",
+          "relationship": "INDIRECT",
+          "weight": 3.0,
+          "detail": "input commodity; in headline"
+        },
+        {
+          "exposure_type": "GEOGRAPHY",
+          "term": "India",
+          "relationship": "WEAK",
+          "weight": 0.7,
+          "detail": "in headline"
+        }
+      ],
+      "score_reasons": [
+        "+3 Close, specific exposure to this company",
+        "+2 Earnings or guidance at a related company",
+        "+2 Movement in a relevant commodity",
+        "-2 Single unverified source"
+      ],
+      "direction_reasons": [
+        "crude oil is an input cost and is moving down"
+      ],
+      "confidence_reasons": [
+        "best source quality 3/10",
+        "indirect strong relationship",
+        "no quantified financial implication"
+      ],
+      "watch_next": [
+        "margin trend versus the previous quarter",
+        "management commentary on demand",
+        "order book or loan book disclosure",
+        "any guidance change"
+      ],
+      "why_it_matters": "This reaches the company through a close, specific exposure via its commodity, geography exposure to crude oil, and India. The parts of the business most likely touched are revenue, margin, pricing. Classified as earnings.",
       "ai_analysis": null
     }
   },
@@ -73,21 +127,51 @@
       "published": "2026-12-16T10:24:40+00:00",
       "is_official": false,
       "quality": 6
+    },
+    {
+      "title": "India Inc earnings in 2027: Will $70 crude oil and lower commodity prices drive growth?",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxORDF5QXRGcW9wY2Q4SlVSUUtTWHBlOXRqYUluWGxHaEJEa2RKcHNibFkxXzM3REE3aEo3ZFQxZGJZY0wyRTdFZ3ljbXA0VUk1RVlKXzl4MkpyVEFxMERubXg4aG1KWFN0QXJ4WndwVjZvZnhoa3hORmtTQl8tclNpanltUFJMMEVpMHJsenVCVlZjYTRHWmRtSXA2bWk3bnh6SlV5UG16b29TbDhjRnRkaDVMNXpqQ2lnU05vWU9FTnVLT21WMkRnREhOczJxLVFHSWlnTFVMRzdSbTRk0gHjAUFVX3lxTE85MGJVMGlFNHRqWjhqQlFiUzVTQTdzTW5sVlpkT0ZvUXVYLXdUQmJZNmVsUW4xeVlvbmcxU2Uwd2ZmdzBGLU1oYTE5TDI3ajBmYkRheC1PSWV2anJTR3ZJelZoUE02clhueWkxS3kxS2FDcXVtTHpDZnQxTW14ekFieVhfQWc0M0VxbDg3eS1VbEE3RjlNRUF0X2dmb0tsemkyNEFZZVBOUFYtLVNDOWpSMU1WR2FSVFNOYU9RQ0ZZMUFRVmJqNTRNUXh0WDBCbVVKOHRxV1NEWTNybnhZaU4wU0c0",
+      "source_name": "The Financial Express",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-29T11:27:55+00:00",
+      "is_official": false,
+      "quality": 3
     }
   ],
-  "article_count": 1,
-  "source_count": 1,
+  "article_count": 2,
+  "source_count": 2,
   "primary_source": "ETRetail",
   "cluster_key": "RAVEL|COMMODITY+MACRO|commodity-fall-get-india-price-relief",
   "is_international": false,
   "tags": [],
   "first_seen": "2026-12-16T22:21:27.418395+00:00",
-  "last_updated": "2026-12-16T22:21:27.418454+00:00",
+  "last_updated": "2026-12-29T15:39:59.458901+00:00",
   "event_history": [
     {
       "timestamp": "2026-12-16T22:21:27.418446+00:00",
       "change": "created",
       "detail": "1 source(s) from 1 domain(s)"
+    },
+    {
+      "timestamp": "2026-12-29T15:39:59.458867+00:00",
+      "change": "sources added",
+      "detail": "The Financial Express"
+    },
+    {
+      "timestamp": "2026-12-29T15:39:59.458883+00:00",
+      "change": "categories added",
+      "detail": "EARNINGS"
+    },
+    {
+      "timestamp": "2026-12-29T15:39:59.458890+00:00",
+      "change": "impact raised",
+      "detail": "RAVEL 0 -> 5"
+    },
+    {
+      "timestamp": "2026-12-29T15:39:59.458896+00:00",
+      "change": "stock added",
+      "detail": "SUPRIYA (INDIRECT_STRONG)"
     }
   ],
   "price_reaction": {}

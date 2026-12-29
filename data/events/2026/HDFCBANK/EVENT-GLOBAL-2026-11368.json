@@ -6,22 +6,32 @@
   "event_types": [
     "INTEREST_RATE",
     "MACRO",
-    "REGULATORY"
+    "REGULATORY",
+    "COMMODITY"
   ],
   "stocks": {
     "TMB": {
       "ticker": "TMB",
-      "relationship": "MACRO",
-      "impact_score": 0,
+      "relationship": "INDIRECT",
+      "impact_score": 2,
       "impact_band": "NOISE",
       "direction": "MIXED",
-      "confidence": 0.26,
+      "confidence": 0.27,
       "business_impacts": [
         "MARGIN",
-        "DEMAND"
+        "DEMAND",
+        "PRICING",
+        "INPUT_COST"
       ],
       "time_horizon": "SHORT_TERM",
       "exposures": [
+        {
+          "exposure_type": "COMMODITY",
+          "term": "gold prices",
+          "relationship": "INDIRECT",
+          "weight": 2.5,
+          "detail": "throughput commodity; in headline"
+        },
         {
           "exposure_type": "MACRO",
           "term": "interest rates",
@@ -31,18 +41,21 @@
         }
       ],
       "score_reasons": [
-        "+1 Economy-wide relevance",
+        "+2 Indirect but real exposure",
+        "+3 Price shock in a commodity this company is exposed to",
         "+2 International market development",
-        "-3 Passing mention without a quantified development",
+        "-3 Speculative or unconfirmed report",
         "-2 Single unverified source"
       ],
       "direction_reasons": [
-        "rate moves hit margins and credit demand in opposite directions"
+        "rate moves hit margins and credit demand in opposite directions",
+        "gold prices is handled rather than bought or sold; volume matters more than price"
       ],
       "confidence_reasons": [
         "best source quality 3/10",
-        "macro relationship",
-        "no quantified financial implication"
+        "indirect relationship",
+        "financial implication is quantified",
+        "speculative language"
       ],
       "watch_next": [
         "deposit repricing lag",
@@ -50,7 +63,7 @@
         "credit demand response",
         "margin guidance"
       ],
-      "why_it_matters": "This is an economy-wide development the company shares with others via its macro exposure to interest rates. The parts of the business most likely touched are margin, demand. Classified as interest rate.",
+      "why_it_matters": "This reaches the company indirectly via its commodity, macro exposure to gold prices, and interest rates. The parts of the business most likely touched are margin, demand, pricing. Classified as interest rate.",
       "ai_analysis": null
     },
     "HDFCBANK": {
@@ -128,16 +141,36 @@
       "published": "2026-12-24T08:34:09+00:00",
       "is_official": false,
       "quality": 3
+    },
+    {
+      "title": "Gold price outlook 2027: Prices could hit fresh record highs as US Fed runs out of room to raise interest rates",
+      "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOUGJnTkkzeVh2X1FnRVQyR0hOaXhfSlRfTnFYLUdEMnlBSVpGbWwxd3lLZzJXckd5NEVIMUdBcUowbFB1c2h4aHlSelNJV1lDSDZDU21leDlfN0IxaHZoZ2FFMWhjYnlDQkI3TXVaZEpNUldEQUx3R3NTNHIxb1NDU2xfa3lhQkp3SlRUQ2JvLTVsTXFnUGRSN0psUS1fZG1LRV80VGVudmZ3c0cwZFhtR0s5YnNwUDU3RzI1eGMzQURnSU8yUXh5OTdnUmhQbk8tb0czT0RsWmNLVHRUR1JPVVF1bDJIN0pOUEU3T0hOVDlLNTlGNWVrV1ROMmhZSXhpcElKYnNrZnZZd9IBjwJBVV95cUxQVmJRMzBfWE1Xd3J5UUprQ1FEWWh2UzRqNUl0d0l6XzVGaUdBSWJvUE93MW45b3hldmJRSWl5dEhQby1OZWlaTGVVbXZ5dUpjRGhRdFRLLTBqQWdKRlkwSzhPUGpWMVZXekt4R0REdXVYQVA4OGtWby1GN2JsMGVHbC1teW1JTmt2Vm5HVk92c08tX0ZHNmlKb0JHV3gtelJhUGxYRnlacURsVVJ6RGFlNWJldVZRVWk5VUlWWHhmU1JQZ1VCRzRBN2J3MWUyRWFFSHBhTzg0Z0NkS2dCTjJXZVlaenRidHptMk05ZGVyal9Vd3Y3dHRzdGVoZTl1WUFVdnhPWm14bVFTclZtaVpn",
+      "source_name": "Livemint",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-29T10:33:57+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "Interest rates in 2027: Room for further reductions is shrinking.",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFAtU1lhWlFLS3hIVnRhVlhnUy1ZMDk5RmtCal9JOElacUhKdEtYb3ZQNFItSmUxbHJxMHZwcEU4RkktWExTTlV5VDM1aUZPTG1yT2Y3b1ZSN1dYcC15azZEN3RIZU9DZlVMcnNkSEx4YXpxTkhkek9xa2YwclBhZw",
+      "source_name": "Vietnam.vn",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-29T02:50:54+00:00",
+      "is_official": false,
+      "quality": 3
     }
   ],
-  "article_count": 3,
+  "article_count": 5,
   "source_count": 1,
   "primary_source": "Morningstar",
   "cluster_key": "HDFCBANK+TMB|INTEREST_RATE|cut-expect-interest-pause-raise-rate",
   "is_international": true,
   "tags": [],
   "first_seen": "2026-12-21T21:50:19.320775+00:00",
-  "last_updated": "2026-12-24T14:19:41.186580+00:00",
+  "last_updated": "2026-12-29T15:38:41.835963+00:00",
   "event_history": [
     {
       "timestamp": "2026-12-21T21:50:19.320853+00:00",
@@ -153,6 +186,21 @@
       "timestamp": "2026-12-24T14:19:41.186574+00:00",
       "change": "categories added",
       "detail": "MACRO, REGULATORY"
+    },
+    {
+      "timestamp": "2026-12-29T15:38:41.835932+00:00",
+      "change": "sources added",
+      "detail": "Livemint, Vietnam.vn"
+    },
+    {
+      "timestamp": "2026-12-29T15:38:41.835950+00:00",
+      "change": "categories added",
+      "detail": "COMMODITY"
+    },
+    {
+      "timestamp": "2026-12-29T15:38:41.835957+00:00",
+      "change": "impact raised",
+      "detail": "TMB 0 -> 2"
     }
   ],
   "price_reaction": {}

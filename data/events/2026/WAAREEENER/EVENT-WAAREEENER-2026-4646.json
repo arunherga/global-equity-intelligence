@@ -9,11 +9,11 @@
   "stocks": {
     "WAAREEENER": {
       "ticker": "WAAREEENER",
-      "relationship": "INDIRECT_STRONG",
-      "impact_score": 0,
-      "impact_band": "NOISE",
+      "relationship": "DIRECT",
+      "impact_score": 3,
+      "impact_band": "LOW",
       "direction": "UNCERTAIN",
-      "confidence": 0.35,
+      "confidence": 0.4,
       "business_impacts": [
         "REPUTATION",
         "COMPETITION"
@@ -26,24 +26,11 @@
           "relationship": "INDIRECT",
           "weight": 2.5,
           "detail": "in headline"
-        },
-        {
-          "exposure_type": "REGULATION",
-          "term": "ALMM",
-          "relationship": "INDIRECT",
-          "weight": 2.3,
-          "detail": "in headline"
-        },
-        {
-          "exposure_type": "INDUSTRY",
-          "term": "ALMM",
-          "relationship": "SECTOR",
-          "weight": 0.9,
-          "detail": "in headline"
         }
       ],
       "score_reasons": [
-        "+3 Close, specific exposure to this company",
+        "+5 Direct company event",
+        "+2 Company appears in the headline",
         "-2 Scheduled disclosure with no surprise",
         "-2 Single unverified source"
       ],
@@ -52,13 +39,13 @@
       ],
       "confidence_reasons": [
         "best source quality 3/10",
-        "indirect strong relationship",
+        "direct relationship",
         "no quantified financial implication"
       ],
       "watch_next": [
         "Premier Energies's follow-up announcements"
       ],
-      "why_it_matters": "This reaches the company through a close, specific exposure via its competitor, regulation exposure to Premier Energies, and ALMM. The parts of the business most likely touched are reputation, competition. Classified as analyst action.",
+      "why_it_matters": "This is news about the company itself. The parts of the business most likely touched are reputation, competition. Classified as analyst action.",
       "ai_analysis": null
     }
   },
@@ -82,21 +69,41 @@
       "published": "2026-12-21T03:12:44+00:00",
       "is_official": false,
       "quality": 3
+    },
+    {
+      "title": "Waaree Energies, Premier Energies shares: Outlook 2027, target prices",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOWE9PWjBIblB2TkIxVEFScnpMNE1xbTRYa2J3U3Z4a0cxRFUtWjNNdlo0Zm00MjRjckJ4d0ktRWxPSnZrTVlJNnpUY1hiNUV2a2hYWVZxa1JxaE5VQWd4MU9CV2xDVWJsOUpCZmU4V1pKdnNlVU9pamdaZlJ0dUpLNi05eHd1bFdZNElkZXRWWmhHLUoxZzFyOTVlUVlsOEwtaDJwbl9BNmtsZzMtVXJkb3NoZ0tWTTVXVWEwaDg0cGdEWVBpdUdJZXhsenNjQ1A4NE9LX9IB1AFBVV95cUxOWE9PWjBIblB2TkIxVEFScnpMNE1xbTRYa2J3U3Z4a0cxRFUtWjNNdlo0Zm00MjRjckJ4d0ktRWxPSnZrTVlJNnpUY1hiNUV2a2hYWVZxa1JxaE5VQWd4MU9CV2xDVWJsOUpCZmU4V1pKdnNlVU9pamdaZlJ0dUpLNi05eHd1bFdZNElkZXRWWmhHLUoxZzFyOTVlUVlsOEwtaDJwbl9BNmtsZzMtVXJkb3NoZ0tWTTVXVWEwaDg0cGdEWVBpdUdJZXhsenNjQ1A4NE9LXw",
+      "source_name": "Business Today",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-29T02:41:19+00:00",
+      "is_official": false,
+      "quality": 3
     }
   ],
-  "article_count": 2,
+  "article_count": 3,
   "source_count": 1,
   "primary_source": "NDTV Profit",
   "cluster_key": "WAAREEENER|ANALYST_ACTION|buy-energies-energy-green-premier-saatvik",
   "is_international": false,
   "tags": [],
   "first_seen": "2026-12-21T15:49:41.534041+00:00",
-  "last_updated": "2026-12-21T15:49:41.534137+00:00",
+  "last_updated": "2026-12-29T15:38:40.549313+00:00",
   "event_history": [
     {
       "timestamp": "2026-12-21T15:49:41.534129+00:00",
       "change": "created",
       "detail": "2 source(s) from 1 domain(s)"
+    },
+    {
+      "timestamp": "2026-12-29T15:38:40.549291+00:00",
+      "change": "sources added",
+      "detail": "Business Today"
+    },
+    {
+      "timestamp": "2026-12-29T15:38:40.549308+00:00",
+      "change": "impact raised",
+      "detail": "WAAREEENER 0 -> 3"
     }
   ],
   "price_reaction": {}

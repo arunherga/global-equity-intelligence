@@ -9,21 +9,14 @@
   "stocks": {
     "WAAREEENER": {
       "ticker": "WAAREEENER",
-      "relationship": "INDIRECT",
+      "relationship": "SECTOR",
       "impact_score": 0,
       "impact_band": "NOISE",
-      "direction": "UNCERTAIN",
-      "confidence": 0.3,
+      "direction": "NEUTRAL",
+      "confidence": 0.28,
       "business_impacts": [],
       "time_horizon": "UNKNOWN",
       "exposures": [
-        {
-          "exposure_type": "REGULATION",
-          "term": "MNRE",
-          "relationship": "INDIRECT",
-          "weight": 2.3,
-          "detail": "in headline"
-        },
         {
           "exposure_type": "INDUSTRY",
           "term": "PM Surya Ghar",
@@ -33,21 +26,22 @@
         }
       ],
       "score_reasons": [
-        "+2 Indirect but real exposure",
+        "+1 Industry-level relevance",
+        "-3 Passing mention without a quantified development",
         "-2 Single unverified source"
       ],
       "direction_reasons": [
-        "No clear directional signal in the available text"
+        "No company-specific directional signal"
       ],
       "confidence_reasons": [
         "best source quality 3/10",
-        "indirect relationship",
+        "sector relationship",
         "no quantified financial implication"
       ],
       "watch_next": [
         "confirmation from an official or company source"
       ],
-      "why_it_matters": "This reaches the company indirectly via its industry, regulation exposure to MNRE, and PM Surya Ghar. Classified as other.",
+      "why_it_matters": "This is industry-level news rather than company news via its industry exposure to PM Surya Ghar. Classified as other.",
       "ai_analysis": null
     }
   },
@@ -81,16 +75,26 @@
       "published": "2026-12-24T13:52:05+00:00",
       "is_official": false,
       "quality": 3
+    },
+    {
+      "title": "PM Surya Ghar Yojana 2.0: Applications To Reopen on January 4, Know What Changes In the Second Phase",
+      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPOTFPSHU5RnQ5dHBJRmVFdFlhcnBlLWxYSjYxVE9KLXpsTmtxMnZsVW80eFg2WG02S3RsNkJHeEFJWmZlY3pOZkwyV0lKZWdQamhOelAwMGJ1ZmVSTVJjN1BhWWpuRkd5bXFqRFBWNVN2Z3VZNnFFckNtaENDZkRfVzgtdnlCYl9WRk4tazc4SHlDOHRnbmhHZ1lmT3dsd0lqNU1LVEFfQ2ZQVEplVzJkWnJjNkhLemxvUXZiajlDQno3OEEwQkphR3k1RlllRl9uOWlIS2ZQV0VuYldZcG1PNUFOWmllWVdnRWN3SUE4MFoxZ9IB8gFBVV95cUxPOTFPSHU5RnQ5dHBJRmVFdFlhcnBlLWxYSjYxVE9KLXpsTmtxMnZsVW80eFg2WG02S3RsNkJHeEFJWmZlY3pOZkwyV0lKZWdQamhOelAwMGJ1ZmVSTVJjN1BhWWpuRkd5bXFqRFBWNVN2Z3VZNnFFckNtaENDZkRfVzgtdnlCYl9WRk4tazc4SHlDOHRnbmhHZ1lmT3dsd0lqNU1LVEFfQ2ZQVEplVzJkWnJjNkhLemxvUXZiajlDQno3OEEwQkphR3k1RlllRl9uOWlIS2ZQV0VuYldZcG1PNUFOWmllWVdnRWN3SUE4MFoxZw",
+      "source_name": "Jagran Josh",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-29T10:21:50+00:00",
+      "is_official": false,
+      "quality": 3
     }
   ],
-  "article_count": 3,
+  "article_count": 4,
   "source_count": 1,
   "primary_source": "CNBC TV18",
   "cluster_key": "WAAREEENER|OTHER|455-boost-ghar-surya-win-yojana",
   "is_international": false,
   "tags": [],
   "first_seen": "2026-12-23T14:13:34.011848+00:00",
-  "last_updated": "2026-12-24T14:20:10.193194+00:00",
+  "last_updated": "2026-12-29T15:39:50.359261+00:00",
   "event_history": [
     {
       "timestamp": "2026-12-23T14:13:34.011927+00:00",
@@ -101,6 +105,16 @@
       "timestamp": "2026-12-24T14:20:10.193178+00:00",
       "change": "sources added",
       "detail": "Business Standard"
+    },
+    {
+      "timestamp": "2026-12-29T15:39:50.359237+00:00",
+      "change": "sources added",
+      "detail": "Jagran Josh"
+    },
+    {
+      "timestamp": "2026-12-29T15:39:50.359255+00:00",
+      "change": "direction changed",
+      "detail": "WAAREEENER UNCERTAIN -> NEUTRAL"
     }
   ],
   "price_reaction": {}

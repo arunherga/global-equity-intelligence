@@ -50,6 +50,51 @@
       ],
       "why_it_matters": "This is news about the company itself. Classified as other.",
       "ai_analysis": null
+    },
+    "MSTCLTD": {
+      "ticker": "MSTCLTD",
+      "relationship": "INDIRECT",
+      "impact_score": 0,
+      "impact_band": "NOISE",
+      "direction": "UNCERTAIN",
+      "confidence": 0.3,
+      "business_impacts": [
+        "CUSTOMERS"
+      ],
+      "time_horizon": "UNKNOWN",
+      "exposures": [
+        {
+          "exposure_type": "CUSTOMER",
+          "term": "Coal India",
+          "relationship": "INDIRECT",
+          "weight": 2.5,
+          "detail": "in headline"
+        },
+        {
+          "exposure_type": "GEOGRAPHY",
+          "term": "India",
+          "relationship": "WEAK",
+          "weight": 0.7,
+          "detail": "in headline"
+        }
+      ],
+      "score_reasons": [
+        "+2 Indirect but real exposure",
+        "-2 Single unverified source"
+      ],
+      "direction_reasons": [
+        "No clear directional signal in the available text"
+      ],
+      "confidence_reasons": [
+        "best source quality 3/10",
+        "indirect relationship",
+        "no quantified financial implication"
+      ],
+      "watch_next": [
+        "order flow from Coal India"
+      ],
+      "why_it_matters": "This reaches the company indirectly via its customer, geography exposure to Coal India, and India. The parts of the business most likely touched are customers. Classified as other.",
+      "ai_analysis": null
     }
   },
   "sources": [
@@ -62,21 +107,41 @@
       "published": "2026-12-20T11:38:03+00:00",
       "is_official": false,
       "quality": 3
+    },
+    {
+      "title": "Coal India announces change in senior management",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNR1dSMzlxSjNvVXI5cjBRal95eVhhUWFzWVFuYnd5NEpzekNZNU9SSjV6M1pKVFFSOVNWQi1jRUpOcU8wNl9NMWE3TWpuLWRnaExJRXZyZWJfQnQ0bVFmTGtnZ014QzRnME5RSy14OFNOdElJSUwxbHZ0R1FRY3hya0pSMnFxY0g5TUFOaVdRbFo",
+      "source_name": "Business Upturn",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-29T11:58:56+00:00",
+      "is_official": false,
+      "quality": 3
     }
   ],
-  "article_count": 1,
+  "article_count": 2,
   "source_count": 1,
   "primary_source": "scanx.trade",
   "cluster_key": "COALINDIA|OTHER|announce-bharat-coal-coking-management-senior",
   "is_international": false,
   "tags": [],
   "first_seen": "2026-12-20T12:40:13.050789+00:00",
-  "last_updated": "2026-12-20T12:40:13.050868+00:00",
+  "last_updated": "2026-12-29T15:40:02.455404+00:00",
   "event_history": [
     {
       "timestamp": "2026-12-20T12:40:13.050858+00:00",
       "change": "created",
       "detail": "1 source(s) from 1 domain(s)"
+    },
+    {
+      "timestamp": "2026-12-29T15:40:02.455381+00:00",
+      "change": "sources added",
+      "detail": "Business Upturn"
+    },
+    {
+      "timestamp": "2026-12-29T15:40:02.455398+00:00",
+      "change": "stock added",
+      "detail": "MSTCLTD (INDIRECT)"
     }
   ],
   "price_reaction": {}
