@@ -9,43 +9,44 @@
   "stocks": {
     "TMB": {
       "ticker": "TMB",
-      "relationship": "INDIRECT",
-      "impact_score": 0,
+      "relationship": "INDIRECT_STRONG",
+      "impact_score": 1,
       "impact_band": "NOISE",
-      "direction": "UNCERTAIN",
-      "confidence": 0.3,
+      "direction": "POSITIVE",
+      "confidence": 0.35,
       "business_impacts": [
-        "REPUTATION"
+        "REPUTATION",
+        "COMPETITION"
       ],
       "time_horizon": "IMMEDIATE",
       "exposures": [
         {
-          "exposure_type": "REGULATION",
-          "term": "RBI",
+          "exposure_type": "COMPETITOR",
+          "term": "Indian Bank",
           "relationship": "INDIRECT",
-          "weight": 2.3,
+          "weight": 2.5,
           "detail": "in headline"
         }
       ],
       "score_reasons": [
-        "+2 Indirect but real exposure",
-        "-2 Weak indirect connection",
+        "+3 Close, specific exposure to this company",
         "-2 Single unverified source"
       ],
       "direction_reasons": [
-        "No clear directional signal in the available text"
+        "a competitor (Indian Bank) is under pressure"
       ],
       "confidence_reasons": [
         "best source quality 3/10",
-        "indirect relationship",
+        "indirect strong relationship",
         "no quantified financial implication"
       ],
       "watch_next": [
         "data affected",
         "regulatory notification",
-        "service restoration"
+        "service restoration",
+        "Indian Bank's follow-up announcements"
       ],
-      "why_it_matters": "This reaches the company indirectly via its regulation exposure to RBI. The parts of the business most likely touched are reputation. Classified as cybersecurity.",
+      "why_it_matters": "This reaches the company through a close, specific exposure via its competitor exposure to Indian Bank. The parts of the business most likely touched are reputation, competition. Classified as cybersecurity.",
       "ai_analysis": null
     },
     "HDFCBANK": {
@@ -160,16 +161,26 @@
       "published": "2026-12-29T10:41:16+00:00",
       "is_official": false,
       "quality": 3
+    },
+    {
+      "title": "Cyberattacks, glitches hit 13 Indian banks in two weeks: Here’s what happened",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNSnFIb3hPN3haalV4UC1TSWw0UWd3SkZCbkdDNERsRUlsTlRPR0RHQ21odTEyTDB4N05hSWx3aEQ3STdUYUE0NFZYZmJhWjlTdjFlc1JwdTM1TWZjTjJkUlRwZzFNMXcwNmQ3cDBXMl8wNkVPMkVJREFaRmwwdjZ2dG5MU1ZXYng0eWI2cV8yQ1luQkd2cC1XOEpqOGtRSEFETkVrSGVLa3k4dG9qWkJTbnJRMA",
+      "source_name": "The Federal",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-29T13:28:50+00:00",
+      "is_official": false,
+      "quality": 3
     }
   ],
-  "article_count": 7,
+  "article_count": 8,
   "source_count": 1,
   "primary_source": "The CSR Journal",
   "cluster_key": "TMB|CYBERSECURITY|bank-cyberattacks-december-disrupt-india",
   "is_international": false,
   "tags": [],
   "first_seen": "2026-12-25T14:09:52.165936+00:00",
-  "last_updated": "2026-12-29T15:39:52.053444+00:00",
+  "last_updated": "2026-12-29T20:59:21.552458+00:00",
   "event_history": [
     {
       "timestamp": "2026-12-25T14:09:52.165993+00:00",
@@ -220,6 +231,16 @@
       "timestamp": "2026-12-29T15:39:52.053440+00:00",
       "change": "direction changed",
       "detail": "HDFCBANK POSITIVE -> UNCERTAIN"
+    },
+    {
+      "timestamp": "2026-12-29T20:59:21.552439+00:00",
+      "change": "sources added",
+      "detail": "The Federal"
+    },
+    {
+      "timestamp": "2026-12-29T20:59:21.552455+00:00",
+      "change": "impact raised",
+      "detail": "TMB 0 -> 1"
     }
   ],
   "price_reaction": {}

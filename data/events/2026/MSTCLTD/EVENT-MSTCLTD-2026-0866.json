@@ -10,10 +10,10 @@
     "MSTCLTD": {
       "ticker": "MSTCLTD",
       "relationship": "INDIRECT",
-      "impact_score": 2,
-      "impact_band": "NOISE",
+      "impact_score": 3,
+      "impact_band": "LOW",
       "direction": "UNCERTAIN",
-      "confidence": 0.3,
+      "confidence": 0.41,
       "business_impacts": [
         "PRICING",
         "INPUT_COST"
@@ -30,7 +30,7 @@
       ],
       "score_reasons": [
         "+2 Indirect but real exposure",
-        "+2 Movement in a relevant commodity",
+        "+3 Price shock in a commodity this company is exposed to",
         "-2 Single unverified source"
       ],
       "direction_reasons": [
@@ -39,7 +39,7 @@
       "confidence_reasons": [
         "best source quality 3/10",
         "indirect relationship",
-        "no quantified financial implication"
+        "financial implication is quantified"
       ],
       "watch_next": [
         "whether the price move persists",
@@ -61,21 +61,41 @@
       "published": "2026-12-11T07:19:00+00:00",
       "is_official": false,
       "quality": 3
+    },
+    {
+      "title": "Brazilian iron ore price falls 37% in 2026",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQcDBMNWdVNk1sYmVidURJV0s0LWVubjlsZkxwY2tob3VDcWZVNXo2bm83V2taUmxiOWpEckNqSDRremcwQ2R2UFVZdFlRQ3BiTjdsLVF6MFR6SHpzcXRzc0g3LVhVOXMxd3FvcUlRektPSURYTFdNTmtvRWE4bEhIQXhGZjBtbHFMVGNmZEY3ZTRUX1EwZjU2ZUNQU0hnZkJudGp6NGQ4X3czNk5rTlpjSXlhaWJMNXM",
+      "source_name": "Shanghai Metals Market",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-29T17:13:00+00:00",
+      "is_official": false,
+      "quality": 3
     }
   ],
-  "article_count": 1,
+  "article_count": 2,
   "source_count": 1,
   "primary_source": "Shanghai Metals Market",
   "cluster_key": "MSTCLTD|COMMODITY|iron-ore-price-review-smm-weekly",
   "is_international": false,
   "tags": [],
   "first_seen": "2026-12-11T23:50:49.008974+00:00",
-  "last_updated": "2026-12-11T23:50:49.009062+00:00",
+  "last_updated": "2026-12-29T20:59:34.546570+00:00",
   "event_history": [
     {
       "timestamp": "2026-12-11T23:50:49.009052+00:00",
       "change": "created",
       "detail": "1 source(s) from 1 domain(s)"
+    },
+    {
+      "timestamp": "2026-12-29T20:59:34.546550+00:00",
+      "change": "sources added",
+      "detail": "Shanghai Metals Market"
+    },
+    {
+      "timestamp": "2026-12-29T20:59:34.546567+00:00",
+      "change": "impact raised",
+      "detail": "MSTCLTD 2 -> 3"
     }
   ],
   "price_reaction": {}

@@ -53,54 +53,39 @@
     },
     "HDFCBANK": {
       "ticker": "HDFCBANK",
-      "relationship": "INDIRECT",
-      "impact_score": 1,
+      "relationship": "SECTOR",
+      "impact_score": 0,
       "impact_band": "NOISE",
-      "direction": "POSITIVE",
-      "confidence": 0.44,
-      "business_impacts": [
-        "COMPETITION"
-      ],
+      "direction": "NEUTRAL",
+      "confidence": 0.28,
+      "business_impacts": [],
       "time_horizon": "UNKNOWN",
       "exposures": [
-        {
-          "exposure_type": "COMPETITOR",
-          "term": "State Bank of India",
-          "relationship": "INDIRECT",
-          "weight": 2.0,
-          "detail": ""
-        },
         {
           "exposure_type": "PRODUCT",
           "term": "digital banking",
           "relationship": "SECTOR",
           "weight": 1.7,
           "detail": "in headline"
-        },
-        {
-          "exposure_type": "GEOGRAPHY",
-          "term": "India",
-          "relationship": "WEAK",
-          "weight": 0.2,
-          "detail": ""
         }
       ],
       "score_reasons": [
-        "+2 Indirect but real exposure",
-        "-1 Single source, unconfirmed"
+        "+1 Industry-level relevance",
+        "-3 Passing mention without a quantified development",
+        "-2 Single unverified source"
       ],
       "direction_reasons": [
-        "a competitor (State Bank of India) is under pressure"
+        "No company-specific directional signal"
       ],
       "confidence_reasons": [
-        "best source quality 7/10",
-        "indirect relationship",
+        "best source quality 3/10",
+        "sector relationship",
         "no quantified financial implication"
       ],
       "watch_next": [
-        "State Bank of India's follow-up announcements"
+        "confirmation from an official or company source"
       ],
-      "why_it_matters": "This reaches the company indirectly via its competitor, product exposure to State Bank of India, and digital banking. The parts of the business most likely touched are competition. Classified as other.",
+      "why_it_matters": "This is industry-level news rather than company news via its product exposure to digital banking. Classified as other.",
       "ai_analysis": null
     }
   },
@@ -114,21 +99,41 @@
       "published": "2026-12-29T03:40:28+00:00",
       "is_official": false,
       "quality": 7
+    },
+    {
+      "title": "SBI restores its digital banking services after hours-long outage,Bandhan Bank detects cybersecurity incident",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE11OUlSeDlaUk80WXNYUmV6VDFZZElpcnhIYVNfNTRoMnNCU2JpdW0yLS1XYmZmMGU5SWRlTDBGUXhLeWNld2UyT3Y2NUJpUTBmYUl4S3Nfdw",
+      "source_name": "Asia Insurance Post",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-29T14:29:27+00:00",
+      "is_official": false,
+      "quality": 3
     }
   ],
-  "article_count": 1,
-  "source_count": 1,
+  "article_count": 2,
+  "source_count": 2,
   "primary_source": "Livemint Companies",
   "cluster_key": "HDFCBANK+TMB|OTHER|banking-digital-including-restores-sbi-services",
   "is_international": false,
   "tags": [],
   "first_seen": "2026-12-29T15:19:17.282862+00:00",
-  "last_updated": "2026-12-29T15:19:17.282957+00:00",
+  "last_updated": "2026-12-29T20:59:23.949911+00:00",
   "event_history": [
     {
       "timestamp": "2026-12-29T15:19:17.282947+00:00",
       "change": "created",
       "detail": "1 source(s) from 1 domain(s)"
+    },
+    {
+      "timestamp": "2026-12-29T20:59:23.949891+00:00",
+      "change": "sources added",
+      "detail": "Asia Insurance Post"
+    },
+    {
+      "timestamp": "2026-12-29T20:59:23.949907+00:00",
+      "change": "direction changed",
+      "detail": "HDFCBANK POSITIVE -> NEUTRAL"
     }
   ],
   "price_reaction": {}

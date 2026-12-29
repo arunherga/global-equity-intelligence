@@ -9,14 +9,28 @@
   "stocks": {
     "TMB": {
       "ticker": "TMB",
-      "relationship": "SECTOR",
-      "impact_score": 0,
+      "relationship": "INDIRECT_STRONG",
+      "impact_score": 1,
       "impact_band": "NOISE",
-      "direction": "NEUTRAL",
-      "confidence": 0.39,
+      "direction": "UNCERTAIN",
+      "confidence": 0.46,
       "business_impacts": [],
       "time_horizon": "UNKNOWN",
       "exposures": [
+        {
+          "exposure_type": "REGULATION",
+          "term": "RBI",
+          "relationship": "INDIRECT",
+          "weight": 2.3,
+          "detail": "in headline"
+        },
+        {
+          "exposure_type": "INDUSTRY",
+          "term": "credit growth",
+          "relationship": "SECTOR",
+          "weight": 2.0,
+          "detail": "in headline"
+        },
         {
           "exposure_type": "PRODUCT",
           "term": "gold loans",
@@ -26,21 +40,58 @@
         }
       ],
       "score_reasons": [
-        "+1 Industry-level relevance",
+        "+3 Close, specific exposure to this company",
         "-2 Single unverified source"
       ],
       "direction_reasons": [
-        "No company-specific directional signal"
+        "No clear directional signal in the available text"
       ],
       "confidence_reasons": [
         "best source quality 3/10",
-        "sector relationship",
+        "indirect strong relationship",
         "financial implication is quantified"
       ],
       "watch_next": [
         "confirmation from an official or company source"
       ],
-      "why_it_matters": "This is industry-level news rather than company news via its product exposure to gold loans. Classified as other.",
+      "why_it_matters": "This reaches the company through a close, specific exposure via its industry, regulation exposure to RBI, and credit growth. Classified as other.",
+      "ai_analysis": null
+    },
+    "HDFCBANK": {
+      "ticker": "HDFCBANK",
+      "relationship": "INDIRECT",
+      "impact_score": 0,
+      "impact_band": "NOISE",
+      "direction": "UNCERTAIN",
+      "confidence": 0.41,
+      "business_impacts": [],
+      "time_horizon": "UNKNOWN",
+      "exposures": [
+        {
+          "exposure_type": "REGULATION",
+          "term": "RBI",
+          "relationship": "INDIRECT",
+          "weight": 2.3,
+          "detail": "in headline"
+        }
+      ],
+      "score_reasons": [
+        "+2 Indirect but real exposure",
+        "-2 Weak indirect connection",
+        "-2 Single unverified source"
+      ],
+      "direction_reasons": [
+        "No clear directional signal in the available text"
+      ],
+      "confidence_reasons": [
+        "best source quality 3/10",
+        "indirect relationship",
+        "financial implication is quantified"
+      ],
+      "watch_next": [
+        "confirmation from an official or company source"
+      ],
+      "why_it_matters": "This reaches the company indirectly via its regulation exposure to RBI. Classified as other.",
       "ai_analysis": null
     }
   },
@@ -64,16 +115,26 @@
       "published": "2026-12-28T18:38:00+00:00",
       "is_official": false,
       "quality": 3
+    },
+    {
+      "title": "Gold loans drive NBFC retail credit growth to 29.5% in FY26: RBI report",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQcUNSdnhXOFdmb3Z4NUxiZjVaa0YwS1ZLaXZ1MlM4UFRxdk14Si1WVEE2NlJjZFVab1o2aEdMWW9hRFd4b2YzS3ZOQ3B2TEFqa3RueEdJcjJWZUVhdGhpNU8wWmxYOEdnTXRzdGJ6VjdWR20tUlVhM1dxaXlLczE0aW1LRUxoTUJvRy16bDlIQjNiMTViNkdVZzRVZXpSYzEwTjdhaXUzMUtQdGtNdFM0TUpvakE1ejJrek5RVVhUTdIBxgFBVV95cUxQR1JJd1pLRkxRcTRhT0hmYkFObmFaTEdHdEw0dFV6ZEptSmszV0lJcTc2MnpzNUo0Z1NWSEo5MG9IR2NMelRJOUVucXN2bmJnZFFxY2FNdlV5TzNyekVweENZWmRwZXIxUGdxQ0s2UkU2NVFiSHpja1ppOTFXLXF3WjZrTHNFQ1UwZzh1eDNELW83RHZwakdQNjVKaVhKWUVSVnFwRVYwZTdGYTBaaktRdXdEYmdVZEJXSUExNnhYSk5OZjBTOVE",
+      "source_name": "The Hindu",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-29T16:13:19+00:00",
+      "is_official": false,
+      "quality": 3
     }
   ],
-  "article_count": 2,
+  "article_count": 3,
   "source_count": 1,
   "primary_source": "Moneycontrol.com",
   "cluster_key": "TMB|OTHER|73%-bank-credit-gold-loan-rise",
   "is_international": false,
   "tags": [],
   "first_seen": "2026-12-28T17:07:56.280991+00:00",
-  "last_updated": "2026-12-28T23:30:41.105223+00:00",
+  "last_updated": "2026-12-29T20:59:31.302102+00:00",
   "event_history": [
     {
       "timestamp": "2026-12-28T17:07:56.281061+00:00",
@@ -84,6 +145,21 @@
       "timestamp": "2026-12-28T23:30:41.105211+00:00",
       "change": "sources added",
       "detail": "The Economic Times"
+    },
+    {
+      "timestamp": "2026-12-29T20:59:31.302077+00:00",
+      "change": "sources added",
+      "detail": "The Hindu"
+    },
+    {
+      "timestamp": "2026-12-29T20:59:31.302094+00:00",
+      "change": "impact raised",
+      "detail": "TMB 0 -> 1"
+    },
+    {
+      "timestamp": "2026-12-29T20:59:31.302099+00:00",
+      "change": "stock added",
+      "detail": "HDFCBANK (INDIRECT)"
     }
   ],
   "price_reaction": {}

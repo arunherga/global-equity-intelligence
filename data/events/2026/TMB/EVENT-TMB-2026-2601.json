@@ -4,20 +4,22 @@
   "summary": "India Gold price today: FXStreet data show prices moving higher www.tmgm.com",
   "event_date": "2026-12-29",
   "event_types": [
-    "OTHER"
+    "OTHER",
+    "COMMODITY"
   ],
   "stocks": {
     "TMB": {
       "ticker": "TMB",
       "relationship": "INDIRECT",
-      "impact_score": 0,
+      "impact_score": 2,
       "impact_band": "NOISE",
       "direction": "UNCERTAIN",
       "confidence": 0.3,
       "business_impacts": [
-        "PRICING"
+        "PRICING",
+        "INPUT_COST"
       ],
-      "time_horizon": "UNKNOWN",
+      "time_horizon": "SHORT_TERM",
       "exposures": [
         {
           "exposure_type": "COMMODITY",
@@ -36,6 +38,7 @@
       ],
       "score_reasons": [
         "+2 Indirect but real exposure",
+        "+2 Movement in a relevant commodity",
         "-2 Single unverified source"
       ],
       "direction_reasons": [
@@ -47,9 +50,12 @@
         "no quantified financial implication"
       ],
       "watch_next": [
-        "gold prices over the next few weeks"
+        "whether the price move persists",
+        "contract repricing lag",
+        "inventory position",
+        "hedging disclosure"
       ],
-      "why_it_matters": "This reaches the company indirectly via its commodity, geography exposure to gold prices, and India. The parts of the business most likely touched are pricing. Classified as other.",
+      "why_it_matters": "This reaches the company indirectly via its commodity, geography exposure to gold prices, and India. The parts of the business most likely touched are pricing, input cost. Classified as commodity.",
       "ai_analysis": null
     }
   },
@@ -63,21 +69,46 @@
       "published": "2026-12-29T05:40:04+00:00",
       "is_official": false,
       "quality": 3
+    },
+    {
+      "title": "India Gold price today: Gold rises, according to FXStreet data",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOeEVKNWpOMW5neHduLVY5Z1VoVFBuYVo1ZWw1VzBpTFkzcGEtTEFVVkJJYTIyU21ibVhNeHVyRy1WM3RtNm9BVHRPUmhBd0F6YWtNb2dnS1RaWXA1NzNvVGMyaU9TVVllUzJ1MWRUOTlMejJ5dnpJZ3pJd21tbGphUks1UXNYOUVhdzRLajlmMkdTM0VJZl9jNXpRUmNRbml2cjlrWFNBVW1lajhsVUdZV3lrYzFzaXlEemJQaDNQU05CM1l6",
+      "source_name": "www.tmgm.com",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-29T06:01:27+00:00",
+      "is_official": false,
+      "quality": 3
     }
   ],
-  "article_count": 1,
+  "article_count": 2,
   "source_count": 1,
   "primary_source": "www.tmgm.com",
   "cluster_key": "TMB|OTHER|data-fxstreet-gold-india-price-today",
   "is_international": false,
   "tags": [],
   "first_seen": "2026-12-29T15:22:26.809997+00:00",
-  "last_updated": "2026-12-29T15:22:26.810079+00:00",
+  "last_updated": "2026-12-29T20:59:12.519753+00:00",
   "event_history": [
     {
       "timestamp": "2026-12-29T15:22:26.810068+00:00",
       "change": "created",
       "detail": "1 source(s) from 1 domain(s)"
+    },
+    {
+      "timestamp": "2026-12-29T20:59:12.519725+00:00",
+      "change": "sources added",
+      "detail": "www.tmgm.com"
+    },
+    {
+      "timestamp": "2026-12-29T20:59:12.519743+00:00",
+      "change": "categories added",
+      "detail": "COMMODITY"
+    },
+    {
+      "timestamp": "2026-12-29T20:59:12.519749+00:00",
+      "change": "impact raised",
+      "detail": "TMB 0 -> 2"
     }
   ],
   "price_reaction": {}
