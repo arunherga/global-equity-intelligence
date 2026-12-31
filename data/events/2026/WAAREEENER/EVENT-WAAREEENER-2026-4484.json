@@ -11,10 +11,10 @@
     "WAAREEENER": {
       "ticker": "WAAREEENER",
       "relationship": "INDIRECT",
-      "impact_score": 8,
+      "impact_score": 10,
       "impact_band": "HIGH",
       "direction": "UNCERTAIN",
-      "confidence": 0.3,
+      "confidence": 0.41,
       "business_impacts": [
         "EXPORTS",
         "REGULATION",
@@ -28,18 +28,11 @@
           "relationship": "INDIRECT",
           "weight": 3.0,
           "detail": "input commodity; in headline"
-        },
-        {
-          "exposure_type": "GEOGRAPHY",
-          "term": "China",
-          "relationship": "WEAK",
-          "weight": 0.9,
-          "detail": "in headline"
         }
       ],
       "score_reasons": [
         "+2 Indirect but real exposure",
-        "+2 Regulatory or legal action",
+        "+4 Regulatory or legal action",
         "+4 Material international trade or tariff policy",
         "+2 International market development",
         "-2 Single unverified source"
@@ -50,7 +43,7 @@
       "confidence_reasons": [
         "best source quality 3/10",
         "indirect relationship",
-        "no quantified financial implication"
+        "financial implication is quantified"
       ],
       "watch_next": [
         "formal order or circular text",
@@ -58,7 +51,7 @@
         "company response or clarification",
         "precedent for peers"
       ],
-      "why_it_matters": "This reaches the company indirectly via its commodity, geography exposure to copper, and China. The parts of the business most likely touched are exports, regulation, input cost. Classified as export restriction.",
+      "why_it_matters": "This reaches the company indirectly via its commodity exposure to copper. The parts of the business most likely touched are exports, regulation, input cost. Classified as export restriction.",
       "ai_analysis": null
     }
   },
@@ -72,21 +65,41 @@
       "published": "2026-12-17T22:35:57+00:00",
       "is_official": false,
       "quality": 3
+    },
+    {
+      "title": "Thailand to Impose 50% Export Duty on Scrap Iron, Copper and Aluminum for One Year",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5FU0txUnEycjdoam1pTU9maDBLZVc2cGVOUVJDVlJFcVF4bzhwTkpySXY3MFFTajR5Nm5tQnJUcmpYN213MjVmMUZoZmptb0l3TEhSbHA2WXRyS2h0TWk0UWxIbFpVYU52cmdidTFmSzRoR3NzTTVr",
+      "source_name": "ThaiPublica",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-31T06:28:09+00:00",
+      "is_official": false,
+      "quality": 3
     }
   ],
-  "article_count": 1,
+  "article_count": 2,
   "source_count": 1,
   "primary_source": "S&P Global",
   "cluster_key": "WAAREEENER|EXPORT_RESTRICTION+REGULATORY|duty-export-raise-scrap-supply-thailand",
   "is_international": true,
   "tags": [],
   "first_seen": "2026-12-18T13:07:36.952593+00:00",
-  "last_updated": "2026-12-18T13:07:36.952660+00:00",
+  "last_updated": "2026-12-31T15:07:38.590686+00:00",
   "event_history": [
     {
       "timestamp": "2026-12-18T13:07:36.952652+00:00",
       "change": "created",
       "detail": "1 source(s) from 1 domain(s)"
+    },
+    {
+      "timestamp": "2026-12-31T15:07:38.590662+00:00",
+      "change": "sources added",
+      "detail": "ThaiPublica"
+    },
+    {
+      "timestamp": "2026-12-31T15:07:38.590682+00:00",
+      "change": "impact raised",
+      "detail": "WAAREEENER 8 -> 10"
     }
   ],
   "price_reaction": {}

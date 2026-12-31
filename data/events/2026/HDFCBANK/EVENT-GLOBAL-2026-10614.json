@@ -47,26 +47,17 @@
     },
     "HDFCBANK": {
       "ticker": "HDFCBANK",
-      "relationship": "INDIRECT",
-      "impact_score": 0,
-      "impact_band": "NOISE",
+      "relationship": "DIRECT",
+      "impact_score": 5,
+      "impact_band": "RELEVANT",
       "direction": "UNCERTAIN",
-      "confidence": 0.3,
-      "business_impacts": [
-        "COMPETITION"
-      ],
+      "confidence": 0.4,
+      "business_impacts": [],
       "time_horizon": "UNKNOWN",
-      "exposures": [
-        {
-          "exposure_type": "COMPETITOR",
-          "term": "ICICI Bank",
-          "relationship": "INDIRECT",
-          "weight": 2.5,
-          "detail": "in headline"
-        }
-      ],
+      "exposures": [],
       "score_reasons": [
-        "+2 Indirect but real exposure",
+        "+5 Direct company event",
+        "+2 Company appears in the headline",
         "-2 Single unverified source"
       ],
       "direction_reasons": [
@@ -74,13 +65,13 @@
       ],
       "confidence_reasons": [
         "best source quality 3/10",
-        "indirect relationship",
+        "direct relationship",
         "no quantified financial implication"
       ],
       "watch_next": [
-        "ICICI Bank's follow-up announcements"
+        "confirmation from an official or company source"
       ],
-      "why_it_matters": "This reaches the company indirectly via its competitor exposure to ICICI Bank. The parts of the business most likely touched are competition. Classified as other.",
+      "why_it_matters": "This is news about the company itself. Classified as other.",
       "ai_analysis": null
     }
   },
@@ -104,16 +95,26 @@
       "published": "2026-12-23T03:50:35+00:00",
       "is_official": false,
       "quality": 3
+    },
+    {
+      "title": "P/E at 22.3 vs Industry's 22.0: What the Data Shows for HDFC Bank Ltd.",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNTTcwWGJRUkQtdWdzLUpNSndESHB5eEtKdWoxX1lTUFAtY3lUa05hRUE3Z3h1U2xvRHh0THo5STNpVEFKOEc3V1h4Vm11aGE0UlVHN2JONjQwVHUxeDNwbDhFSk4yTmI1ZG9QOTBtdjV3RnpkVmhLeTNBYnNsZjVWU3l4UUhRaWRHZEtncXJIMXZ3OXZCUmVnSm55RnlibXA2MzRCU2p2Uk5TRzVSWnh4OUVIU2Vnc2dSd2ZaN2pvQTc",
+      "source_name": "MarketsMojo",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-31T03:50:44+00:00",
+      "is_official": false,
+      "quality": 3
     }
   ],
-  "article_count": 2,
+  "article_count": 3,
   "source_count": 1,
   "primary_source": "MarketsMojo",
   "cluster_key": "HDFCBANK+TMB|OTHER|22.5-data-icici-industry-p/e-shows",
   "is_international": false,
   "tags": [],
   "first_seen": "2026-12-16T22:22:17.236639+00:00",
-  "last_updated": "2026-12-23T14:24:52.298920+00:00",
+  "last_updated": "2026-12-31T15:07:27.433354+00:00",
   "event_history": [
     {
       "timestamp": "2026-12-16T22:22:17.236690+00:00",
@@ -124,6 +125,16 @@
       "timestamp": "2026-12-23T14:24:52.298899+00:00",
       "change": "sources added",
       "detail": "MarketsMojo"
+    },
+    {
+      "timestamp": "2026-12-31T15:07:27.433333+00:00",
+      "change": "sources added",
+      "detail": "MarketsMojo"
+    },
+    {
+      "timestamp": "2026-12-31T15:07:27.433350+00:00",
+      "change": "impact raised",
+      "detail": "HDFCBANK 0 -> 5"
     }
   ],
   "price_reaction": {}

@@ -9,40 +9,39 @@
   "stocks": {
     "TMB": {
       "ticker": "TMB",
-      "relationship": "SECTOR",
+      "relationship": "INDIRECT",
       "impact_score": 0,
       "impact_band": "NOISE",
-      "direction": "NEUTRAL",
-      "confidence": 0.24,
+      "direction": "UNCERTAIN",
+      "confidence": 0.41,
       "business_impacts": [],
       "time_horizon": "UNKNOWN",
       "exposures": [
         {
-          "exposure_type": "INDUSTRY",
-          "term": "credit growth",
-          "relationship": "SECTOR",
-          "weight": 2.0,
+          "exposure_type": "REGULATION",
+          "term": "RBI",
+          "relationship": "INDIRECT",
+          "weight": 2.3,
           "detail": "in headline"
         }
       ],
       "score_reasons": [
-        "+1 Industry-level relevance",
-        "-3 Speculative or unconfirmed report",
+        "+2 Indirect but real exposure",
+        "-2 Weak indirect connection",
         "-2 Single unverified source"
       ],
       "direction_reasons": [
-        "No company-specific directional signal"
+        "No clear directional signal in the available text"
       ],
       "confidence_reasons": [
         "best source quality 3/10",
-        "sector relationship",
-        "financial implication is quantified",
-        "speculative language"
+        "indirect relationship",
+        "financial implication is quantified"
       ],
       "watch_next": [
         "confirmation from an official or company source"
       ],
-      "why_it_matters": "This is industry-level news rather than company news via its industry exposure to credit growth. Classified as other.",
+      "why_it_matters": "This reaches the company indirectly via its regulation exposure to RBI. Classified as other.",
       "ai_analysis": null
     },
     "HDFCBANK": {
@@ -50,39 +49,36 @@
       "relationship": "INDIRECT",
       "impact_score": 0,
       "impact_band": "NOISE",
-      "direction": "NEGATIVE",
-      "confidence": 0.27,
-      "business_impacts": [
-        "COMPETITION"
-      ],
+      "direction": "UNCERTAIN",
+      "confidence": 0.41,
+      "business_impacts": [],
       "time_horizon": "UNKNOWN",
       "exposures": [
         {
-          "exposure_type": "COMPETITOR",
-          "term": "IndusInd Bank",
+          "exposure_type": "REGULATION",
+          "term": "RBI",
           "relationship": "INDIRECT",
-          "weight": 2.5,
+          "weight": 2.3,
           "detail": "in headline"
         }
       ],
       "score_reasons": [
         "+2 Indirect but real exposure",
-        "-3 Speculative or unconfirmed report",
+        "-2 Weak indirect connection",
         "-2 Single unverified source"
       ],
       "direction_reasons": [
-        "a competitor (IndusInd Bank) is doing well"
+        "No clear directional signal in the available text"
       ],
       "confidence_reasons": [
         "best source quality 3/10",
         "indirect relationship",
-        "financial implication is quantified",
-        "speculative language"
+        "financial implication is quantified"
       ],
       "watch_next": [
-        "IndusInd Bank's follow-up announcements"
+        "confirmation from an official or company source"
       ],
-      "why_it_matters": "This reaches the company indirectly via its competitor exposure to IndusInd Bank. The parts of the business most likely touched are competition. Classified as other.",
+      "why_it_matters": "This reaches the company indirectly via its regulation exposure to RBI. Classified as other.",
       "ai_analysis": null
     }
   },
@@ -96,21 +92,46 @@
       "published": "2026-12-28T07:31:51+00:00",
       "is_official": false,
       "quality": 3
+    },
+    {
+      "title": "Bank Credit to Industry Jumps 19.9% in Nov: RBI Report",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPWDREWEUxRzVTOEkxeHdRREJOLUZ2MHVYQVlVQmh6Z2JPM1lvNFp0eWNFRFZEVndDWHQyeUM3RjE0YnFPZ3k4VnFoQVZFSjVjZ3RNTnVwQVFDalNJT1lINE5rVFREa3hXdlZUa2hRcWtoejgtXzRweTR4M0JkMTRpOFNKUl82T3drWk5hM0lRUS1mTEE0N1RBcVFlb2dqYjhQUU1OWFpjWdIBrAFBVV95cUxOTlVWQ0N1WHJkd0NwNDBvVW9oU2FNT24zUmZBVHVobjBqZm9hMFdma0Q3TkJhZjlRNUZuREFodE1UMDc3c3BUdk8xajdnQzA4UnktdWU2NU1ZbHJsbFpTc3FxTmJOOUJMb3JlRkl2VlQ2U2NsLUgzekVWcDBMck5sRTRmTFhhUFRJc0FoS3lTSzJiOUpJaXJlUkJmOVJhN055c1F3Q2VDbGEwSm1H",
+      "source_name": "Rediff Money",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-31T13:20:59+00:00",
+      "is_official": false,
+      "quality": 3
     }
   ],
-  "article_count": 1,
+  "article_count": 2,
   "source_count": 1,
   "primary_source": "CNBC TV18",
   "cluster_key": "HDFCBANK+TMB|OTHER|15-16%-bank-credit-expects-indusind-industry",
   "is_international": false,
   "tags": [],
   "first_seen": "2026-12-28T17:05:07.371866+00:00",
-  "last_updated": "2026-12-28T17:05:07.371947+00:00",
+  "last_updated": "2026-12-31T15:08:17.537767+00:00",
   "event_history": [
     {
       "timestamp": "2026-12-28T17:05:07.371935+00:00",
       "change": "created",
       "detail": "1 source(s) from 1 domain(s)"
+    },
+    {
+      "timestamp": "2026-12-31T15:08:17.537741+00:00",
+      "change": "sources added",
+      "detail": "Rediff Money"
+    },
+    {
+      "timestamp": "2026-12-31T15:08:17.537759+00:00",
+      "change": "direction changed",
+      "detail": "TMB NEUTRAL -> UNCERTAIN"
+    },
+    {
+      "timestamp": "2026-12-31T15:08:17.537764+00:00",
+      "change": "direction changed",
+      "detail": "HDFCBANK NEGATIVE -> UNCERTAIN"
     }
   ],
   "price_reaction": {}

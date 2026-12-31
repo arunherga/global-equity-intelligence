@@ -4,17 +4,20 @@
   "summary": "Inventories and copper prices both rise, but spot premiums remain firm [SMM South China spot copper] Shanghai Metals Market",
   "event_date": "2026-12-21",
   "event_types": [
-    "COMMODITY"
+    "COMMODITY",
+    "LEGAL"
   ],
   "stocks": {
     "WAAREEENER": {
       "ticker": "WAAREEENER",
       "relationship": "INDIRECT_STRONG",
-      "impact_score": 5,
-      "impact_band": "RELEVANT",
-      "direction": "UNCERTAIN",
-      "confidence": 0.35,
+      "impact_score": 11,
+      "impact_band": "VERY_HIGH",
+      "direction": "NEGATIVE",
+      "confidence": 0.46,
       "business_impacts": [
+        "REGULATION",
+        "REPUTATION",
         "PRICING",
         "INPUT_COST"
       ],
@@ -37,17 +40,19 @@
       ],
       "score_reasons": [
         "+3 Close, specific exposure to this company",
-        "+2 Movement in a relevant commodity",
+        "+4 Regulatory or legal action",
+        "+3 Price shock in a commodity this company is exposed to",
+        "+1 The commodity (copper) is the subject of the headline",
         "+2 International market development",
         "-2 Single unverified source"
       ],
       "direction_reasons": [
-        "No clear directional signal in the available text"
+        "copper is an input cost and is moving up"
       ],
       "confidence_reasons": [
         "best source quality 3/10",
         "indirect strong relationship",
-        "no quantified financial implication"
+        "financial implication is quantified"
       ],
       "watch_next": [
         "whether the price move persists",
@@ -55,7 +60,7 @@
         "inventory position",
         "hedging disclosure"
       ],
-      "why_it_matters": "This reaches the company through a close, specific exposure via its commodity, geography exposure to copper, and China. The parts of the business most likely touched are pricing, input cost. Classified as commodity.",
+      "why_it_matters": "This reaches the company through a close, specific exposure via its commodity, geography exposure to copper, and China. The parts of the business most likely touched are regulation, reputation, pricing. Classified as legal.",
       "ai_analysis": null
     }
   },
@@ -79,16 +84,26 @@
       "published": "2026-12-24T02:53:00+00:00",
       "is_official": false,
       "quality": 3
+    },
+    {
+      "title": "Year-End Settlements Quiet Market Trading, Copper Price Surge Adds Insult to Injury [SMM South China Spot Copper]",
+      "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxQY01NTjI4bHN2bWVfS09iSF82R183aHhGd2tnd1lsSGZaaHV5MDRiMk90bXpwNjRPb3c4SC14TDYzS2JFZm0xUXBfbGtJaElVWm9GTUJ0YUgwbjMzZmRBbXFfWUVRZ21PYkRVTUcxRGozM1RQd054SFZpX0JyTDZCS0p5clpVVjdQQkU5WXk4ekF5YU5CZDhNVTVfTld4YktQR0tnNV84T0pjQ1l0Y2VPbzVyNkxub3N5aGUzQ2d6Rjk4RFg5TVJNbUtrNzZNQklEWXZjRDFmNW8yNlhLdnUxUXRtSkVsSEplUDU2T2FuV2RORWRmd1JDRXJxeXRmZFdSMkNDcWpUeEQyR01fMlU0REJFRQ",
+      "source_name": "Shanghai Metals Market",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-31T03:21:00+00:00",
+      "is_official": false,
+      "quality": 3
     }
   ],
-  "article_count": 2,
+  "article_count": 3,
   "source_count": 1,
   "primary_source": "Shanghai Metals Market",
   "cluster_key": "WAAREEENER|COMMODITY|both-copper-inventories-price-rise-spot",
   "is_international": true,
   "tags": [],
   "first_seen": "2026-12-21T15:50:03.634110+00:00",
-  "last_updated": "2026-12-24T14:19:15.813501+00:00",
+  "last_updated": "2026-12-31T15:07:25.844273+00:00",
   "event_history": [
     {
       "timestamp": "2026-12-21T15:50:03.634194+00:00",
@@ -104,6 +119,21 @@
       "timestamp": "2026-12-24T14:19:15.813497+00:00",
       "change": "direction changed",
       "detail": "WAAREEENER NEGATIVE -> UNCERTAIN"
+    },
+    {
+      "timestamp": "2026-12-31T15:07:25.844247+00:00",
+      "change": "sources added",
+      "detail": "Shanghai Metals Market"
+    },
+    {
+      "timestamp": "2026-12-31T15:07:25.844264+00:00",
+      "change": "categories added",
+      "detail": "LEGAL"
+    },
+    {
+      "timestamp": "2026-12-31T15:07:25.844269+00:00",
+      "change": "impact raised",
+      "detail": "WAAREEENER 5 -> 11"
     }
   ],
   "price_reaction": {}

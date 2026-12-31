@@ -11,35 +11,27 @@
     "ASHOKA": {
       "ticker": "ASHOKA",
       "relationship": "DIRECT",
-      "impact_score": 11,
-      "impact_band": "VERY_HIGH",
-      "direction": "POSITIVE",
-      "confidence": 0.68,
+      "impact_score": 9,
+      "impact_band": "HIGH",
+      "direction": "UNCERTAIN",
+      "confidence": 0.51,
       "business_impacts": [
         "REVENUE",
         "CAPACITY"
       ],
       "time_horizon": "MEDIUM_TERM",
-      "exposures": [
-        {
-          "exposure_type": "GEOGRAPHY",
-          "term": "India",
-          "relationship": "WEAK",
-          "weight": 0.2,
-          "detail": ""
-        }
-      ],
+      "exposures": [],
       "score_reasons": [
         "+5 Direct company event",
         "+4 Major order or contract",
-        "+2 Company appears in the headline"
+        "+2 Company appears in the headline",
+        "-2 Single unverified source"
       ],
       "direction_reasons": [
-        "ORDER_WIN is favourable for the company"
+        "No clear directional signal in the available text"
       ],
       "confidence_reasons": [
-        "best source quality 6/10",
-        "two independent sources",
+        "best source quality 3/10",
         "direct relationship",
         "financial implication is quantified"
       ],
@@ -50,26 +42,7 @@
         "whether extra capacity is needed"
       ],
       "why_it_matters": "This is news about the company itself. The parts of the business most likely touched are revenue, capacity. Classified as order win.",
-      "ai_analysis": {
-        "provider": "gemini",
-        "model": "gemini-3.5-flash",
-        "revenue_effect": "Revenue will increase over the project execution timeline as work milestones are achieved, expanding the company's order book. The exact revenue contribution depends on Ashoka Buildcon's percentage share in the Joint Venture.",
-        "margin_effect": "Unclear. Margins will depend on the contract terms, pricing of raw materials, urban execution complexities, and the profit-sharing structure within the JV.",
-        "cost_effect": "Operating expenses will increase due to upfront project mobilization, procurement of raw materials (such as steel and cement), labor deployment, and specialized metro construction equipment.",
-        "competitive_effect": "Strengthens the company's track record and technical credentials in the urban rail transit segment, enhancing its ability to bid for future metro and complex civil infrastructure projects beyond its core highway domain.",
-        "regulatory_effect": "Requires compliance with urban transit development regulations, safety standards, environmental clearances, and right-of-way permissions managed by local authorities in Jaipur.",
-        "short_term": "Initial site setup, resource mobilization, finalization of JV execution terms, and working capital outflows ahead of initial milestone billing over the next 0-3 months.",
-        "medium_long_term": "Multi-year revenue recognition as the Jaipur Metro Phase II project progresses, improving long-term earnings visibility and diversifying the company's revenue mix away from purely road construction.",
-        "second_order_effects": "Potential working capital strain during peak construction phases, alongside potential capacity bottlenecks if key technical talent or machinery is diverted from highway projects to urban transit.",
-        "key_uncertainty": "The exact equity and operational share of Ashoka Buildcon within the JV, as well as the official project execution timeline and site handover readiness.",
-        "monitor_next": [
-          "Disclosure of Ashoka Buildcon's exact percentage share in the JV contract.",
-          "Official execution timeline and start date specified in the final contract documentation.",
-          "Land acquisition and right-of-way progress by the local transit authorities.",
-          "Quarterly updates on order book execution speed and segment margins.",
-          "Movement in key raw material prices such as steel and cement."
-        ]
-      }
+      "ai_analysis": null
     }
   },
   "sources": [
@@ -132,16 +105,36 @@
       "published": "2026-12-29T12:23:12+00:00",
       "is_official": false,
       "quality": 3
+    },
+    {
+      "title": "Ashoka Buildcon JV wins ₹2,758 crore Jaipur Metro Phase II work",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQeHRJWkhId1U1ZFdKUUFzcmNfWUI1b1pmSHp5SThOWEliOEJXeTdVcmVqRHdKcU9ERFVhY0VRRG0tVHhOLXBpcmZuU3FtZG80cThKaUYxNHhLd0ZBUWRLRkpTWExXT3NoN0xYeDJ3cjRvUUZCY0YyN1VGLTl0Z3plcXlCaUJvNk5sVG9lcVkzTFdFTWU0R1ZscVViVzVjbGpudlo1b1gxUXJOeGZCMkhtc3pTc1BqMHdoOHJUZTlFcmJudlY1aFZMZ1dsRkoxS2hDWGJzN9IB2gFBVV95cUxQdXFKVHlhRTRfTFZrMVVJcUVWb0RSU1dVN2l0MU1JUnhETERKVGoxWThaSGZoRTRjMTBkLVhEX2M4YTRILV9zQmc3dVhadkdUVHB5bllJSUxYUTBocWQ4UUpuUkkxcVZCWU0yRVBGektWSG1BNXRfUkV4dnQxbkswYm5mOGhyZTF0UXczR3JJcXU2aUtiT0NkZ3p5a3lDTTktckltd1RjdUxuN1FVZjIzRW1qZjFDQjZoWk9uODAxS2wwTEhkVGwyNzI4UFRtUVBBWVVKMzRFaVY0QQ",
+      "source_name": "rajasthan.economictimes.indiatimes.com",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-31T07:08:02+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "Ashoka Buildcon shares jump as metro JV bags Jaipur Phase II contracts",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOanNEeml6VmJzWnlWcHpMUTVFUThaaDN2VVNpbzlqZW1rQkx3ejlTd3JwWktVX1h4YUFYTHFlU1cxWFpMdGpzSmVhSXRaRDN3cmZEeEJ1RkhQbVk0YWRLOWZHTFU3WGZfUWlyMFpEanJfRzNCTjZ4eWY5SUVPbndoeTh3ZEZ4bi1teDFoWFc4M0s5ZHlMU0hYSHJGaXpwdG9oT0dmUEFDc2hJNlJIYUxDWmxoM18zeUJHV0V5UG05TkJqYnNBQnN6Z1VwRjVJcWN4eE5WUFpYdV9uQ29wM3ZvdGMyUdIB6AFBVV95cUxQcWhla1BfNG02WGE1QldGYnNyV0JGdXV6Z1NFWm90RG0xWHItOEJJSFNSMmVkT2QxTVh4eXg3TGNaeG5RNGxqOEI5U2ZFV21kMDFCVVc3RE1Xbm5rcUtTWm5lYnNsV1ZTUFpkTkJlMllJYWdFX1hFcXpYdVM4Z3ZOS3BlZ25yOE55VUR4NTZoMUplRkNNUVJYQjNJdWhOQTJNRXJadWVDRFItNWxVRlJSTFB0YlVqRG9YbkM0aTVlVDdEeHBlRWl6UzBVaUNGdlFGM0ZmNW1mYmhOek12bUlTR3RkX1V2TUVM",
+      "source_name": "rajasthan.economictimes.indiatimes.com",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-31T07:13:01+00:00",
+      "is_official": false,
+      "quality": 3
     }
   ],
-  "article_count": 6,
+  "article_count": 8,
   "source_count": 2,
   "primary_source": "ETInfra",
   "cluster_key": "ASHOKA|CONTRACT_WIN+ORDER_WIN|ashoka-buildcon-epc-order-win-worth",
   "is_international": false,
   "tags": [],
   "first_seen": "2026-12-29T15:19:54.019450+00:00",
-  "last_updated": "2026-12-29T15:29:45.139300+00:00",
+  "last_updated": "2026-12-31T15:07:42.686913+00:00",
   "event_history": [
     {
       "timestamp": "2026-12-29T15:19:54.019565+00:00",
@@ -152,6 +145,16 @@
       "timestamp": "2026-12-29T15:29:45.139283+00:00",
       "change": "ai analysis",
       "detail": "ASHOKA via gemini"
+    },
+    {
+      "timestamp": "2026-12-31T15:07:42.686891+00:00",
+      "change": "sources added",
+      "detail": "rajasthan.economictimes.indiatimes.com"
+    },
+    {
+      "timestamp": "2026-12-31T15:07:42.686909+00:00",
+      "change": "direction changed",
+      "detail": "ASHOKA POSITIVE -> UNCERTAIN"
     }
   ],
   "price_reaction": {}

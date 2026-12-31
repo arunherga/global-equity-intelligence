@@ -5,21 +5,25 @@
   "event_date": "2026-12-17",
   "event_types": [
     "NEW_PRODUCT",
-    "OTHER"
+    "OTHER",
+    "REGULATORY",
+    "GOVERNMENT_POLICY"
   ],
   "stocks": {
     "WAAREEENER": {
       "ticker": "WAAREEENER",
       "relationship": "INDIRECT",
-      "impact_score": 0,
-      "impact_band": "NOISE",
+      "impact_score": 9,
+      "impact_band": "HIGH",
       "direction": "UNCERTAIN",
-      "confidence": 0.41,
+      "confidence": 0.58,
       "business_impacts": [
         "PRODUCT",
-        "REVENUE"
+        "REVENUE",
+        "REGULATION",
+        "DEMAND"
       ],
-      "time_horizon": "UNKNOWN",
+      "time_horizon": "MEDIUM_TERM",
       "exposures": [
         {
           "exposure_type": "REGULATION",
@@ -27,25 +31,36 @@
           "relationship": "INDIRECT",
           "weight": 2.3,
           "detail": "in headline"
+        },
+        {
+          "exposure_type": "REGULATION",
+          "term": "Ministry of New and Renewable Energy",
+          "relationship": "INDIRECT",
+          "weight": 1.8,
+          "detail": ""
         }
       ],
       "score_reasons": [
         "+2 Indirect but real exposure",
-        "-2 Weak indirect connection",
-        "-2 Single unverified source"
+        "+4 Regulatory or legal action",
+        "+3 Government policy or tender development"
       ],
       "direction_reasons": [
         "No clear directional signal in the available text"
       ],
       "confidence_reasons": [
-        "best source quality 3/10",
+        "best source quality 6/10",
+        "two independent sources",
         "indirect relationship",
         "financial implication is quantified"
       ],
       "watch_next": [
-        "confirmation from an official or company source"
+        "formal order or circular text",
+        "compliance deadline",
+        "company response or clarification",
+        "precedent for peers"
       ],
-      "why_it_matters": "This reaches the company indirectly via its regulation exposure to MNRE. The parts of the business most likely touched are product, revenue. Classified as new product.",
+      "why_it_matters": "This reaches the company indirectly via its regulation exposure to MNRE, and Ministry of New and Renewable Energy. The parts of the business most likely touched are product, revenue, regulation. Classified as new product.",
       "ai_analysis": null
     }
   },
@@ -79,16 +94,46 @@
       "published": "2026-12-18T02:59:22+00:00",
       "is_official": false,
       "quality": 3
+    },
+    {
+      "title": "MNRE Launches ₹12 Billion Green Hydrogen Production Incentive Program",
+      "url": "https://www.mercomindia.com/mnre-launches-₹12-billion-green-hydrogen-production-incentive-program",
+      "source_name": "Mercom India",
+      "source_domain": "mercomindia.com",
+      "source_type": "specialized_trade_publication",
+      "published": "2026-12-31T16:14:49+00:00",
+      "is_official": false,
+      "quality": 6
+    },
+    {
+      "title": "MNRE Launches INR 1,206 Crore SAHAS Green Hydrogen Incentive Scheme",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQNk5mRE1mbGx4dUd6akxhYVlreFIwWHdDVkNOeFFpc29RMVh4Y0hfcFBYSERBNllzUkdkN0pGWjdIUmI3VXo2MDZHRV9OeXJraXNHWnM5N0tSWG9EVllJalVBQlVzTGEwMkZaUHM4LTE2bTNhbW9PUVd0Y2dkcDFycFBYYzVDQURsY0p0SzhCQWdwRHlOOFhzTzlmYV9FWTB6OS1paUhtQWw",
+      "source_name": "Energetica India Magazine",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-31T10:28:41+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "MNRE Launches ₹12 Billion Green Hydrogen Production Incentive Program",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQOVVHT1BCMEcwVGVqX3RiQ1pHcXVuTTVJSURYSHhMQ3duazVJdk50RGtHQkFPeVRfSm0yU3o2TzZ3VFp4WVA1NkN5QWFmWEJwWGs0LWdEajFrYk1YWWJaVXlaWnhGZ1hLU3g0ekpoX2dLNXdLUEFqbGkyRTNOWXNxRThLOFBnMTBKQ20tRUotalpjMnB1V1BXZ3VwZDU2dzlScENCQm9RMzc",
+      "source_name": "Mercomindia.com",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-31T10:54:59+00:00",
+      "is_official": false,
+      "quality": 3
     }
   ],
-  "article_count": 3,
-  "source_count": 1,
+  "article_count": 6,
+  "source_count": 2,
   "primary_source": "FlipItMoney",
   "cluster_key": "WAAREEENER|NEW_PRODUCT|200-accelerate-green-launch-mnre-scheme",
   "is_international": false,
   "tags": [],
   "first_seen": "2026-12-17T18:42:28.599736+00:00",
-  "last_updated": "2026-12-18T13:20:25.114370+00:00",
+  "last_updated": "2026-12-31T15:06:56.273396+00:00",
   "event_history": [
     {
       "timestamp": "2026-12-17T18:42:28.599814+00:00",
@@ -104,6 +149,21 @@
       "timestamp": "2026-12-18T13:20:25.114365+00:00",
       "change": "categories added",
       "detail": "OTHER"
+    },
+    {
+      "timestamp": "2026-12-31T15:06:56.273368+00:00",
+      "change": "sources added",
+      "detail": "Energetica India Magazine, Mercom India, Mercomindia.com"
+    },
+    {
+      "timestamp": "2026-12-31T15:06:56.273378+00:00",
+      "change": "categories added",
+      "detail": "REGULATORY, GOVERNMENT_POLICY"
+    },
+    {
+      "timestamp": "2026-12-31T15:06:56.273383+00:00",
+      "change": "impact raised",
+      "detail": "WAAREEENER 0 -> 9"
     }
   ],
   "price_reaction": {}
