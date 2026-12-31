@@ -10,16 +10,14 @@
   "stocks": {
     "TMB": {
       "ticker": "TMB",
-      "relationship": "INDIRECT_STRONG",
-      "impact_score": 1,
+      "relationship": "INDIRECT",
+      "impact_score": 2,
       "impact_band": "NOISE",
       "direction": "UNCERTAIN",
-      "confidence": 0.35,
+      "confidence": 0.58,
       "business_impacts": [
         "PRICING",
-        "INPUT_COST",
-        "DEBT",
-        "BALANCE_SHEET"
+        "INPUT_COST"
       ],
       "time_horizon": "SHORT_TERM",
       "exposures": [
@@ -34,8 +32,8 @@
           "exposure_type": "INDUSTRY",
           "term": "deposit rates",
           "relationship": "SECTOR",
-          "weight": 2.0,
-          "detail": "in headline"
+          "weight": 1.5,
+          "detail": ""
         },
         {
           "exposure_type": "PRODUCT",
@@ -46,16 +44,16 @@
         }
       ],
       "score_reasons": [
-        "+3 Close, specific exposure to this company",
-        "-2 Single unverified source"
+        "+2 Indirect but real exposure"
       ],
       "direction_reasons": [
         "No clear directional signal in the available text"
       ],
       "confidence_reasons": [
-        "best source quality 3/10",
-        "indirect strong relationship",
-        "no quantified financial implication"
+        "best source quality 6/10",
+        "two independent sources",
+        "indirect relationship",
+        "financial implication is quantified"
       ],
       "watch_next": [
         "whether the price move persists",
@@ -63,21 +61,19 @@
         "inventory position",
         "hedging disclosure"
       ],
-      "why_it_matters": "This reaches the company through a close, specific exposure via its industry, regulation exposure to RBI, and deposit rates. The parts of the business most likely touched are pricing, input cost, debt. Classified as commodity.",
+      "why_it_matters": "This reaches the company indirectly via its industry, regulation exposure to RBI, and deposit rates. The parts of the business most likely touched are pricing, input cost. Classified as commodity.",
       "ai_analysis": null
     },
     "HDFCBANK": {
       "ticker": "HDFCBANK",
       "relationship": "INDIRECT",
-      "impact_score": 0,
+      "impact_score": 2,
       "impact_band": "NOISE",
       "direction": "UNCERTAIN",
-      "confidence": 0.3,
+      "confidence": 0.58,
       "business_impacts": [
         "PRICING",
-        "INPUT_COST",
-        "DEBT",
-        "BALANCE_SHEET"
+        "INPUT_COST"
       ],
       "time_horizon": "SHORT_TERM",
       "exposures": [
@@ -97,16 +93,16 @@
         }
       ],
       "score_reasons": [
-        "+2 Indirect but real exposure",
-        "-2 Single unverified source"
+        "+2 Indirect but real exposure"
       ],
       "direction_reasons": [
         "No clear directional signal in the available text"
       ],
       "confidence_reasons": [
-        "best source quality 3/10",
+        "best source quality 6/10",
+        "two independent sources",
         "indirect relationship",
-        "no quantified financial implication"
+        "financial implication is quantified"
       ],
       "watch_next": [
         "whether the price move persists",
@@ -114,7 +110,7 @@
         "inventory position",
         "hedging disclosure"
       ],
-      "why_it_matters": "This reaches the company indirectly via its product, regulation exposure to RBI, and deposits. The parts of the business most likely touched are pricing, input cost, debt. Classified as commodity.",
+      "why_it_matters": "This reaches the company indirectly via its product, regulation exposure to RBI, and deposits. The parts of the business most likely touched are pricing, input cost. Classified as commodity.",
       "ai_analysis": null
     }
   },
@@ -138,21 +134,56 @@
       "published": "2026-12-31T13:57:47+00:00",
       "is_official": false,
       "quality": 3
+    },
+    {
+      "title": "Banks pay 35 bps more on fresh deposits in November, lending rates rise 6 bps: RBI",
+      "url": "https://bfsi.economictimes.indiatimes.com/articles/banks-pay-35-bps-more-on-fresh-deposits-in-november-lending-rates-rise-6-bps-rbi/137204939",
+      "source_name": "ETBFSI",
+      "source_domain": "bfsi.economictimes.indiatimes.com",
+      "source_type": "specialized_trade_publication",
+      "published": "2026-12-31T15:35:54+00:00",
+      "is_official": false,
+      "quality": 6
+    },
+    {
+      "title": "Banks pay 35 bps more on fresh deposits in November, lending rates rise 6 bps: RBI",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQaHRRWmY1NUpfUGJGVVEtWmJIcGtJR3YyZUZ6NW56cmhZZm1ReTZ6eDhaZFJqR0JyZVVzd3RkZTM5UUxYYlJiWkpfbTlHdDVIb0dhY0V4ZGswUkZRTTZhSk1yeU1ua0VvZXJNWktzbkI1Nm9WeXlJMUhoNE8yZEVIS1oxOXZRQ2FfS3U4T1hVX2R2SHZMbHF4WklYSUF6V0p4bGZ6WHFhQzhGV1ZDQzFYNkVZN2IwQjhoTEFYUXFiT3loNDZCT2dRelREQzZnSXBlWnotOHRZMWzSAd4BQVVfeXFMTzhoRzV6T2lQRGFNYzhuQ1RtdWJvRkNIb1YwVmxWS3k3QjFZdW1maUR4ZW1pUGRSV2NybEg5WUpHWUdMWmJYYXQ2TVdicDEtTW1JUU1uWHNYeTJ6bzljTkpTdnFWVnFJT1VEc0ZUU01NSTJGSURCV1gzcmw5UnNuLXY4SnNqbFBvWUxZZUd6YU5hU3lCLUp4ckhOS1hGRTY2YS1laU0xNlFaNktFREFIUFRoZVBHbC1kdFMwRDE0YkhXN1k0R1NMdmVMMlA2OEZxa0dkN2E1S1lESjFXUkN3",
+      "source_name": "bfsi.economictimes.indiatimes.com",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-31T16:17:33+00:00",
+      "is_official": false,
+      "quality": 3
     }
   ],
-  "article_count": 2,
-  "source_count": 1,
+  "article_count": 4,
+  "source_count": 2,
   "primary_source": "The Economic Times",
   "cluster_key": "HDFCBANK+TMB|COMMODITY+DEBT|bank-bps-deposit-november-rate-rise",
   "is_international": false,
   "tags": [],
   "first_seen": "2026-12-31T14:54:27.270238+00:00",
-  "last_updated": "2026-12-31T14:54:27.270308+00:00",
+  "last_updated": "2026-12-31T20:47:23.866323+00:00",
   "event_history": [
     {
       "timestamp": "2026-12-31T14:54:27.270300+00:00",
       "change": "created",
       "detail": "2 source(s) from 1 domain(s)"
+    },
+    {
+      "timestamp": "2026-12-31T20:47:23.866294+00:00",
+      "change": "sources added",
+      "detail": "ETBFSI, bfsi.economictimes.indiatimes.com"
+    },
+    {
+      "timestamp": "2026-12-31T20:47:23.866312+00:00",
+      "change": "impact raised",
+      "detail": "TMB 1 -> 2"
+    },
+    {
+      "timestamp": "2026-12-31T20:47:23.866317+00:00",
+      "change": "impact raised",
+      "detail": "HDFCBANK 0 -> 2"
     }
   ],
   "price_reaction": {}

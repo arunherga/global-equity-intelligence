@@ -6,24 +6,23 @@
   "event_types": [
     "TARIFF",
     "REGULATORY",
-    "EXPORT_ORDER"
+    "EXPORT_ORDER",
+    "COMMODITY"
   ],
   "stocks": {
     "WAAREEENER": {
       "ticker": "WAAREEENER",
-      "relationship": "INDIRECT",
-      "impact_score": 14,
-      "impact_band": "CRITICAL",
-      "direction": "UNCERTAIN",
-      "confidence": 0.61,
+      "relationship": "INDIRECT_STRONG",
+      "impact_score": 9,
+      "impact_band": "HIGH",
+      "direction": "NEGATIVE",
+      "confidence": 0.46,
       "business_impacts": [
         "EXPORTS",
         "PRICING",
-        "REGULATION",
-        "REVENUE",
         "INPUT_COST"
       ],
-      "time_horizon": "MEDIUM_TERM",
+      "time_horizon": "SHORT_TERM",
       "exposures": [
         {
           "exposure_type": "COMMODITY",
@@ -34,19 +33,19 @@
         }
       ],
       "score_reasons": [
-        "+2 Indirect but real exposure",
-        "+2 Order activity at a related company",
-        "+4 Regulatory or legal action",
+        "+3 Close, specific exposure to this company",
         "+4 Material international trade or tariff policy",
-        "+2 International market development"
+        "+3 Price shock in a commodity this company is exposed to",
+        "+1 The commodity (copper) is the subject of the headline",
+        "-2 Single unverified source"
       ],
       "direction_reasons": [
+        "copper is an input cost and is moving up",
         "TARIFF cuts both ways — growth against capital, cost or execution risk"
       ],
       "confidence_reasons": [
-        "best source quality 7/10",
-        "two independent sources",
-        "indirect relationship",
+        "best source quality 3/10",
+        "indirect strong relationship",
         "financial implication is quantified"
       ],
       "watch_next": [
@@ -55,25 +54,24 @@
         "competitor exposure to the same duty",
         "pass-through to customers"
       ],
-      "why_it_matters": "This reaches the company indirectly via its commodity exposure to copper. The parts of the business most likely touched are exports, pricing, regulation. Classified as tariff.",
+      "why_it_matters": "This reaches the company through a close, specific exposure via its commodity exposure to copper. The parts of the business most likely touched are exports, pricing, input cost. Classified as tariff.",
       "ai_analysis": {
         "provider": "gemini",
         "model": "gemini-3.5-flash",
-        "revenue_effect": "Unclear. Higher input costs may prompt Waaree to raise solar module selling prices, which could increase nominal revenue per watt. However, if elevated module and balance-of-system costs defer solar project construction, overall sales volumes could suffer.",
-        "margin_effect": "Potential margin pressure. Copper is used in module conductive ribbons, busbars, and internal wiring. A sharp rise in global copper prices will increase direct component costs, squeezing gross margins if contract prices cannot be adjusted quickly.",
-        "cost_effect": "Increase in raw material and component costs. Procurement expenses for copper ribbons, interconnects, and related electrical inputs will rise in tandem with soaring global refined copper prices.",
-        "competitive_effect": "Neutral to slightly negative relative to peers. All solar PV manufacturers face similar copper inflation, but competitors with longer-term copper supply hedges or lower copper intensity per watt will hold a temporary cost edge.",
-        "regulatory_effect": "No direct regulatory or compliance obligation on Waaree from the US tariff on refined copper. However, it signals a broader US protectionist tariff environment that could create indirect trade friction for solar exports.",
-        "short_term": "Immediate increase in spot procurement costs for copper ribbons and wiring following the surge in global MCX/LME copper prices.",
-        "medium_long_term": "By 2027, sustained copper tariffs and elevated metal prices may force Waaree to hedge commodity risks more aggressively, renegotiate supply contracts, or invest in low-copper metallization and ribbon technologies.",
-        "second_order_effects": "Rising copper costs expand overall balance-of-system (BOS) and grid connection expenses for solar developers, potentially slowing utility-scale project execution and delaying module off-take.",
-        "key_uncertainty": "The degree to which Waaree can pass through higher raw material costs to module buyers under existing and future supply contracts.",
+        "revenue_effect": "Unclear. While higher input costs could be passed on via higher module selling prices (boosting top-line revenue nominally), elevated overall solar project costs could delay utility-scale project execution and suppress order volume demand.",
+        "margin_effect": "Negative. Copper is a critical input in solar module manufacturing used for busbars, ribbons, junction boxes, and wiring. A surge in refined copper prices increases Bill of Materials (BOM) costs, which will compress gross margins if supply contracts lack dynamic pass-through provisions.",
+        "cost_effect": "Direct increase in raw material and procurement costs for copper ribbons, internal interconnections, cabling, and transformers used across solar module assembly and solar EPC projects.",
+        "competitive_effect": "Slightly negative unless Waaree has superior raw material hedging or long-term fixed-price procurement contracts compared to domestic and international peers. Manufacturers with lower-cost alternative metal integration may gain a temporary relative advantage.",
+        "regulatory_effect": "No direct compliance impact on Waaree from US copper import tariffs, though broader global tariff environment changes highlight risks for solar supply chain trade policies.",
+        "short_term": "Immediate input price pressure following global copper market rallies. Waaree may experience margin friction on fixed-price module delivery contracts signed prior to the price jump.",
+        "medium_long_term": "Sustained high copper prices through 2027-2028 could force module design shifts toward copper-clad aluminum or thinner ribbons, and prompt renegotiation of supply agreements to include raw material indexation.",
+        "second_order_effects": "Accelerated R&D into alternative conductive materials in photovoltaic cell design, increased hedging activity for non-ferrous metals, and potential cost overruns for balance-of-plant solar EPC projects.",
+        "key_uncertainty": "The degree to which Waaree can pass on elevated copper costs to end customers through price escalation clauses without dampening demand for its solar modules.",
         "monitor_next": [
-          "LME and MCX refined copper price trajectories over the next 3 to 6 months.",
-          "Waaree Energies' raw material cost line items and gross margin commentary in upcoming earnings reports.",
-          "Prevalence of price-adjustment clauses in Waaree's long-term export and domestic sales agreements.",
-          "Industry shifts toward low-copper or alternative metallization technologies in solar cell and module production.",
-          "Further US trade actions or tariffs affecting imported solar hardware and components."
+          "LME and MCX copper spot and futures price trends",
+          "Waaree Energies' gross margin performance in subsequent quarterly results",
+          "Prevalence of raw material price escalation clauses in recent module sales contracts",
+          "Industry shifts toward aluminum substitution in solar ribbon and cabling applications"
         ]
       }
     }
@@ -238,16 +236,66 @@
       "published": "2026-12-31T08:11:57+00:00",
       "is_official": false,
       "quality": 3
+    },
+    {
+      "title": "Copper Prices Jump as US Sets 15% Tariff on Refined Copper - News and Statistics",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNNk5POUpJaTB5LUgxX1lyZHQwTGZoaEdkdUJaQ1JzZ3JjWnZfdXpoSlFoVC1kWHJER0pJdTlmS1FfbUpJTVpRb1E3TDhvUDZtakRyYmlMallIVU92SU1yTkgzSGNGUk1QX1dERGV6TTBGRWlWY0FBN2kwVnVET3VrWENja0ZhQmNYdjVSNk5wd0dpVHVZZ2xUZnlSQ0JDUQ",
+      "source_name": "IndexBox",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-31T07:02:23+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "Copper price soars in New York as Trump imposes tariff on refined metal",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNSjA2Q1QwaGtRVS1Gb21OVnRKOEJvVkJvYldCX0tGdVVZbFMwd2RiSGZtV1VHRHI3VVAxaDdQa092SVNHd3FLVGJQQjlhRE40UEZZZWZyelFvUmdvMGZJSml0b3F4RW1vYS1HazNOUmgtUW5UQjZXczc0NGdUaHdYcGNUMkprY0VuaDAySmVQMWwzNTBvMXR4eWNHM0M2SXc",
+      "source_name": "Mining.com",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-31T15:42:29+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "Hindustan Copper Shares Jump 10% as Trump Announces 15% Tariff on Refined Copper Imports From January 2027",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPT2JhNjFsck9MSnJtNVZHXzltSnRRUEkwRWhJbDRWV1hvWWd2TGY1OG1RdEJhU0VrdzdNMFZHS2J3UnZJUXNsM1pHa0x6MlRtOURVa3hhUDVVQ1NCZjdrTV9zOE9uY0MzRkZnSVVjelAwYndJNUJXYnpHWWsyS3E1UEt4Wk43ZFdvQUtBVnhWVU5BMHJCNElHOUowQ2J3RVBsbGVhOXVDR2JibEkzVl9mSGczTlRNT1VWUHZfOEFpSUxfY0doWVZRbkFiNjBQSlBTS2N6cDJ5bGllbFJYZkFTeVc0bm50WWhPcUgxdEV6UQ",
+      "source_name": "Kotak Neo",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-31T05:15:15+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "US tariff policy strikes like a thunderbolt, copper prices surge violently [Wenhua Observation]",
+      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNZnUtUW0zWVpDLWxBbEJDcjE5UkNHM19zYmVySHM1c3hxTzJqUGJKMWJuYnRwVjVHOTFXejg3dzRVenVOa2JOSzZjOHh4dUhYS2hua1dLRG9OUDg5cmJvNjZZWW82dnBVWjMzeGZnd3lrVzlySW5pSEtjQnhVeTJnRjBQRDJURWRhVkd4ZEM2X2x2YVN1YWFqRjZ1TzNpckV3VVZJczJfRXZveEJVREtsZFVPZlJmSTNiMERKTVRMd3VfMEdlV1owQUdHVlF3QTQ3aGRiOHp0UkU4Z1RXc0l1a2xUOUlrTTVBQXRpNFJ1aW4tTU1nQ3hWXzhFOA",
+      "source_name": "Shanghai Metals Market",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-31T11:12:00+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "US to impose 15% tariff on refined copper imports from 2027, raise it to 30% in 2028: What it means for I",
+      "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxObU1Kenk3TU54bUxVQzcyTXdUVG9JeTdkaEcyUnpjV0tKdmdLZkFUbFVjRDBOX0xRN0JMQzlSZzlNVmkySzBwd1hQa09qWEJFamYyc2FqXzJCaVVTYU8tUHpWeVRqcWJzV2pZeUk0SkVJeklubDJDNXIySzc4YVBfdVV2OEVSR2h3dUNUQUY3aDRWODQtYlQxWkp5Y2cxSWYtU2h0cDJGeWFGeWp6OVBKalhvNzFJQkVBQ2QwSFpZOG1PQVJNRmJXTzhqSGFoUmVwNUlZLVVsbTlGa3RFV2pqN3ZwTTVmVDZobUZfQ0RwNi0tUklJN1NnZkZicUdjVTRDY2hKeEhDRmVhX2F2OUNRcmxpeVNDcDczbVpvOUNucFVld09OVGfSAasCQVVfeXFMUDNHM2l1UDZJcVlqc2M5TnRtMVFpaE5pM1JFT2E3S3ZVbVBUOGp1aFVuTG5LMFI3UktxbmNMVjlRTmFkMVZvT2gtTElFcjM5TVlrTnN0Qm9EZllycDJ6MlVpdDFzcjh5b0ZWS1pTU3FObHZFYnR4cTh2WjQyOTh6OWloU3hLdktLTVM2YllMY082c0FWaVdDbmVhUmc2V0VKOHpJYW5KdlhaR1paZDFyM3owdjRKZzA3YjNfckw5V1lJRmZ1anR1cmNtcmNSTGV2OE41ZG4wR0tnekQtTjZyZEI4aUVOZXpMdVVWM0NFb3RLSTFkZ3owRGZud3hlU0RKcUh6SEEzWms4Q0xXeW14c0dDcVVRb2NhSV9DNHg5bm1uXzZCallIOTFuRkk",
+      "source_name": "The Times of India",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-31T17:48:00+00:00",
+      "is_official": false,
+      "quality": 3
     }
   ],
-  "article_count": 16,
+  "article_count": 21,
   "source_count": 2,
   "primary_source": "The Hindu BusinessLine Markets",
   "cluster_key": "WAAREEENER|REGULATORY+TARIFF|15%-copper-imposes-refined-tariff-trump",
   "is_international": true,
   "tags": [],
   "first_seen": "2026-12-31T14:49:26.618805+00:00",
-  "last_updated": "2026-12-31T14:55:31.802097+00:00",
+  "last_updated": "2026-12-31T20:47:32.195498+00:00",
   "event_history": [
     {
       "timestamp": "2026-12-31T14:49:26.618915+00:00",
@@ -258,6 +306,21 @@
       "timestamp": "2026-12-31T14:55:31.802077+00:00",
       "change": "ai analysis",
       "detail": "WAAREEENER via gemini"
+    },
+    {
+      "timestamp": "2026-12-31T20:47:32.195470+00:00",
+      "change": "sources added",
+      "detail": "IndexBox, Kotak Neo, Mining.com, Shanghai Metals Market"
+    },
+    {
+      "timestamp": "2026-12-31T20:47:32.195486+00:00",
+      "change": "categories added",
+      "detail": "COMMODITY"
+    },
+    {
+      "timestamp": "2026-12-31T20:47:32.195494+00:00",
+      "change": "direction changed",
+      "detail": "WAAREEENER UNCERTAIN -> NEGATIVE"
     }
   ],
   "price_reaction": {}

@@ -9,43 +9,44 @@
   "stocks": {
     "TMB": {
       "ticker": "TMB",
-      "relationship": "SECTOR",
-      "impact_score": 0,
+      "relationship": "INDIRECT_STRONG",
+      "impact_score": 1,
       "impact_band": "NOISE",
-      "direction": "NEUTRAL",
-      "confidence": 0.41,
+      "direction": "POSITIVE",
+      "confidence": 0.35,
       "business_impacts": [
-        "REPUTATION"
+        "REPUTATION",
+        "COMPETITION"
       ],
-      "time_horizon": "SHORT_TERM",
+      "time_horizon": "IMMEDIATE",
       "exposures": [
         {
-          "exposure_type": "PRODUCT",
-          "term": "digital banking",
-          "relationship": "SECTOR",
-          "weight": 1.2,
-          "detail": ""
+          "exposure_type": "COMPETITOR",
+          "term": "DCB Bank",
+          "relationship": "INDIRECT",
+          "weight": 2.5,
+          "detail": "in headline"
         }
       ],
       "score_reasons": [
-        "+1 Industry-level relevance",
-        "-3 Passing mention without a quantified development",
-        "-1 Single source, unconfirmed"
+        "+3 Close, specific exposure to this company",
+        "-2 Single unverified source"
       ],
       "direction_reasons": [
-        "No company-specific directional signal"
+        "a competitor (DCB Bank) is under pressure"
       ],
       "confidence_reasons": [
-        "best source quality 7/10",
-        "sector relationship",
+        "best source quality 3/10",
+        "indirect strong relationship",
         "no quantified financial implication"
       ],
       "watch_next": [
         "data affected",
         "regulatory notification",
-        "service restoration"
+        "service restoration",
+        "DCB Bank's follow-up announcements"
       ],
-      "why_it_matters": "This is industry-level news rather than company news via its product exposure to digital banking. The parts of the business most likely touched are reputation. Classified as cybersecurity.",
+      "why_it_matters": "This reaches the company through a close, specific exposure via its competitor exposure to DCB Bank. The parts of the business most likely touched are reputation, competition. Classified as cybersecurity.",
       "ai_analysis": null
     },
     "HDFCBANK": {
@@ -100,21 +101,51 @@
       "published": "2026-12-29T03:00:47+00:00",
       "is_official": false,
       "quality": 7
+    },
+    {
+      "title": "DCB Bank detects cyber security incident, says no financial impact on customer accounts",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNUmQ2WDA2Z282ZEhpeUpDVEEwY0tIRnhfdU9PaWJZYXBaY0JGREdmUk0xQVJ2bUFMYVZtZFVuVDlXcHNDalctaFhLb2d1OWJGU2NjdmdsTjh4dTdWNmxCeTJHV0RkTDNCVXk0dV9jcEpRUlVfN1VqM1l1eW5HVk1OX29NbUtlVTVVRXpsSTdHTFR1OTFDOWZkVFF2dTBYXzVrcGZkQTI2UHozOUg2NnlFZHZTcHU5OF93MGlVYUNMUEhhMWtwa0xYUW04aDJnc3lPT2IweXktdVhqSWpqYV9ucmNfekprN3ZHeE1WdNIB8gFBVV95cUxQdzdpVm5LTTdzRzAyRUJGQlRwSXNGZHh5c25FVW5qSExINlh5d2o2VXVlS1BsV0I5ekhVWDBodFUtVDVOVThLYURTLVNlcWU3TEgyZENiaWNFaGFDTUpDbmxlRXJLNlF6U2hYMzl3WXdJUnFkTnhhcjBvT0NLR2tOTzZ0QjdjQkgyMGdFZURlQVBoUnBJdXpYUllXVWxMM0xqWDhnWG93Wkw5WGpSX0gwYTJMT1lrYUxScTMycWl5WC1MYXBCODZnbXFFQUkxb0xiN1REZ2tqTTVFYk5nckZWQ2otMDdNWEJWel9TTnhlU1R6Zw",
+      "source_name": "The Economic Times",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-31T15:12:28+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "DCB Bank detects cyber security incident, says no impact on customer accounts or banking services",
+      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQQWZVdGJDVWM5UVBFeS1fc0tXbUJ4by1ZOWlWM3NjZGRyUVZQRVhuQTBhQlIxZ0hqRndBUDhWajhIeWZVRjg3dXRnQ1dlZHg0a1UydHI1TjZHeWxJZ0wtY0o4N2cyaEJaWml6V3hfQk5McmFpZ1lxbWk5eUFwWldvMzAyQ1RxUW83ZmVnS0ZDeGR0d2RHaVB4ZGE3eDB4MFNtNkRXeDNqcm02VTluSlp6blhrTWhrQUdCOVlfVHJvUmpDZnFMc3cxUjN3cC14NGRMRktZMG9NbXhqUlhjTWJ1YkgzOW83bkVleXQzWV9B0gHzAUFVX3lxTE9Hdi1oQTZvMmlKM25pVkFpNzNMcjl1OWF5MU94clVHTldvX0RTZmYzaHQ0dmktNm5nd2JHYWRXOWRvNW1rY2lnelVjdlRmMTRWZUFyMkJEazhNMG9uUHRseHBWRkQ1aU5VRmNpOVpBSzZ4bkh3SjRZMnJOLWp5VG9qNHF1NlFLbnpuQ1psM184eUhxYnhnOG5fb2UzMmxxdm9Wb3RrY01aR1lpWEpLM0I3WEtkc0ZVdGVERHhCNU5WV05JV056ZncwcGRFSmZsbkF6NkFwbGF5Y2c5WlNsaVRjR3pOcDUzUWhxT3JiRkJhMHVIOA",
+      "source_name": "bfsi.economictimes.indiatimes.com",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-31T16:17:33+00:00",
+      "is_official": false,
+      "quality": 3
     }
   ],
-  "article_count": 1,
-  "source_count": 1,
+  "article_count": 3,
+  "source_count": 2,
   "primary_source": "Livemint Companies",
   "cluster_key": "HDFCBANK+TMB|CYBERSECURITY|bandhan-bank-cyber-detected-incident-security",
   "is_international": false,
   "tags": [],
   "first_seen": "2026-12-29T15:19:11.469702+00:00",
-  "last_updated": "2026-12-29T15:19:11.469787+00:00",
+  "last_updated": "2026-12-31T20:47:57.590622+00:00",
   "event_history": [
     {
       "timestamp": "2026-12-29T15:19:11.469777+00:00",
       "change": "created",
       "detail": "1 source(s) from 1 domain(s)"
+    },
+    {
+      "timestamp": "2026-12-31T20:47:57.590600+00:00",
+      "change": "sources added",
+      "detail": "The Economic Times, bfsi.economictimes.indiatimes.com"
+    },
+    {
+      "timestamp": "2026-12-31T20:47:57.590617+00:00",
+      "change": "impact raised",
+      "detail": "TMB 0 -> 1"
     }
   ],
   "price_reaction": {}

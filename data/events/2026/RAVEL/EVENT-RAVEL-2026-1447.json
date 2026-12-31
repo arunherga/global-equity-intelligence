@@ -9,31 +9,14 @@
   "stocks": {
     "RAVEL": {
       "ticker": "RAVEL",
-      "relationship": "INDIRECT_STRONG",
-      "impact_score": 1,
+      "relationship": "SECTOR",
+      "impact_score": 0,
       "impact_band": "NOISE",
-      "direction": "UNCERTAIN",
-      "confidence": 0.35,
-      "business_impacts": [
-        "COMPETITION",
-        "INPUT_COST"
-      ],
+      "direction": "NEUTRAL",
+      "confidence": 0.28,
+      "business_impacts": [],
       "time_horizon": "UNKNOWN",
       "exposures": [
-        {
-          "exposure_type": "COMMODITY",
-          "term": "fragrance",
-          "relationship": "INDIRECT",
-          "weight": 3.0,
-          "detail": "input commodity; in headline"
-        },
-        {
-          "exposure_type": "COMPETITOR",
-          "term": "Nykaa",
-          "relationship": "INDIRECT",
-          "weight": 2.5,
-          "detail": "in headline"
-        },
         {
           "exposure_type": "PRODUCT",
           "term": "beauty products",
@@ -43,22 +26,23 @@
         }
       ],
       "score_reasons": [
-        "+3 Close, specific exposure to this company",
+        "+1 Industry-level relevance",
+        "+2 International market development",
+        "-3 Passing mention without a quantified development",
         "-2 Single unverified source"
       ],
       "direction_reasons": [
-        "No clear directional signal in the available text"
+        "No company-specific directional signal"
       ],
       "confidence_reasons": [
         "best source quality 3/10",
-        "indirect strong relationship",
+        "sector relationship",
         "no quantified financial implication"
       ],
       "watch_next": [
-        "fragrance over the next few weeks",
-        "Nykaa's follow-up announcements"
+        "confirmation from an official or company source"
       ],
-      "why_it_matters": "This reaches the company through a close, specific exposure via its commodity, competitor exposure to fragrance, and Nykaa. The parts of the business most likely touched are competition, input cost. Classified as other.",
+      "why_it_matters": "This is industry-level news rather than company news via its product exposure to beauty products. Classified as other.",
       "ai_analysis": null
     }
   },
@@ -82,16 +66,26 @@
       "published": "2026-12-26T05:06:50+00:00",
       "is_official": false,
       "quality": 3
+    },
+    {
+      "title": "The Receipts Are In: The Beauty Products Shoppers Actually Bought in 2026",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNNHRnVlFEaEhNLUhTOTFrdlNVRHg2VExqcTI1Mk9zN09oNHlRYjhSUkxQWWZxV0hBTmFXS3RIMFpiY2tUbVRQdEtUeW5wMzRuQTE3a1BYWTBtWjIyOHJXSUxmRWxHV2gtdktlbjdxalI5UFhzMVVzQnV1SDU5LV9vWUFQWmhCLThqRWNqY24xYUhoUE9iOGh5dkY1bmJyTWdjRkFZdmI1MDFTblFkMDJfVXJuRjBPZGhKRzNoaEtHaw",
+      "source_name": "EUPHORIA. Magazine",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-31T17:00:52+00:00",
+      "is_official": false,
+      "quality": 3
     }
   ],
-  "article_count": 2,
+  "article_count": 3,
   "source_count": 1,
   "primary_source": "LinkedIn",
   "cluster_key": "RAVEL|OTHER|400-beauty-every-nykaa-products-sold",
-  "is_international": false,
+  "is_international": true,
   "tags": [],
   "first_seen": "2026-12-24T14:11:09.242572+00:00",
-  "last_updated": "2026-12-26T14:27:00.680350+00:00",
+  "last_updated": "2026-12-31T20:48:06.471555+00:00",
   "event_history": [
     {
       "timestamp": "2026-12-24T14:11:09.242657+00:00",
@@ -102,6 +96,16 @@
       "timestamp": "2026-12-26T14:27:00.680330+00:00",
       "change": "sources added",
       "detail": "Indian Retailer"
+    },
+    {
+      "timestamp": "2026-12-31T20:48:06.471534+00:00",
+      "change": "sources added",
+      "detail": "EUPHORIA. Magazine"
+    },
+    {
+      "timestamp": "2026-12-31T20:48:06.471551+00:00",
+      "change": "direction changed",
+      "detail": "RAVEL UNCERTAIN -> NEUTRAL"
     }
   ],
   "price_reaction": {}

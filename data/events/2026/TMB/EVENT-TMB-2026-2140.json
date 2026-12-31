@@ -9,52 +9,38 @@
   "stocks": {
     "TMB": {
       "ticker": "TMB",
-      "relationship": "INDIRECT",
-      "impact_score": 2,
+      "relationship": "SECTOR",
+      "impact_score": 0,
       "impact_band": "NOISE",
-      "direction": "UNCERTAIN",
-      "confidence": 0.58,
+      "direction": "NEUTRAL",
+      "confidence": 0.39,
       "business_impacts": [],
       "time_horizon": "UNKNOWN",
       "exposures": [
         {
-          "exposure_type": "REGULATION",
-          "term": "RBI",
-          "relationship": "INDIRECT",
-          "weight": 1.8,
-          "detail": ""
-        },
-        {
           "exposure_type": "INDUSTRY",
           "term": "credit growth",
           "relationship": "SECTOR",
-          "weight": 1.5,
-          "detail": ""
-        },
-        {
-          "exposure_type": "PRODUCT",
-          "term": "deposits",
-          "relationship": "SECTOR",
-          "weight": 0.9,
+          "weight": 2.0,
           "detail": "in headline"
         }
       ],
       "score_reasons": [
-        "+2 Indirect but real exposure"
+        "+1 Industry-level relevance",
+        "-2 Single unverified source"
       ],
       "direction_reasons": [
-        "No clear directional signal in the available text"
+        "No company-specific directional signal"
       ],
       "confidence_reasons": [
-        "best source quality 6/10",
-        "two independent sources",
-        "indirect relationship",
+        "best source quality 3/10",
+        "sector relationship",
         "financial implication is quantified"
       ],
       "watch_next": [
         "confirmation from an official or company source"
       ],
-      "why_it_matters": "This reaches the company indirectly via its industry, regulation exposure to RBI, and credit growth. Classified as other.",
+      "why_it_matters": "This is industry-level news rather than company news via its industry exposure to credit growth. Classified as other.",
       "ai_analysis": null
     },
     "HDFCBANK": {
@@ -208,16 +194,26 @@
       "published": "2026-12-31T11:38:13+00:00",
       "is_official": false,
       "quality": 3
+    },
+    {
+      "title": "Non-food bank credit growth tops 20% mark for the first time in FY27 in November",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNZHJfY0p1dGFoem4zaU05ZXJnMTV1VGF6LV9ZYlB2TXRvUFZNVUZVclBRVF8zTWRlMW1CQ1lmdTRMcnY3YzVVaUhrZGR1LWZZMFUzS3Y0aVV3UW1KSFVPb2ZONFRQN2NxRHd3NUJCZUNXM0tEOG1SS0hEekJuRFJZNGpTYjBnenlBdzVzQUhpTjdIUVdpNThGT3lQdUNrbk9Uazg4NTVFbkNTX1VZdllfQU1seDZ1OVpUWHN4LWlnOWs4Q0tiTmdyeHY5NGxQdVF3RGsxQVRQb05QVTBYUG1BVmZUdURtX0RyVVHSAfABQVVfeXFMTzNQa2ozcjhKRzV3Sm9TS19fZDF1LUhaQTBPQTA3R3AwUTk2U190R291MFlrTHRTTkw5ZGVQX1Fadk82a1N0WlBkRXNiLWxxZ1dlNUJEUEdjSXNxLTFMSGZteDNLMXBqWTV0WlhGQnhmUTliUVJLMnQ5b1VKLThwTmFRbU9wdTJqdXROUWQtM1IxbUZPc3BXR1pFandBZ053N21SdHpDVTM2VHZuZW0tRGlnb0xkREllcHppSXNWN2k2VjZXRllpdFRrUGo5VHlNSUc0Q1dfZWxhR0ZhQVlJLUpKQzlMOFRqc2Nmc2JUWnhh",
+      "source_name": "BusinessLine",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-31T14:54:48+00:00",
+      "is_official": false,
+      "quality": 3
     }
   ],
-  "article_count": 10,
+  "article_count": 11,
   "source_count": 2,
   "primary_source": "FlipItMoney",
   "cluster_key": "TMB|OTHER|20%-bank-credit-first-rise-tops",
   "is_international": false,
   "tags": [],
   "first_seen": "2026-12-11T23:53:45.349136+00:00",
-  "last_updated": "2026-12-31T15:06:54.932868+00:00",
+  "last_updated": "2026-12-31T20:47:54.666857+00:00",
   "event_history": [
     {
       "timestamp": "2026-12-11T23:53:45.349205+00:00",
@@ -263,6 +259,16 @@
       "timestamp": "2026-12-31T15:06:54.932864+00:00",
       "change": "impact raised",
       "detail": "HDFCBANK 0 -> 2"
+    },
+    {
+      "timestamp": "2026-12-31T20:47:54.666834+00:00",
+      "change": "sources added",
+      "detail": "BusinessLine"
+    },
+    {
+      "timestamp": "2026-12-31T20:47:54.666852+00:00",
+      "change": "direction changed",
+      "detail": "TMB UNCERTAIN -> NEUTRAL"
     }
   ],
   "price_reaction": {}

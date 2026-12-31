@@ -9,21 +9,14 @@
   "stocks": {
     "TMB": {
       "ticker": "TMB",
-      "relationship": "INDIRECT",
-      "impact_score": 2,
+      "relationship": "SECTOR",
+      "impact_score": 0,
       "impact_band": "NOISE",
-      "direction": "UNCERTAIN",
-      "confidence": 0.41,
+      "direction": "NEUTRAL",
+      "confidence": 0.28,
       "business_impacts": [],
       "time_horizon": "UNKNOWN",
       "exposures": [
-        {
-          "exposure_type": "REGULATION",
-          "term": "RBI",
-          "relationship": "INDIRECT",
-          "weight": 2.3,
-          "detail": "in headline"
-        },
         {
           "exposure_type": "PRODUCT",
           "term": "gold loans",
@@ -33,22 +26,22 @@
         }
       ],
       "score_reasons": [
-        "+2 Indirect but real exposure",
-        "+2 International market development",
+        "+1 Industry-level relevance",
+        "-3 Passing mention without a quantified development",
         "-2 Single unverified source"
       ],
       "direction_reasons": [
-        "No clear directional signal in the available text"
+        "No company-specific directional signal"
       ],
       "confidence_reasons": [
         "best source quality 3/10",
-        "indirect relationship",
-        "financial implication is quantified"
+        "sector relationship",
+        "no quantified financial implication"
       ],
       "watch_next": [
         "confirmation from an official or company source"
       ],
-      "why_it_matters": "This reaches the company indirectly via its product, regulation exposure to RBI, and gold loans. Classified as other.",
+      "why_it_matters": "This is industry-level news rather than company news via its product exposure to gold loans. Classified as other.",
       "ai_analysis": null
     },
     "HDFCBANK": {
@@ -100,21 +93,41 @@
       "published": "2026-12-31T09:40:38+00:00",
       "is_official": false,
       "quality": 3
+    },
+    {
+      "title": "Stress building up in NBFCs' gold loan book",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQWVQ5azlPVTJuSVlIbEtCSkFaZ3djSFZYZEdDT2FQeUpJT1FFb2NLbkRmeWZpVnM2Y2VjSGdFM3VveWdFLWJnVzN2R1VONUVRUFJSVjJQVzROMFFmZlBnVU8xVDM5WTMxTk1GTFVfcTIxZlNYODhIbGxiNmNPYkExUnRnOFNEX2xkaDM0N19nYi1aS296RHk3NmZHN21DQ01HWkNKLTBKdDhtakVuY2w4Y1VYRG9fMmVkcnlsN195bXhBak01U2fSAcgBQVVfeXFMT1NIVFJGRXJwTGxOenhlQ3NuVGNjX3ZuX0xRbjZ2WlRlczJaVEl4ckR4YzJDWkVPVWNWTm4zSmJFWndsSFpvOTJZLVZtOExoSnJERmN2ck1WSzVlZ3dtdTQ2MVRBSmVjNlg4NW1MTG4wR2t6LXJ1Qk5xd1cyQmU5bzVVRmNJSmZUVHNvRUlNQV9jWmZWaWVzQzY1QWVIcUplbVJZWWY0UGRNMmRFY3g5cWVYTG1FZTNCaVdvMEJoa3dEdW1KdkJKVjE",
+      "source_name": "Rediff.com",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-31T07:47:18+00:00",
+      "is_official": false,
+      "quality": 3
     }
   ],
-  "article_count": 1,
+  "article_count": 2,
   "source_count": 1,
   "primary_source": "Moneylife",
   "cluster_key": "HDFCBANK+TMB|OTHER|51.3%-borrow-gold-indians-loan-rise",
   "is_international": true,
   "tags": [],
   "first_seen": "2026-12-31T14:53:21.459518+00:00",
-  "last_updated": "2026-12-31T14:53:21.459578+00:00",
+  "last_updated": "2026-12-31T20:47:35.988322+00:00",
   "event_history": [
     {
       "timestamp": "2026-12-31T14:53:21.459571+00:00",
       "change": "created",
       "detail": "1 source(s) from 1 domain(s)"
+    },
+    {
+      "timestamp": "2026-12-31T20:47:35.988301+00:00",
+      "change": "sources added",
+      "detail": "Rediff.com"
+    },
+    {
+      "timestamp": "2026-12-31T20:47:35.988318+00:00",
+      "change": "direction changed",
+      "detail": "TMB UNCERTAIN -> NEUTRAL"
     }
   ],
   "price_reaction": {}

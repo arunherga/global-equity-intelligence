@@ -10,10 +10,10 @@
     "MSTCLTD": {
       "ticker": "MSTCLTD",
       "relationship": "INDIRECT",
-      "impact_score": 0,
+      "impact_score": 2,
       "impact_band": "NOISE",
       "direction": "UNCERTAIN",
-      "confidence": 0.3,
+      "confidence": 0.5,
       "business_impacts": [
         "CUSTOMERS"
       ],
@@ -35,14 +35,14 @@
         }
       ],
       "score_reasons": [
-        "+2 Indirect but real exposure",
-        "-2 Single unverified source"
+        "+2 Indirect but real exposure"
       ],
       "direction_reasons": [
         "No clear directional signal in the available text"
       ],
       "confidence_reasons": [
-        "best source quality 3/10",
+        "best source quality 7/10",
+        "two independent sources",
         "indirect relationship",
         "no quantified financial implication"
       ],
@@ -55,13 +55,20 @@
     "COALINDIA": {
       "ticker": "COALINDIA",
       "relationship": "DIRECT",
-      "impact_score": 5,
+      "impact_score": 7,
       "impact_band": "RELEVANT",
       "direction": "UNCERTAIN",
-      "confidence": 0.4,
+      "confidence": 0.6,
       "business_impacts": [],
       "time_horizon": "UNKNOWN",
       "exposures": [
+        {
+          "exposure_type": "SUBSIDIARY",
+          "term": "Mahanadi Coalfields",
+          "relationship": "DIRECT",
+          "weight": 3.5,
+          "detail": "subsidiary; in headline"
+        },
         {
           "exposure_type": "GEOGRAPHY",
           "term": "India",
@@ -72,14 +79,14 @@
       ],
       "score_reasons": [
         "+5 Direct company event",
-        "+2 Company appears in the headline",
-        "-2 Single unverified source"
+        "+2 Company appears in the headline"
       ],
       "direction_reasons": [
         "No clear directional signal in the available text"
       ],
       "confidence_reasons": [
-        "best source quality 3/10",
+        "best source quality 7/10",
+        "two independent sources",
         "direct relationship",
         "no quantified financial implication"
       ],
@@ -100,21 +107,56 @@
       "published": "2026-12-29T13:12:00+00:00",
       "is_official": false,
       "quality": 3
+    },
+    {
+      "title": "Who is Anand? Meet Mahanadi Coalfields’ new Director (Technical), former Coal India executive",
+      "url": "https://www.livemint.com/companies/news/who-is-anand-meet-mahanadi-coalfields-new-director-technical-former-coal-india-executive-11798740654193.html",
+      "source_name": "Livemint Companies",
+      "source_domain": "livemint.com",
+      "source_type": "established_newspaper",
+      "published": "2026-12-31T18:24:44+00:00",
+      "is_official": false,
+      "quality": 7
+    },
+    {
+      "title": "Who is Anand? Meet Mahanadi Coalfields’ new Director (Technical), former Coal India executive",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNeDBFNFU5RENiQjFLZUdJNGZEdzFJZmZFQ1FBclMxM0lxcHA5RTBQSG53QkN5UlFUWjJFajZwSzVoMEI5TjB4ODlhQlVQZkozdS1HT1JBaW9sMTd4a0xXWjgyVFA0MmI3TGI2SExhcnU2MmxpMGsxdXVnMzhCRC1wQXFUcUdpTllEVzBsb3hHeGxqZGg2LUk0ZmxkQjhaYURMZHY1ZkQ2Qm5YTm5lZWFxbWlpd1ZWMHRCLXZTYUUxYm1nZ2hiN0VTVmNKWkdDdU9pREllYmltZjVqcUhXWjVTdjB30gHnAUFVX3lxTE9mWE5JSkhZYjVOVjM2Q0UxM00wMndBWWI5ZDV5UmU1WUVpM25TLXM5RGZYRElSNU5EVFZScHc5TDh3aFNhaVpZaW5zYlhrRFdMY0dZcjVtdXptSUJLX05LU2J2cXhWdGdBNDlXaTliMXFyZzhlQjh0YmhKdWRfUG1IUXhwVjM0MWtpZEhZaks4a05xSVFTcC1wMWlOVG9YLWk1X2pIczhSbXZNczd6bzM1QWZOSzJYd0h4RXFKSkhXeUpKYTdJLVpjWm40NHptY2l1T3NmY3l2cmdYdzl3d2hZVEVpX0lRUQ",
+      "source_name": "Livemint",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-31T18:24:44+00:00",
+      "is_official": false,
+      "quality": 3
     }
   ],
-  "article_count": 1,
-  "source_count": 1,
+  "article_count": 3,
+  "source_count": 2,
   "primary_source": "PSU Connect",
   "cluster_key": "COALINDIA+MSTCLTD|OTHER|anand-coal-india-mcl-moves-production",
   "is_international": false,
   "tags": [],
   "first_seen": "2026-12-29T20:56:09.950218+00:00",
-  "last_updated": "2026-12-29T20:56:09.950279+00:00",
+  "last_updated": "2026-12-31T20:47:23.416211+00:00",
   "event_history": [
     {
       "timestamp": "2026-12-29T20:56:09.950270+00:00",
       "change": "created",
       "detail": "1 source(s) from 1 domain(s)"
+    },
+    {
+      "timestamp": "2026-12-31T20:47:23.416184+00:00",
+      "change": "sources added",
+      "detail": "Livemint, Livemint Companies"
+    },
+    {
+      "timestamp": "2026-12-31T20:47:23.416201+00:00",
+      "change": "impact raised",
+      "detail": "MSTCLTD 0 -> 2"
+    },
+    {
+      "timestamp": "2026-12-31T20:47:23.416207+00:00",
+      "change": "impact raised",
+      "detail": "COALINDIA 5 -> 7"
     }
   ],
   "price_reaction": {}

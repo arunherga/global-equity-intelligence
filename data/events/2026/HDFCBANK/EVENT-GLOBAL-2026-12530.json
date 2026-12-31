@@ -47,11 +47,11 @@
     },
     "HDFCBANK": {
       "ticker": "HDFCBANK",
-      "relationship": "INDIRECT",
-      "impact_score": 0,
+      "relationship": "INDIRECT_STRONG",
+      "impact_score": 1,
       "impact_band": "NOISE",
       "direction": "POSITIVE",
-      "confidence": 0.3,
+      "confidence": 0.35,
       "business_impacts": [
         "COMPETITION"
       ],
@@ -63,10 +63,24 @@
           "relationship": "INDIRECT",
           "weight": 2.5,
           "detail": "in headline"
+        },
+        {
+          "exposure_type": "INDUSTRY",
+          "term": "digital banking outage",
+          "relationship": "SECTOR",
+          "weight": 2.0,
+          "detail": "in headline"
+        },
+        {
+          "exposure_type": "PRODUCT",
+          "term": "digital banking",
+          "relationship": "SECTOR",
+          "weight": 1.7,
+          "detail": "in headline"
         }
       ],
       "score_reasons": [
-        "+2 Indirect but real exposure",
+        "+3 Close, specific exposure to this company",
         "-2 Single unverified source"
       ],
       "direction_reasons": [
@@ -74,13 +88,13 @@
       ],
       "confidence_reasons": [
         "best source quality 3/10",
-        "indirect relationship",
+        "indirect strong relationship",
         "no quantified financial implication"
       ],
       "watch_next": [
         "ICICI Bank's follow-up announcements"
       ],
-      "why_it_matters": "This reaches the company indirectly via its competitor exposure to ICICI Bank. The parts of the business most likely touched are competition. Classified as other.",
+      "why_it_matters": "This reaches the company through a close, specific exposure via its competitor, industry exposure to ICICI Bank, and digital banking outage. The parts of the business most likely touched are competition. Classified as other.",
       "ai_analysis": null
     }
   },
@@ -94,21 +108,51 @@
       "published": "2026-12-31T13:40:33+00:00",
       "is_official": false,
       "quality": 3
+    },
+    {
+      "title": "ICICI Bank clarifies digital banking outage was due to technical glitch, rules out cyber breach",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNdGZoM2JfNkVDYWM0U1c5ZjBlUVk5ZkEteHhnQ3pYVDY2VVpyRC00VHl6VVRjMzNlMmRBWUV3a3BzNzNVNkxoaXJWbjZhRVNJQ3Y3NWtIWldaNTlSbkNJaTQ1QlZPV3BIQ005d0E2WVJHQXpUaHF5T2RqdVZvVFZrNkRNbW1iMHZST3VKZDhTQXVOdXBrN3M2NTFqLVlkYmdnODZQeTNYcXltUkE2Q2tQeEVHOW1wYlVrYUlzakZ5MmYzTlhEajdaLWRDZUllMWtDcDVsMmlZN2xPTllvaGhpTU1ISdIB6AFBVV95cUxONzVYcmhUdTJjNEVmdW9TVUNfRlVNREowMllPVGtHQUt1amF1SWpiS0phVUotYVZ0dmFtb1hGbTNUV1AxMjdmcG1US0cwT3UtSTNYV25mSHQ2VFMxaGw1aGNGTmdQNl8ya3lTb3hWdm9scVpiNUxwSW1RTWVhTDFLLURZNlVoWFl5N1BPQV9LTUItMTFOb2VKYnJja0MtNlZDWVRHMXJhVE9lR3RmbGZlSWJTOGhoWFNiV2JYSlMyeWs4cWJPNW5laVNaRk82VWZNNG9LcWhxUVppM2tPQTBWejRaRjBfNDdm",
+      "source_name": "CNBC TV18",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-31T14:11:57+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "ICICI Bank rules out cyber breach after technical glitch disrupts digital services",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQQkE1WTNuejBkYXVrVlNhZXdKYXZpU1N1TEE0elhvNEhvQncyb0xUSVduRjdVSm5GQ0pHelVIbUtnUDVIMTRqbGNDSFB1RldyM2EwRXNIVFJ5TndXSW5TaW9ZdVJERnJYX1hVMms2UHpmSnVQSkRmSDZZM3VNcEVZLWNSV2ZGTU9GNHJnLWZCVWtDeXFzV3JuOXlNekwtRzNnODdSWHBBa0tSeTI3a2pHbzF4Y0k5ZVRQVEVSLVNSV2xRYnpHVDUwZ2tCQUk5NjVld3J2S1NwSdIB3AFBVV95cUxOVWZuTGZxQU9ZR2hUcTdKeVY4bWQyOENNTFJVZGNidkI2RzFLVkhVQS1fQU1UTXhsUmVWQVpuY1RPWWt1NTI2amtVNEpfc0VMMlNTUkppNDdDWUkyTkwxYUNqTzRodjhrX0d1bjluYXVyY1JmTU1qV0kzalpweUpRN1ZZaS1IQ2E1UGJnc2luTHREU3IwNktna09CYi1kSkpVbEREZWFYallDRi1GbkIzWWtEdW0tVHdRcDdUWWFKZVRnc2E3STU0VWprRlAwMXJZbVFLNl9zT2hLX3g1",
+      "source_name": "Moneycontrol.com",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-31T12:31:24+00:00",
+      "is_official": false,
+      "quality": 3
     }
   ],
-  "article_count": 1,
+  "article_count": 3,
   "source_count": 1,
   "primary_source": "The Economic Times",
   "cluster_key": "HDFCBANK+TMB|OTHER|bank-icici-internal-issue-outage-technical",
   "is_international": false,
   "tags": [],
   "first_seen": "2026-12-31T14:54:30.700913+00:00",
-  "last_updated": "2026-12-31T14:54:30.700973+00:00",
+  "last_updated": "2026-12-31T20:47:47.012240+00:00",
   "event_history": [
     {
       "timestamp": "2026-12-31T14:54:30.700964+00:00",
       "change": "created",
       "detail": "1 source(s) from 1 domain(s)"
+    },
+    {
+      "timestamp": "2026-12-31T20:47:47.012217+00:00",
+      "change": "sources added",
+      "detail": "CNBC TV18, Moneycontrol.com"
+    },
+    {
+      "timestamp": "2026-12-31T20:47:47.012236+00:00",
+      "change": "impact raised",
+      "detail": "HDFCBANK 0 -> 1"
     }
   ],
   "price_reaction": {}
