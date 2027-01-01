@@ -5,7 +5,8 @@
   "event_date": "2027-01-01",
   "event_types": [
     "CURRENCY",
-    "COMMODITY"
+    "COMMODITY",
+    "OTHER"
   ],
   "stocks": {
     "FRESHARA": {
@@ -118,6 +119,45 @@
       ],
       "why_it_matters": "This reaches the company through a close, specific exposure via its commodity, product exposure to thermal coal prices, and thermal coal. The parts of the business most likely touched are revenue, margin, pricing. Classified as currency.",
       "ai_analysis": null
+    },
+    "TMB": {
+      "ticker": "TMB",
+      "relationship": "SECTOR",
+      "impact_score": 0,
+      "impact_band": "NOISE",
+      "direction": "NEUTRAL",
+      "confidence": 0.28,
+      "business_impacts": [
+        "CUSTOMERS"
+      ],
+      "time_horizon": "UNKNOWN",
+      "exposures": [
+        {
+          "exposure_type": "CUSTOMER",
+          "term": "traders",
+          "relationship": "SECTOR",
+          "weight": 1.0,
+          "detail": "generic role"
+        }
+      ],
+      "score_reasons": [
+        "+1 Industry-level relevance",
+        "-3 Passing mention without a quantified development",
+        "-2 Single unverified source"
+      ],
+      "direction_reasons": [
+        "No company-specific directional signal"
+      ],
+      "confidence_reasons": [
+        "best source quality 3/10",
+        "sector relationship",
+        "no quantified financial implication"
+      ],
+      "watch_next": [
+        "order flow from traders"
+      ],
+      "why_it_matters": "This is industry-level news rather than company news via its customer exposure to traders. The parts of the business most likely touched are customers. Classified as other.",
+      "ai_analysis": null
     }
   },
   "sources": [
@@ -130,21 +170,46 @@
       "published": "2027-01-01T12:49:20+00:00",
       "is_official": false,
       "quality": 3
+    },
+    {
+      "title": "Indonesian thermal coal prices at Indian ports extend gains",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNRGJRMmpKSlBhd0tXWUM1X191NzNiLTduS0Q1TnlZamhBUUFBbGtpU2JfSy1jbkRMOWQyU3duWTdZU1I0NW5ZSjdlSXRzd2lFU0RrUXJiM1IxUHhuQzdZWlRqNk0tbG5hakRjdGc3ZnVuQm9iVk1BZzFnUEtmT0dQTHVBZUFnMVJlSGFiN1NSMA",
+      "source_name": "The Coal Trader",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2027-01-01T18:11:46+00:00",
+      "is_official": false,
+      "quality": 3
     }
   ],
-  "article_count": 1,
+  "article_count": 2,
   "source_count": 1,
   "primary_source": "BigMint",
   "cluster_key": "COALINDIA+FRESHARA|COMMODITY+CURRENCY|coal-india-indonesian-portside-price-thermal",
   "is_international": false,
   "tags": [],
   "first_seen": "2027-01-01T15:15:38.499289+00:00",
-  "last_updated": "2027-01-01T15:15:38.499359+00:00",
+  "last_updated": "2027-01-01T21:02:33.115476+00:00",
   "event_history": [
     {
       "timestamp": "2027-01-01T15:15:38.499349+00:00",
       "change": "created",
       "detail": "1 source(s) from 1 domain(s)"
+    },
+    {
+      "timestamp": "2027-01-01T21:02:33.115453+00:00",
+      "change": "sources added",
+      "detail": "The Coal Trader"
+    },
+    {
+      "timestamp": "2027-01-01T21:02:33.115467+00:00",
+      "change": "categories added",
+      "detail": "OTHER"
+    },
+    {
+      "timestamp": "2027-01-01T21:02:33.115473+00:00",
+      "change": "stock added",
+      "detail": "TMB (SECTOR)"
     }
   ],
   "price_reaction": {}
