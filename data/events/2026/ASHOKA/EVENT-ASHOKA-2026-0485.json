@@ -5,30 +5,27 @@
   "event_date": "2026-12-29",
   "event_types": [
     "ORDER_WIN",
-    "CONTRACT_WIN"
+    "CONTRACT_WIN",
+    "OTHER"
   ],
   "stocks": {
     "ASHOKA": {
       "ticker": "ASHOKA",
       "relationship": "DIRECT",
-      "impact_score": 9,
-      "impact_band": "HIGH",
-      "direction": "POSITIVE",
+      "impact_score": 5,
+      "impact_band": "RELEVANT",
+      "direction": "UNCERTAIN",
       "confidence": 0.51,
-      "business_impacts": [
-        "REVENUE",
-        "CAPACITY"
-      ],
-      "time_horizon": "MEDIUM_TERM",
+      "business_impacts": [],
+      "time_horizon": "UNKNOWN",
       "exposures": [],
       "score_reasons": [
         "+5 Direct company event",
-        "+4 Major order or contract",
         "+2 Company appears in the headline",
         "-2 Single unverified source"
       ],
       "direction_reasons": [
-        "ORDER_WIN is favourable for the company"
+        "No clear directional signal in the available text"
       ],
       "confidence_reasons": [
         "best source quality 3/10",
@@ -36,31 +33,10 @@
         "financial implication is quantified"
       ],
       "watch_next": [
-        "order execution schedule",
-        "customer identity and concentration",
-        "realised margin on the order",
-        "whether extra capacity is needed"
+        "confirmation from an official or company source"
       ],
-      "why_it_matters": "This is news about the company itself. The parts of the business most likely touched are revenue, capacity. Classified as order win.",
-      "ai_analysis": {
-        "provider": "gemini",
-        "model": "gemini-3.5-flash",
-        "revenue_effect": "Positive. The contract win adds INR 2,758 crore (gross value across the JV) to the order book, providing clear top-line revenue visibility over the project's construction period, depending on Ashoka's exact share in the joint venture.",
-        "margin_effect": "Unclear. Metro rail infrastructure projects often carry different margin dynamics compared to standard highway EPC projects. While scale helps fixed-cost absorption, urban execution risks and competitive bidding could pressure operating margins.",
-        "cost_effect": "Increased procurement costs for specialized civil construction inputs, such as reinforced steel, cement, elevated corridor equipment, and urban labor, along with working capital expenses for performance bank guarantees.",
-        "competitive_effect": "Positive. Successfully bidding for and executing Jaipur Metro Phase II enhances Ashoka's credentials and qualification track record in the urban mass transit and metro sector, reducing reliance on highway development.",
-        "regulatory_effect": "Requires compliance with urban transport regulations, local traffic diversion permissions, environmental clearances, and safety standards set by the municipal authority and Jaipur Metro Rail Corporation.",
-        "short_term": "Initial mobilization, setup of project site management, issuing performance bank guarantees, and finalization of operational splits between JV partners, with limited immediate revenue recognition in the first 0-3 months.",
-        "medium_long_term": "Steady revenue contribution over the multi-year construction lifecycle, improving the order book-to-revenue ratio and diversifying the company's execution portfolio into complex urban transit.",
-        "second_order_effects": "Higher working capital commitment and bank guarantee limits utilization, which could temporarily limit capacity for other bids unless funded efficiently through mobilization advances.",
-        "key_uncertainty": "The exact profit and revenue share split of Ashoka Buildcon within the JV is not specified in the initial announcement.",
-        "monitor_next": [
-          "Disclosure of Ashoka Buildcon's precise percentage share in the JV",
-          "Formal signing of the contract and receipt of the Appointed Date",
-          "Stated execution timeline and milestone schedule for Jaipur Metro Phase II",
-          "Management commentary on expected operating margins for the metro segment in quarterly earnings calls"
-        ]
-      }
+      "why_it_matters": "This is news about the company itself. Classified as other.",
+      "ai_analysis": null
     }
   },
   "sources": [
@@ -153,16 +129,26 @@
       "published": "2026-12-31T15:00:00+00:00",
       "is_official": false,
       "quality": 3
+    },
+    {
+      "title": "Ashoka Buildcon-SAM JV Gets ₹2,758 Crore Jaipur Metro Phase 2 Civil Packages",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1ubGN4cUxwbUF1RWRCeDdMYXh3dzNTc3Y2Q3dGT01sYzU4aTZhNGIwZTRvbGJraGVBSXpneDZrMDFuZ002bE5XOHdDbWFITW9JQ3RmOE1PWTZwZXhxaVpnUzFtRmZqbmJqRVQ3dmJFT1phNDdp",
+      "source_name": "Metro Rail News",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2027-01-01T08:07:06+00:00",
+      "is_official": false,
+      "quality": 3
     }
   ],
-  "article_count": 9,
+  "article_count": 10,
   "source_count": 2,
   "primary_source": "ETInfra",
   "cluster_key": "ASHOKA|CONTRACT_WIN+ORDER_WIN|ashoka-buildcon-epc-order-win-worth",
   "is_international": false,
   "tags": [],
   "first_seen": "2026-12-29T15:19:54.019450+00:00",
-  "last_updated": "2026-12-31T20:47:55.513581+00:00",
+  "last_updated": "2027-01-01T15:23:33.675882+00:00",
   "event_history": [
     {
       "timestamp": "2026-12-29T15:19:54.019565+00:00",
@@ -193,6 +179,21 @@
       "timestamp": "2026-12-31T20:47:55.513576+00:00",
       "change": "direction changed",
       "detail": "ASHOKA UNCERTAIN -> POSITIVE"
+    },
+    {
+      "timestamp": "2027-01-01T15:23:33.675859+00:00",
+      "change": "sources added",
+      "detail": "Metro Rail News"
+    },
+    {
+      "timestamp": "2027-01-01T15:23:33.675873+00:00",
+      "change": "categories added",
+      "detail": "OTHER"
+    },
+    {
+      "timestamp": "2027-01-01T15:23:33.675879+00:00",
+      "change": "direction changed",
+      "detail": "ASHOKA POSITIVE -> UNCERTAIN"
     }
   ],
   "price_reaction": {}

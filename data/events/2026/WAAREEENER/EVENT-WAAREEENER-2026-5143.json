@@ -7,17 +7,20 @@
     "TARIFF",
     "REGULATORY",
     "EXPORT_ORDER",
-    "COMMODITY"
+    "COMMODITY",
+    "NEW_PRODUCT"
   ],
   "stocks": {
     "WAAREEENER": {
       "ticker": "WAAREEENER",
       "relationship": "INDIRECT_STRONG",
-      "impact_score": 9,
-      "impact_band": "HIGH",
+      "impact_score": 11,
+      "impact_band": "VERY_HIGH",
       "direction": "NEGATIVE",
       "confidence": 0.46,
       "business_impacts": [
+        "PRODUCT",
+        "REVENUE",
         "EXPORTS",
         "PRICING",
         "INPUT_COST"
@@ -37,6 +40,7 @@
         "+4 Material international trade or tariff policy",
         "+3 Price shock in a commodity this company is exposed to",
         "+1 The commodity (copper) is the subject of the headline",
+        "+2 International market development",
         "-2 Single unverified source"
       ],
       "direction_reasons": [
@@ -54,24 +58,25 @@
         "competitor exposure to the same duty",
         "pass-through to customers"
       ],
-      "why_it_matters": "This reaches the company through a close, specific exposure via its commodity exposure to copper. The parts of the business most likely touched are exports, pricing, input cost. Classified as tariff.",
+      "why_it_matters": "This reaches the company through a close, specific exposure via its commodity exposure to copper. The parts of the business most likely touched are product, revenue, exports. Classified as new product.",
       "ai_analysis": {
         "provider": "gemini",
         "model": "gemini-3.5-flash",
-        "revenue_effect": "Unclear. While higher input costs could be passed on via higher module selling prices (boosting top-line revenue nominally), elevated overall solar project costs could delay utility-scale project execution and suppress order volume demand.",
-        "margin_effect": "Negative. Copper is a critical input in solar module manufacturing used for busbars, ribbons, junction boxes, and wiring. A surge in refined copper prices increases Bill of Materials (BOM) costs, which will compress gross margins if supply contracts lack dynamic pass-through provisions.",
-        "cost_effect": "Direct increase in raw material and procurement costs for copper ribbons, internal interconnections, cabling, and transformers used across solar module assembly and solar EPC projects.",
-        "competitive_effect": "Slightly negative unless Waaree has superior raw material hedging or long-term fixed-price procurement contracts compared to domestic and international peers. Manufacturers with lower-cost alternative metal integration may gain a temporary relative advantage.",
-        "regulatory_effect": "No direct compliance impact on Waaree from US copper import tariffs, though broader global tariff environment changes highlight risks for solar supply chain trade policies.",
-        "short_term": "Immediate input price pressure following global copper market rallies. Waaree may experience margin friction on fixed-price module delivery contracts signed prior to the price jump.",
-        "medium_long_term": "Sustained high copper prices through 2027-2028 could force module design shifts toward copper-clad aluminum or thinner ribbons, and prompt renegotiation of supply agreements to include raw material indexation.",
-        "second_order_effects": "Accelerated R&D into alternative conductive materials in photovoltaic cell design, increased hedging activity for non-ferrous metals, and potential cost overruns for balance-of-plant solar EPC projects.",
-        "key_uncertainty": "The degree to which Waaree can pass on elevated copper costs to end customers through price escalation clauses without dampening demand for its solar modules.",
+        "revenue_effect": "Unclear. Revenue could face mild indirect pressure if higher US copper prices inflate overall balance-of-system (BOS) costs for US solar projects, potentially slowing project deployment and reducing import demand for Waaree's solar modules.",
+        "margin_effect": "Negative. A surge in global copper benchmark prices increases the cost of critical solar module manufacturing inputs such as copper ribbons, busbars, and internal electrical interconnects, compressing gross margins unless costs are fully passed through to customers.",
+        "cost_effect": "Higher direct raw material and component procurement costs. Copper is a key input in solar cell interconnection (ribbons/busbars) and module balance-of-plant components; global price inflation in refined copper directly drives up bill-of-materials (BOM) expenses.",
+        "competitive_effect": "Neutral to slightly negative. While all global solar module manufacturers face elevated raw material costs when copper prices surge, manufacturers with long-term fixed-price raw material contracts or lower exposure to US export markets may fare relatively better.",
+        "regulatory_effect": "Limited direct compliance burden on Waaree as an Indian manufacturer, but requires close monitoring of US trade policy to ensure processed copper components or finished modules are not inadvertently subject to secondary tariff classifications.",
+        "short_term": "Immediate input cost inflation driven by the rally in metal markets following the tariff announcement; potential margin squeeze on existing fixed-price module delivery contracts over the next 0-3 months.",
+        "medium_long_term": "Supply chain adjustments including greater use of commodity price pass-through clauses in module supply agreements, potential hedging of copper exposure, or R&D shifts toward lower-copper module ribbon technologies over 3 months to several years.",
+        "second_order_effects": "A regional bifurcation in copper pricing where US domestic copper trades at a significant premium, while global refined copper excluded from the US market could see regional supply shifts; rising overall US solar project BOS costs could delay utility-scale PPA execution.",
+        "key_uncertainty": "Whether the 15% tariff applies strictly to unwrought refined copper cathodes or extends to downstream fabricated copper products like solar ribbons and wires, and the extent to which global LME copper prices stay elevated versus US Comex copper premiums.",
         "monitor_next": [
-          "LME and MCX copper spot and futures price trends",
-          "Waaree Energies' gross margin performance in subsequent quarterly results",
-          "Prevalence of raw material price escalation clauses in recent module sales contracts",
-          "Industry shifts toward aluminum substitution in solar ribbon and cabling applications"
+          "LME and MCX benchmark copper price trends versus US Comex copper premiums.",
+          "Waaree Energies' raw material cost pass-through clauses in export supply contracts.",
+          "US Customs and Border Protection (CBP) specific tariff classification lists for copper products.",
+          "Changes in solar module bill-of-materials (BOM) costs, specifically copper ribbon and busbar pricing.",
+          "US utility-scale solar project construction timeline announcements and balance-of-system (BOS) cost inflation."
         ]
       }
     }
@@ -286,16 +291,56 @@
       "published": "2026-12-31T17:48:00+00:00",
       "is_official": false,
       "quality": 3
+    },
+    {
+      "title": "Trump hits refined copper imports with 15pc tariff",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9JRTBaOERWcC1MTHhERnB5WXFMT1hRR18tS3BIMnE4RDJJZkU5NC1aRmlscXpkOWZuY3NyV3FQNVRFREtyZFVGNFFQMlZmNFgx0gFWQVVfeXFMUFBfQ3ZYRmV1OXdWTDBodmQycDV0RlJlOFR4M2hTY2t1Z0RjcDFQbkl5S3lENzF4Zlo3NjFOSHNUSk1ZbXJsMmhBMzBaV3NtVDJvOU5pS2c",
+      "source_name": "Business Recorder",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2027-01-01T00:38:51+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "Trump imposes new 15 per cent tariff on refined copper imports starting Jan. 1",
+      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPc0xybG43ODhpU3RZVkRzbVVNUGE4THRVV19qQmtqc2RUNkh5OThWMVhuREVNQWlBejlzREUtNzJhV3M1c0FOVU9WdG5JelJ0WmVDeXhEY1lGWnluZktvVFoyQjFXVnQ2SEhHMVpUc2pWMWJBWjZ0YVF0OFZrV0FTaWl6TG41SGt1TWxYVlU3NTRBVTRpM3d6RnlyZXVVOXNNTkRfaFlidHhSWUlOYUljR3FhVUc0Q29QV1dSemFjUWRodF82RzRIQnhhdXdCUHRtNVZTWE1FSm1RaU84VFBhVkZCeGgzM2c1OFJHTWdGeTlzaWVXZXlXNDVIUGR5ZDE2d2c",
+      "source_name": "thecanadianpressnews.ca",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-31T22:05:55+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "Trump imposes tariff on refined copper imports; prices surge on metal markets",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQYVpzZ280c1dfOFRER3FNbjM1b29hQ1NwREZTM3RhdVh4c2V4ejVSbnhTM291YUVXbTRESUhLemZwQkdQM2JWNXNNbFRzODctX2pzb0lrRE1pcklEQXQ2NmxWNTJzWS1icVAzZGRKejBSQ1o1TUY4YjF6REN0X0YzLW8za0s4cWsxVUNvcUxMalppeXBzbEhGVjZaZExCV1FCcGQ1NlZmR1ZWR3BLa2pmVEh5YnpDU2ho",
+      "source_name": "Baltimore Sun",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-31T22:30:21+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "Trump unveils 15pc tariff on copper imports",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxORzN3ZXhaSlFwUGlhNVltcmhGQklLYV96OEdZQ3kyMHJLOUh4RUZlTzhqRW5rTkl4RDZESmJWMmhUTHMxeW1xWWNtNlBXRVRlUjQ0dXdQUGZZdi12MGNuM3hKRHVOZjMxX0pFVVlmejRVTVhXaUd4Q0s4VlNNcWhBTlAzUnI0UU5ZTFREekVZYmVFSkw1THR4TjRxUQ",
+      "source_name": "New Age BD",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-31T18:00:00+00:00",
+      "is_official": false,
+      "quality": 3
     }
   ],
-  "article_count": 21,
+  "article_count": 25,
   "source_count": 2,
   "primary_source": "The Hindu BusinessLine Markets",
   "cluster_key": "WAAREEENER|REGULATORY+TARIFF|15%-copper-imposes-refined-tariff-trump",
   "is_international": true,
   "tags": [],
   "first_seen": "2026-12-31T14:49:26.618805+00:00",
-  "last_updated": "2026-12-31T20:47:32.195498+00:00",
+  "last_updated": "2027-01-01T15:22:57.497402+00:00",
   "event_history": [
     {
       "timestamp": "2026-12-31T14:49:26.618915+00:00",
@@ -321,6 +366,21 @@
       "timestamp": "2026-12-31T20:47:32.195494+00:00",
       "change": "direction changed",
       "detail": "WAAREEENER UNCERTAIN -> NEGATIVE"
+    },
+    {
+      "timestamp": "2027-01-01T15:22:57.497378+00:00",
+      "change": "sources added",
+      "detail": "Baltimore Sun, Business Recorder, New Age BD, thecanadianpressnews.ca"
+    },
+    {
+      "timestamp": "2027-01-01T15:22:57.497394+00:00",
+      "change": "categories added",
+      "detail": "NEW_PRODUCT"
+    },
+    {
+      "timestamp": "2027-01-01T15:22:57.497399+00:00",
+      "change": "impact raised",
+      "detail": "WAAREEENER 9 -> 11"
     }
   ],
   "price_reaction": {}

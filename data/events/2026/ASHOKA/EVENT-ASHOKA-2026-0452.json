@@ -10,10 +10,10 @@
     "ASHOKA": {
       "ticker": "ASHOKA",
       "relationship": "INDIRECT_STRONG",
-      "impact_score": 6,
-      "impact_band": "RELEVANT",
+      "impact_score": 10,
+      "impact_band": "HIGH",
       "direction": "NEGATIVE",
-      "confidence": 0.46,
+      "confidence": 0.68,
       "business_impacts": [
         "REVENUE",
         "CAPACITY",
@@ -33,13 +33,14 @@
         "+3 Close, specific exposure to this company",
         "+2 Order activity at a related company",
         "+3 Strategically important competitor development",
-        "-2 Single unverified source"
+        "+2 3 independent sources"
       ],
       "direction_reasons": [
         "a competitor (Kalpataru Projects) is doing well"
       ],
       "confidence_reasons": [
-        "best source quality 3/10",
+        "best source quality 6/10",
+        "3 independent sources",
         "indirect strong relationship",
         "financial implication is quantified"
       ],
@@ -50,7 +51,25 @@
         "whether extra capacity is needed"
       ],
       "why_it_matters": "This reaches the company through a close, specific exposure via its competitor exposure to Kalpataru Projects. The parts of the business most likely touched are revenue, capacity, competition. Classified as order win.",
-      "ai_analysis": null
+      "ai_analysis": {
+        "provider": "gemini",
+        "model": "gemini-3.5-flash",
+        "revenue_effect": "Potential opportunity loss in near-term order inflow if Ashoka Buildcon competed directly for these specific building and civil EPC tenders, though existing order execution remains unaffected.",
+        "margin_effect": "Unclear in the short term, but persistent aggressive bidding by large competitors like Kalpataru across civil sub-sectors could exert downward pressure on bid margins for upcoming tenders.",
+        "cost_effect": "Heightened construction activity by peer EPC firms may increase localized competition and input costs for skilled labor, sub-contractors, and raw materials like cement and steel.",
+        "competitive_effect": "Strengthens Kalpataru's market positioning in the buildings and factories segment, potentially raising entry barriers or competitive intensity for Ashoka as it attempts to diversify beyond highway construction.",
+        "regulatory_effect": "No direct regulatory or compliance implications for Ashoka Buildcon.",
+        "short_term": "Minimal impact on immediate earnings execution over 0-3 months, as current revenue depends on existing order book backlog rather than newly awarded peer contracts.",
+        "medium_long_term": "Over 3 months to several years, strong order wins by competitors could limit Ashoka's market share expansion in non-highway civil infrastructure unless Ashoka secures equivalent major order inflows.",
+        "second_order_effects": "Increased mobilization of resources by peers could strain regional supply chain logistics and equipment availability in shared project geographies.",
+        "key_uncertainty": "Whether Ashoka Buildcon actively participated in and lost the specific bidding processes for these project packages.",
+        "monitor_next": [
+          "Ashoka Buildcon's upcoming order win announcements and bid success rate.",
+          "Order backlog composition and segment diversification in Ashoka's quarterly results.",
+          "Bidding pipeline and intensity in civil, building, and EPC tender awards.",
+          "EBITDA margin trends in Ashoka's civil EPC execution."
+        ]
+      }
     }
   },
   "sources": [
@@ -63,21 +82,91 @@
       "published": "2026-12-23T02:44:25+00:00",
       "is_official": false,
       "quality": 3
+    },
+    {
+      "title": "Kalpataru Projects bags ₹1,837 crore in orders across power T&D, buildings and factories",
+      "url": "https://energy.economictimes.indiatimes.com/news/power/kalpataru-projects-bags-1837-crore-in-orders-across-power-td-buildings-and-factories/137216346",
+      "source_name": "ETEnergyWorld",
+      "source_domain": "energy.economictimes.indiatimes.com",
+      "source_type": "specialized_trade_publication",
+      "published": "2027-01-01T05:18:23+00:00",
+      "is_official": false,
+      "quality": 6
+    },
+    {
+      "title": "Kalpataru Projects bags ₹1,837 crore in orders across power T&D, buildings and factories",
+      "url": "https://infra.economictimes.indiatimes.com/news/urban-infrastructure/kalpataru-projects-bags-1837-crore-in-orders-across-power-td-buildings-and-factories/137216397",
+      "source_name": "ETInfra",
+      "source_domain": "infra.economictimes.indiatimes.com",
+      "source_type": "specialized_trade_publication",
+      "published": "2027-01-01T05:19:38+00:00",
+      "is_official": false,
+      "quality": 6
+    },
+    {
+      "title": "Kalpataru Projects Bags ₹1,837 Crore Orders; FY27 Inflows Hit Record ₹31,000 Crore",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQMHNadW0zS3RjUFdYajc4VWdsb1MzZ0NkcUowQWRwdmFIQzFjT2ZlNXUtNXdBOVpkZjVtMTVJczhta2RZdXlMQnR4SlFNLXN6eHNKNmhScjVxakFqSlEzbnA4VlJEMWN2MjNEQzVoc0xzLTgycjdiTUNmdjNtXzk0c3hxRTZKZ19EX0tBMVFXOGxWd3J2Z255eFlQczRxU3h6R2NONEQtR0VBRG1rQWdpUjk3X3QzM005cllXTw",
+      "source_name": "Kotak Neo",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2027-01-01T06:29:36+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "Kalpataru Projects International Secures New Orders Expanding Overall FY27 Inflow Pipeline",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNNXE4N1FHTlU1cnE2c2VOa01Oek8tYW5pZmJPOGpXODNDbHdnWHAxeUVYMjhQSTV1N0ZPOXdTQXZ5U2x2cmRhRGtTWndUXzdUWGJqMHBPSUp2VXU5SmMyMVc4YmxIb21TSGFNNWdJVnpZYWFud2xFSWl1UEF5bkxLaEZ0OVhBVGV1Z3g3OHJQT2FtdGFacmJTQmVlN1F3Nzc1Zl84WncxcVZhVTRRU0M2MW9iS1hjUDg",
+      "source_name": "Sahi",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2027-01-01T03:41:09+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "Kalpataru Projects International Wins ₹1,837 Crore Orders",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPYmpJR0lQOUY5blV2dDBVZlIxelcwbzdSTUtUWjNHbXliU2tORzlzbWNOdDN4N2RpY2dPZGZ2d3JuLUxYNFNxWnNwQmhYY2U3MzN2Y01nUDJvQWZwampIdFpCOFZCSm9CZkM4UHJLUnpQMlVtS1ctX3JZd0xhWmtoLVFn",
+      "source_name": "Multibagg AI",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2027-01-01T03:17:59+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "Kalpataru Projects bags ₹1,837 crore in orders across power T&D, buildings and factories",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNbnpXaENhVlUtYTI1Z3BvV3gyQkFQakFaUkRKQkdVMGlCUHpmbkVFbjk0am5pZnZUd1NuWnRvbnNEUWdNS2otOS1jTW93WTQyeHNycHJ0UXdoSVI4MlR5cl81Ymp4eDdvUWU4S1h0azZXYTRCVmFnQnY5UE4zNmttc1FOSHFpU1pBSGxCMDNBWGVYdzEyZ3QyQndrclA1WHBoNnBBV0gyYWk5Mkc0LVJmbWp6OE12S3daQXc4Ti0zNUNxbUM5WFgtQUJpVjZUNnV5bHptcFBwMDJhQjJ4a0ZOZl9wTdIB6AFBVV95cUxPLTctNGVjcGhCSkhHUjFyM3h5MWt4Q3ZBY2FxdWV5SENfZzE4clpyRHowaUhfdTZWS0tvc1F3QldtbUxRRC1NVXBnT2E4STZmZ1p4TEdLSWdiV0lyOGxmWE5VRzkwREtpNXpkbjV1VmxFY205SkNxenRLTXBZY3ZIUmwzQldxS3ZoQVNaaFRsd2Z1dHJkUEdqLXNqTDA2ZE96VnRKSl9IbXpWeWktcy1TcENSODZNYjNUQ0FCemZmQUZ0ZjFBWWlnVC1fdnlpT2lUanNQd3FicWhxcFlZY2ZEQ0VDSFZlN1Jj",
+      "source_name": "ET EnergyWorld",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2027-01-01T06:01:37+00:00",
+      "is_official": false,
+      "quality": 3
     }
   ],
-  "article_count": 1,
-  "source_count": 1,
+  "article_count": 7,
+  "source_count": 3,
   "primary_source": "scanx.trade",
   "cluster_key": "ASHOKA|ORDER_WIN|2995-international-kalpataru-order-projects-win",
   "is_international": false,
   "tags": [],
   "first_seen": "2026-12-23T14:12:51.799285+00:00",
-  "last_updated": "2026-12-23T14:12:51.799374+00:00",
+  "last_updated": "2027-01-01T15:22:54.606327+00:00",
   "event_history": [
     {
       "timestamp": "2026-12-23T14:12:51.799361+00:00",
       "change": "created",
       "detail": "1 source(s) from 1 domain(s)"
+    },
+    {
+      "timestamp": "2027-01-01T15:22:54.606306+00:00",
+      "change": "sources added",
+      "detail": "ET EnergyWorld, ETEnergyWorld, ETInfra, Kotak Neo"
+    },
+    {
+      "timestamp": "2027-01-01T15:22:54.606323+00:00",
+      "change": "impact raised",
+      "detail": "ASHOKA 6 -> 10"
     }
   ],
   "price_reaction": {}

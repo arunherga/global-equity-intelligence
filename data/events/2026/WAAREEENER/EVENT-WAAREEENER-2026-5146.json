@@ -11,17 +11,17 @@
   "stocks": {
     "WAAREEENER": {
       "ticker": "WAAREEENER",
-      "relationship": "INDIRECT_STRONG",
-      "impact_score": 13,
-      "impact_band": "CRITICAL",
-      "direction": "NEGATIVE",
-      "confidence": 0.65,
+      "relationship": "INDIRECT",
+      "impact_score": 4,
+      "impact_band": "LOW",
+      "direction": "UNCERTAIN",
+      "confidence": 0.3,
       "business_impacts": [
         "EXPORTS",
         "PRICING",
         "INPUT_COST"
       ],
-      "time_horizon": "SHORT_TERM",
+      "time_horizon": "MEDIUM_TERM",
       "exposures": [
         {
           "exposure_type": "COMMODITY",
@@ -32,21 +32,17 @@
         }
       ],
       "score_reasons": [
-        "+3 Close, specific exposure to this company",
+        "+2 Indirect but real exposure",
         "+4 Material international trade or tariff policy",
-        "+3 Price shock in a commodity this company is exposed to",
-        "+1 The commodity (copper) is the subject of the headline",
-        "+2 International market development"
+        "-2 Single unverified source"
       ],
       "direction_reasons": [
-        "copper is an input cost and is moving up",
         "TARIFF cuts both ways — growth against capital, cost or execution risk"
       ],
       "confidence_reasons": [
-        "best source quality 7/10",
-        "two independent sources",
-        "indirect strong relationship",
-        "financial implication is quantified"
+        "best source quality 3/10",
+        "indirect relationship",
+        "no quantified financial implication"
       ],
       "watch_next": [
         "duty rate and effective date",
@@ -54,26 +50,8 @@
         "competitor exposure to the same duty",
         "pass-through to customers"
       ],
-      "why_it_matters": "This reaches the company through a close, specific exposure via its commodity exposure to copper. The parts of the business most likely touched are exports, pricing, input cost. Classified as tariff.",
-      "ai_analysis": {
-        "provider": "gemini",
-        "model": "gemini-3.5-flash",
-        "revenue_effect": "Unclear. Revenue could remain steady or increase nominally if higher copper input costs are passed on through module sales prices, but elevated overall solar project costs could marginally slow down order conversions if project developers delay utility-scale installations.",
-        "margin_effect": "Negative pressure on gross and operating margins, particularly for existing fixed-price contracts where higher raw material and copper-based component costs (such as interconnect ribbons and internal wiring) cannot be immediately passed through.",
-        "cost_effect": "Direct increase in input procurement costs for copper ribbons, busbars, cables, and electronic components used in solar module manufacturing and balance-of-system integrations.",
-        "competitive_effect": "Competitors with higher copper inventory reserves, robust hedging programs, or greater bargaining power with component suppliers may gain a cost advantage. Companies with flexible pricing structures can better defend profitability.",
-        "regulatory_effect": "No direct regulatory compliance changes for solar manufacturing, though potential risk exists if US tariffs broaden to downstream green energy hardware containing targeted metals.",
-        "short_term": "Immediate risk of margin compression over the next 0-3 months on unhedged procurement contracts as the price rally in copper elevates input bill of materials (BOM) costs.",
-        "medium_long_term": "Over 3 months to several years, the company may increase procurement hedging, shift toward raw material price-indexed supply contracts, or accelerate R&D into alternative materials (e.g., aluminum interconnects) to mitigate commodity price volatility.",
-        "second_order_effects": "Rising copper prices increase overall balance-of-system (BOS) and inverter costs for utility-scale solar projects, which could compress solar project IRRs for developers and indirectly cool down broader solar module demand.",
-        "key_uncertainty": "The exact proportion of Waaree's copper cost exposure that is currently hedged or protected under pass-through pricing agreements with module buyers.",
-        "monitor_next": [
-          "Global LME copper prices and domestic Indian copper benchmark movements",
-          "Waaree Energies' gross margin trajectory and raw material commentary in upcoming earnings reports",
-          "Updates on US copper tariff scope and potential exemptions for clean energy supply chains",
-          "Changes in module contract structures regarding raw material cost pass-through clauses"
-        ]
-      }
+      "why_it_matters": "This reaches the company indirectly via its commodity exposure to copper. The parts of the business most likely touched are exports, pricing, input cost. Classified as tariff.",
+      "ai_analysis": null
     }
   },
   "sources": [
@@ -136,16 +114,26 @@
       "published": "2026-12-31T04:43:00+00:00",
       "is_official": false,
       "quality": 3
+    },
+    {
+      "title": "Polycab stock faces new copper-cost backdrop after US tariff",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNZTlWQlhGYTVOY3paLXpfbVhVQjFfZmdybjZFODh1VFJyVEZJeFJ1by1PcTQyY2x2R2VKNkx5bVNVSjROVlphOW1uSFlucEtLUFdwcjZway1iRHpObHR0dDdRSTdhUmR0ZFFWV0tOM0Zfb1ktSGs0ZkJ6X1dqNGk4VTVpbWxlZkxla0hlU3YwWW1abUNjV3FLVi1PeVhwQzVXMUpuRW9qaE9xY0ZDM1ZFdlJMX21ma1lJejhB",
+      "source_name": "AD HOC NEWS",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2027-01-01T01:49:05+00:00",
+      "is_official": false,
+      "quality": 3
     }
   ],
-  "article_count": 6,
+  "article_count": 7,
   "source_count": 2,
   "primary_source": "The Hindu BusinessLine Markets",
   "cluster_key": "WAAREEENER|COMMODITY+TARIFF|copper-ends-polycab-rally-rise-share",
   "is_international": true,
   "tags": [],
   "first_seen": "2026-12-31T14:49:38.539591+00:00",
-  "last_updated": "2026-12-31T15:07:30.368975+00:00",
+  "last_updated": "2027-01-01T15:23:08.270808+00:00",
   "event_history": [
     {
       "timestamp": "2026-12-31T14:49:38.539662+00:00",
@@ -166,6 +154,16 @@
       "timestamp": "2026-12-31T15:07:30.368971+00:00",
       "change": "categories added",
       "detail": "EARNINGS"
+    },
+    {
+      "timestamp": "2027-01-01T15:23:08.270786+00:00",
+      "change": "sources added",
+      "detail": "AD HOC NEWS"
+    },
+    {
+      "timestamp": "2027-01-01T15:23:08.270804+00:00",
+      "change": "direction changed",
+      "detail": "WAAREEENER NEGATIVE -> UNCERTAIN"
     }
   ],
   "price_reaction": {}

@@ -4,20 +4,23 @@
   "summary": "The 2.5-GW round-the-clock renewable energy power purchase agreement (PPA) is aimed at increasing the availability of clean energy amid rising electricity demand and reducing the state's dependence on conventional sources, officials said.",
   "event_date": "2026-12-19",
   "event_types": [
-    "OTHER"
+    "OTHER",
+    "CAPEX"
   ],
   "stocks": {
     "WAAREEENER": {
       "ticker": "WAAREEENER",
       "relationship": "INDIRECT",
-      "impact_score": 2,
-      "impact_band": "NOISE",
+      "impact_score": 5,
+      "impact_band": "RELEVANT",
       "direction": "UNCERTAIN",
       "confidence": 0.58,
       "business_impacts": [
+        "CASH_FLOW",
+        "BALANCE_SHEET",
         "CUSTOMERS"
       ],
-      "time_horizon": "UNKNOWN",
+      "time_horizon": "LONG_TERM",
       "exposures": [
         {
           "exposure_type": "CUSTOMER",
@@ -25,20 +28,14 @@
           "relationship": "INDIRECT",
           "weight": 2.5,
           "detail": "in headline"
-        },
-        {
-          "exposure_type": "MACRO",
-          "term": "electricity demand",
-          "relationship": "MACRO",
-          "weight": 1.0,
-          "detail": ""
         }
       ],
       "score_reasons": [
-        "+2 Indirect but real exposure"
+        "+2 Indirect but real exposure",
+        "+3 Development at a known counterparty (Adani)"
       ],
       "direction_reasons": [
-        "No clear directional signal in the available text"
+        "CAPEX cuts both ways — growth against capital, cost or execution risk"
       ],
       "confidence_reasons": [
         "best source quality 6/10",
@@ -49,7 +46,7 @@
       "watch_next": [
         "order flow from Adani"
       ],
-      "why_it_matters": "This reaches the company indirectly via its customer, macro exposure to Adani, and electricity demand. The parts of the business most likely touched are customers. Classified as other.",
+      "why_it_matters": "This reaches the company indirectly via its customer exposure to Adani. The parts of the business most likely touched are cash flow, balance sheet, customers. Classified as capex.",
       "ai_analysis": null
     }
   },
@@ -73,21 +70,76 @@
       "published": "2026-12-19T08:40:18+00:00",
       "is_official": false,
       "quality": 3
+    },
+    {
+      "title": "Adani Green, TotalEnergies sign pact for ₹1,550 crore investment",
+      "url": "https://energy.economictimes.indiatimes.com/news/renewable/adani-green-totalenergies-sign-pact-for-1550-crore-investment/137218524",
+      "source_name": "ETEnergyWorld",
+      "source_domain": "energy.economictimes.indiatimes.com",
+      "source_type": "specialized_trade_publication",
+      "published": "2027-01-01T07:17:20+00:00",
+      "is_official": false,
+      "quality": 6
+    },
+    {
+      "title": "Adani Green Signs Rs 1,550 Crore TotalEnergies JV Deal, Sets Out 7 GW Project Framework",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQRUx1X3dkWGxJTGxwVE1teEoyNko1RmlTUE51RExBclFsWG9sMmpOOGFvLW03VXNxT013d2poOXd2UnFTQ1NsVllqWG1kZXJpT1pNRUJOcmZGbFJ2bW1OZUpObzktVW9tZTVMY0NCY3R4R3ZxZEVSZUxpQ2dIQ2V1R1hxMktsTzktQUtESEwxQXV5alN1ODgtYURjTjcxTzRZc1RfSWRhZG4tdjhIbjFhU1RNcXhsVVFtb2dIdEVOQ29lMHR1Ul9r",
+      "source_name": "Dalal Street Investment Journal",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2027-01-01T12:21:06+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "Adani Green signs Rs 1,550 crore TotalEnergies JV terms",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNdUpDdHNXNGc1Y3hXUmFpNnZlWHNhV0ZEeDNGS2J6OWpNZWZwQzNIeEUtUUNNYzVxLUY3aFNvTlV2WGQxdWFxSmxTWEtuTWJnUElQRDk2RlRiN1VjMF8yZFFCbjd2Z2UzMXRBbmpWQWlRQ1p6akVTQndSa2dqSlNSczBacGJsQ0gzLVNkYVVpTFFoLTVyYU5SQXFnV3pVNEE",
+      "source_name": "Multibagg AI",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2027-01-01T05:39:30+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "Adani Green, TotalEnergies sign pact for ₹1,550 crore investment",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPQXBJSXI1dzFCTFlEcVpZMzZQcjBsQmVjejZReEZTZDV2UV9TTWpLeHZOeWhRYUNhWU5Dcl81bzhiZ0YyMnFVanEtT21RaEZzd054cXNqaGE0N1A0dDNIOTU1WURUWFlzLVJvWUFyOVpfbWtkdWhQTXU5QUxyaGk1Ymc0dF9uRVpzeWZheTJ0R1ljLUluT3djVnI0VWZQS3FfYllUbEJCUDV5bFZ5OW1FYXgtTHFOSmdPcGl4cE9JNGZDX0FWbk9BYW5R0gHPAUFVX3lxTFBpeEgwS000UFpzdFVqQkV5Q0U4RlRRb2RTVXBERzhaZDFjX282OGhQSHE1VGUxMVZHMldKRHEybjJzOEoyNWE3TmxQYkZzOF9zb1ZKTDdNU1hGdFpWY0s2UWxBNWFCUmsxLTBuYXQtV2ZRdk5tYTJXX3J5RXM2X3FnUk1zM3ktSWdFX3U2S0s2M3RUMGdLc3hpVkwybVFlby15ekxUODk2VjJrM3FWb3pwc0txN3NNT053VXp0UW0zSDdaWFpZaVI1Qmg5cjhZUQ",
+      "source_name": "ET EnergyWorld",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2027-01-01T10:57:50+00:00",
+      "is_official": false,
+      "quality": 3
     }
   ],
-  "article_count": 2,
+  "article_count": 6,
   "source_count": 2,
   "primary_source": "ETEnergyWorld",
   "cluster_key": "WAAREEENER|OTHER|500mw-adani-bengal-pact-sign-west",
   "is_international": false,
   "tags": [],
   "first_seen": "2026-12-19T12:32:17.785581+00:00",
-  "last_updated": "2026-12-19T17:56:19.332146+00:00",
+  "last_updated": "2027-01-01T15:22:54.912258+00:00",
   "event_history": [
     {
       "timestamp": "2026-12-19T12:32:17.785680+00:00",
       "change": "created",
       "detail": "2 source(s) from 2 domain(s)"
+    },
+    {
+      "timestamp": "2027-01-01T15:22:54.912235+00:00",
+      "change": "sources added",
+      "detail": "Dalal Street Investment Journal, ET EnergyWorld, ETEnergyWorld, Multibagg AI"
+    },
+    {
+      "timestamp": "2027-01-01T15:22:54.912250+00:00",
+      "change": "categories added",
+      "detail": "CAPEX"
+    },
+    {
+      "timestamp": "2027-01-01T15:22:54.912255+00:00",
+      "change": "impact raised",
+      "detail": "WAAREEENER 2 -> 5"
     }
   ],
   "price_reaction": {}

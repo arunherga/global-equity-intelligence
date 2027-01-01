@@ -9,11 +9,11 @@
   "stocks": {
     "WAAREEENER": {
       "ticker": "WAAREEENER",
-      "relationship": "INDIRECT_STRONG",
-      "impact_score": 3,
-      "impact_band": "LOW",
+      "relationship": "INDIRECT",
+      "impact_score": 0,
+      "impact_band": "NOISE",
       "direction": "POSITIVE",
-      "confidence": 0.62,
+      "confidence": 0.41,
       "business_impacts": [
         "CUSTOMERS"
       ],
@@ -25,45 +25,24 @@
           "relationship": "INDIRECT",
           "weight": 2.5,
           "detail": "in headline"
-        },
-        {
-          "exposure_type": "REGULATION",
-          "term": "ALMM",
-          "relationship": "INDIRECT",
-          "weight": 2.3,
-          "detail": "in headline"
-        },
-        {
-          "exposure_type": "REGULATION",
-          "term": "Approved List of Models and Manufacturers",
-          "relationship": "INDIRECT",
-          "weight": 1.8,
-          "detail": ""
-        },
-        {
-          "exposure_type": "INDUSTRY",
-          "term": "ALMM",
-          "relationship": "SECTOR",
-          "weight": 0.9,
-          "detail": "in headline"
         }
       ],
       "score_reasons": [
-        "+3 Close, specific exposure to this company"
+        "+2 Indirect but real exposure",
+        "-2 Single unverified source"
       ],
       "direction_reasons": [
         "a customer's business is strengthening"
       ],
       "confidence_reasons": [
-        "best source quality 6/10",
-        "two independent sources",
-        "indirect strong relationship",
+        "best source quality 3/10",
+        "indirect relationship",
         "financial implication is quantified"
       ],
       "watch_next": [
         "order flow from Adani"
       ],
-      "why_it_matters": "This reaches the company through a close, specific exposure via its customer, regulation exposure to Adani, and ALMM. The parts of the business most likely touched are customers. Classified as other.",
+      "why_it_matters": "This reaches the company indirectly via its customer exposure to Adani. The parts of the business most likely touched are customers. Classified as other.",
       "ai_analysis": null
     }
   },
@@ -117,16 +96,56 @@
       "published": "2026-12-31T14:29:39+00:00",
       "is_official": false,
       "quality": 3
+    },
+    {
+      "title": "ALMM-Wind listing clears Adani Wind’s 5 MW turbine",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9teTJMYVNQNE5MVjFKUDNmdlY4Zld4anAtSHlRZUx5NlNQMmtlSTF1d0dqVlBjTmdlQnZxT0NaVFJ6b1pTWUdHRndIQ1NVT2l2bzJtTXBGeTRXZkRZQk05R2x2V2laSGRDTDdCZlRMRDhDNmk2bmN3M2h3",
+      "source_name": "Urban Acres",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-31T21:51:54+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "Adani Wind’s 5 MW Turbine secures place on MNRE’s approved list",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPNk5XejZHNC1Ca3FpaEc5NmZLYXBuT2x4ODV0SW5CWDZHQThpWjhyWXVReXA5NHAwdFhaUGtNX2ZYWXpuZUJGQ3V5Q2h5VEtocDNNR2JQbzRqbXFpUTgzWE1WM1BDV0hBaVV6UlN0ckZRQXVRa2lNdUtfcG9ZLWNJQXRwTTUxdUdiOUJVck5sOFVsVlRySGRZ0gGkAUFVX3lxTE56RG9WV3lOeUMyQlIyZk9yb0dLMmc2NlZUaUZJc2pKZ3RIRUV0NE5xQnRINVlIYjRFTnhRd0cycWQwbDJCdzVmTTBfdDV4YURpakhVVWxQd2pnUXk4NVZNckphMlN2eC04dmNGc1lKZVJqR3ltUWhGNTNkM2pvUW9sRXRBMG05eGlUYXd6MWJBT0Vwc3FtT3RFeGxTUkt0dFloMjZW",
+      "source_name": "The Pioneer",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2027-01-01T03:10:19+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "Adani Wind’s new 5 MW turbine generator platform secures place on govt’s approved list",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNSzlXeklDSEFqMTRBaGFxYldFYVViTmlOV3ZSVkhCZENoc2txWDNsUDNPdXBZNm5lRTZ4a3J3SjFmWFNFSV9KUVhSWTgtYmJWcTlPMU1wekZUUnJRSkxMdjFSQW9IZ1BGVXNjV214cTBicFRwQkZCME83TXpibnQ5NUJFZjBUb2V6SVpuZFJLZHZ0MjV6UmlodEY1dXdZbUZtUE5OQVRMOFEzalhk",
+      "source_name": "The Rahnuma Daily",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2026-12-31T22:39:59+00:00",
+      "is_official": false,
+      "quality": 3
+    },
+    {
+      "title": "India's wind energy sector gets a major boost as Adani's 5 MW Turbine wins approval",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPS0VqN1pOalBxWmY3cGgtX1hqbzJSSEhvWVF2MUtJYWw5WDZnYXRDOC10djZIRGNoZXR1SU5xWUNNTnJrVFg1Um1LZzJXeWx5MUhFZDQxWlRtS0twaEt2dUVNc19GeUItU01RNFduWWxmcmpoS0txZ0FlUERkMVYzQkRHaTRsVnB3WkdpdjVJNGlyeUZfdXJWVnQyN3dGTDVqcjVsaGVaTjZleUd3VTBQNWVDMXh1NlN5djc3MVNGOEI2eEU",
+      "source_name": "Indiablooms",
+      "source_domain": "news.google.com",
+      "source_type": "unknown_news_site",
+      "published": "2027-01-01T12:14:27+00:00",
+      "is_official": false,
+      "quality": 3
     }
   ],
-  "article_count": 5,
+  "article_count": 9,
   "source_count": 2,
   "primary_source": "ETEnergyWorld",
   "cluster_key": "WAAREEENER|OTHER|adani-almm-listing-turbine-win-wind",
   "is_international": false,
   "tags": [],
   "first_seen": "2026-12-31T14:49:57.328026+00:00",
-  "last_updated": "2026-12-31T20:47:43.637880+00:00",
+  "last_updated": "2027-01-01T15:23:50.075771+00:00",
   "event_history": [
     {
       "timestamp": "2026-12-31T14:49:57.328084+00:00",
@@ -147,6 +166,31 @@
       "timestamp": "2026-12-31T15:08:25.609443+00:00",
       "change": "sources added",
       "detail": "newslivetv.com"
+    },
+    {
+      "timestamp": "2027-01-01T15:23:00.445897+00:00",
+      "change": "sources added",
+      "detail": "Urban Acres"
+    },
+    {
+      "timestamp": "2027-01-01T15:23:00.445913+00:00",
+      "change": "direction changed",
+      "detail": "WAAREEENER POSITIVE -> UNCERTAIN"
+    },
+    {
+      "timestamp": "2027-01-01T15:23:02.424134+00:00",
+      "change": "sources added",
+      "detail": "The Pioneer, The Rahnuma Daily"
+    },
+    {
+      "timestamp": "2027-01-01T15:23:02.424151+00:00",
+      "change": "direction changed",
+      "detail": "WAAREEENER UNCERTAIN -> POSITIVE"
+    },
+    {
+      "timestamp": "2027-01-01T15:23:50.075755+00:00",
+      "change": "sources added",
+      "detail": "Indiablooms"
     }
   ],
   "price_reaction": {}
